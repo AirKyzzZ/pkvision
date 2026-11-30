@@ -89,11 +89,15 @@ def fetch_one(key: tuple[int, int], ann: dict, urls: dict) -> bool:
     return out.is_file() and out.stat().st_size > 10_000
 
 
+def unavailable() -> set[tuple[int, int]]:
+    path = DATA / "unavailable.json"
+    return {tuple(k) for k in json.loads(path.read_text())} if path.exists() else set()
+
+
 def cmd_fetch() -> None:
     VIDEOS.mkdir(parents=True, exist_ok=True)
     ann, urls = annotations(), json.loads(URLS.read_text())
-    missing = set(json.loads((DATA / "unavailable.json").read_text())) if (DATA / "unavailable.json").exists() else set()
-    missing = {tuple(k) for k in missing}
+    missing = unavailable()
     while True:
         todo = [k for k in pilot(ann, missing) if not segment(k).is_file()]
         if not todo:
@@ -107,8 +111,7 @@ def cmd_fetch() -> None:
 
 
 def final_pilot(ann: dict) -> list[tuple[int, int]]:
-    missing = {tuple(k) for k in json.loads((DATA / "unavailable.json").read_text())} if (DATA / "unavailable.json").exists() else set()
-    return pilot(ann, missing)
+    return pilot(ann, unavailable())
 
 
 def cmd_pose() -> None:
