@@ -42,3 +42,10 @@ def test_score_counts_abstentions_in_coverage_only():
     out = probe.score(rows)
     assert out["answered"] == 2 and out["coverage"] == 0.667
     assert out["somersault_exact"] == 0.5 and out["twist_exact"] == 1.0 and out["somersault_within_half"] == 1.0
+
+
+def test_unavailable_dives_are_read_back_as_keys(tmp_path, monkeypatch):
+    monkeypatch.setattr(probe, "DATA", tmp_path)
+    assert probe.unavailable() == set()
+    (tmp_path / "unavailable.json").write_text("[[4, 11], [18, 9]]")
+    assert probe.unavailable() == {(4, 11), (18, 9)}
