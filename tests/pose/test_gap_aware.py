@@ -22,7 +22,7 @@ def spinning(turns: float, frames: int = 50, lead: int = 8, torso: float = 100.0
 
 @pytest.mark.parametrize("turns", [1.0, 2.5, 3.5])
 def test_counts_whole_and_half_turns_on_a_clean_track(turns):
-    assert count_flips(spinning(turns, frames=int(turns * 20)), FPS).flip == turns
+    assert count_flips(spinning(turns, frames=int(turns * 12)), FPS).flip == turns
 
 
 def test_recovers_the_turns_made_inside_a_gap_where_the_frozen_counter_does_not():
