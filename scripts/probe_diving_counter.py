@@ -73,12 +73,12 @@ def pilot(ann: dict, unavailable: set = frozenset()) -> list[tuple[int, int]]:
     return twisting + strata.get(0, [])[:PILOT - len(twisting)]
 
 
-def segment(key: tuple[int, int]) -> Path:
-    return VIDEOS / f"{key[0]:02d}_{key[1]:03d}.mp4"
+def segment(key: tuple[int, int], folder: Path | None = None) -> Path:
+    return (folder or VIDEOS) / f"{key[0]:02d}_{key[1]:03d}.mp4"
 
 
-def fetch_one(key: tuple[int, int], ann: dict, urls: dict) -> bool:
-    out = segment(key)
+def fetch_one(key: tuple[int, int], ann: dict, urls: dict, folder: Path | None = None) -> bool:
+    out = segment(key, folder)
     if out.is_file() and out.stat().st_size > 10_000:
         return True
     t0 = max(0.0, ann[key]["start_frame"] / FPS - MARGIN_S)
