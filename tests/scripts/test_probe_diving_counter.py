@@ -49,3 +49,8 @@ def test_unavailable_dives_are_read_back_as_keys(tmp_path, monkeypatch):
     assert probe.unavailable() == set()
     (tmp_path / "unavailable.json").write_text("[[4, 11], [18, 9]]")
     assert probe.unavailable() == {(4, 11), (18, 9)}
+
+
+def test_a_segment_can_live_in_another_folder(tmp_path):
+    assert probe.segment((4, 11)).parent == probe.VIDEOS
+    assert probe.segment((4, 11), tmp_path) == tmp_path / "04_011.mp4"
