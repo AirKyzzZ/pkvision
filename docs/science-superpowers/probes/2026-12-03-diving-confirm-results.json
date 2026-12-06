@@ -1,0 +1,50 @@
+{
+ "n": 200,
+ "constant": 0.225,
+ "arms": {
+  "H": {
+   "exact": 0.875,
+   "interval_95": [
+    0.822,
+    0.914
+   ],
+   "answered": 200,
+   "within_half": 0.95,
+   "by_somersault": {
+    "2.0": "34/35",
+    "2.5": "36/45",
+    "3.0": "31/35",
+    "3.5": "38/45",
+    "4.5": "36/40"
+   },
+   "frozen_counter_exact": 0.465,
+   "twist_exact_frozen_rule": 0.695
+  },
+  "C": {
+   "exact": 0.655,
+   "interval_95": [
+    0.587,
+    0.717
+   ],
+   "answered": 200,
+   "within_half": 0.775,
+   "by_somersault": {
+    "2.0": "22/35",
+    "2.5": "36/45",
+    "3.0": "22/35",
+    "3.5": "30/45",
+    "4.5": "21/40"
+   },
+   "frozen_counter_exact": 0.235,
+   "twist_exact_frozen_rule": 0.505
+  }
+ },
+ "paired": {
+  "only_H": 51,
+  "only_C": 7,
+  "gain": 0.22,
+  "p": 2.402164578363397e-09,
+  "skeleton_is_the_lever": true
+ },
+ "verdict": "chain validated for somersaults"
+}
