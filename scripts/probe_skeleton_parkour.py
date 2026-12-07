@@ -41,23 +41,6 @@ def clip_frames(path: Path):
     cap.release()
 
 
-def pose_frames(model, frames, boxes: np.ndarray) -> dict[str, np.ndarray]:
-    from scripts.probe_rule_counter import _joints, _pose_rotated
-
-    variants = {variant: [] for variant in bakeoff.VARIANTS}
-    for frame, box in zip(frames, boxes, strict=True):
-        if not box.any():
-            for variant in bakeoff.VARIANTS:
-                variants[variant].append(np.zeros((17, 3), np.float32))
-            continue
-        box = box.tolist()
-        plain = _joints(*model(frame, bboxes=[box]))
-        rotations = [plain] + [_pose_rotated(model, frame, box, angle) for angle in (90, 180, 270)]
-        variants["plain"].append(plain)
-        variants["rot4"].append(max(rotations, key=lambda joints: float(joints[:, 2].mean())))
-    return {variant: np.stack(kept) if kept else np.zeros((0, 17, 3), np.float32) for variant, kept in variants.items()}
-
-
 def save(path: Path, arrays: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     part = path.with_suffix(".part")
@@ -88,7 +71,7 @@ def cmd_detect() -> None:
             people = [list(map(float, b[:4])) for b in found] if found is not None else []
             boxes.append(max(people, key=lambda b: (b[2] - b[0]) * (b[3] - b[1])) if people else [0.0] * 4)
         boxes = np.array(boxes, np.float32).reshape(-1, 4)
-        save(OUT / DETECTED / f"{name}.npz", pose_frames(body.pose_model, clip_frames(path), boxes))
+        save(OUT / DETECTED / f"{name}.npz", bakeoff.pose_frames(body.pose_model, clip_frames(path), boxes))
         save(out, {"boxes": boxes, "fps": np.array(fps)})
         print(out.name, len(boxes), flush=True)
 
@@ -101,7 +84,7 @@ def cmd_pose(arm: str) -> None:
         out = OUT / arm / f"{name}.npz"
         if out.is_file():
             continue
-        save(out, pose_frames(model, clip_frames(path), np.load(OUT / "boxes" / f"{name}.npz")["boxes"]))
+        save(out, bakeoff.pose_frames(model, clip_frames(path), np.load(OUT / "boxes" / f"{name}.npz")["boxes"]))
         print(out.name, flush=True)
 
 
