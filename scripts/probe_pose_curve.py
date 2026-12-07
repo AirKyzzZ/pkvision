@@ -48,6 +48,7 @@ FLIP_PAIRS = ((0, 5), (1, 4), (2, 3), (10, 15), (11, 14), (12, 13))
 BATCHES, MEMORY_LIMIT_MIB = (8, 16, 24, 32), 3000
 BASE_LR, BASE_BATCH, LR_DROPS = 1e-3, 64, (0.8, 0.95)
 CHECKPOINT_EVERY, VALIDATE_EVERY, HIT_PX = 500, 1000, 10.0
+DEVICE = "cuda"
 REFERENCES = {"M_plain": (bakeoff.OUT / "M", "plain"), "H": (confirm.DEVELOPMENT_POSE["H"], "H")}
 
 
@@ -190,11 +191,11 @@ def gpu_used_mib() -> int:
                               capture_output=True, text=True, check=True).stdout.split()[0])
 
 
-def network(device: str = "cuda"):
+def network():
     from scripts.diver_pose import DiverPose
     from scripts.pose_candidates import HRNET_MPII, HRNET_MPII_SHA256
 
-    return DiverPose(device, HRNET_MPII, HRNET_MPII_SHA256).model
+    return DiverPose(DEVICE, HRNET_MPII, HRNET_MPII_SHA256).model
 
 
 def to_input(images: np.ndarray, device: str):
@@ -219,7 +220,7 @@ def step_on(model, optimizer, scaler, images, joints) -> float:
     import torch
 
     optimizer.zero_grad(set_to_none=True)
-    with torch.autocast("cuda", dtype=torch.float16):
+    with torch.autocast(DEVICE, dtype=torch.float16):
         predicted = model(images)
     loss = heatmap_loss(predicted, joints)
     scaler.scale(loss).backward()
@@ -240,7 +241,7 @@ def cmd_bench() -> None:
     measured = state["measured"]
     torch.backends.cudnn.benchmark = False
     model = network().train()
-    optimizer, scaler = torch.optim.Adam(model.parameters(), lr=1e-5), torch.amp.GradScaler("cuda")
+    optimizer, scaler = torch.optim.Adam(model.parameters(), lr=1e-5), torch.amp.GradScaler(DEVICE)
     for batch in BATCHES:
         if str(batch) in measured:
             continue
@@ -248,8 +249,8 @@ def cmd_bench() -> None:
             break
         partial.write_text(json.dumps({"trying": batch, "measured": measured}), encoding="utf-8")
         torch.cuda.reset_peak_memory_stats()
-        images = torch.randn(batch, 3, INPUT, INPUT, device="cuda")
-        joints = torch.rand(batch, 16, 3, device="cuda") * torch.tensor([INPUT, INPUT, 1.0], device="cuda")
+        images = torch.randn(batch, 3, INPUT, INPUT, device=DEVICE)
+        joints = torch.rand(batch, 16, 3, device=DEVICE) * torch.tensor([INPUT, INPUT, 1.0], device=DEVICE)
         for _ in range(10):
             step_on(model, optimizer, scaler, images, joints)
         torch.cuda.synchronize()
@@ -279,8 +280,8 @@ def hits(model, crops: np.ndarray, joints: np.ndarray) -> dict:
     with torch.no_grad():
         for start in range(0, len(crops), 32):
             pairs = [sample(crop, placed, matrix, False) for crop, placed in zip(crops[start:start + 32], joints[start:start + 32])]
-            with torch.autocast("cuda", dtype=torch.float16):
-                heat = model(to_input(np.stack([image for image, _ in pairs]), "cuda")).float()
+            with torch.autocast(DEVICE, dtype=torch.float16):
+                heat = model(to_input(np.stack([image for image, _ in pairs]), DEVICE)).float()
             peak = heat.flatten(2).argmax(2).cpu().numpy()
             found = np.stack([peak % HEATMAP, peak // HEATMAP], 2) * (INPUT / HEATMAP)
             truth = np.stack([placed for _, placed in pairs])
@@ -306,10 +307,10 @@ def cmd_train(n: int, seed: int) -> None:
     held_crops, held_joints = np.load(SMART / "held_crops.npy"), np.load(SMART / "held_joints.npy")
     model = network().train()
     optimizer = torch.optim.Adam(model.parameters(), lr=learning_rate(0, steps, batch))
-    scaler, rng = torch.amp.GradScaler("cuda"), np.random.default_rng(seed)
+    scaler, rng = torch.amp.GradScaler(DEVICE), np.random.default_rng(seed)
     done, curve, seconds = 0, {}, 0.0
     if (run / "state.pt").is_file():
-        state = torch.load(run / "state.pt", map_location="cuda", weights_only=True)
+        state = torch.load(run / "state.pt", map_location=DEVICE, weights_only=True)
         model.load_state_dict(state["model"])
         optimizer.load_state_dict(state["optimizer"])
         scaler.load_state_dict(state["scaler"])
@@ -323,8 +324,8 @@ def cmd_train(n: int, seed: int) -> None:
         for group in optimizer.param_groups:
             group["lr"] = learning_rate(done, steps, batch)
         pairs = [sample(crops[i], joints[i], *augment_matrix(rng)) for i in rng.integers(0, n, batch)]
-        images = to_input(np.stack([image for image, _ in pairs]), "cuda")
-        loss = step_on(model, optimizer, scaler, images, torch.from_numpy(np.stack([placed for _, placed in pairs])).to("cuda"))
+        images = to_input(np.stack([image for image, _ in pairs]), DEVICE)
+        loss = step_on(model, optimizer, scaler, images, torch.from_numpy(np.stack([placed for _, placed in pairs])).to(DEVICE))
         done += 1
         if done % VALIDATE_EVERY == 0 or done == steps:
             curve[str(done)] = {"loss": round(loss, 6), **hits(model, held_crops, held_joints)}
@@ -350,7 +351,7 @@ def cmd_pose(n: int, seed: int) -> None:
     from scripts.pose_candidates import BoxPose
 
     run = RUNS / arm(n, seed)
-    model = BoxPose(DiverPose("cuda", run / "weights.pth", json.loads((run / "report.json").read_text())["weights_sha256"]))
+    model = BoxPose(DiverPose(DEVICE, run / "weights.pth", json.loads((run / "report.json").read_text())["weights_sha256"]))
     ann = pilot.annotations()
     (OUT / arm(n, seed)).mkdir(parents=True, exist_ok=True)
     for key in sorted(confirm.development()):
