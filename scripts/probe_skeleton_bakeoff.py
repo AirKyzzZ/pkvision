@@ -60,21 +60,22 @@ def stored_boxes(key: tuple[int, int]) -> np.ndarray:
     return np.load(confirm.DEVELOPMENT_POSE[REFERENCE] / f"{confirm.name(key)}.npz")["boxes"]
 
 
-def pose_frames(model, frames, boxes: np.ndarray) -> dict[str, np.ndarray]:
+def pose_frames(model, frames, boxes: np.ndarray, variants: tuple[str, ...] = VARIANTS) -> dict[str, np.ndarray]:
     from scripts.probe_rule_counter import _joints, _pose_rotated
 
-    variants = {variant: [] for variant in VARIANTS}
+    kept = {variant: [] for variant in variants}
     for frame, box in zip(frames, boxes, strict=True):
         if not box.any():
-            for variant in VARIANTS:
-                variants[variant].append(np.zeros((17, 3), np.float32))
+            for variant in variants:
+                kept[variant].append(np.zeros((17, 3), np.float32))
             continue
         box = box.tolist()
         plain = _joints(*model(frame, bboxes=[box]))
-        rotations = [plain] + [_pose_rotated(model, frame, box, angle) for angle in (90, 180, 270)]
-        variants["plain"].append(plain)
-        variants["rot4"].append(max(rotations, key=lambda joints: float(joints[:, 2].mean())))
-    return {variant: np.stack(kept) if kept else np.zeros((0, 17, 3), np.float32) for variant, kept in variants.items()}
+        kept["plain"].append(plain)
+        if "rot4" in variants:
+            rotations = [plain] + [_pose_rotated(model, frame, box, angle) for angle in (90, 180, 270)]
+            kept["rot4"].append(max(rotations, key=lambda joints: float(joints[:, 2].mean())))
+    return {variant: np.stack(poses) if poses else np.zeros((0, 17, 3), np.float32) for variant, poses in kept.items()}
 
 
 def pose_dive(model, key: tuple[int, int], ann: dict) -> dict[str, np.ndarray]:
