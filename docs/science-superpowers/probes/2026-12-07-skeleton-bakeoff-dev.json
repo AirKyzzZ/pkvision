@@ -1,0 +1,177 @@
+{
+ "n": 200,
+ "status": "exploratory, development dives, tuned numbers",
+ "reference": "H",
+ "models": {
+  "W": "RTMW-x, Cocktail14, 384x288",
+  "V": "ViTPose++ huge, COCO expert",
+  "M": "HRNet-w32 MPII, the weights NS-AQA started from, before any diver image"
+ },
+ "incomplete": {},
+ "confidence_factors": {
+  "W_plain": 0.1671,
+  "W_rot4": 0.1571
+ },
+ "arms": {
+  "H": {
+   "exact": 0.88,
+   "interval_95": [
+    0.828,
+    0.918
+   ],
+   "answered": 200,
+   "within_half": 0.94,
+   "by_somersault": {
+    "1.5": "4/4",
+    "2.0": "23/29",
+    "2.5": "88/102",
+    "3.0": "4/4",
+    "3.5": "53/56",
+    "4.5": "4/5"
+   },
+   "only_reference": 0,
+   "only_arm": 0,
+   "torso_frames": 0.652
+  },
+  "C": {
+   "exact": 0.665,
+   "interval_95": [
+    0.597,
+    0.727
+   ],
+   "answered": 200,
+   "within_half": 0.76,
+   "by_somersault": {
+    "1.5": "4/4",
+    "2.0": "14/29",
+    "2.5": "78/102",
+    "3.0": "3/4",
+    "3.5": "31/56",
+    "4.5": "3/5"
+   },
+   "only_reference": 46,
+   "only_arm": 3,
+   "torso_frames": 0.679
+  },
+  "W_plain": {
+   "exact": 0.625,
+   "interval_95": [
+    0.556,
+    0.689
+   ],
+   "answered": 200,
+   "within_half": 0.765,
+   "by_somersault": {
+    "1.5": "3/4",
+    "2.0": "13/29",
+    "2.5": "75/102",
+    "3.0": "2/4",
+    "3.5": "31/56",
+    "4.5": "1/5"
+   },
+   "only_reference": 56,
+   "only_arm": 5,
+   "torso_frames": 0.675
+  },
+  "W_rot4": {
+   "exact": 0.665,
+   "interval_95": [
+    0.597,
+    0.727
+   ],
+   "answered": 200,
+   "within_half": 0.765,
+   "by_somersault": {
+    "1.5": "3/4",
+    "2.0": "16/29",
+    "2.5": "79/102",
+    "3.0": "3/4",
+    "3.5": "30/56",
+    "4.5": "2/5"
+   },
+   "only_reference": 47,
+   "only_arm": 4,
+   "torso_frames": 0.685
+  },
+  "V_plain": {
+   "exact": 0.725,
+   "interval_95": [
+    0.659,
+    0.782
+   ],
+   "answered": 200,
+   "within_half": 0.84,
+   "by_somersault": {
+    "1.5": "4/4",
+    "2.0": "15/29",
+    "2.5": "83/102",
+    "3.0": "2/4",
+    "3.5": "38/56",
+    "4.5": "3/5"
+   },
+   "only_reference": 36,
+   "only_arm": 5,
+   "torso_frames": 0.682
+  },
+  "V_rot4": {
+   "exact": 0.725,
+   "interval_95": [
+    0.659,
+    0.782
+   ],
+   "answered": 200,
+   "within_half": 0.86,
+   "by_somersault": {
+    "1.5": "4/4",
+    "2.0": "16/29",
+    "2.5": "81/102",
+    "3.0": "2/4",
+    "3.5": "38/56",
+    "4.5": "4/5"
+   },
+   "only_reference": 37,
+   "only_arm": 6,
+   "torso_frames": 0.697
+  },
+  "M_plain": {
+   "exact": 0.49,
+   "interval_95": [
+    0.422,
+    0.559
+   ],
+   "answered": 200,
+   "within_half": 0.7,
+   "by_somersault": {
+    "1.5": "2/4",
+    "2.0": "18/29",
+    "2.5": "54/102",
+    "3.0": "3/4",
+    "3.5": "18/56",
+    "4.5": "3/5"
+   },
+   "only_reference": 81,
+   "only_arm": 3,
+   "torso_frames": 0.609
+  },
+  "M_rot4": {
+   "exact": 0.6,
+   "interval_95": [
+    0.531,
+    0.665
+   ],
+   "answered": 200,
+   "within_half": 0.745,
+   "by_somersault": {
+    "1.5": "2/4",
+    "2.0": "18/29",
+    "2.5": "69/102",
+    "3.0": "2/4",
+    "3.5": "26/56",
+    "4.5": "3/5"
+   },
+   "only_reference": 61,
+   "only_arm": 5,
+   "torso_frames": 0.654
+  }
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "n": 47,
+ "status": "exploratory, clips already used in November, no decision weight",
+ "constant_flip": "28/47",
+ "constant_twist": "36/47",
+ "confidence_factors": {},
+ "arms": {
+  "C_plain": {
+   "flip_gap_aware": "30/47",
+   "flip_frozen": "31/47",
+   "twist_frozen": "22/47",
+   "flip_gap_aware_by_truth": {
+    "0.0": "10/12",
+    "1.0": "19/28",
+    "2.0": "1/7"
+   }
+  },
+  "C_rot4": {
+   "flip_gap_aware": "27/47",
+   "flip_frozen": "30/47",
+   "twist_frozen": "20/47",
+   "flip_gap_aware_by_truth": {
+    "0.0": "9/12",
+    "1.0": "18/28",
+    "2.0": "0/7"
+   }
+  },
+  "H_plain": {
+   "flip_gap_aware": "20/47",
+   "flip_frozen": "14/47",
+   "twist_frozen": "13/47",
+   "flip_gap_aware_by_truth": {
+    "0.0": "11/12",
+    "1.0": "8/28",
+    "2.0": "1/7"
+   }
+  },
+  "H_rot4": {
+   "flip_gap_aware": "20/47",
+   "flip_frozen": "13/47",
+   "twist_frozen": "9/47",
+   "flip_gap_aware_by_truth": {
+    "0.0": "10/12",
+    "1.0": "10/28",
+    "2.0": "0/7"
+   }
+  },
+  "M_plain": {
+   "flip_gap_aware": "27/47",
+   "flip_frozen": "20/47",
+   "twist_frozen": "11/47",
+   "flip_gap_aware_by_truth": {
+    "0.0": "12/12",
+    "1.0": "14/28",
+    "2.0": "1/7"
+   }
+  },
+  "M_rot4": {
+   "flip_gap_aware": "28/47",
+   "flip_frozen": "27/47",
+   "twist_frozen": "14/47",
+   "flip_gap_aware_by_truth": {
+    "0.0": "10/12",
+    "1.0": "17/28",
+    "2.0": "1/7"
+   }
+  }
+ },
+ "own_clips": {
+  "C_plain": {
+   "backflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 0.0
+   },
+   "frontflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "gainer": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "back_double_full": {
+    "truth_flip": 1.0,
+    "gap_aware": 0.5,
+    "frozen_flip": 1.0
+   },
+   "double_cork": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 0.0
+   }
+  },
+  "C_rot4": {
+   "backflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 0.0
+   },
+   "frontflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "gainer": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "back_double_full": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "double_cork": {
+    "truth_flip": 1.0,
+    "gap_aware": 0.0,
+    "frozen_flip": 0.0
+   }
+  },
+  "H_plain": {
+   "backflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": null
+   },
+   "frontflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "gainer": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "back_double_full": {
+    "truth_flip": 1.0,
+    "gap_aware": 0.5,
+    "frozen_flip": 0.5
+   },
+   "double_cork": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.5,
+    "frozen_flip": 2.0
+   }
+  },
+  "H_rot4": {
+   "backflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 0.0
+   },
+   "frontflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "gainer": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "back_double_full": {
+    "truth_flip": 1.0,
+    "gap_aware": 3.5,
+    "frozen_flip": 0.0
+   },
+   "double_cork": {
+    "truth_flip": 1.0,
+    "gap_aware": 0.5,
+    "frozen_flip": 1.5
+   }
+  },
+  "M_plain": {
+   "backflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 2.0,
+    "frozen_flip": 0.0
+   },
+   "frontflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "gainer": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "back_double_full": {
+    "truth_flip": 1.0,
+    "gap_aware": 0.5,
+    "frozen_flip": 0.5
+   },
+   "double_cork": {
+    "truth_flip": 1.0,
+    "gap_aware": 0.0,
+    "frozen_flip": 1.0
+   }
+  },
+  "M_rot4": {
+   "backflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 2.0
+   },
+   "frontflip": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "gainer": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   },
+   "back_double_full": {
+    "truth_flip": 1.0,
+    "gap_aware": 0.5,
+    "frozen_flip": 1.0
+   },
+   "double_cork": {
+    "truth_flip": 1.0,
+    "gap_aware": 1.0,
+    "frozen_flip": 1.0
+   }
+  }
+ }
+}
