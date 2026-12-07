@@ -20,19 +20,26 @@ MEAN = np.array([0.485, 0.456, 0.406], np.float32)
 STD = np.array([0.229, 0.224, 0.225], np.float32)
 MPII_TO_COCO = {13: 5, 12: 6, 3: 11, 2: 12, 9: 0}
 INPUT, HEATMAP, CROP_MARGIN = 256, 64, 1.25
+CHECKPOINT_PREFIXES = ("module.", "backbone.", "keypoint_head.")
+
+
+def bare(key: str) -> str:
+    for prefix in CHECKPOINT_PREFIXES:
+        key = key.removeprefix(prefix)
+    return key
 
 
 class DiverPose:
-    def __init__(self, device: str = "cuda"):
-        if hashlib.sha256(WEIGHTS.read_bytes()).hexdigest() != WEIGHTS_SHA256:
-            raise RuntimeError(f"{WEIGHTS} is not the registered weights file")
+    def __init__(self, device: str = "cuda", weights: Path = WEIGHTS, sha256: str = WEIGHTS_SHA256):
+        if hashlib.sha256(weights.read_bytes()).hexdigest() != sha256:
+            raise RuntimeError(f"{weights} is not the registered weights file")
         sys.path.insert(0, str(EXTERNAL))
         import pose_hrnet
 
         config = yaml.safe_load((EXTERNAL / "w32_256x256_adam_lr1e-3.yaml").read_text())
         self.model = pose_hrnet.get_pose_net(config, is_train=False)
-        state = torch.load(WEIGHTS, map_location="cpu", weights_only=True)
-        self.model.load_state_dict({k.removeprefix("module."): v for k, v in state.items()})
+        state = torch.load(weights, map_location="cpu", weights_only=True)
+        self.model.load_state_dict({bare(k): v for k, v in state.get("state_dict", state).items()})
         self.device = device
         self.model.eval().to(device)
 
