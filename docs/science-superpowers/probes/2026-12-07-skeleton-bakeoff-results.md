@@ -1,6 +1,6 @@
 # Does a skeleton we could ship reach the diver-trained one? First round (2026-12-07)
 
-Question: `questions/2026-12-07-shippable-skeleton.md`. **Exploratory.** Every number below comes from the 200 development dives or from parkour clips already used in November, so these are tuned numbers with no confirmatory weight. Numbers: `2026-12-07-skeleton-bakeoff-dev.json` and `2026-12-07-skeleton-bakeoff-parkour.json`. $0, about 3 h 20 of the RTX 2060 for the dives and 40 minutes for the parkour readout so far. The dive segments were deleted afterwards; boxes and skeletons are kept.
+Question: `questions/2026-12-07-shippable-skeleton.md`. **Exploratory.** Every number below comes from the 200 development dives or from parkour clips already used in November, so these are tuned numbers with no confirmatory weight. Numbers: `2026-12-07-skeleton-bakeoff-dev.json` and `2026-12-07-skeleton-bakeoff-parkour.json`. $0, about 3 h 20 of the RTX 2060 for the dives and 1 h 10 for the parkour readout. The dive segments were deleted afterwards; boxes and skeletons are kept.
 
 ## Answer
 
@@ -32,24 +32,28 @@ The same skeletons on the 47 gold parkour clips of the November probe, largest d
 
 | Skeleton | Rotations | Flip exact, gap-aware counter | Flip exact, frozen counter | Twist exact, frozen rule |
 |---|---|---|---|---|
+| W, RTMW-x | best of four | 31/47 | 30/47 | 19/47 |
 | C, RTMPose-x (ours) | none | 30/47 | 31/47 | 22/47 |
-| C, RTMPose-x (ours) | best of four | 27/47 | 30/47 | 20/47 |
+| V, ViTPose++ huge | none | 30/47 | 31/47 | 17/47 |
+| V, ViTPose++ huge | best of four | 28/47 | 33/47 | 21/47 |
 | M, HRNet-w32 MPII | best of four | 28/47 | 27/47 | 14/47 |
+| C, RTMPose-x (ours) | best of four | 27/47 | 30/47 | 20/47 |
+| W, RTMW-x | none | 27/47 | 30/47 | 17/47 |
 | M, HRNet-w32 MPII | none | 27/47 | 20/47 | 11/47 |
 | H, NS-AQA diver HRNet | none | 20/47 | 14/47 | 13/47 |
 | H, NS-AQA diver HRNet | best of four | 20/47 | 13/47 | 9/47 |
 
-- **The diver-trained skeleton does not carry over to parkour.** It is the worst of the three and under the constant answer. On the 28 single-flip clips it is right on 8, against 19 for RTMPose-x and 14 for the same network before the diver training.
-- **No skeleton is clearly above the constant on these clips**, and double flips are read by none (0 or 1 of 7).
+- **The diver-trained skeleton does not carry over to parkour.** It is the worst of the five and under the constant answer. On the 28 single-flip clips it is right on 8, against 19 for RTMPose-x and 14 for the same network before the diver training.
+- **No skeleton is clearly above the constant on these clips.** The best, RTMW-x with rotations, is right on 31 against 28. Double flips are read by none (0 or 1 of 7).
+- **The ranking on the dives does not repeat here.** ViTPose++ huge, 6 points above RTMPose-x on the dives, is level with it on these clips, and the four general models sit within 4 clips of each other.
 - Twists: always answering zero is right on 36 of 47, above every arm.
 - On the owner's five clips, the frontflip and the gainer are counted right by every arm. No arm is right on all five.
-- RTMW-x and ViTPose++ on these clips are still queued behind another project's job on the PC. They will be added.
 
 ## Limits
 
 - **Tuned numbers.** The counter's flight cap and scale band were tuned on arms C and H, on these dives.
 - **M is not the exact starting file.** NS-AQA started from the official `pose_hrnet_w32_256x256.pth`. M uses mmpose's HRNet-w32 trained on MPII, the same network and dataset under another training run (sha256 `6c4f923f…fc6319`).
-- **RTMW-x confidences are on another scale** (about six times larger). They are multiplied by 0.157 to 0.167 so that their 95th percentile on the torso matches arm C's, the scale the counter's threshold was set on. The rule was fixed before any RTMW score was computed.
+- **RTMW-x confidences are on another scale** (about six times larger). They are multiplied by 0.157 to 0.167 on the dives and by 0.166 to 0.189 on the parkour clips so that their 95th percentile on the torso matches arm C's, the scale the counter's threshold was set on. The rule was fixed before any RTMW score was computed.
 - **The reference has no rotation variant,** as in the confirmation.
 - **Parkour clips:** 47 clips, about 59 frames each, labels from trick names, already used, windows not solved. A share of 47 has a 95% interval of about 14 points either side.
 - **Licences were not the deciding factor.** None of the models tried reached the level, so whether RTMPose, RTMW or ViTPose weights could ship was not settled. The survey found their code under Apache-2.0 and their training data under mixed terms.
