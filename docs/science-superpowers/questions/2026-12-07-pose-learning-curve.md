@@ -37,3 +37,13 @@
 - The schedule is far shorter than NS-AQA's 210 epochs. The diagnostic above shows whether the largest size was cut short.
 - Frames of one video look alike, and six videos give most of the frames, so 3,000 frames carry less variety than 3,000 unrelated images.
 - Diving is not parkour. The curve gives an order of magnitude for the annotation job, not a guarantee.
+
+## Addendum, 2026-12-09: under 300 images
+
+Written after the first draw was scored (`probes/2026-12-07-pose-learning-curve-results.md`): 0.845 at 300 images, 0.87 at 1,000 and at 3,000. The knee is under 300, so two sizes are added below it. They were chosen after seeing those results, and nothing has been trained at these sizes yet.
+
+- **Added sizes:** 100 and 30 images, the first 100 and the first 30 of the same draw. Everything else stays as above: same starting weights, same 128,000 training samples, same batch of 8, same augmentation, last checkpoint scored, crop without rotation.
+- **Prediction, written before training them:** 0.81 at 100 images, 0.72 at 30. Low confidence: the first predictions were 9 to 20 points too low.
+- **What it tells:** the smallest annotation job that still carries most of the gain on dives.
+- **Known limit:** with 128,000 samples, each of the 30 images is seen about 4,300 times. A drop at 30 may come from that schedule as much as from the count.
+- **Cost:** two trainings, about 3 h 40 of the card behind the guard. With the first draw that makes about 9 hours on this question, inside the 10 approved. The second draw stays skipped.
