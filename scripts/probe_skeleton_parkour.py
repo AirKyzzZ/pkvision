@@ -49,6 +49,11 @@ def save(path: Path, arrays: dict) -> None:
     part.replace(path)
 
 
+def largest_person(found) -> list[float]:
+    people = [list(map(float, b[:4])) for b in found] if found is not None else []
+    return max(people, key=lambda b: (b[2] - b[0]) * (b[3] - b[1])) if people else [0.0] * 4
+
+
 def cmd_detect() -> None:
     import cv2
     from rtmlib import Body
@@ -65,12 +70,7 @@ def cmd_detect() -> None:
         cap = cv2.VideoCapture(str(path))
         fps = cap.get(cv2.CAP_PROP_FPS) or 30.0
         cap.release()
-        boxes = []
-        for frame in clip_frames(path):
-            found = body.det_model(frame)
-            people = [list(map(float, b[:4])) for b in found] if found is not None else []
-            boxes.append(max(people, key=lambda b: (b[2] - b[0]) * (b[3] - b[1])) if people else [0.0] * 4)
-        boxes = np.array(boxes, np.float32).reshape(-1, 4)
+        boxes = np.array([largest_person(body.det_model(frame)) for frame in clip_frames(path)], np.float32).reshape(-1, 4)
         save(OUT / DETECTED / f"{name}.npz", bakeoff.pose_frames(body.pose_model, clip_frames(path), boxes))
         save(out, {"boxes": boxes, "fps": np.array(fps)})
         print(out.name, len(boxes), flush=True)
