@@ -1,0 +1,3152 @@
+[
+ {
+  "i": 0,
+  "slug": "reverse_double_kong",
+  "frame": 37,
+  "frames": 53,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 1,
+  "slug": "kong_front_one_and_a_half_dive_roll",
+  "frame": 40,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 2,
+  "slug": "flyaway_zero_in_palm_flip_out",
+  "frame": 49,
+  "frames": 98,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 3,
+  "slug": "running_gainer_catch",
+  "frame": 34,
+  "frames": 95,
+  "width": 1280,
+  "height": 720,
+  "role": "test"
+ },
+ {
+  "i": 4,
+  "slug": "inward_flyaway_donut_boy",
+  "frame": 24,
+  "frames": 64,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 5,
+  "slug": "wall_arabian_inward_down_monkey",
+  "frame": 11,
+  "frames": 50,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 6,
+  "slug": "gaet_pimp_full_in_back_out",
+  "frame": 19,
+  "frames": 81,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 7,
+  "slug": "swing_castaway_wrap_full",
+  "frame": 10,
+  "frames": 52,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 8,
+  "slug": "lazy_roll",
+  "frame": 16,
+  "frames": 57,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 9,
+  "slug": "castaway_back_in_punch_wall_layout_out",
+  "frame": 41,
+  "frames": 60,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 10,
+  "slug": "gainer_full_precision",
+  "frame": 30,
+  "frames": 52,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 11,
+  "slug": "running_gainer_arabian_inward_down_monkey_half",
+  "frame": 33,
+  "frames": 45,
+  "width": 1280,
+  "height": 720,
+  "role": "test"
+ },
+ {
+  "i": 12,
+  "slug": "kong_gainer_layout",
+  "frame": 27,
+  "frames": 56,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 13,
+  "slug": "one_hand_palm_gainer",
+  "frame": 28,
+  "frames": 52,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 14,
+  "slug": "aerial_twist_in_full_out",
+  "frame": 58,
+  "frames": 76,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 15,
+  "slug": "lache_precision",
+  "frame": 40,
+  "frames": 64,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 16,
+  "slug": "2d_flyaway",
+  "frame": 28,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 17,
+  "slug": "front_handspring_in_front_out_dismount",
+  "frame": 30,
+  "frames": 58,
+  "width": 1920,
+  "height": 1080,
+  "role": "test"
+ },
+ {
+  "i": 18,
+  "slug": "gainer_half_inward_down_monkey_half",
+  "frame": 55,
+  "frames": 104,
+  "width": 480,
+  "height": 852,
+  "role": "test"
+ },
+ {
+  "i": 19,
+  "slug": "castaway_arabian_dive_roll",
+  "frame": 59,
+  "frames": 79,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 20,
+  "slug": "hang_castaway_down_monkey",
+  "frame": 25,
+  "frames": 70,
+  "width": 1920,
+  "height": 1080,
+  "role": "test"
+ },
+ {
+  "i": 21,
+  "slug": "kash_bomb",
+  "frame": 74,
+  "frames": 109,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 22,
+  "slug": "gargoyle_270_palm_side",
+  "frame": 39,
+  "frames": 66,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 23,
+  "slug": "540_dive_front_flip",
+  "frame": 28,
+  "frames": 144,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 24,
+  "slug": "starfish_webster_side",
+  "frame": 28,
+  "frames": 66,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 25,
+  "slug": "inward_360_dive_down_monkey",
+  "frame": 58,
+  "frames": 83,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 26,
+  "slug": "wall_corkscrew_down_monkey_450",
+  "frame": 43,
+  "frames": 83,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 27,
+  "slug": "back_full_in_full_out",
+  "frame": 11,
+  "frames": 54,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 28,
+  "slug": "straddle_palm_flip",
+  "frame": 31,
+  "frames": 48,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 29,
+  "slug": "side_vault_stall_pimp",
+  "frame": 47,
+  "frames": 76,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 30,
+  "slug": "one_elbow_palm_double_gainer",
+  "frame": 52,
+  "frames": 74,
+  "width": 1280,
+  "height": 720,
+  "role": "test"
+ },
+ {
+  "i": 31,
+  "slug": "reverse_cat",
+  "frame": 21,
+  "frames": 74,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 32,
+  "slug": "tic_tac_precision",
+  "frame": 22,
+  "frames": 91,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 33,
+  "slug": "thief_vault",
+  "frame": 18,
+  "frames": 27,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 34,
+  "slug": "wall_swivel_gumbi",
+  "frame": 19,
+  "frames": 91,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 35,
+  "slug": "kick_side_full",
+  "frame": 26,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 36,
+  "slug": "lache_stall_front",
+  "frame": 26,
+  "frames": 105,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 37,
+  "slug": "inward_360_dive_roll_bomb",
+  "frame": 24,
+  "frames": 66,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 38,
+  "slug": "one_hand_palm_gainer_wall_flip",
+  "frame": 27,
+  "frames": 58,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 39,
+  "slug": "lache_dark_arabian_down_monkey",
+  "frame": 66,
+  "frames": 147,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 40,
+  "slug": "ceiling_palm_flip",
+  "frame": 26,
+  "frames": 62,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 41,
+  "slug": "circle_double_gaet_pimp",
+  "frame": 23,
+  "frames": 110,
+  "width": 480,
+  "height": 852,
+  "role": "test"
+ },
+ {
+  "i": 42,
+  "slug": "single_ankle_rudi",
+  "frame": 10,
+  "frames": 54,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 43,
+  "slug": "devil_drop_side",
+  "frame": 11,
+  "frames": 43,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 44,
+  "slug": "reverse_hyper_castaway_back",
+  "frame": 14,
+  "frames": 74,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 45,
+  "slug": "dive_palm_flip",
+  "frame": 42,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 46,
+  "slug": "double_pistol_frisbee",
+  "frame": 24,
+  "frames": 48,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 47,
+  "slug": "reverse_bomb",
+  "frame": 21,
+  "frames": 38,
+  "width": 1280,
+  "height": 720,
+  "role": "test"
+ },
+ {
+  "i": 48,
+  "slug": "devil_drop_gainer_one_hand_down_monkey_flash_kick",
+  "frame": 12,
+  "frames": 35,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 49,
+  "slug": "lazy_boy_gainer_full",
+  "frame": 62,
+  "frames": 110,
+  "width": 256,
+  "height": 256,
+  "role": "test"
+ },
+ {
+  "i": 50,
+  "slug": "flyaway_double_flash_kick_in_full_out",
+  "frame": 116,
+  "frames": 178,
+  "width": 1920,
+  "height": 1080,
+  "role": "train"
+ },
+ {
+  "i": 51,
+  "slug": "wall_arabian_unwind_half",
+  "frame": 37,
+  "frames": 89,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 52,
+  "slug": "palm_gainer",
+  "frame": 18,
+  "frames": 39,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 53,
+  "slug": "one_hand_down_monkey",
+  "frame": 55,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 54,
+  "slug": "front_in_half_out",
+  "frame": 64,
+  "frames": 96,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 55,
+  "slug": "speed_vault_540",
+  "frame": 47,
+  "frames": 61,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 56,
+  "slug": "inward_flyaway_double_frisbee",
+  "frame": 59,
+  "frames": 140,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 57,
+  "slug": "turn_gaet_pimp_wall_wrap_full",
+  "frame": 47,
+  "frames": 78,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 58,
+  "slug": "punch_wall_full_up_inward_side",
+  "frame": 105,
+  "frames": 138,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 59,
+  "slug": "flyaway_in_trapdoor_double_full_out",
+  "frame": 73,
+  "frames": 125,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 60,
+  "slug": "quarter_unwind_half_dive_kong_gainer",
+  "frame": 49,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 61,
+  "slug": "gaet_pimp_full_double_leg",
+  "frame": 27,
+  "frames": 46,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 62,
+  "slug": "kong_gainer_in_punch_wall_flip_out",
+  "frame": 52,
+  "frames": 86,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 63,
+  "slug": "tic_tac_front",
+  "frame": 34,
+  "frames": 81,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 64,
+  "slug": "inward_side",
+  "frame": 54,
+  "frames": 75,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 65,
+  "slug": "punch_wall_stall_gainer",
+  "frame": 15,
+  "frames": 58,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 66,
+  "slug": "dive_half_back_full_down",
+  "frame": 29,
+  "frames": 54,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 67,
+  "slug": "one_step_palm_flip",
+  "frame": 28,
+  "frames": 45,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 68,
+  "slug": "side_flip_precision",
+  "frame": 27,
+  "frames": 39,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 69,
+  "slug": "one_step_palm_inward_side",
+  "frame": 30,
+  "frames": 61,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 70,
+  "slug": "gainer_in_stall_out",
+  "frame": 29,
+  "frames": 70,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 71,
+  "slug": "webster_two_and_a_half_dive_roll",
+  "frame": 21,
+  "frames": 58,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 72,
+  "slug": "full_up_gainer_pike",
+  "frame": 26,
+  "frames": 59,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 73,
+  "slug": "lache_side_quarter_down_monkey",
+  "frame": 31,
+  "frames": 66,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 74,
+  "slug": "inward_cork_zero",
+  "frame": 32,
+  "frames": 52,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 75,
+  "slug": "castaway_side",
+  "frame": 60,
+  "frames": 83,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 76,
+  "slug": "gaet_pimp_in_stall_out",
+  "frame": 17,
+  "frames": 72,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 77,
+  "slug": "toe_shoot_front_regrab",
+  "frame": 53,
+  "frames": 70,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 78,
+  "slug": "palm_side_palm_twist",
+  "frame": 23,
+  "frames": 46,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 79,
+  "slug": "wall_roll_half_dive_roll",
+  "frame": 17,
+  "frames": 43,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 80,
+  "slug": "raiz_in_frisbee_out",
+  "frame": 55,
+  "frames": 92,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 81,
+  "slug": "touchdown_raiz_in_back_out",
+  "frame": 25,
+  "frames": 47,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 82,
+  "slug": "one_step_raiden",
+  "frame": 9,
+  "frames": 28,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 83,
+  "slug": "palm_back_handspring",
+  "frame": 19,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 84,
+  "slug": "inward_double_tunnel",
+  "frame": 37,
+  "frames": 61,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 85,
+  "slug": "split_vault",
+  "frame": 11,
+  "frames": 22,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 86,
+  "slug": "castaway_layout",
+  "frame": 37,
+  "frames": 75,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 87,
+  "slug": "gainer_half_unwind_half",
+  "frame": 28,
+  "frames": 73,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 88,
+  "slug": "two_step_wall_inward_roundoff_counter_full",
+  "frame": 55,
+  "frames": 85,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 89,
+  "slug": "triple_aerial_twist",
+  "frame": 15,
+  "frames": 37,
+  "width": 1560,
+  "height": 720,
+  "role": "train"
+ },
+ {
+  "i": 90,
+  "slug": "macaco_full_in_back_out",
+  "frame": 38,
+  "frames": 98,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 91,
+  "slug": "flyaway_x_out",
+  "frame": 39,
+  "frames": 54,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 92,
+  "slug": "dive_palm_inward_frisbee",
+  "frame": 29,
+  "frames": 83,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 93,
+  "slug": "elbow_castaway_back",
+  "frame": 15,
+  "frames": 48,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 94,
+  "slug": "hang_castaway_pistol",
+  "frame": 26,
+  "frames": 43,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 95,
+  "slug": "turn_gaet_pimp_wall_flip",
+  "frame": 33,
+  "frames": 59,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 96,
+  "slug": "gaet_pimp_down_monkey",
+  "frame": 11,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 97,
+  "slug": "webster_side",
+  "frame": 13,
+  "frames": 58,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 98,
+  "slug": "tucked_shant",
+  "frame": 9,
+  "frames": 24,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 99,
+  "slug": "pimp_wall_wrap_full",
+  "frame": 48,
+  "frames": 70,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 100,
+  "slug": "sitting_dash_bomb_inward_down_monkey",
+  "frame": 26,
+  "frames": 60,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 101,
+  "slug": "tunnel_full",
+  "frame": 40,
+  "frames": 61,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 102,
+  "slug": "korbut_side",
+  "frame": 30,
+  "frames": 79,
+  "width": 1920,
+  "height": 1080,
+  "role": "train"
+ },
+ {
+  "i": 103,
+  "slug": "back_flip_wall_dive_roll",
+  "frame": 25,
+  "frames": 76,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 104,
+  "slug": "flyaway_in_palm_gainer_full_out",
+  "frame": 60,
+  "frames": 91,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 105,
+  "slug": "palm_spin_gaet_pimp_full",
+  "frame": 53,
+  "frames": 74,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 106,
+  "slug": "back_layout_in_back_out",
+  "frame": 21,
+  "frames": 88,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 107,
+  "slug": "kong_360_front",
+  "frame": 11,
+  "frames": 52,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 108,
+  "slug": "straddle_sole_circle_gainer_layout",
+  "frame": 33,
+  "frames": 55,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 109,
+  "slug": "circle_castaway_full",
+  "frame": 26,
+  "frames": 67,
+  "width": 1920,
+  "height": 1080,
+  "role": "train"
+ },
+ {
+  "i": 110,
+  "slug": "shoulder_mount_side",
+  "frame": 46,
+  "frames": 86,
+  "width": 1280,
+  "height": 720,
+  "role": "train"
+ },
+ {
+  "i": 111,
+  "slug": "ew_gainer_full",
+  "frame": 59,
+  "frames": 208,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 112,
+  "slug": "straddle_palm_full",
+  "frame": 47,
+  "frames": 67,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 113,
+  "slug": "wall_tunnel_cat",
+  "frame": 29,
+  "frames": 64,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 114,
+  "slug": "frisbee_vault_gyro",
+  "frame": 29,
+  "frames": 40,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 115,
+  "slug": "wall_flip_down_monkey_walkdown_cat",
+  "frame": 57,
+  "frames": 86,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 116,
+  "slug": "flyaway_full_in_double_full_out",
+  "frame": 42,
+  "frames": 69,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 117,
+  "slug": "flyaway_in_full_out",
+  "frame": 37,
+  "frames": 110,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 118,
+  "slug": "press_handstand_inward_front",
+  "frame": 64,
+  "frames": 98,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 119,
+  "slug": "cheat_devil_drop",
+  "frame": 39,
+  "frames": 174,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 120,
+  "slug": "wall_tornado_kick_gyro",
+  "frame": 18,
+  "frames": 35,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 121,
+  "slug": "front_handspring_half",
+  "frame": 17,
+  "frames": 41,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 122,
+  "slug": "one_step_palm_layout",
+  "frame": 39,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 123,
+  "slug": "turn_castaway_full",
+  "frame": 15,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 124,
+  "slug": "kong_dive_palm_gainer",
+  "frame": 156,
+  "frames": 204,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 125,
+  "slug": "wall_inward_tunnel",
+  "frame": 9,
+  "frames": 38,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 126,
+  "slug": "backward_roll",
+  "frame": 50,
+  "frames": 89,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 127,
+  "slug": "slant_kong_gainer_safety",
+  "frame": 31,
+  "frames": 59,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 128,
+  "slug": "castaway_pike",
+  "frame": 40,
+  "frames": 56,
+  "width": 1280,
+  "height": 720,
+  "role": "train"
+ },
+ {
+  "i": 129,
+  "slug": "dash_cat",
+  "frame": 13,
+  "frames": 36,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 130,
+  "slug": "gainer_one_hand_down_monkey",
+  "frame": 36,
+  "frames": 49,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 131,
+  "slug": "palm_spin_raiz_twist",
+  "frame": 34,
+  "frames": 58,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 132,
+  "slug": "palm_full",
+  "frame": 36,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 133,
+  "slug": "ew_gainer_down_monkey",
+  "frame": 23,
+  "frames": 76,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 134,
+  "slug": "reverse_lever_inward_flyaway",
+  "frame": 25,
+  "frames": 39,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 135,
+  "slug": "castaway_inward_front_in_punch_wall_front_out",
+  "frame": 117,
+  "frames": 154,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 136,
+  "slug": "full_up_side_precision",
+  "frame": 11,
+  "frames": 54,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 137,
+  "slug": "penny_drop_down_monkey",
+  "frame": 23,
+  "frames": 58,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 138,
+  "slug": "flyaway_full_down_in_full_out",
+  "frame": 76,
+  "frames": 133,
+  "width": 1920,
+  "height": 1080,
+  "role": "train"
+ },
+ {
+  "i": 139,
+  "slug": "wall_macaco",
+  "frame": 13,
+  "frames": 52,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 140,
+  "slug": "reverse_palm_spin_360",
+  "frame": 19,
+  "frames": 39,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 141,
+  "slug": "kash_roll",
+  "frame": 43,
+  "frames": 75,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 142,
+  "slug": "alley_upward_plank_down_monkey",
+  "frame": 49,
+  "frames": 75,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 143,
+  "slug": "inward_flyaway_catch",
+  "frame": 45,
+  "frames": 60,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 144,
+  "slug": "one_step_pop_castaway_side",
+  "frame": 24,
+  "frames": 55,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 145,
+  "slug": "two_step_360_horizontal_wall_run_gainer",
+  "frame": 31,
+  "frames": 69,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 146,
+  "slug": "scoot_pimp_full",
+  "frame": 66,
+  "frames": 138,
+  "width": 1280,
+  "height": 720,
+  "role": "train"
+ },
+ {
+  "i": 147,
+  "slug": "palm_flip_precision",
+  "frame": 28,
+  "frames": 37,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 148,
+  "slug": "sitting_dash_pole_slide",
+  "frame": 63,
+  "frames": 200,
+  "width": 480,
+  "height": 852,
+  "role": "train"
+ },
+ {
+  "i": 149,
+  "slug": "swing_castaway_side_full",
+  "frame": 38,
+  "frames": 79,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 150,
+  "slug": "running_caster_gainer_x_out",
+  "frame": 28,
+  "frames": 126,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 151,
+  "slug": "one_step_touchdown_raiz_twist_vault",
+  "frame": 39,
+  "frames": 89,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 152,
+  "slug": "dive_front_splat_in_punch_wall_layout_out",
+  "frame": 47,
+  "frames": 63,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 153,
+  "slug": "angel_drop_down_monkey",
+  "frame": 28,
+  "frames": 50,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 154,
+  "slug": "kumquat",
+  "frame": 18,
+  "frames": 45,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 155,
+  "slug": "webster_front_one_and_a_half_360_dive_roll",
+  "frame": 71,
+  "frames": 90,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 156,
+  "slug": "gaet_pimp_kick_full_down",
+  "frame": 29,
+  "frames": 54,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 157,
+  "slug": "swing_castaway_x_out_full_down",
+  "frame": 89,
+  "frames": 117,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 158,
+  "slug": "wall_flash_kick",
+  "frame": 11,
+  "frames": 59,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 159,
+  "slug": "kong_180_dive_down_monkey",
+  "frame": 13,
+  "frames": 29,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 160,
+  "slug": "one_step_wall_spin",
+  "frame": 72,
+  "frames": 104,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 161,
+  "slug": "lazy_boy_running_gainer",
+  "frame": 45,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 162,
+  "slug": "wall_gainer_x_out",
+  "frame": 18,
+  "frames": 43,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 163,
+  "slug": "caster_360_back_handspring",
+  "frame": 36,
+  "frames": 74,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 164,
+  "slug": "sitting_touchup_butterfly_twist",
+  "frame": 31,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 165,
+  "slug": "inward_dark_arabian_down_monkey",
+  "frame": 52,
+  "frames": 103,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 166,
+  "slug": "chimney_slide",
+  "frame": 54,
+  "frames": 163,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 167,
+  "slug": "spider_man_pop_castaway_back",
+  "frame": 55,
+  "frames": 83,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 168,
+  "slug": "back_full_cat",
+  "frame": 16,
+  "frames": 65,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 169,
+  "slug": "stall_side_flip",
+  "frame": 29,
+  "frames": 65,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 170,
+  "slug": "straddle_sole_circle",
+  "frame": 37,
+  "frames": 104,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 171,
+  "slug": "swing_castaway_stall_back",
+  "frame": 72,
+  "frames": 114,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 172,
+  "slug": "shoulder_giant",
+  "frame": 55,
+  "frames": 86,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 173,
+  "slug": "yurchenko_dismount",
+  "frame": 47,
+  "frames": 77,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 174,
+  "slug": "side_half_in_stall_out",
+  "frame": 65,
+  "frames": 88,
+  "width": 960,
+  "height": 720,
+  "role": "train"
+ },
+ {
+  "i": 175,
+  "slug": "corkscrew_counter_full",
+  "frame": 96,
+  "frames": 128,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 176,
+  "slug": "ew_gainer_full_down",
+  "frame": 14,
+  "frames": 48,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 177,
+  "slug": "two_step_wall_full_in_back_out",
+  "frame": 14,
+  "frames": 56,
+  "width": 1280,
+  "height": 720,
+  "role": "train"
+ },
+ {
+  "i": 178,
+  "slug": "one_hand_down_monkey_full",
+  "frame": 13,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 179,
+  "slug": "pimp_wall_layout",
+  "frame": 55,
+  "frames": 88,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 180,
+  "slug": "safety_parsva_balasana_twist",
+  "frame": 34,
+  "frames": 44,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 181,
+  "slug": "flyaway_in_inward_360_dive_roll_out",
+  "frame": 173,
+  "frames": 231,
+  "width": 480,
+  "height": 852,
+  "role": "train"
+ },
+ {
+  "i": 182,
+  "slug": "sitting_full_up_inward_side",
+  "frame": 63,
+  "frames": 105,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 183,
+  "slug": "flyaway_full_in_kick_full_out",
+  "frame": 50,
+  "frames": 65,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 184,
+  "slug": "wall_one_hand_raiz",
+  "frame": 51,
+  "frames": 72,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 185,
+  "slug": "wall_spin_in_back_out",
+  "frame": 19,
+  "frames": 97,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 186,
+  "slug": "raiz_in_back_out",
+  "frame": 50,
+  "frames": 186,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 187,
+  "slug": "sitting_dash_double_gainer",
+  "frame": 61,
+  "frames": 85,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 188,
+  "slug": "sitting_pimp_full",
+  "frame": 16,
+  "frames": 68,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 189,
+  "slug": "roll_bomb_full",
+  "frame": 55,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 190,
+  "slug": "toe_shoot_front_one_and_half_full",
+  "frame": 56,
+  "frames": 82,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 191,
+  "slug": "monkey_vault",
+  "frame": 47,
+  "frames": 62,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 192,
+  "slug": "wall_corkscrew_counter_full",
+  "frame": 18,
+  "frames": 46,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 193,
+  "slug": "devil_drop_wall_spin_half",
+  "frame": 11,
+  "frames": 41,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 194,
+  "slug": "rail_hige_flare",
+  "frame": 39,
+  "frames": 79,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 195,
+  "slug": "hang_gainer",
+  "frame": 74,
+  "frames": 96,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 196,
+  "slug": "corkscrew_in_full_out",
+  "frame": 32,
+  "frames": 78,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 197,
+  "slug": "sitting_turn_castaway_full",
+  "frame": 49,
+  "frames": 68,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 198,
+  "slug": "butterfly_vault",
+  "frame": 35,
+  "frames": 83,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 199,
+  "slug": "speed_pimp",
+  "frame": 79,
+  "frames": 116,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 200,
+  "slug": "one_step_palm_side_half",
+  "frame": 17,
+  "frames": 54,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 201,
+  "slug": "caster_wall_corkscrew_counter_full",
+  "frame": 26,
+  "frames": 55,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 202,
+  "slug": "parallel_bar_front_one_and_a_half_dive_roll",
+  "frame": 24,
+  "frames": 63,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 203,
+  "slug": "flyaway_layout_in_layout_out",
+  "frame": 25,
+  "frames": 75,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 204,
+  "slug": "castaway_back_full_down",
+  "frame": 37,
+  "frames": 52,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 205,
+  "slug": "kong_trapdoor_wall_flip",
+  "frame": 41,
+  "frames": 62,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 206,
+  "slug": "speed_vault_360",
+  "frame": 12,
+  "frames": 47,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 207,
+  "slug": "sitting_double_gainer",
+  "frame": 69,
+  "frames": 93,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 208,
+  "slug": "one_hand_reverse_double_leg_gyro",
+  "frame": 27,
+  "frames": 36,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 209,
+  "slug": "palm_flip_layout",
+  "frame": 21,
+  "frames": 62,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 210,
+  "slug": "palm_side_pistol_half",
+  "frame": 18,
+  "frames": 42,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 211,
+  "slug": "flyaway_in_pistol_out",
+  "frame": 34,
+  "frames": 67,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 212,
+  "slug": "inward_flyaway_half_unwind_full",
+  "frame": 101,
+  "frames": 170,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 213,
+  "slug": "sitting_touchup_butterfly_twist_down_monkey",
+  "frame": 36,
+  "frames": 79,
+  "width": 1280,
+  "height": 720,
+  "role": "train"
+ },
+ {
+  "i": 214,
+  "slug": "flyaway_in_double_full_out",
+  "frame": 17,
+  "frames": 62,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 215,
+  "slug": "flyaway_in_half_unwind_half_out",
+  "frame": 72,
+  "frames": 96,
+  "width": 480,
+  "height": 852,
+  "role": "train"
+ },
+ {
+  "i": 216,
+  "slug": "kong_side_full",
+  "frame": 93,
+  "frames": 153,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 217,
+  "slug": "lache_side_full",
+  "frame": 20,
+  "frames": 92,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 218,
+  "slug": "one_step_kong_side",
+  "frame": 28,
+  "frames": 42,
+  "width": 1280,
+  "height": 720,
+  "role": "train"
+ },
+ {
+  "i": 219,
+  "slug": "straddle_sole_circle_gainer_full",
+  "frame": 42,
+  "frames": 67,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 220,
+  "slug": "speed_double_safety_precision",
+  "frame": 23,
+  "frames": 79,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 221,
+  "slug": "cast_gainer_side",
+  "frame": 51,
+  "frames": 90,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 222,
+  "slug": "punch_wall_full_up_gainer",
+  "frame": 22,
+  "frames": 45,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 223,
+  "slug": "frog_gainer",
+  "frame": 14,
+  "frames": 69,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 224,
+  "slug": "russian_double_front",
+  "frame": 60,
+  "frames": 81,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 225,
+  "slug": "wall_wrap_arabian_one_hand_inward_down_monkey",
+  "frame": 31,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 226,
+  "slug": "wall_inward_aerial_twist_in_back_out",
+  "frame": 27,
+  "frames": 70,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 227,
+  "slug": "wall_inward_cartwheel_full",
+  "frame": 9,
+  "frames": 48,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 228,
+  "slug": "pop_cast_double_gainer",
+  "frame": 18,
+  "frames": 74,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 229,
+  "slug": "baby_knee_giant",
+  "frame": 49,
+  "frames": 76,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 230,
+  "slug": "two_step_wall_inward_side_straddle",
+  "frame": 23,
+  "frames": 80,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 231,
+  "slug": "dive_handstand",
+  "frame": 29,
+  "frames": 59,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 232,
+  "slug": "triple_back_flip",
+  "frame": 100,
+  "frames": 137,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 233,
+  "slug": "wall_arabian_wall_punch_dive_roll",
+  "frame": 58,
+  "frames": 78,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 234,
+  "slug": "yurchenko",
+  "frame": 30,
+  "frames": 86,
+  "width": 1920,
+  "height": 1080,
+  "role": "train"
+ },
+ {
+  "i": 235,
+  "slug": "devil_drop_stall_gainer",
+  "frame": 13,
+  "frames": 55,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 236,
+  "slug": "wall_layout_one_hand_down_monkey",
+  "frame": 58,
+  "frames": 118,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 237,
+  "slug": "front_handspring_switch",
+  "frame": 41,
+  "frames": 59,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 238,
+  "slug": "standing_russian_front_one_and_a_half_dive_roll",
+  "frame": 38,
+  "frames": 68,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 239,
+  "slug": "360_safety_pimp_full",
+  "frame": 18,
+  "frames": 77,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 240,
+  "slug": "webster_double_front",
+  "frame": 38,
+  "frames": 65,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 241,
+  "slug": "flyaway_in_half_out_regrab",
+  "frame": 36,
+  "frames": 91,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 242,
+  "slug": "lache_handstand",
+  "frame": 33,
+  "frames": 102,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 243,
+  "slug": "dyno_pull_palm_flip",
+  "frame": 22,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 244,
+  "slug": "720_precision",
+  "frame": 43,
+  "frames": 61,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 245,
+  "slug": "sitting_helicoptero_front_kick",
+  "frame": 31,
+  "frames": 41,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 246,
+  "slug": "one_step_punch_wall_flip",
+  "frame": 11,
+  "frames": 40,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 247,
+  "slug": "stride_360_precision",
+  "frame": 37,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 248,
+  "slug": "giant_over_180_trapdoor_wall_flip",
+  "frame": 91,
+  "frames": 140,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 249,
+  "slug": "hang_toe_shoot_front",
+  "frame": 17,
+  "frames": 51,
+  "width": 1280,
+  "height": 720,
+  "role": "train"
+ },
+ {
+  "i": 250,
+  "slug": "360_dive_front_dash_out",
+  "frame": 35,
+  "frames": 99,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 251,
+  "slug": "alley_gaet_pimp_layout",
+  "frame": 22,
+  "frames": 65,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 252,
+  "slug": "turn_gaet_pimp",
+  "frame": 29,
+  "frames": 90,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 253,
+  "slug": "reverse_side_cat",
+  "frame": 45,
+  "frames": 63,
+  "width": 480,
+  "height": 852,
+  "role": "train"
+ },
+ {
+  "i": 254,
+  "slug": "kong_gainer_double_full",
+  "frame": 25,
+  "frames": 79,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 255,
+  "slug": "descent",
+  "frame": 119,
+  "frames": 359,
+  "width": 480,
+  "height": 852,
+  "role": "train"
+ },
+ {
+  "i": 256,
+  "slug": "one_step_wall_spin_frisbee_full_down",
+  "frame": 16,
+  "frames": 63,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 257,
+  "slug": "wall_flip_palm_walk",
+  "frame": 14,
+  "frames": 54,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 258,
+  "slug": "one_hand_flyaway_double_full",
+  "frame": 34,
+  "frames": 53,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 259,
+  "slug": "wall_full_up",
+  "frame": 15,
+  "frames": 44,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 260,
+  "slug": "crucifix_flyaway_full",
+  "frame": 57,
+  "frames": 86,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 261,
+  "slug": "double_split_vault_late_switch",
+  "frame": 19,
+  "frames": 37,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 262,
+  "slug": "devil_drop_rudi",
+  "frame": 21,
+  "frames": 31,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 263,
+  "slug": "one_hand_castaway_back",
+  "frame": 25,
+  "frames": 48,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 264,
+  "slug": "elbow_wall_spin_palm_twist",
+  "frame": 44,
+  "frames": 68,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 265,
+  "slug": "inward_front_pike",
+  "frame": 30,
+  "frames": 45,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 266,
+  "slug": "360_dive_kong",
+  "frame": 20,
+  "frames": 87,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 267,
+  "slug": "kumquat_full",
+  "frame": 19,
+  "frames": 37,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 268,
+  "slug": "dive_half_back_unwind_double_full_down",
+  "frame": 36,
+  "frames": 79,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 269,
+  "slug": "inward_360_dive_roll",
+  "frame": 25,
+  "frames": 69,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 270,
+  "slug": "elbow_kong_gainer",
+  "frame": 17,
+  "frames": 38,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 271,
+  "slug": "flyaway_half_in_half_out",
+  "frame": 31,
+  "frames": 72,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 272,
+  "slug": "wall_double_flash_kick",
+  "frame": 17,
+  "frames": 35,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 273,
+  "slug": "wall_spin_twist",
+  "frame": 41,
+  "frames": 60,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 274,
+  "slug": "punch_wall_inward_stall_side",
+  "frame": 55,
+  "frames": 80,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 275,
+  "slug": "palm_spin_gainer",
+  "frame": 17,
+  "frames": 31,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 276,
+  "slug": "reverse_speed_hyper",
+  "frame": 62,
+  "frames": 101,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 277,
+  "slug": "pull_palm_frisbee",
+  "frame": 30,
+  "frames": 39,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 278,
+  "slug": "spider_man_kong_gainer",
+  "frame": 58,
+  "frames": 100,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 279,
+  "slug": "pop_castaway_full",
+  "frame": 25,
+  "frames": 60,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 280,
+  "slug": "palm_double_tunnel",
+  "frame": 15,
+  "frames": 62,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 281,
+  "slug": "baby_knee_giant_gainer",
+  "frame": 29,
+  "frames": 57,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 282,
+  "slug": "flyaway_arabian_unwind_half",
+  "frame": 33,
+  "frames": 101,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 283,
+  "slug": "one_hand_kong_gainer",
+  "frame": 19,
+  "frames": 36,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 284,
+  "slug": "ceiling_palm_flip_half",
+  "frame": 56,
+  "frames": 261,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 285,
+  "slug": "two_step_wall_flash_kick_full",
+  "frame": 38,
+  "frames": 55,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 286,
+  "slug": "alley_palm_flip",
+  "frame": 47,
+  "frames": 63,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 287,
+  "slug": "wall_pounce_drop",
+  "frame": 13,
+  "frames": 49,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 288,
+  "slug": "touchup_double_frisbee",
+  "frame": 42,
+  "frames": 62,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 289,
+  "slug": "inward_front_catch",
+  "frame": 24,
+  "frames": 55,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 290,
+  "slug": "inverted_hang_castaway_back",
+  "frame": 43,
+  "frames": 196,
+  "width": 720,
+  "height": 960,
+  "role": "train"
+ },
+ {
+  "i": 291,
+  "slug": "aerial_twist_double_leg",
+  "frame": 25,
+  "frames": 34,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 292,
+  "slug": "one_step_two_hand_palm_inward_aerial_twist_double_leg_twist",
+  "frame": 75,
+  "frames": 99,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 293,
+  "slug": "machine_pimp",
+  "frame": 16,
+  "frames": 76,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 294,
+  "slug": "coffee_grinder_hyper",
+  "frame": 28,
+  "frames": 52,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 295,
+  "slug": "540_regrab",
+  "frame": 36,
+  "frames": 53,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 296,
+  "slug": "shoulder_macaco_in_back_out",
+  "frame": 40,
+  "frames": 60,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 297,
+  "slug": "backward_precision",
+  "frame": 46,
+  "frames": 104,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 298,
+  "slug": "kong_gainer_catch",
+  "frame": 52,
+  "frames": 74,
+  "width": 1920,
+  "height": 1080,
+  "role": "train"
+ },
+ {
+  "i": 299,
+  "slug": "inward_flyaway_half",
+  "frame": 45,
+  "frames": 65,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 300,
+  "slug": "stall_side_in_side_out",
+  "frame": 18,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 301,
+  "slug": "inward_flyaway_regrab",
+  "frame": 13,
+  "frames": 67,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 302,
+  "slug": "handstand_castaway_layout",
+  "frame": 27,
+  "frames": 108,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 303,
+  "slug": "front_handspring_vault",
+  "frame": 136,
+  "frames": 326,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 304,
+  "slug": "webster_front",
+  "frame": 32,
+  "frames": 123,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 305,
+  "slug": "wall_gainer_unwind_half",
+  "frame": 18,
+  "frames": 76,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 306,
+  "slug": "flyaway_spider_climb",
+  "frame": 40,
+  "frames": 116,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 307,
+  "slug": "wall_back_spin",
+  "frame": 32,
+  "frames": 56,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 308,
+  "slug": "180_dive_down_monkey",
+  "frame": 36,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 309,
+  "slug": "kong_glitch_gainer",
+  "frame": 18,
+  "frames": 51,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 310,
+  "slug": "flyaway_full_in_unwind_half_out",
+  "frame": 127,
+  "frames": 166,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 311,
+  "slug": "aerial_spin",
+  "frame": 26,
+  "frames": 43,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 312,
+  "slug": "wall_bridge",
+  "frame": 23,
+  "frames": 41,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 313,
+  "slug": "wall_front_two_foot_wall_flip",
+  "frame": 50,
+  "frames": 67,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 314,
+  "slug": "speed_tunnel_pike",
+  "frame": 84,
+  "frames": 127,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 315,
+  "slug": "palm_inward_tunnel",
+  "frame": 11,
+  "frames": 43,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 316,
+  "slug": "full_up_side_in_side_out",
+  "frame": 13,
+  "frames": 63,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 317,
+  "slug": "540_one_hand_reverse_crescent_kick_vault",
+  "frame": 151,
+  "frames": 212,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 318,
+  "slug": "flyaway_cat",
+  "frame": 31,
+  "frames": 71,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 319,
+  "slug": "lache_180_punch_wall_gainer",
+  "frame": 15,
+  "frames": 68,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 320,
+  "slug": "one_step_double_palm_flip",
+  "frame": 39,
+  "frames": 82,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 321,
+  "slug": "straddle_vault",
+  "frame": 86,
+  "frames": 203,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 322,
+  "slug": "wall_inward_cartwheel",
+  "frame": 13,
+  "frames": 30,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 323,
+  "slug": "kong_double_front",
+  "frame": 36,
+  "frames": 80,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 324,
+  "slug": "540_precision",
+  "frame": 11,
+  "frames": 32,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 325,
+  "slug": "tunnel_one_hand_cartwheel",
+  "frame": 86,
+  "frames": 175,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 326,
+  "slug": "back_flip_precision",
+  "frame": 17,
+  "frames": 35,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 327,
+  "slug": "dash_precision",
+  "frame": 30,
+  "frames": 39,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 328,
+  "slug": "reverse_precision",
+  "frame": 15,
+  "frames": 25,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 329,
+  "slug": "flyaway_spider_man_in_layout_out",
+  "frame": 97,
+  "frames": 147,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 330,
+  "slug": "butt_vault",
+  "frame": 18,
+  "frames": 92,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 331,
+  "slug": "reverse_kong",
+  "frame": 17,
+  "frames": 47,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 332,
+  "slug": "front_kong",
+  "frame": 57,
+  "frames": 73,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 333,
+  "slug": "dive_shoulder_mount",
+  "frame": 18,
+  "frames": 52,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 334,
+  "slug": "inward_webster_front_half",
+  "frame": 26,
+  "frames": 53,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 335,
+  "slug": "360_dive_front_flip",
+  "frame": 22,
+  "frames": 32,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 336,
+  "slug": "chair_spin_gainer",
+  "frame": 36,
+  "frames": 64,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 337,
+  "slug": "forward_split_caster_back",
+  "frame": 35,
+  "frames": 49,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 338,
+  "slug": "alley_gaet_pimp",
+  "frame": 16,
+  "frames": 59,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 339,
+  "slug": "down_monkey",
+  "frame": 18,
+  "frames": 37,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 340,
+  "slug": "wall_inward_front_pike",
+  "frame": 23,
+  "frames": 41,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 341,
+  "slug": "flyaway_two_and_a_half_full_regrab",
+  "frame": 31,
+  "frames": 79,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 342,
+  "slug": "angel_drop_wall_flip",
+  "frame": 35,
+  "frames": 67,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 343,
+  "slug": "caster_valdez_in_back_out",
+  "frame": 61,
+  "frames": 78,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 344,
+  "slug": "inward_webster_side",
+  "frame": 16,
+  "frames": 26,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 345,
+  "slug": "punch_wall_gainer",
+  "frame": 31,
+  "frames": 83,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 346,
+  "slug": "russian_front_flip",
+  "frame": 11,
+  "frames": 52,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 347,
+  "slug": "lache_punch_tic_tac_trapdoor_wall_flip",
+  "frame": 20,
+  "frames": 69,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 348,
+  "slug": "wall_wrap_full",
+  "frame": 61,
+  "frames": 170,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ },
+ {
+  "i": 349,
+  "slug": "shoulder_vault",
+  "frame": 31,
+  "frames": 44,
+  "width": 256,
+  "height": 256,
+  "role": "train"
+ }
+]

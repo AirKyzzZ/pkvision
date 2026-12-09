@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>PKVision, épaules et hanches</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #14161a; color: #e8e6e1; font: 15px/1.45 -apple-system, "Helvetica Neue", sans-serif; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; max-width: 1180px; margin: 0 auto; padding: 20px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  #stage { background: #000; border-radius: 6px; overflow: hidden; line-height: 0; text-align: center; }
+  #stage canvas { cursor: crosshair; }
+  #strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; }
+  #strip img { width: 100%; border-radius: 4px; opacity: .75; }
+  #strip img.now { opacity: 1; outline: 2px solid #f2c14e; }
+  #strip figcaption { font-size: 11px; color: #8d9096; text-align: center; }
+  #strip figure { margin: 0; }
+  aside h1 { font-size: 17px; margin: 0 0 4px; }
+  #count { font-variant-numeric: tabular-nums; color: #8d9096; margin-bottom: 14px; }
+  #ask { font-size: 20px; font-weight: 600; padding: 12px 14px; border-radius: 6px; background: #1f2329; border-left: 5px solid #555; min-height: 62px; }
+  #bar { height: 6px; background: #262a31; border-radius: 3px; margin: 14px 0; overflow: hidden; }
+  #bar div { height: 100%; background: #f2c14e; width: 0; }
+  #stops { font-size: 13px; color: #b9bbc0; margin: 0 0 14px; }
+  ol { padding-left: 20px; margin: 10px 0; }
+  li { margin: 3px 0; }
+  li.done { color: #6d7178; }
+  .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+  kbd { background: #2a2e36; border: 1px solid #3b404a; border-bottom-width: 2px; border-radius: 4px; padding: 0 6px; font: 12px ui-monospace, Menlo, monospace; }
+  table { border-collapse: collapse; font-size: 13px; margin: 12px 0; }
+  td { padding: 3px 8px 3px 0; vertical-align: top; }
+  button { font: inherit; color: #14161a; background: #f2c14e; border: 0; border-radius: 6px; padding: 9px 14px; cursor: pointer; width: 100%; font-weight: 600; }
+  button:focus-visible, #stage:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  #flag { margin-top: 8px; font-size: 13px; color: #f08a5d; min-height: 20px; }
+  p.note { font-size: 13px; color: #8d9096; }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <div id="stage" tabindex="0" aria-label="Image à annoter"><canvas id="view"></canvas></div>
+    <div id="strip"></div>
+  </section>
+  <aside>
+    <h1>Épaules et hanches</h1>
+    <div id="count"></div>
+    <div id="ask"></div>
+    <div id="flag"></div>
+    <ol id="order"></ol>
+    <div id="bar"><div></div></div>
+    <p id="stops"></p>
+    <table>
+      <tr><td><kbd>clic</kbd></td><td>poser le point demandé</td></tr>
+      <tr><td><kbd>Z</kbd></td><td>retirer le dernier point</td></tr>
+      <tr><td><kbd>I</kbd></td><td>image inutilisable : athlète absent, coupé ou illisible</td></tr>
+      <tr><td><kbd>G</kbd></td><td>gauche et droite incertaines sur cette image</td></tr>
+      <tr><td><kbd>R</kbd></td><td>revenir à l'image entière après un zoom</td></tr>
+      <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>image précédente, suivante</td></tr>
+    </table>
+    <p class="note">Gauche et droite sont celles de l'athlète. Un point caché se pose là où tu estimes qu'il est. Les quatre vignettes montrent deux images avant et deux après pour suivre le mouvement.</p>
+    <button id="export">Exporter les annotations</button>
+    <p class="note" id="saved"></p>
+  </aside>
+</main>
+<script src="items.js"></script>
+<script>
+const POINTS = [
+  { key: "left_shoulder", ask: "Épaule GAUCHE de l'athlète", short: "épaule gauche", color: "#4cc9f0" },
+  { key: "right_shoulder", ask: "Épaule DROITE de l'athlète", short: "épaule droite", color: "#f72585" },
+  { key: "left_hip", ask: "Hanche GAUCHE de l'athlète", short: "hanche gauche", color: "#4ade80" },
+  { key: "right_hip", ask: "Hanche DROITE de l'athlète", short: "hanche droite", color: "#fb923c" },
+];
+const STRIP = [["_m4", "4 avant"], ["_m2", "2 avant"], ["", "cette image"], ["_p2", "2 après"], ["_p4", "4 après"]];
+const STORE = "pkv-torso-2026-12";
+const WIDE = 400, ZOOM = 3;
+const STOPS = [TEST_FRAMES, TEST_FRAMES + 100, TEST_FRAMES + 200, ITEMS.length];
+const state = JSON.parse(localStorage.getItem(STORE) || '{"labels":{},"at":0}');
+const view = document.getElementById("view"), ctx = view.getContext("2d"), image = new Image();
+let shownAt = performance.now(), zoom = null;
+
+const pad = (i) => String(i).padStart(3, "0");
+const current = () => state.labels[state.at] || (state.labels[state.at] = { points: [], unsure: false, unusable: false, ms: 0 });
+const finished = (label) => label && (label.unusable || label.points.length === POINTS.length);
+const doneCount = () => ITEMS.filter((item) => finished(state.labels[item.i])).length;
+const wide = (item) => Math.max(item.w, item.h) > WIDE;
+const zoomAsked = (item, label) => wide(item) && !zoom && !label.points.length && !label.unusable;
+
+function save() {
+  localStorage.setItem(STORE, JSON.stringify(state));
+}
+
+function zoomOn(item, x, y) {
+  const w = item.w / ZOOM, h = item.h / ZOOM;
+  zoom = { x: Math.min(Math.max(x - w / 2, 0), item.w - w), y: Math.min(Math.max(y - h / 2, 0), item.h - h), w, h };
+}
+
+function draw() {
+  const item = ITEMS[state.at], label = current(), win = zoom || { x: 0, y: 0, w: item.w, h: item.h };
+  view.width = win.w; view.height = win.h;
+  const fit = Math.min(view.parentElement.clientWidth / win.w, 0.74 * window.innerHeight / win.h);
+  view.style.width = `${win.w * fit}px`; view.style.height = `${win.h * fit}px`;
+  ctx.drawImage(image, win.x, win.y, win.w, win.h, 0, 0, win.w, win.h);
+  const r = Math.max(win.w, win.h) / 110;
+  label.points.forEach(([x, y], n) => {
+    ctx.beginPath(); ctx.arc(x - win.x, y - win.y, r, 0, 2 * Math.PI);
+    ctx.fillStyle = POINTS[n].color; ctx.fill();
+    ctx.lineWidth = r / 3; ctx.strokeStyle = "#000"; ctx.stroke();
+  });
+  if (label.unusable) {
+    ctx.fillStyle = "rgba(0,0,0,.6)"; ctx.fillRect(0, 0, win.w, win.h);
+  }
+  const next = POINTS[label.points.length], ask = document.getElementById("ask");
+  ask.textContent = label.unusable ? "Marquée inutilisable" : zoomAsked(item, label) ? "Clique sur l'athlète pour zoomer" : next ? next.ask : "Image terminée";
+  ask.style.borderLeftColor = label.unusable || !next || zoomAsked(item, label) ? "#555" : next.color;
+  document.getElementById("flag").textContent = label.unsure ? "Gauche et droite marquées incertaines" : "";
+  document.getElementById("order").innerHTML = POINTS.map((p, n) =>
+    `<li class="${n < label.points.length ? "done" : ""}"><span class="dot" style="background:${p.color}"></span>${p.short}</li>`).join("");
+  const done = doneCount();
+  document.getElementById("count").textContent = `Image ${state.at + 1} sur ${ITEMS.length} · ${done} terminées`;
+  document.querySelector("#bar div").style.width = `${100 * done / ITEMS.length}%`;
+  const stop = STOPS.find((s) => s > done) || ITEMS.length;
+  document.getElementById("stops").textContent = done >= ITEMS.length ? "Tout est annoté. Exporte le fichier." :
+    done >= TEST_FRAMES ? `Tu peux t'arrêter à ${STOPS.filter((s) => s <= done).pop()} et exporter. Prochain palier : ${stop}.` :
+    `Premier palier : ${TEST_FRAMES} images. Elles servent de test.`;
+}
+
+function show(at) {
+  current().ms += Math.round(performance.now() - shownAt);
+  state.at = Math.min(Math.max(at, 0), ITEMS.length - 1);
+  shownAt = performance.now();
+  save();
+  image.onload = () => {
+    const item = ITEMS[state.at], points = current().points;
+    zoom = null;
+    if (wide(item) && points.length) zoomOn(item, points.reduce((s, p) => s + p[0], 0) / points.length, points.reduce((s, p) => s + p[1], 0) / points.length);
+    draw();
+  };
+  image.src = `frames/${pad(state.at)}.jpg`;
+  document.getElementById("strip").innerHTML = STRIP.map(([suffix, caption]) =>
+    `<figure><img class="${suffix ? "" : "now"}" src="frames/${pad(state.at)}${suffix}.jpg" alt=""><figcaption>${caption}</figcaption></figure>`).join("");
+}
+
+view.addEventListener("click", (event) => {
+  const item = ITEMS[state.at], label = current();
+  if (label.unusable || label.points.length === POINTS.length) return;
+  const box = view.getBoundingClientRect(), win = zoom || { x: 0, y: 0, w: item.w, h: item.h };
+  const x = win.x + (event.clientX - box.left) * win.w / box.width, y = win.y + (event.clientY - box.top) * win.h / box.height;
+  if (zoomAsked(item, label)) { zoomOn(item, x, y); draw(); return; }
+  label.points.push([Math.round(x * 10) / 10, Math.round(y * 10) / 10]);
+  save(); draw();
+  if (label.points.length === POINTS.length) setTimeout(() => show(state.at + 1), 220);
+});
+
+document.addEventListener("keydown", (event) => {
+  const key = event.key.toLowerCase(), label = current();
+  if (key === "z" || key === "backspace") { label.points.pop(); label.unusable = false; }
+  else if (key === "i") { label.unusable = !label.unusable; label.points = []; if (label.unusable) { save(); show(state.at + 1); return; } }
+  else if (key === "g") label.unsure = !label.unsure;
+  else if (key === "r") zoom = null;
+  else if (key === "arrowright") { show(state.at + 1); return; }
+  else if (key === "arrowleft") { show(state.at - 1); return; }
+  else return;
+  event.preventDefault(); save(); draw();
+});
+
+document.getElementById("export").addEventListener("click", () => {
+  current().ms += Math.round(performance.now() - shownAt); shownAt = performance.now(); save();
+  const labels = Object.fromEntries(Object.entries(state.labels).filter(([, label]) => finished(label)));
+  const file = new Blob([JSON.stringify({ set: "torso_2026-12", points: POINTS.map((p) => p.key), exported: new Date().toISOString(), labels }, null, 1)], { type: "application/json" });
+  const link = Object.assign(document.createElement("a"), { href: URL.createObjectURL(file), download: "torso_labels_2026-12.json" });
+  link.click(); URL.revokeObjectURL(link.href);
+  document.getElementById("saved").textContent = `${Object.keys(labels).length} images exportées dans Téléchargements.`;
+});
+
+window.addEventListener("resize", draw);
+show(state.at);
+</script>
+</body>
+</html>
