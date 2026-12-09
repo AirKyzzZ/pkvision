@@ -93,6 +93,7 @@ data/labeling/retest_2026-11/clips_h264/
 data/labeling/retest_2026-11/vlm_inputs/
 data/labeling/retest_2026-11/blind_labels*.json
 data/labeling/retest_2026-11/votes*.jsonl
+data/labeling/torso_2026-12/frames/
 # Parkour Theory returned sheets and labels: not public without their OK
 data/partner/parkourtheory/returned/
 data/partner/parkourtheory/labels.json
