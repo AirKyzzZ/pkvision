@@ -1,5 +1,6 @@
 {
  "status": "smoke test, no decision weight",
+ "correction": "2026-12-14, after the owner's answer: a double cork has two twists and is not really a full flip. The flip count of that clip is no longer scored (truth null); twist and direction scores are unchanged.",
  "question": "docs/science-superpowers/questions/2026-12-14-orientation-reader.md",
  "code_commit": "63f681a",
  "readers": "Claude Fable 5.2 agents started fresh in the owner's session, one per run, blind to names and truth",
@@ -50,7 +51,7 @@
    "direction": "backward"
   },
   "double_cork": {
-   "flip": 1.0,
+   "flip": null,
    "twist": 2.0,
    "direction": "backward"
   }
@@ -95,7 +96,7 @@
       41,
       90
      ],
-     "flip_ok": true,
+     "flip_ok": null,
      "twist_ok": true,
      "direction_ok": true,
      "twist_within_half": true
@@ -130,7 +131,8 @@
     }
    },
    "answered": 5,
-   "flip_exact": 5,
+   "flip_scored": 4,
+   "flip_exact": 4,
    "twist_exact": 4,
    "twist_within_half": 4,
    "direction_exact": 5
@@ -174,7 +176,7 @@
       36,
       90
      ],
-     "flip_ok": true,
+     "flip_ok": null,
      "twist_ok": true,
      "direction_ok": true,
      "twist_within_half": true
@@ -209,7 +211,8 @@
     }
    },
    "answered": 5,
-   "flip_exact": 5,
+   "flip_scored": 4,
+   "flip_exact": 4,
    "twist_exact": 5,
    "twist_within_half": 5,
    "direction_exact": 5
@@ -268,7 +271,7 @@
       36,
       90
      ],
-     "flip_ok": false,
+     "flip_ok": null,
      "twist_ok": false,
      "direction_ok": false,
      "twist_within_half": true
@@ -313,6 +316,7 @@
     }
    },
    "answered": 5,
+   "flip_scored": 4,
    "flip_exact": 3,
    "twist_exact": 4,
    "twist_within_half": 5,
@@ -372,7 +376,7 @@
       41,
       90
      ],
-     "flip_ok": false,
+     "flip_ok": null,
      "twist_ok": false,
      "direction_ok": true,
      "twist_within_half": true
@@ -417,6 +421,7 @@
     }
    },
    "answered": 5,
+   "flip_scored": 4,
    "flip_exact": 3,
    "twist_exact": 3,
    "twist_within_half": 4,
