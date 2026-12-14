@@ -156,6 +156,7 @@ def cmd_crops(video: Path, out: Path, first: int, last: int, box: list[float]) -
     import cv2
 
     wanted = sampled(first, last)
+    out.mkdir(parents=True, exist_ok=True)
     for n, image in enumerate(frames_of(video, wanted)):
         height, width = image.shape[:2]
         x0, y0, x1, y1 = (round(box[0] * width / 100), round(box[1] * height / 100), round(box[2] * width / 100), round(box[3] * height / 100))
