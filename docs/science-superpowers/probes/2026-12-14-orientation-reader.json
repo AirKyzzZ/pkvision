@@ -1,0 +1,1942 @@
+{
+ "status": "smoke test, no decision weight",
+ "question": "docs/science-superpowers/questions/2026-12-14-orientation-reader.md",
+ "code_commit": "63f681a",
+ "readers": "Claude Fable 5.2 agents started fresh in the owner's session, one per run, blind to names and truth",
+ "neutral_names": {
+  "frontflip": "c1",
+  "gainer": "c2",
+  "backflip": "c3",
+  "double_cork": "c4",
+  "back_double_full": "c5"
+ },
+ "usage": {
+  "D1": {
+   "tokens": 166585,
+   "minutes": 13
+  },
+  "D2": {
+   "tokens": 189771,
+   "minutes": 17
+  },
+  "S1": {
+   "tokens": 256944,
+   "minutes": 22
+  },
+  "S2": {
+   "tokens": 267930,
+   "minutes": 47
+  }
+ },
+ "truth": {
+  "backflip": {
+   "flip": 1.0,
+   "twist": 0.0,
+   "direction": "backward"
+  },
+  "frontflip": {
+   "flip": 1.0,
+   "twist": 0.0,
+   "direction": "forward"
+  },
+  "gainer": {
+   "flip": 1.0,
+   "twist": 0.0,
+   "direction": "backward"
+  },
+  "back_double_full": {
+   "flip": 1.0,
+   "twist": 2.0,
+   "direction": "backward"
+  },
+  "double_cork": {
+   "flip": 1.0,
+   "twist": 2.0,
+   "direction": "backward"
+  }
+ },
+ "scores": {
+  "D1": {
+   "clips": {
+    "back_double_full": {
+     "flip": 1.0,
+     "twist": 1.0,
+     "direction": "backward",
+     "confidence": "medium",
+     "window": [
+      35,
+      83
+     ],
+     "flip_ok": true,
+     "twist_ok": false,
+     "direction_ok": true,
+     "twist_within_half": false
+    },
+    "backflip": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "backward",
+     "confidence": "high",
+     "window": [
+      59,
+      106
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "double_cork": {
+     "flip": 1.0,
+     "twist": 2.0,
+     "direction": "backward",
+     "confidence": "medium",
+     "window": [
+      41,
+      90
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "frontflip": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "forward",
+     "confidence": "high",
+     "window": [
+      22,
+      51
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "gainer": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "backward",
+     "confidence": "high",
+     "window": [
+      7,
+      33
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    }
+   },
+   "answered": 5,
+   "flip_exact": 5,
+   "twist_exact": 4,
+   "twist_within_half": 4,
+   "direction_exact": 5
+  },
+  "D2": {
+   "clips": {
+    "back_double_full": {
+     "flip": 1.0,
+     "twist": 2.0,
+     "direction": "backward",
+     "confidence": "medium",
+     "window": [
+      35,
+      83
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "backflip": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "backward",
+     "confidence": "high",
+     "window": [
+      53,
+      106
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "double_cork": {
+     "flip": 1.0,
+     "twist": 2.0,
+     "direction": "backward",
+     "confidence": "medium",
+     "window": [
+      36,
+      90
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "frontflip": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "forward",
+     "confidence": "high",
+     "window": [
+      22,
+      51
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "gainer": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "backward",
+     "confidence": "high",
+     "window": [
+      5,
+      33
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    }
+   },
+   "answered": 5,
+   "flip_exact": 5,
+   "twist_exact": 5,
+   "twist_within_half": 5,
+   "direction_exact": 5
+  },
+  "S1": {
+   "clips": {
+    "back_double_full": {
+     "flip": 0.5,
+     "twist": 2.0,
+     "direction": "side",
+     "degrees": {
+      "somersault": 205.7,
+      "twist": 685.8
+     },
+     "frames_read": 24,
+     "frames": 24,
+     "window": [
+      35,
+      83
+     ],
+     "flip_ok": false,
+     "twist_ok": true,
+     "direction_ok": false,
+     "twist_within_half": true
+    },
+    "backflip": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "backward",
+     "degrees": {
+      "somersault": 285.0,
+      "twist": 0.0
+     },
+     "frames_read": 24,
+     "frames": 24,
+     "window": [
+      59,
+      101
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "double_cork": {
+     "flip": 0.5,
+     "twist": 2.5,
+     "direction": "side",
+     "degrees": {
+      "somersault": 254.5,
+      "twist": 888.0
+     },
+     "frames_read": 24,
+     "frames": 24,
+     "window": [
+      36,
+      90
+     ],
+     "flip_ok": false,
+     "twist_ok": false,
+     "direction_ok": false,
+     "twist_within_half": true
+    },
+    "frontflip": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "forward",
+     "degrees": {
+      "somersault": 270.0,
+      "twist": -0.0
+     },
+     "frames_read": 24,
+     "frames": 24,
+     "window": [
+      22,
+      51
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "gainer": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "backward",
+     "degrees": {
+      "somersault": 330.0,
+      "twist": 0.0
+     },
+     "frames_read": 24,
+     "frames": 24,
+     "window": [
+      9,
+      35
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    }
+   },
+   "answered": 5,
+   "flip_exact": 3,
+   "twist_exact": 4,
+   "twist_within_half": 5,
+   "direction_exact": 3
+  },
+  "S2": {
+   "clips": {
+    "back_double_full": {
+     "flip": 0.5,
+     "twist": 0.5,
+     "direction": "forward",
+     "degrees": {
+      "somersault": 216.9,
+      "twist": -94.4
+     },
+     "frames_read": 24,
+     "frames": 24,
+     "window": [
+      35,
+      83
+     ],
+     "flip_ok": false,
+     "twist_ok": false,
+     "direction_ok": false,
+     "twist_within_half": false
+    },
+    "backflip": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "backward",
+     "degrees": {
+      "somersault": 300.0,
+      "twist": 0.0
+     },
+     "frames_read": 24,
+     "frames": 24,
+     "window": [
+      53,
+      101
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "double_cork": {
+     "flip": 0.5,
+     "twist": 1.5,
+     "direction": "backward",
+     "degrees": {
+      "somersault": 208.6,
+      "twist": 572.4
+     },
+     "frames_read": 23,
+     "frames": 24,
+     "window": [
+      41,
+      90
+     ],
+     "flip_ok": false,
+     "twist_ok": false,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "frontflip": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "forward",
+     "degrees": {
+      "somersault": 285.0,
+      "twist": -0.0
+     },
+     "frames_read": 24,
+     "frames": 24,
+     "window": [
+      22,
+      51
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    },
+    "gainer": {
+     "flip": 1.0,
+     "twist": 0.0,
+     "direction": "backward",
+     "degrees": {
+      "somersault": 345.0,
+      "twist": -0.0
+     },
+     "frames_read": 24,
+     "frames": 24,
+     "window": [
+      7,
+      35
+     ],
+     "flip_ok": true,
+     "twist_ok": true,
+     "direction_ok": true,
+     "twist_within_half": true
+    }
+   },
+   "answered": 5,
+   "flip_exact": 3,
+   "twist_exact": 3,
+   "twist_within_half": 4,
+   "direction_exact": 4
+  }
+ },
+ "raw": {
+  "D1": {
+   "frontflip": {
+    "window": [
+     22,
+     51
+    ],
+    "box": [
+     5,
+     28,
+     88,
+     82
+    ],
+    "flip": 1,
+    "twist": 0,
+    "direction": "forward",
+    "confidence": "high",
+    "note": "Athlete faces left the whole time and does one piked/tucked front somersault on the floor, landing facing the same way with no rotation about the long axis."
+   },
+   "gainer": {
+    "window": [
+     7,
+     33
+    ],
+    "box": [
+     36,
+     34,
+     78,
+     80
+    ],
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "confidence": "high",
+    "note": "Athlete jumps forward off the tall box facing right and rotates backward once (gainer style: face-up, inverted, face-down, upright) to land on the lower box still facing right, with no twist seen."
+   },
+   "backflip": {
+    "window": [
+     59,
+     106
+    ],
+    "box": [
+     12,
+     10,
+     88,
+     64
+    ],
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "confidence": "high",
+    "note": "Standing back tuck seen side-on: athlete faces left, rotates backward once in a tight tuck and lands facing left again with no twist."
+   },
+   "double_cork": {
+    "window": [
+     41,
+     90
+    ],
+    "box": [
+     4,
+     10,
+     92,
+     84
+    ],
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "confidence": "medium",
+    "note": "Off the box edge with back toward the drop, one off-axis backward somersault while the view alternates back, chest (f45-47), back (f54), chest (f58-62), back at landing, i.e. two full left twists counted from the stance (about 1.75-1.9 of it airborne inside the window)."
+   },
+   "back_double_full": {
+    "window": [
+     35,
+     83
+    ],
+    "box": [
+     0,
+     14,
+     96,
+     86
+    ],
+    "flip": 1,
+    "twist": 1,
+    "direction": "backward",
+    "confidence": "medium",
+    "note": "From the block edge with back to the pit, one stretched backward somersault in which the chest, then the back (f54-56), then the chest again face the panning camera once, landing short and bent forward facing back toward the block, i.e. one full twist."
+   }
+  },
+  "D2": {
+   "frontflip": {
+    "window": [
+     22,
+     51
+    ],
+    "box": [
+     8,
+     28,
+     88,
+     80
+    ],
+    "flip": 1,
+    "twist": 0,
+    "direction": "forward",
+    "confidence": "high",
+    "note": "Running front somersault in a loose tuck/pike seen from the side; the athlete faces left at take-off and at landing with the same side of the body toward the camera throughout, so no twist."
+   },
+   "gainer": {
+    "window": [
+     5,
+     33
+    ],
+    "box": [
+     36,
+     33,
+     80,
+     73
+    ],
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "confidence": "high",
+    "note": "Gainer from the tall box down to the lower box: the athlete travels forward (to the right) while rotating one backward tucked somersault, facing right at take-off and at landing with no visible rotation about the long axis."
+   },
+   "backflip": {
+    "window": [
+     53,
+     106
+    ],
+    "box": [
+     12,
+     14,
+     92,
+     66
+    ],
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "confidence": "high",
+    "note": "Standing back tuck seen from the side: the athlete faces left at take-off, rotates one backward somersault in a tuck and lands facing left with the same (knee-sleeve) side toward the camera, no twist."
+   },
+   "double_cork": {
+    "window": [
+     36,
+     90
+    ],
+    "box": [
+     0,
+     10,
+     100,
+     72
+    ],
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "confidence": "medium",
+    "note": "Runs along the box, turns his back to the direction of travel at the end and leaves backward: one backward somersault while the view alternates chest (f45-48), back (f52-55), chest (f59-64), back (f67-69) before a tucked finish landing facing the box, which adds up to two left twists."
+   },
+   "back_double_full": {
+    "window": [
+     35,
+     83
+    ],
+    "box": [
+     0,
+     12,
+     100,
+     84
+    ],
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "confidence": "medium",
+    "note": "After a round-off on the mat he takes off backward into the pit: one backward somersault during which the back (f39-41), chest with folded arms (f45-50), back (f54-56) and chest (f60-66) face the camera in turn before a tucked finish landing facing the mat, which adds up to two left twists."
+   }
+  },
+  "S1": {
+   "frontflip": {
+    "window": [
+     22,
+     51
+    ],
+    "box": [
+     12,
+     27,
+     82,
+     78
+    ],
+    "frames": [
+     {
+      "clock": 9,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12,
+      "facing": "left",
+      "tilt": "flat"
+     }
+    ]
+   },
+   "gainer": {
+    "window": [
+     9,
+     35
+    ],
+    "box": [
+     43,
+     33,
+     73,
+     68
+    ],
+    "frames": [
+     {
+      "clock": 12,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 11.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 11,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 11,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 11,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1,
+      "facing": "right",
+      "tilt": "flat"
+     }
+    ]
+   },
+   "backflip": {
+    "window": [
+     59,
+     101
+    ],
+    "box": [
+     20,
+     10,
+     85,
+     62
+    ],
+    "frames": [
+     {
+      "clock": 1,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10.5,
+      "facing": "left",
+      "tilt": "flat"
+     }
+    ]
+   },
+   "double_cork": {
+    "window": [
+     36,
+     90
+    ],
+    "box": [
+     0,
+     8,
+     90,
+     82
+    ],
+    "frames": [
+     {
+      "clock": 12,
+      "facing": "back",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12,
+      "facing": "back",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12.5,
+      "facing": "back_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1,
+      "facing": "chest_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "chest",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "chest_right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "back_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3,
+      "facing": "chest",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "chest",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "chest_right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "back_right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "back",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "back_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4.5,
+      "facing": "back_left",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 4.5,
+      "facing": "back",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 4.5,
+      "facing": "back",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 10.5,
+      "facing": "back",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 11,
+      "facing": "back",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 11.5,
+      "facing": "back",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 10.5,
+      "facing": "back_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10.5,
+      "facing": "back_left",
+      "tilt": "flat"
+     }
+    ]
+   },
+   "back_double_full": {
+    "window": [
+     35,
+     83
+    ],
+    "box": [
+     0,
+     5,
+     92,
+     75
+    ],
+    "frames": [
+     {
+      "clock": 11,
+      "facing": "back",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10.5,
+      "facing": "back_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "back_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9.5,
+      "facing": "chest_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9,
+      "facing": "chest",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8.5,
+      "facing": "chest_right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8.5,
+      "facing": "back_right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8,
+      "facing": "back",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "back_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "chest_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "chest",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7,
+      "facing": "chest",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7,
+      "facing": "chest",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6.5,
+      "facing": "chest_right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6.5,
+      "facing": "right",
+      "tilt": "head_toward"
+     },
+     {
+      "clock": 6,
+      "facing": "back",
+      "tilt": "head_at_camera"
+     },
+     {
+      "clock": 6,
+      "facing": "back",
+      "tilt": "head_at_camera"
+     },
+     {
+      "clock": 3,
+      "facing": "right",
+      "tilt": "head_toward"
+     },
+     {
+      "clock": 3,
+      "facing": "right",
+      "tilt": "head_toward"
+     },
+     {
+      "clock": 3,
+      "facing": "chest_right",
+      "tilt": "head_toward"
+     },
+     {
+      "clock": 2.5,
+      "facing": "chest_right",
+      "tilt": "head_toward"
+     }
+    ]
+   }
+  },
+  "S2": {
+   "frontflip": {
+    "window": [
+     22,
+     51
+    ],
+    "box": [
+     14,
+     28,
+     82,
+     74
+    ],
+    "frames": [
+     {
+      "clock": 9.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12,
+      "facing": "left",
+      "tilt": "flat"
+     }
+    ]
+   },
+   "gainer": {
+    "window": [
+     7,
+     35
+    ],
+    "box": [
+     40,
+     32,
+     74,
+     68
+    ],
+    "frames": [
+     {
+      "clock": 12.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 11.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 11,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 11,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1,
+      "facing": "right",
+      "tilt": "flat"
+     }
+    ]
+   },
+   "backflip": {
+    "window": [
+     53,
+     101
+    ],
+    "box": [
+     28,
+     12,
+     90,
+     62
+    ],
+    "frames": [
+     {
+      "clock": 12,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 5.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "left",
+      "tilt": "flat"
+     }
+    ]
+   },
+   "double_cork": {
+    "window": [
+     41,
+     90
+    ],
+    "box": [
+     0,
+     12,
+     85,
+     80
+    ],
+    "frames": [
+     {
+      "clock": 12,
+      "facing": "back",
+      "tilt": "flat"
+     },
+     {
+      "clock": 12.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1,
+      "facing": "chest_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "chest_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "chest_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 1.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2,
+      "facing": "chest_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 2.5,
+      "facing": "chest_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3,
+      "facing": "chest",
+      "tilt": "flat"
+     },
+     {
+      "clock": 3.5,
+      "facing": "chest",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "chest_right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "back_right",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "back",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "back",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4,
+      "facing": "back_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 4.5,
+      "facing": "back_left",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 5,
+      "facing": "back_left",
+      "tilt": "feet_at_camera"
+     },
+     null,
+     {
+      "clock": 10.5,
+      "facing": "back",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 11.5,
+      "facing": "back",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 11.5,
+      "facing": "back",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 10.5,
+      "facing": "back_left",
+      "tilt": "head_away"
+     },
+     {
+      "clock": 10.5,
+      "facing": "back_left",
+      "tilt": "head_away"
+     }
+    ]
+   },
+   "back_double_full": {
+    "window": [
+     35,
+     83
+    ],
+    "box": [
+     0,
+     8,
+     95,
+     75
+    ],
+    "frames": [
+     {
+      "clock": 11,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 10,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 9,
+      "facing": "chest_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 8,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7.5,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7,
+      "facing": "left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 7,
+      "facing": "back_left",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6.5,
+      "facing": "back",
+      "tilt": "flat"
+     },
+     {
+      "clock": 6.5,
+      "facing": "back",
+      "tilt": "head_toward"
+     },
+     {
+      "clock": 6,
+      "facing": "back",
+      "tilt": "head_at_camera"
+     },
+     {
+      "clock": 5.5,
+      "facing": "back",
+      "tilt": "head_toward"
+     },
+     {
+      "clock": 4.5,
+      "facing": "back",
+      "tilt": "head_toward"
+     },
+     {
+      "clock": 3.5,
+      "facing": "back_right",
+      "tilt": "head_toward"
+     },
+     {
+      "clock": 3,
+      "facing": "back_right",
+      "tilt": "head_toward"
+     },
+     {
+      "clock": 2.5,
+      "facing": "right",
+      "tilt": "head_toward"
+     }
+    ]
+   }
+  }
+ }
+}
