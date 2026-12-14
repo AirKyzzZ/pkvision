@@ -31,8 +31,10 @@ The double cork follows the tricking convention, one flip and two twists. The ea
 
 Readers are Claude agents started fresh in the owner's session (Claude Fable 5.2), with no access to the names, the truth or each other's answers. Two independent readers per arm.
 
-- **D, direct.** The reader sees one sheet of 24 evenly spaced frames of the whole clip and answers flips, twists (halves allowed) and direction.
-- **S, described.** The reader picks the trick window and a box around the athlete from the same sheet, gets 24 crops across that window, and gives three things per frame: the direction of the head from the hips as a clock hour, which side of the torso faces the camera (eight values from chest to back), and whether the head leans towards or away from the camera (five values). A frame it cannot read is left empty. It then sees each crop beside a mannequin drawn in the orientation it described, corrects what does not match, once, and stops. It is told to describe frames and not to name or count the trick.
+Both arms start the same way, so they look at the same kind of pictures: the reader sees one sheet of 24 evenly spaced frames of the whole clip, picks the trick window and a box around the athlete, and gets 24 crops across that window.
+
+- **D, direct.** From those crops the reader answers flips, twists (halves allowed) and direction.
+- **S, described.** From those crops the reader gives three things per frame: the direction of the head from the hips as a clock hour, which side of the torso faces the camera (eight values from chest to back), and whether the head leans towards or away from the camera (five values). A frame it cannot read is left empty. It then sees each crop beside a mannequin drawn in the orientation it described, corrects what does not match, once, and stops. It is told to describe frames and not to name or count the trick.
 
 ## Counting, fixed in code
 
