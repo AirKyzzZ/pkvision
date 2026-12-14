@@ -1,0 +1,995 @@
+{
+ "date": "2026-12-14",
+ "status": "exploratory, 12 scored clips, one run",
+ "question": "docs/science-superpowers/questions/2026-12-14-claude-names-the-trick.md",
+ "command": "python3 scripts/probe_trick_namer.py score --map picked.json --runs runs --out report.json",
+ "seed": 20261214,
+ "scores": {
+  "A": {
+   "answered": 12,
+   "exact": 0,
+   "top3": 2,
+   "one_step": 0,
+   "in_catalogue": 12,
+   "flip_ok": 10,
+   "twist_ok": 4,
+   "direction_ok": 6,
+   "by_group": {
+    "twist_two_plus": {
+     "clips": 4,
+     "exact": 0,
+     "top3": 0
+    },
+    "twist_half_or_one": {
+     "clips": 4,
+     "exact": 0,
+     "top3": 0
+    },
+    "twist_none": {
+     "clips": 4,
+     "exact": 0,
+     "top3": 2
+    }
+   }
+  },
+  "B": {
+   "answered": 12,
+   "exact": 2,
+   "top3": 3,
+   "one_step": 2,
+   "in_catalogue": 12,
+   "flip_ok": 9,
+   "twist_ok": 4,
+   "direction_ok": 7,
+   "by_group": {
+    "twist_two_plus": {
+     "clips": 4,
+     "exact": 0,
+     "top3": 1
+    },
+    "twist_half_or_one": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 1
+    },
+    "twist_none": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 1
+    }
+   }
+  },
+  "final": {
+   "answered": 12,
+   "exact": 3,
+   "top3": 4,
+   "one_step": 1,
+   "in_catalogue": 12,
+   "flip_ok": 9,
+   "twist_ok": 5,
+   "direction_ok": 7,
+   "by_group": {
+    "twist_two_plus": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 1
+    },
+    "twist_half_or_one": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 1
+    },
+    "twist_none": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 2
+    }
+   }
+  }
+ },
+ "agreement": {
+  "clips": 12,
+  "name": 6,
+  "flip": 10,
+  "twist": 8,
+  "direction": 11
+ },
+ "predicted": {
+  "final_exact": 3,
+  "final_top3": 5,
+  "final_exact_or_one_step": 6,
+  "single_reader_exact": "2 or 3",
+  "same_name": 5,
+  "exact_by_group": {
+   "twist_none": 2,
+   "twist_half_or_one": 1,
+   "twist_two_plus": "0 or 1"
+  },
+  "final_flip_ok": 9,
+  "final_twist_ok": 7,
+  "final_direction_ok": 10,
+  "referee_adds_exact": "at most 1"
+ },
+ "clips": {
+  "t01": {
+   "slug": "flyaway_full_unwind_full_down",
+   "group": "twist_two_plus",
+   "truth": "Flyaway Full Unwind Full-Down",
+   "flip": 1.0,
+   "twist": 2.0,
+   "direction": "backward",
+   "path": "refereed",
+   "A": {
+    "answered": "Flyaway",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "B": {
+    "answered": "Flyaway Full",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": true,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 1,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "final": {
+    "answered": "Flyaway Full",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": true,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 1,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   }
+  },
+  "t02": {
+   "slug": "cast_gainer",
+   "group": "twist_two_plus",
+   "truth": "Cast Gainer",
+   "flip": 1,
+   "twist": 2.5,
+   "direction": "forward",
+   "path": "agreed",
+   "A": {
+    "answered": "Monkey Gainer",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": false
+   },
+   "B": {
+    "answered": "Monkey Gainer",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": true,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": false
+   },
+   "final": {
+    "answered": "Monkey Gainer",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": false
+   }
+  },
+  "t03": {
+   "slug": "shoulder_vault_in_back_out",
+   "group": "twist_half_or_one",
+   "truth": "Shoulder Vault-In Back-Out",
+   "flip": 1.0,
+   "twist": 1.0,
+   "direction": "backward",
+   "path": "refereed",
+   "A": {
+    "answered": "Caster Valdez-In Back-Out",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 2,
+    "flip_ok": false,
+    "twist": 0,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "B": {
+    "answered": "Roll Kip-Up Half-In Back-Out",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1.5,
+    "flip_ok": false,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "final": {
+    "answered": "Roll Kip-Up Half-In Back-Out",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1.5,
+    "flip_ok": false,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   }
+  },
+  "t04": {
+   "slug": "glitch_gainer_full",
+   "group": "twist_half_or_one",
+   "truth": "Glitch Gainer Full",
+   "flip": 1.0,
+   "twist": 1.0,
+   "direction": "backward",
+   "path": "agreed",
+   "A": {
+    "answered": "Gainer Arabian",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "B": {
+    "answered": "Gainer Arabian",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "final": {
+    "answered": "Gainer Arabian",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   }
+  },
+  "t05": {
+   "slug": "ew_gainer",
+   "group": "twist_none",
+   "truth": "EW Gainer",
+   "flip": 1.0,
+   "twist": 0.0,
+   "direction": "backward",
+   "path": "agreed",
+   "A": {
+    "answered": "Front Half",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "forward",
+    "direction_ok": false
+   },
+   "B": {
+    "answered": "Front Half",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "forward",
+    "direction_ok": false
+   },
+   "final": {
+    "answered": "Front Half",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "forward",
+    "direction_ok": false
+   }
+  },
+  "t06": {
+   "slug": "safety_precision",
+   "group": "twist_none",
+   "truth": "Safety Precision",
+   "flip": 1.0,
+   "twist": 0.0,
+   "direction": "backward",
+   "path": "agreed",
+   "A": {
+    "answered": "Dash Precision",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 0,
+    "flip_ok": false,
+    "twist": 0,
+    "twist_ok": true,
+    "direction": "none",
+    "direction_ok": false
+   },
+   "B": {
+    "answered": "Dash Precision",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 0,
+    "flip_ok": false,
+    "twist": 0,
+    "twist_ok": true,
+    "direction": "none",
+    "direction_ok": false
+   },
+   "final": {
+    "answered": "Dash Precision",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 0,
+    "flip_ok": false,
+    "twist": 0,
+    "twist_ok": true,
+    "direction": "none",
+    "direction_ok": false
+   }
+  },
+  "t07": {
+   "slug": "kong_gainer_double_full",
+   "group": "twist_two_plus",
+   "truth": "Kong Gainer Double Full",
+   "flip": 1.0,
+   "twist": 2.0,
+   "direction": "backward",
+   "path": "agreed",
+   "A": {
+    "answered": "Running Gainer",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "B": {
+    "answered": "Running Gainer",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "final": {
+    "answered": "Running Gainer",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   }
+  },
+  "t08": {
+   "slug": "turn_gaet_pimp_full",
+   "group": "twist_half_or_one",
+   "truth": "Turn Gaet Pimp Full",
+   "flip": 1.0,
+   "twist": 1.0,
+   "direction": "side",
+   "path": "refereed",
+   "A": {
+    "answered": "Frog Gainer Full",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 1,
+    "twist_ok": true,
+    "direction": "backward",
+    "direction_ok": false
+   },
+   "B": {
+    "answered": "Turn Castaway Back Full-Down",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 1,
+    "twist_ok": true,
+    "direction": "backward",
+    "direction_ok": false
+   },
+   "final": {
+    "answered": "Turn Castaway Back Full-Down",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 1,
+    "twist_ok": true,
+    "direction": "backward",
+    "direction_ok": false
+   }
+  },
+  "t09": {
+   "slug": "one_hand_tsukahara_double_full_dismount",
+   "group": "twist_two_plus",
+   "truth": "One-Hand Tsukahara Double Full Dismount",
+   "flip": 1.0,
+   "twist": 2.0,
+   "direction": "backward",
+   "path": "refereed",
+   "A": {
+    "answered": "Back Double Full",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 2,
+    "twist_ok": true,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "B": {
+    "answered": "One-Hand Tsukahara Full Dismount",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": true,
+    "flip": 1.5,
+    "flip_ok": false,
+    "twist": 1,
+    "twist_ok": false,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "final": {
+    "answered": "One-Hand Tsukahara Double Full Dismount",
+    "in_catalogue": true,
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "flip": 1.5,
+    "flip_ok": false,
+    "twist": 2,
+    "twist_ok": true,
+    "direction": "backward",
+    "direction_ok": true
+   }
+  },
+  "t10": {
+   "slug": "backward_roll",
+   "group": "twist_none",
+   "truth": "Backward Roll",
+   "flip": 1.0,
+   "twist": 0.0,
+   "direction": "backward",
+   "path": "refereed",
+   "A": {
+    "answered": "Backward Shoulder Roll",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": true,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": true,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "B": {
+    "answered": "Backward Roll",
+    "in_catalogue": true,
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": true,
+    "direction": "backward",
+    "direction_ok": true
+   },
+   "final": {
+    "answered": "Backward Roll",
+    "in_catalogue": true,
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": true,
+    "direction": "backward",
+    "direction_ok": true
+   }
+  },
+  "t11": {
+   "slug": "kong_side",
+   "group": "twist_none",
+   "truth": "Kong Side",
+   "flip": 1.0,
+   "twist": 0.0,
+   "direction": "side",
+   "path": "agreed",
+   "A": {
+    "answered": "Kong Front Half",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": true,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "forward",
+    "direction_ok": false
+   },
+   "B": {
+    "answered": "Kong Front Half",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "forward",
+    "direction_ok": false
+   },
+   "final": {
+    "answered": "Kong Front Half",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": true,
+    "one_step": false,
+    "flip": 1,
+    "flip_ok": true,
+    "twist": 0.5,
+    "twist_ok": false,
+    "direction": "forward",
+    "direction_ok": false
+   }
+  },
+  "t12": {
+   "slug": "side_in_side_full_out",
+   "group": "twist_half_or_one",
+   "truth": "Side-In Side Full-Out",
+   "flip": 2.0,
+   "twist": 1.0,
+   "direction": "side",
+   "path": "refereed",
+   "A": {
+    "answered": "Double Front Flip",
+    "in_catalogue": true,
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "flip": 2,
+    "flip_ok": true,
+    "twist": 0,
+    "twist_ok": false,
+    "direction": "forward",
+    "direction_ok": false
+   },
+   "B": {
+    "answered": "Side-In Side Full-Out",
+    "in_catalogue": true,
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "flip": 2,
+    "flip_ok": true,
+    "twist": 1,
+    "twist_ok": true,
+    "direction": "side",
+    "direction_ok": true
+   },
+   "final": {
+    "answered": "Side-In Side Full-Out",
+    "in_catalogue": true,
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "flip": 2,
+    "flip_ok": true,
+    "twist": 1,
+    "twist_ok": true,
+    "direction": "side",
+    "direction_ok": true
+   }
+  }
+ },
+ "post_hoc": {
+  "note": "computed after the scores were read, not committed beforehand",
+  "agreed_clips": [
+   "t02",
+   "t04",
+   "t05",
+   "t06",
+   "t07",
+   "t11"
+  ],
+  "agreed_exact": 0,
+  "agreed_top3": 1,
+  "refereed_clips": [
+   "t01",
+   "t03",
+   "t08",
+   "t09",
+   "t10",
+   "t12"
+  ],
+  "refereed_exact": 3,
+  "refereed_top3": 3,
+  "words_shared_with_truth": {
+   "t01": [
+    "flyaway",
+    "full"
+   ],
+   "t02": [
+    "gainer"
+   ],
+   "t03": [
+    "back",
+    "in",
+    "out"
+   ],
+   "t04": [
+    "gainer"
+   ],
+   "t05": [],
+   "t06": [
+    "precision"
+   ],
+   "t07": [
+    "gainer"
+   ],
+   "t08": [
+    "full",
+    "turn"
+   ],
+   "t09": [
+    "dismount",
+    "double",
+    "full",
+    "hand",
+    "one",
+    "tsukahara"
+   ],
+   "t10": [
+    "backward",
+    "roll"
+   ],
+   "t11": [
+    "kong"
+   ],
+   "t12": [
+    "full",
+    "in",
+    "out",
+    "side"
+   ]
+  },
+  "clips_sharing_a_word": 11,
+  "final_twist_minus_manifest": {
+   "t01": -1.0,
+   "t02": -2.5,
+   "t03": -0.5,
+   "t04": -0.5,
+   "t05": 0.5,
+   "t06": 0.0,
+   "t07": -2.0,
+   "t08": 0.0,
+   "t09": 0.0,
+   "t10": 0.0,
+   "t11": 0.5,
+   "t12": 0.0
+  },
+  "twist_under": 5,
+  "twist_over": 2
+ },
+ "owner_clips": {
+  "o1": {
+   "file": "IMG_2537",
+   "path": "refereed",
+   "A": {
+    "name": "Side Flip",
+    "alternates": [
+     "Side Quarter Back",
+     "Back Flip"
+    ],
+    "free_name": "standing side flip that turns about a quarter and lands like a short back tuck",
+    "flip": 1,
+    "twist": 0,
+    "direction": "side",
+    "axis": "side",
+    "shape": "tuck",
+    "confidence": "medium"
+   },
+   "B": {
+    "name": "Back Flip",
+    "alternates": [
+     "Side Flip",
+     "Back Quarter Side"
+    ],
+    "free_name": "standing back tuck",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high"
+   },
+   "final": {
+    "name": "Back Flip",
+    "alternates": [
+     "Side Flip",
+     "Side Quarter Back"
+    ],
+    "free_name": "standing back tuck",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high"
+   },
+   "decided": "At the upside-down point (f97 to f101) the face, the chest print and both knees are toward the camera although the back was toward it at take-off and is again at landing, which a backward somersault seen from behind produces and a side flip (back to the camera all the way round) cannot, and the pre-jump fold, the knees and the landing fold all go to picture-left, so the head travelling to picture-right is travelling backward."
+  },
+  "o2": {
+   "file": "IMG_2882",
+   "path": "agreed",
+   "A": {
+    "name": "Back Double Full",
+    "alternates": [
+     "Side Double Full",
+     "Back One And A Half Full"
+    ],
+    "free_name": "roundoff into a back double full, twisted early off the floor and landed low with the hands down",
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "high"
+   },
+   "B": {
+    "name": "Back Double Full",
+    "alternates": [
+     "Back One And A Half Full",
+     "Back Full"
+    ],
+    "free_name": "round-off back double full (double twisting back layout)",
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "high"
+   },
+   "final": {
+    "name": "Back Double Full",
+    "alternates": [
+     "Side Double Full",
+     "Back One And A Half Full"
+    ],
+    "free_name": "roundoff into a back double full, twisted early off the floor and landed low with the hands down",
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "high"
+   },
+   "decided": null
+  },
+  "o3": {
+   "file": "IMG_5985",
+   "path": "refereed",
+   "A": {
+    "name": "360 Dive Roll",
+    "alternates": [
+     "Alien",
+     "360 Dive Front Flip"
+    ],
+    "free_name": "tucked 360 spin up off a box that opens into a forward dive, landed feet first folded forward and rolled out (a 360 dive roll that touched feet before hands)",
+    "flip": 0,
+    "twist": 1,
+    "direction": "none",
+    "axis": "upright",
+    "shape": "mixed",
+    "confidence": "low"
+   },
+   "B": {
+    "name": "Triple Corkscrew",
+    "alternates": [
+     "Double Corkscrew",
+     "Gainer Triple Full"
+    ],
+    "free_name": "triple cork off the end of a box (cheat gainer set, off-axis and never really inverted, three twists)",
+    "flip": 1,
+    "twist": 3,
+    "direction": "backward",
+    "axis": "off_axis",
+    "shape": "mixed",
+    "confidence": "medium"
+   },
+   "final": {
+    "name": "Triple Corkscrew",
+    "alternates": [
+     "Double Corkscrew",
+     "1080 Dive Roll"
+    ],
+    "free_name": "triple cork off the end of a box: cheat set, first twist upright and tucked, then laid out flat with the head toward the travel for two more twists, landed short on the feet",
+    "flip": 1,
+    "twist": 3,
+    "direction": "backward",
+    "axis": "off_axis",
+    "shape": "mixed",
+    "confidence": "medium"
+   },
+   "decided": "The laid-out part alone shows one more full twist in the same direction as the upright one, back (f66-68), face up (f69), chest (f70-71), face down (f74-77), so a single twist is out, and between the two the view goes back (f62), left side with the folded arm (f63), front with the arm across (f64), right flank (f65), back (f66), which is a third turn the same way; the only other reading of f62 to f65 needs the twist to run backward for three frames with the arms still wrapped."
+  },
+  "o4": {
+   "file": "IMG_8049",
+   "path": "refereed",
+   "A": {
+    "name": "Aerial Twist",
+    "alternates": [
+     "Butterfly Twist-In Back-Out",
+     "Webster Half"
+    ],
+    "free_name": "one-leg aerial-style take-off off a ledge, twisting flat toward the ground side, finished as a back tuck (a-twist / b-twist into back tuck)",
+    "flip": 1,
+    "twist": 1,
+    "direction": "side",
+    "axis": "off_axis",
+    "shape": "mixed",
+    "confidence": "low"
+   },
+   "B": {
+    "name": "Webster Half",
+    "alternates": [
+     "Aerial",
+     "Front Half"
+    ],
+    "free_name": "one-leg kick front flip with a half twist off a ledge (webster barani), split legs early then tucked",
+    "flip": 1,
+    "twist": 0.5,
+    "direction": "forward",
+    "axis": "on_axis",
+    "shape": "mixed",
+    "confidence": "medium"
+   },
+   "final": {
+    "name": "Webster Half",
+    "alternates": [
+     "Aerial",
+     "Aerial Twist"
+    ],
+    "free_name": "one-leg kick front flip with a half twist off a ledge (webster half), entered from a side-on stance, legs split through the middle then tucked",
+    "flip": 1,
+    "twist": 0.5,
+    "direction": "forward",
+    "axis": "on_axis",
+    "shape": "mixed",
+    "confidence": "medium"
+   },
+   "decided": "At last contact (f113 to f116) the torso is horizontal with the chest down and the head leading, so he leaves facing the travel in a forward rotation, and he lands facing back toward the take-off spot after going back to the camera (f128 to f146) and then right side to the camera (f163 to f207), which is half a twist in the air with the head passing straight down in a tuck, not a full twist and not a flat aerial twist."
+  }
+ },
+ "usage": {
+  "plumbing_check": {
+   "agents": 1,
+   "tokens": 97211
+  },
+  "first_run": {
+   "agents": 10,
+   "failed": 9,
+   "tokens": 789345,
+   "note": "network drop, nine finished readings kept"
+  },
+  "second_run": {
+   "agents": 8,
+   "failed": 0,
+   "tokens": 1991294,
+   "minutes": 128
+  },
+  "tokens": 2877850,
+  "cap": "at most 10 agents, about 3 million tokens",
+  "agents_started": 19
+ },
+ "clip_size": {
+  "parkour_theory": "256 x 256, 28 to 106 frames",
+  "owner": "576 x 1026 to 1080 x 1920"
+ }
+}
