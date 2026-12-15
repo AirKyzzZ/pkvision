@@ -80,3 +80,15 @@ def test_counts_side_somersault_is_named_side():
 def test_sampled_spans_the_window_with_24_frames():
     wanted = reader.sampled(10, 79)
     assert (len(wanted), wanted[0], wanted[-1]) == (reader.FRAMES, 10, 79) and wanted == sorted(wanted)
+
+
+def test_consecutive_takes_every_frame_until_the_limit_then_thins():
+    assert reader.consecutive(10, 20) == list(range(10, 21))
+    long = reader.consecutive(0, 2 * reader.STRIP_LIMIT + 9)
+    assert long[:3] == [0, 3, 6] and len(long) <= reader.STRIP_LIMIT
+
+
+def test_sheet_pads_the_last_row():
+    tiles = [np.full((4, 3, 3), n, np.uint8) for n in range(1, 6)]
+    page = reader.sheet(tiles, 4)
+    assert page.shape == (8, 12, 3) and page[4:, 3:].max() == 0 and page[5, 1, 0] == 5

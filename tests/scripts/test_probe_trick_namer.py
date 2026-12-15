@@ -71,11 +71,26 @@ def test_pick_copies_present_clips_under_neutral_names(tmp_path):
     for slug in ("a", "c", "d", "e", "f", "g"):
         (clips / f"{slug}.mp4").write_bytes(slug.encode())
     order.write_text(json.dumps({"twist_none": ["a", "b", "c", "d", "e", "f"], "twist_two_plus": ["g"]}))
-    namer.cmd_pick(order, clips, out, mapping)
+    namer.cmd_pick(order, clips, out, mapping, [], 1)
     table = json.loads(mapping.read_text())
     assert sorted(item["slug"] for item in table.values()) == ["a", "c", "d", "e", "g"]
     assert sorted(path.name for path in out.iterdir()) == [f"t{n:02d}.mp4" for n in range(1, 6)]
     assert all((out / f"{name}.mp4").read_bytes() == item["slug"].encode() for name, item in table.items())
+
+
+def test_second_pick_skips_seen_clips_and_continues_the_numbering(tmp_path):
+    clips, order, first, second = tmp_path / "clips", tmp_path / "order.json", tmp_path / "first.json", tmp_path / "second.json"
+    clips.mkdir()
+    slugs = [f"s{n:02d}" for n in range(12)]
+    for slug in slugs:
+        (clips / f"{slug}.mp4").write_bytes(slug.encode())
+    order.write_text(json.dumps({"twist_none": slugs}))
+    namer.cmd_pick(order, clips, tmp_path / "one", first, [], 1)
+    namer.cmd_pick(order, clips, tmp_path / "two", second, [first], 5)
+    earlier, later = json.loads(first.read_text()), json.loads(second.read_text())
+    assert sorted(item["slug"] for item in earlier.values()) == slugs[:4]
+    assert sorted(item["slug"] for item in later.values()) == slugs[4:8]
+    assert sorted(later) == ["t05", "t06", "t07", "t08"]
 
 
 def test_verdict_scores_name_alias_alternates_and_neighbours(entries):
@@ -94,3 +109,26 @@ def test_verdict_scores_name_alias_alternates_and_neighbours(entries):
 def test_agreement_compares_names_and_counts():
     pairs = [({"name": "Back Full", "flip": 1, "twist": 1.0, "direction": "backward"}, {"name": "back full", "flip": 1.0, "twist": 2, "direction": "Backward"}), ({"name": "Back Flip", "flip": 1}, {"name": "Back Tuck", "flip": None})]
     assert namer.agreement(pairs) == {"clips": 2, "name": 1, "flip": 1, "twist": 0, "direction": 1}
+
+
+def test_typed_keeps_entries_that_hold_every_wanted_tag(entries):
+    assert [item["name"] for item in namer.typed(entries, ["Flip", "twist"])] == ["Back Full", "Back Double Full", "Flyaway Full Double Leg Twist-In Back-Out", "Wall Corkscrew"]
+    assert [item["name"] for item in namer.typed(entries, ["Bar"])] == ["Flyaway Full Double Leg Twist-In Back-Out"]
+    assert len(namer.typed(entries, [])) == len(entries)
+
+
+def test_basics_lists_moves_of_a_class_without_flip_or_twist(tmp_path):
+    path = tmp_path / "catalogue.json"
+    path.write_text(json.dumps([entry("Kong Vault", kind="Vault"), entry("Dash Vault", kind="Vault/Wall"), entry("Kong Gainer", kind="Vault/Flip"), entry("Wall Run", kind="Wall")]))
+    assert [item["name"] for item in namer.basics(namer.catalogue(path), ["vault"])] == ["Dash Vault", "Kong Vault"]
+
+
+def test_owner_scores_count_only_what_the_owner_labelled(tmp_path):
+    path = tmp_path / "labels.json"
+    path.write_text(json.dumps({"o1": {"flip": 1, "twist": 2, "direction": "backward", "done": True}, "t13": {"flip": "unsure", "twist": 0.5, "name": "x"}, "t14": {"flip": 1}}))
+    truth = namer.owner_truth(path)
+    assert truth == {"o1": {"flip": 1, "twist": 2, "direction": "backward"}, "t13": {"twist": 0.5}, "t14": {"flip": 1}}
+    answers = {"o1": {"flip": 1.0, "twist": 1, "direction": "Backward"}, "t13": {"flip": 1, "twist": 0.5, "direction": "side"}}
+    scores = namer.owner_scores(answers, truth)
+    assert {name: value for name, value in scores.items() if name != "clips"} == {"flip_ok": 1, "flip_scored": 1, "twist_ok": 1, "twist_scored": 2, "direction_ok": 1, "direction_scored": 1}
+    assert namer.owner_truth(None) == {}

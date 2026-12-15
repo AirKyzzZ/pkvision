@@ -56,6 +56,18 @@ def found(word: str, bag: set[str]) -> bool:
     return any(token == word or (len(word) >= 4 and token.startswith(word)) for token in bag)
 
 
+def tags(entry: dict) -> set[str]:
+    return {key(tag) for tag in str(entry.get("type") or "").split("/") if key(tag)}
+
+
+def typed(entries: list[dict], wanted: list[str]) -> list[dict]:
+    return [entry for entry in entries if {key(tag) for tag in wanted} <= tags(entry)]
+
+
+def basics(entries: list[dict], wanted: list[str]) -> list[dict]:
+    return sorted((entry for entry in typed(entries, wanted) if not tags(entry) & {"flip", "twist"}), key=lambda entry: entry["name"])
+
+
 def ranked(entries: list[dict], words: list[str], limit: int) -> list[dict]:
     wanted = tokens(" ".join(words))
     scored = []
@@ -87,12 +99,12 @@ def drawn(entries: list[dict], manifest: Path = MANIFEST, queue: Path = QUEUE) -
     return groups
 
 
-def picked(order: dict[str, list[str]], clips: Path) -> list[tuple[str, str]]:
+def picked(order: dict[str, list[str]], clips: Path, seen: frozenset[str] = frozenset(), start: int = 1) -> list[tuple[str, str]]:
     chosen = []
     for group in sorted(order):
-        present = [slug for slug in order[group] if (clips / f"{slug}.mp4").is_file()]
+        present = [slug for slug in order[group] if slug not in seen and (clips / f"{slug}.mp4").is_file()]
         chosen += [(slug, group) for slug in present[:PER_GROUP]]
-    random.Random(SEED).shuffle(chosen)
+    random.Random(SEED if start == 1 else f"{SEED}-{start}").shuffle(chosen)
     return chosen
 
 
@@ -132,18 +144,30 @@ def cmd_sample(out: Path) -> None:
     print(json.dumps({name: len(slugs) for name, slugs in sorted(groups.items())}))
 
 
-def cmd_pick(order: Path, clips: Path, out: Path, mapping: Path) -> None:
+def cmd_pick(order: Path, clips: Path, out: Path, mapping: Path, seen: list[Path], start: int) -> None:
     out.mkdir(parents=True, exist_ok=True)
     table = {}
-    for number, (slug, group) in enumerate(picked(json.loads(order.read_text()), clips), 1):
+    used = frozenset(row["slug"] for path in seen for row in json.loads(path.read_text()).values())
+    for number, (slug, group) in enumerate(picked(json.loads(order.read_text()), clips, used, start), start):
         shutil.copyfile(clips / f"{slug}.mp4", out / f"t{number:02d}.mp4")
         table[f"t{number:02d}"] = {"slug": slug, "group": group}
     mapping.write_text(json.dumps(table, indent=1))
     print(json.dumps({"picked": len(table)}))
 
 
-def cmd_search(words: list[str], limit: int) -> None:
-    for entry in ranked(catalogue(), words, limit):
+def owner_truth(path: Path | None) -> dict[str, dict]:
+    rows = json.loads(path.read_text()) if path else {}
+    return {clip: {a: row[a] for a in ATTRIBUTES if row.get(a) not in (None, "unsure")} for clip, row in rows.items()}
+
+
+def owner_scores(answers: dict[str, dict], truth: dict[str, dict]) -> dict:
+    rows = {clip: {a: same(a, answers[clip].get(a), wanted) for a, wanted in labels.items()} for clip, labels in truth.items() if clip in answers}
+    totals = {f"{a}_{part}": sum(row[a] if part == "ok" else 1 for row in rows.values() if a in row) for a in ATTRIBUTES for part in ("ok", "scored")}
+    return {**totals, "clips": rows}
+
+
+def cmd_search(words: list[str], limit: int, wanted: list[str]) -> None:
+    for entry in ranked(typed(catalogue(), wanted), words, limit):
         print(" | ".join([entry["name"], entry.get("alias") or "-", entry.get("type") or "-", (entry.get("description") or "-")[:140]]))
 
 
@@ -155,16 +179,22 @@ def cmd_show(name: str) -> None:
     print(json.dumps({"related": entry["explore_related"][:15]}))
 
 
-def cmd_score(mapping: Path, runs: Path, out: Path) -> None:
+def cmd_glossary(wanted: list[str]) -> None:
+    for entry in basics(catalogue(), wanted):
+        print(" | ".join([entry["name"], entry.get("alias") or "-", entry.get("type") or "-", entry.get("description") or "-"]))
+
+
+def cmd_score(mapping: Path, runs: Path, out: Path, labels_path: Path | None = None) -> None:
     known = index(catalogue())
     labels = {clip["slug"]: clip for clip in json.loads(MANIFEST.read_text())["clips"]}
     table = json.loads(mapping.read_text())
     report = {"clips": {clip: {**item, "truth": known[key(item["slug"])]["name"], **{a: labels[item["slug"]][a] for a in ATTRIBUTES}} for clip, item in table.items()}, "readers": {}}
+    owner = owner_truth(labels_path)
     answers: dict[str, dict[str, dict]] = {}
     for reader in sorted(path.name for path in runs.iterdir() if path.is_dir()):
-        found = {clip: runs / reader / clip / "answer.json" for clip in table}
+        found = {clip: runs / reader / clip / "answer.json" for clip in {**table, **owner}}
         answers[reader] = {clip: json.loads(path.read_text()) for clip, path in found.items() if path.is_file()}
-        rows = {clip: verdict(answer, known[key(table[clip]["slug"])], labels[table[clip]["slug"]], known) for clip, answer in answers[reader].items()}
+        rows = {clip: verdict(answer, known[key(table[clip]["slug"])], labels[table[clip]["slug"]], known) for clip, answer in answers[reader].items() if clip in table}
         totals = {name: sum(bool(row[name]) for row in rows.values()) for name in ("exact", "top3", "one_step", "in_catalogue", *(f"{a}_ok" for a in ATTRIBUTES))}
         groups: dict[str, dict[str, int]] = {}
         for clip, row in rows.items():
@@ -172,6 +202,9 @@ def cmd_score(mapping: Path, runs: Path, out: Path) -> None:
             tally["clips"], tally["exact"], tally["top3"] = tally["clips"] + 1, tally["exact"] + row["exact"], tally["top3"] + row["top3"]
         report["readers"][reader] = {"answered": len(rows), **totals, "by_group": groups, "clips": rows}
         print(reader, json.dumps({"answered": len(rows), **totals}))
+        if owner:
+            report["readers"][reader]["owner"] = owner_scores(answers[reader], owner)
+            print(reader, "against the owner", json.dumps({name: value for name, value in report["readers"][reader]["owner"].items() if name != "clips"}))
     if "A" in answers and "B" in answers:
         report["agreement"] = agreement([(answers["A"][clip], answers["B"][clip]) for clip in table if clip in answers["A"] and clip in answers["B"]])
         print("A and B agree", json.dumps(report["agreement"]))
@@ -180,7 +213,7 @@ def cmd_score(mapping: Path, runs: Path, out: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("cmd", choices=["sample", "pick", "search", "show", "score"])
+    parser.add_argument("cmd", choices=["sample", "pick", "search", "show", "glossary", "score"])
     parser.add_argument("words", nargs="*")
     parser.add_argument("--out", type=Path)
     parser.add_argument("--order", type=Path)
@@ -188,17 +221,23 @@ def main() -> None:
     parser.add_argument("--map", type=Path)
     parser.add_argument("--runs", type=Path)
     parser.add_argument("--limit", type=int, default=25)
+    parser.add_argument("--seen", type=Path, action="append", default=[])
+    parser.add_argument("--start", type=int, default=1)
+    parser.add_argument("--type", nargs="*", default=[])
+    parser.add_argument("--labels", type=Path)
     args = parser.parse_args()
     if args.cmd == "sample":
         cmd_sample(args.out)
     elif args.cmd == "pick":
-        cmd_pick(args.order, args.clips, args.out, args.map)
+        cmd_pick(args.order, args.clips, args.out, args.map, args.seen, args.start)
     elif args.cmd == "search":
-        cmd_search(args.words, args.limit)
+        cmd_search(args.words, args.limit, args.type)
     elif args.cmd == "show":
         cmd_show(" ".join(args.words))
+    elif args.cmd == "glossary":
+        cmd_glossary(args.words)
     else:
-        cmd_score(args.map, args.runs, args.out)
+        cmd_score(args.map, args.runs, args.out, args.labels)
 
 
 if __name__ == "__main__":
