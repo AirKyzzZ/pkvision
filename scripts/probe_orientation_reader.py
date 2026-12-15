@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 
 FRAMES, COLUMNS, TILE, CROP = 24, 6, 320, 384
+STRIP_COLUMNS, STRIP_SHEET, STRIP_LIMIT = 4, 8, 48
 FACINGS = ("chest", "chest_left", "left", "back_left", "back", "back_right", "right", "chest_right")
 TILTS = {"flat": 0.0, "head_toward": 40.0, "head_at_camera": 80.0, "head_away": -40.0, "feet_at_camera": -80.0}
 CAMERA = np.array([0.0, 0.0, 1.0])
@@ -68,6 +69,11 @@ def sampled(first: int, last: int) -> list[int]:
     return [int(i) for i in np.linspace(first, last, FRAMES).round()]
 
 
+def consecutive(first: int, last: int) -> list[int]:
+    step = max(1, -(-(last - first + 1) // STRIP_LIMIT))
+    return list(range(first, last + 1, step))
+
+
 def frames_of(video: Path, wanted: list[int]) -> list[np.ndarray]:
     import cv2
 
@@ -101,10 +107,10 @@ def fitted(image: np.ndarray, side: int) -> np.ndarray:
     return cv2.resize(image, (max(1, round(image.shape[1] * scale)), max(1, round(image.shape[0] * scale))), interpolation=cv2.INTER_AREA if scale < 1 else cv2.INTER_CUBIC)
 
 
-def tile(image: np.ndarray, label: str, ruled: bool) -> np.ndarray:
+def tile(image: np.ndarray, label: str, ruled: bool, side: int = TILE) -> np.ndarray:
     import cv2
 
-    small = fitted(image, TILE)
+    small = fitted(image, side)
     height, width = small.shape[:2]
     if ruled:
         for share in (25, 50, 75):
@@ -113,14 +119,15 @@ def tile(image: np.ndarray, label: str, ruled: bool) -> np.ndarray:
             cv2.line(small, (0, y), (width, y), (255, 255, 255), 1)
             cv2.putText(small, str(share), (x + 2, 10), cv2.FONT_HERSHEY_SIMPLEX, 0.3, (0, 255, 255), 1)
             cv2.putText(small, str(share), (2, y - 2), cv2.FONT_HERSHEY_SIMPLEX, 0.3, (0, 255, 255), 1)
-    canvas = np.zeros((TILE + 22, TILE, 3), np.uint8)
-    canvas[22:22 + height, (TILE - width) // 2:(TILE - width) // 2 + width] = small
+    canvas = np.zeros((side + 22, side, 3), np.uint8)
+    canvas[22:22 + height, (side - width) // 2:(side - width) // 2 + width] = small
     cv2.putText(canvas, label, (4, 16), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (255, 255, 255), 1)
     return canvas
 
 
-def sheet(tiles: list[np.ndarray]) -> np.ndarray:
-    rows = [np.hstack(tiles[i:i + COLUMNS]) for i in range(0, len(tiles), COLUMNS)]
+def sheet(tiles: list[np.ndarray], columns: int = COLUMNS) -> np.ndarray:
+    padded = tiles + [np.zeros_like(tiles[0])] * (-len(tiles) % columns)
+    rows = [np.hstack(padded[i:i + columns]) for i in range(0, len(padded), columns)]
     return np.vstack(rows)
 
 
@@ -165,6 +172,23 @@ def cmd_crops(video: Path, out: Path, first: int, last: int, box: list[float]) -
     print(json.dumps({"crops": len(wanted), "source_frames": wanted}))
 
 
+def cmd_strip(video: Path, out: Path, first: int, last: int, box: list[float]) -> None:
+    import cv2
+
+    wanted = consecutive(first, last)
+    out.mkdir(parents=True, exist_ok=True)
+    tiles = []
+    for index, image in zip(wanted, frames_of(video, wanted)):
+        height, width = image.shape[:2]
+        x0, y0, x1, y1 = (round(box[0] * width / 100), round(box[1] * height / 100), round(box[2] * width / 100), round(box[3] * height / 100))
+        tiles.append(tile(image[max(y0, 0):y1, max(x0, 0):x1], f"frame {index}", False, CROP))
+    sheets = [tiles[i:i + STRIP_SHEET] for i in range(0, len(tiles), STRIP_SHEET)]
+    for n, group in enumerate(sheets):
+        cv2.imwrite(str(out / f"strip_{n:02d}.jpg"), sheet(group, STRIP_COLUMNS), [cv2.IMWRITE_JPEG_QUALITY, 92])
+    (out / "strip.json").write_text(json.dumps({"first": first, "last": last, "box": box, "source_frames": wanted}))
+    print(json.dumps({"sheets": len(sheets), "frames_per_sheet": STRIP_SHEET, "source_frames": wanted}))
+
+
 def cmd_check(out: Path) -> None:
     import cv2
 
@@ -185,7 +209,7 @@ def cmd_count(out: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Tools for a reader that describes the torso orientation frame by frame; the counts come from code.")
-    parser.add_argument("cmd", choices=("overview", "crops", "check", "count"))
+    parser.add_argument("cmd", choices=("overview", "crops", "strip", "check", "count"))
     parser.add_argument("--video", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--first", type=int)
@@ -196,6 +220,8 @@ def main() -> None:
         cmd_overview(args.video, args.out)
     elif args.cmd == "crops":
         cmd_crops(args.video, args.out, args.first, args.last, args.box)
+    elif args.cmd == "strip":
+        cmd_strip(args.video, args.out, args.first, args.last, args.box)
     elif args.cmd == "check":
         cmd_check(args.out)
     else:
