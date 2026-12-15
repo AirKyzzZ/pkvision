@@ -64,6 +64,14 @@ Each method reads the 16 clips in four batches of three sampled clips and one of
 - The names follow one site's naming, and the exact score is strict.
 - The labelling page was given to the owner before this commit. It shows no name and no answer.
 
+## Added on 2026-12-15 at 14:38, before any answer was written
+
+The owner sent his labels for his four clips and for eight of the twelve sampled clips, under their neutral names. Three points follow from what he wrote, and they are fixed here before the table of names is opened.
+
+- **Two clips do not show the trick.** On t20 and t22 he wrote that the crop follows the wrong person or cuts the trick, and he gave no counts. The scores are still reported on all twelve and the bar of the hypotheses applies to all twelve. A second line leaves out every clip he flags this way, as a reading aid.
+- **Direction is not compared with his labels yet.** He wrote `forward` for a gainer, which is the way the athlete travels. The skills and the manifest use the way the rotation starts, `backward` for a gainer. The direction counts against his labels are printed but not read until he says which he meant. The hypotheses do not use direction.
+- **His own names carry no score.** They are his words, not the site's. They are set side by side with the site's name and each method's answer.
+
 ## Cost
 
 The owner's Claude subscription only: 12 agents, at most 4 million tokens. If the cap is reached the run stops and what is written is reported. No paid API. The PC is used only to copy the 12 clips.
