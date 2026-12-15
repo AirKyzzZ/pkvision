@@ -157,7 +157,7 @@ def cmd_pick(order: Path, clips: Path, out: Path, mapping: Path, seen: list[Path
 
 def owner_truth(path: Path | None) -> dict[str, dict]:
     rows = json.loads(path.read_text()) if path else {}
-    return {clip: {a: row[a] for a in ATTRIBUTES if row.get(a) not in (None, "unsure")} for clip, row in rows.items()}
+    return {clip: {a: value for a in ATTRIBUTES if (value := row.get("rotation" if a == "direction" else a)) not in (None, "unsure")} for clip, row in rows.items()}
 
 
 def owner_scores(answers: dict[str, dict], truth: dict[str, dict]) -> dict:

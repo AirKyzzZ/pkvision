@@ -72,6 +72,16 @@ The owner sent his labels for his four clips and for eight of the twelve sampled
 - **Direction is not compared with his labels yet.** He wrote `forward` for a gainer, which is the way the athlete travels. The skills and the manifest use the way the rotation starts, `backward` for a gainer. The direction counts against his labels are printed but not read until he says which he meant. The hypotheses do not use direction.
 - **His own names carry no score.** They are his words, not the site's. They are set side by side with the site's name and each method's answer.
 
+## Added on 2026-12-15 at 14:50, before any answer was scored
+
+Two answers were written by then. None had been opened and the table of names was sealed.
+
+Asked which direction he meant, the owner answered that the reader has to understand the direction, the entry (bar, wall or other) and the context of the trick. His single direction answers mix the two meanings: forward for a gainer, side for a wall side full. So:
+
+- the labelling page now asks three things in place of one: the way the flip rotates, the way the body travels, and what the trick starts from;
+- `score --labels` compares the readers' `direction`, which the skills define as the way the rotation starts, with his `rotation` answer only. His earlier single answer is not used;
+- the three skills of this run have no field for the travel or for the entry. What the readers wrote about them in `takeoff` is set side by side with his answers, with no score. Giving these their own fields is the next change to the skill, whatever this run shows.
+
 ## Cost
 
 The owner's Claude subscription only: 12 agents, at most 4 million tokens. If the cap is reached the run stops and what is written is reported. No paid API. The PC is used only to copy the 12 clips.

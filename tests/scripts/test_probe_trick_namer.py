@@ -125,7 +125,7 @@ def test_basics_lists_moves_of_a_class_without_flip_or_twist(tmp_path):
 
 def test_owner_scores_count_only_what_the_owner_labelled(tmp_path):
     path = tmp_path / "labels.json"
-    path.write_text(json.dumps({"o1": {"flip": 1, "twist": 2, "direction": "backward", "done": True}, "t13": {"flip": "unsure", "twist": 0.5, "name": "x"}, "t14": {"flip": 1}}))
+    path.write_text(json.dumps({"o1": {"flip": 1, "twist": 2, "direction": "forward", "rotation": "backward", "done": True}, "t13": {"flip": "unsure", "twist": 0.5, "direction": "side", "name": "x"}, "t14": {"flip": 1}}))
     truth = namer.owner_truth(path)
     assert truth == {"o1": {"flip": 1, "twist": 2, "direction": "backward"}, "t13": {"twist": 0.5}, "t14": {"flip": 1}}
     answers = {"o1": {"flip": 1.0, "twist": 1, "direction": "Backward"}, "t13": {"flip": 1, "twist": 0.5, "direction": "side"}}
