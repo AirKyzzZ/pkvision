@@ -72,7 +72,9 @@ The owner sent his labels for his four clips and for eight of the twelve sampled
 - **Direction is not compared with his labels yet.** He wrote `forward` for a gainer, which is the way the athlete travels. The skills and the manifest use the way the rotation starts, `backward` for a gainer. The direction counts against his labels are printed but not read until he says which he meant. The hypotheses do not use direction.
 - **His own names carry no score.** They are his words, not the site's. They are set side by side with the site's name and each method's answer.
 
-## Added on 2026-12-15 at 15:30, before any answer was scored
+## Added on 2026-12-15 at 14:50, before any answer was scored
+
+Two answers were written by then. None had been opened and the table of names was sealed.
 
 Asked which direction he meant, the owner answered that the reader has to understand the direction, the entry (bar, wall or other) and the context of the trick. His single direction answers mix the two meanings: forward for a gainer, side for a wall side full. So:
 
