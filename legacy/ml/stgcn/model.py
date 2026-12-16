@@ -6,7 +6,7 @@ import numpy as np
 import torch
 import torch.nn as nn
 
-from ml.stgcn.layers import STGCNBlock, build_coco_adjacency, normalize_adjacency
+from legacy.ml.stgcn.layers import STGCNBlock, build_coco_adjacency, normalize_adjacency
 
 
 class STGCN(nn.Module):

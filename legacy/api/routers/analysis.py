@@ -11,13 +11,13 @@ from pathlib import Path
 from fastapi import APIRouter, Depends, File, HTTPException, UploadFile
 from sqlalchemy.orm import Session
 
-from api.deps import get_classifier, get_db
+from legacy.api.deps import get_classifier, get_db
 from core.explainability.trace import AuditTracer
 from core.models import RunAnalysis, RunStatus
 from core.pose.angles import frame_result_to_analysis, get_joint_velocities
 from core.recognition.classifier import TrickClassifier
 from core.scoring.engine import ScoringEngine
-from db.models import AuditEntryRecord, Detection, Run
+from legacy.db.models import AuditEntryRecord, Detection, Run
 
 router = APIRouter()
 

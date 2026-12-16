@@ -42,7 +42,7 @@ def get_download_plan(
     3. Have parkourtheory video URLs
     4. Are from multiple sources (well-known)
     """
-    from ml.trick_physics import TRICK_DEFINITIONS
+    from legacy.ml.trick_physics import TRICK_DEFINITIONS
 
     unified = json.loads(Path(unified_path).read_text())
     by_canonical = {e["canonical_name"]: e for e in unified}
@@ -252,7 +252,7 @@ def main():
 
 def _plan_from_downloads(download_dir: Path, refs_dir: Path) -> list[dict]:
     """Build plan from already-downloaded videos that don't have refs yet."""
-    from ml.trick_physics import TRICK_DEFINITIONS
+    from legacy.ml.trick_physics import TRICK_DEFINITIONS
 
     existing_refs = set()
     if refs_dir.exists():

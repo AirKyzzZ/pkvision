@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 import numpy as np
 
 from core.recognition.matcher import AXIS_VECTORS, Matcher3D
-from ml.trick_physics import (
+from legacy.ml.trick_physics import (
     TRICK_DEFINITIONS,
     BodyShape,
     Direction,

@@ -14,6 +14,8 @@
   <img src="https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg" alt="Contributions Welcome">
 </p>
 
+> **Where the project stands, December 2026.** PkVision is now research on an AI judge driven by a frontier model: Claude reads the video, small tools measure flips and twists, the FIG table scores. Most of what this README describes below (the GVHMR 3D pipeline, zero-shot matching) is the earlier approach and does not run as written. Current state and results: [`NEXT_SESSION_PROMPT.md`](NEXT_SESSION_PROMPT.md) and [`docs/science-superpowers/`](docs/science-superpowers/). Earlier training code: [`legacy/`](legacy/README.md).
+
 ---
 
 ## Table of Contents

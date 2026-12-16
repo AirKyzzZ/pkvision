@@ -29,8 +29,8 @@ import torch.nn as nn
 from torch.utils.data import DataLoader, TensorDataset
 
 from core.pose.features import FeatureSequence, _array_to_sequence, ANGLE_NAMES, LIMB_RATIO_NAMES, FEATURES_PER_FRAME
-from ml.feature_augment import AugmentConfig, FeatureAugmenter
-from ml.mlp.model import TrickMLP
+from legacy.ml.feature_augment import AugmentConfig, FeatureAugmenter
+from legacy.ml.mlp.model import TrickMLP
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 logger = logging.getLogger(__name__)

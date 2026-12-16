@@ -8,9 +8,9 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader
 
-from ml.dataset import TrickDataset
-from ml.stgcn.model import STGCN
-from ml.train import get_device
+from legacy.ml.dataset import TrickDataset
+from legacy.ml.stgcn.model import STGCN
+from legacy.ml.train import get_device
 
 
 def load_model(model_path: Path | str) -> tuple[STGCN, list[str], torch.device]:

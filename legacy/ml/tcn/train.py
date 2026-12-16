@@ -52,7 +52,7 @@ def generate_training_data(
         y: (n_samples,) integer class labels.
         class_names: list of class names (index 0 = "no_trick").
     """
-    from ml.physics_generator import PhysicsFeatureGenerator
+    from legacy.ml.physics_generator import PhysicsFeatureGenerator
 
     gen = PhysicsFeatureGenerator(target_frames=TARGET_FRAMES, seed=seed)
 
@@ -131,7 +131,7 @@ def train(
         model: Trained TrickTCN.
         metadata: Training metadata.
     """
-    from ml.tcn.model import TrickTCN
+    from legacy.ml.tcn.model import TrickTCN
 
     if device is None:
         device = detect_device()
@@ -255,9 +255,9 @@ def generate_hierarchical_data(
         labels: dict of head_name -> (n_samples,) integer labels.
         class_names: list of trick names for reference.
     """
-    from ml.physics_generator import PhysicsFeatureGenerator
-    from ml.tcn.hierarchical import encode_trick, NO_TRICK_LABELS, HEAD_SIZES
-    from ml.trick_physics import TRICK_DEFINITIONS
+    from legacy.ml.physics_generator import PhysicsFeatureGenerator
+    from legacy.ml.tcn.hierarchical import encode_trick, NO_TRICK_LABELS, HEAD_SIZES
+    from legacy.ml.trick_physics import TRICK_DEFINITIONS
 
     gen = PhysicsFeatureGenerator(target_frames=TARGET_FRAMES, seed=seed)
 
@@ -330,7 +330,7 @@ def train_hierarchical(
     device: torch.device | None = None,
 ) -> tuple[nn.Module, dict]:
     """Train the hierarchical TCN classifier."""
-    from ml.tcn.hierarchical import HierarchicalTrickTCN, HierarchicalLoss, HEAD_SIZES
+    from legacy.ml.tcn.hierarchical import HierarchicalTrickTCN, HierarchicalLoss, HEAD_SIZES
 
     if device is None:
         device = detect_device()

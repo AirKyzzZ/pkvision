@@ -5,7 +5,7 @@ from __future__ import annotations
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from api.routers import analysis, runs, tricks, submissions
+from legacy.api.routers import analysis, runs, tricks, submissions
 
 app = FastAPI(
     title="PkVision",

@@ -9,7 +9,7 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset
 
-from ml.augment import augment_sample
+from legacy.ml.augment import augment_sample
 
 
 class TrickDataset(Dataset):

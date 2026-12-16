@@ -24,7 +24,7 @@ from core.pose.rotation_tracker import smooth_rotations, track_rotation
 from core.recognition.hybrid_matcher import HybridMatcher
 from core.recognition.context_detector import detect_context, detect_context_from_translation
 from scripts.analyze_3d import load_gvhmr_output, segment_tricks_3d
-from ml.trick_physics import TrickContext
+from legacy.ml.trick_physics import TrickContext
 
 
 def main():

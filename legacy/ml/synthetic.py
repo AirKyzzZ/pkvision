@@ -17,7 +17,7 @@ So we can generate training data by transforming skeleton sequences directly.
 From 3 real examples → 3,000 synthetic variations per trick.
 
 Usage:
-    from ml.synthetic import SyntheticGenerator
+    from legacy.ml.synthetic import SyntheticGenerator
     gen = SyntheticGenerator()
     gen.load_real_examples("back_flip", [array1, array2, array3])
     synthetic_data = gen.generate("back_flip", n=1000)

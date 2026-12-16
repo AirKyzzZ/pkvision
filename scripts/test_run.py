@@ -227,7 +227,7 @@ def main():
 
     # Step 1: Load MLP model
     print(f"\n[1] Loading MLP model...")
-    from ml.mlp.inference import MLPStrategy
+    from legacy.ml.mlp.inference import MLPStrategy
     mlp = MLPStrategy(checkpoint_path=args.model, min_confidence=args.min_confidence)
     print(f"  Model: {len(mlp.class_names)} classes loaded")
 

@@ -17,7 +17,7 @@ from dataclasses import dataclass
 import numpy as np
 
 from core.models import TrickSignature3D
-from ml.trick_physics import (
+from legacy.ml.trick_physics import (
     TRICK_DEFINITIONS,
     TrickDefinition,
     TrickContext,

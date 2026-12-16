@@ -14,7 +14,7 @@ from core.pose.features import (
     FeatureSequence,
     extract_features,
 )
-from ml.feature_augment import (
+from legacy.ml.feature_augment import (
     AugmentConfig,
     FeatureAugmenter,
     _dropout,

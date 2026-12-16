@@ -36,7 +36,7 @@ class TemporalModelStrategy:
             checkpoint = torch.load(model_path, map_location="cpu", weights_only=False)
             self.trick_classes = checkpoint.get("trick_classes", [])
 
-            from ml.stgcn.model import STGCN
+            from legacy.ml.stgcn.model import STGCN
 
             num_classes = len(self.trick_classes) if self.trick_classes else 10
             self.model = STGCN(

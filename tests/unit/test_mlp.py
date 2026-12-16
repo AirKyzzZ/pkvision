@@ -61,14 +61,14 @@ def _make_trick_config(trick_id: str = "test") -> TrickConfig:
 
 class TestTrickMLP:
     def test_forward_shape(self):
-        from ml.mlp.model import TrickMLP
+        from legacy.ml.mlp.model import TrickMLP
         model = TrickMLP(num_classes=5, input_size=64 * FEATURES_PER_FRAME)
         x = torch.randn(4, 64 * FEATURES_PER_FRAME)
         out = model(x)
         assert out.shape == (4, 5)
 
     def test_predict_proba_sums_to_one(self):
-        from ml.mlp.model import TrickMLP
+        from legacy.ml.mlp.model import TrickMLP
         model = TrickMLP(num_classes=3, input_size=64 * FEATURES_PER_FRAME)
         x = torch.randn(2, 64 * FEATURES_PER_FRAME)
         probs = model.predict_proba(x)
@@ -77,7 +77,7 @@ class TestTrickMLP:
         torch.testing.assert_close(sums, torch.ones(2), atol=1e-5, rtol=0)
 
     def test_custom_architecture(self):
-        from ml.mlp.model import TrickMLP
+        from legacy.ml.mlp.model import TrickMLP
         model = TrickMLP(
             num_classes=10,
             input_size=1000,
@@ -90,7 +90,7 @@ class TestTrickMLP:
         assert out.shape == (1, 10)
 
     def test_single_sample_batch(self):
-        from ml.mlp.model import TrickMLP
+        from legacy.ml.mlp.model import TrickMLP
         model = TrickMLP(num_classes=5, input_size=64 * FEATURES_PER_FRAME)
         model.train(False)  # BatchNorm requires batch_size > 1 in train mode
         x = torch.randn(1, 64 * FEATURES_PER_FRAME)
@@ -104,7 +104,7 @@ class TestTrickMLP:
 class TestMLPStrategy:
     def _make_fake_checkpoint(self, tmp_path, class_names=None):
         """Create a fake checkpoint for testing."""
-        from ml.mlp.model import TrickMLP
+        from legacy.ml.mlp.model import TrickMLP
 
         if class_names is None:
             class_names = ["no_trick", "back_flip", "front_flip"]
@@ -123,14 +123,14 @@ class TestMLPStrategy:
         return path
 
     def test_load_checkpoint(self, tmp_path):
-        from ml.mlp.inference import MLPStrategy
+        from legacy.ml.mlp.inference import MLPStrategy
         path = self._make_fake_checkpoint(tmp_path)
         strategy = MLPStrategy(checkpoint_path=path)
         assert strategy.is_loaded()
         assert strategy.class_names == ["no_trick", "back_flip", "front_flip"]
 
     def test_no_model_returns_none(self):
-        from ml.mlp.inference import MLPStrategy
+        from legacy.ml.mlp.inference import MLPStrategy
         strategy = MLPStrategy()
         assert not strategy.is_loaded()
         frames = _make_frames()
@@ -138,7 +138,7 @@ class TestMLPStrategy:
         assert strategy.evaluate(trick, frames) is None
 
     def test_unknown_trick_returns_none(self, tmp_path):
-        from ml.mlp.inference import MLPStrategy
+        from legacy.ml.mlp.inference import MLPStrategy
         path = self._make_fake_checkpoint(tmp_path, ["no_trick", "back_flip"])
         strategy = MLPStrategy(checkpoint_path=path, min_confidence=0.0)
         frames = _make_frames()
@@ -146,7 +146,7 @@ class TestMLPStrategy:
         assert strategy.evaluate(trick, frames) is None
 
     def test_evaluate_returns_detection(self, tmp_path):
-        from ml.mlp.inference import MLPStrategy
+        from legacy.ml.mlp.inference import MLPStrategy
         path = self._make_fake_checkpoint(tmp_path, ["no_trick", "test"])
         strategy = MLPStrategy(checkpoint_path=path, min_confidence=0.0)
         frames = _make_frames()
@@ -157,7 +157,7 @@ class TestMLPStrategy:
         assert detection is not None or True  # may be None if prob is exactly 0
 
     def test_predict_all(self, tmp_path):
-        from ml.mlp.inference import MLPStrategy
+        from legacy.ml.mlp.inference import MLPStrategy
         path = self._make_fake_checkpoint(tmp_path, ["no_trick", "a", "b"])
         strategy = MLPStrategy(checkpoint_path=path)
         frames = _make_frames()
@@ -166,19 +166,19 @@ class TestMLPStrategy:
         assert abs(sum(probs.values()) - 1.0) < 0.01
 
     def test_empty_frames(self, tmp_path):
-        from ml.mlp.inference import MLPStrategy
+        from legacy.ml.mlp.inference import MLPStrategy
         path = self._make_fake_checkpoint(tmp_path)
         strategy = MLPStrategy(checkpoint_path=path)
         trick = _make_trick_config("back_flip")
         assert strategy.evaluate(trick, []) is None
 
     def test_missing_checkpoint_no_crash(self, tmp_path):
-        from ml.mlp.inference import MLPStrategy
+        from legacy.ml.mlp.inference import MLPStrategy
         strategy = MLPStrategy(checkpoint_path=tmp_path / "nonexistent.pt")
         assert not strategy.is_loaded()
 
     def test_detection_fields(self, tmp_path):
-        from ml.mlp.inference import MLPStrategy
+        from legacy.ml.mlp.inference import MLPStrategy
         path = self._make_fake_checkpoint(tmp_path, ["no_trick", "test"])
         strategy = MLPStrategy(checkpoint_path=path, min_confidence=0.0)
         frames = _make_frames(n=15)
@@ -197,7 +197,7 @@ class TestMLPStrategy:
 
 class TestTrainingDataGeneration:
     def test_generate_training_data(self, tmp_path):
-        from ml.mlp.train import generate_training_data
+        from legacy.ml.mlp.train import generate_training_data
 
         # Create fake references
         rng = np.random.default_rng(0)

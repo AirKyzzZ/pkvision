@@ -26,7 +26,7 @@ import torch
 from core.recognition.matcher import Matcher3D, TrickMatch
 from core.recognition.motion_signature import SignatureDatabase, MotionSignature, SignatureMatch
 from core.pose.rotation_tracker import extract_trick_physics
-from ml.trick_physics import TRICK_DEFINITIONS
+from legacy.ml.trick_physics import TRICK_DEFINITIONS
 
 
 @dataclass

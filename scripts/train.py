@@ -46,7 +46,7 @@ def main():
         print(f"  python scripts/extract_poses.py --clips-dir data/clips/ --labels {labels_path} --output {keypoints_dir}/")
         sys.exit(1)
 
-    from ml.train import train_model
+    from legacy.ml.train import train_model
 
     history = train_model(
         keypoints_dir=keypoints_dir,
