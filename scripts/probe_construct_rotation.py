@@ -139,7 +139,15 @@ def somersault(long: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     size = np.linalg.norm(swept, axis=1)
     steps = unit(swept) * np.arctan2(size, dot(long[:-1], long[1:]))[:, None]
     axis = unit(steps.sum(0))
-    return axis, np.concatenate([[0.0], np.cumsum(steps @ axis)]) / TURN
+    plain = np.concatenate([[0.0], np.cumsum(steps @ axis)]) / TURN
+    flat = long - (long @ axis)[:, None] * axis
+    kept = np.flatnonzero(np.linalg.norm(flat, axis=1) > MIN_REFERENCE)
+    if abs(plain[-1]) < MIN_FLIP or not len(kept):
+        return axis, plain
+    first = unit(flat[kept[0]])
+    angle = np.arctan2(flat[kept] @ np.cross(axis, first), flat[kept] @ first)
+    turns = np.interp(np.arange(len(long)), kept, np.unwrap(angle)) / TURN
+    return axis, turns - turns[0]
 
 
 def twist_about(long: np.ndarray, side: np.ndarray, axis: np.ndarray) -> np.ndarray:
