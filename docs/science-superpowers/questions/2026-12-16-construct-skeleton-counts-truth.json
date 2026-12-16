@@ -1,0 +1,17 @@
+{
+ "read_by": "Claude, from the move names alone, on 2026-12-16, before any scene was counted. The owner's labels replace these when he gives them.",
+ "moves": {
+  "Back Double Full-In Full-Out": {"flip": 2, "twist": 2, "direction": "backward"},
+  "Standing Double Back": {"flip": 2, "twist": 0, "direction": "backward"},
+  "Double Flyaway Catch": {"flip": 2, "twist": 0, "direction": "backward"},
+  "Cast Gainer": {"flip": 1, "twist": 0, "direction": "backward"},
+  "Kong Gainer Full": {"flip": 1, "twist": 1, "direction": "backward"},
+  "Gargoyle Gainer Full": {"flip": 1, "twist": 1, "direction": "backward"},
+  "Slant Kong Gainer": {"flip": 1, "twist": 0, "direction": "backward"},
+  "Kong Gainer Precision": {"flip": 1, "twist": 0, "direction": "backward"},
+  "EW Gainer": {"flip": 1, "twist": 0, "direction": "backward"},
+  "Wall Gainer Unwind Half": {"flip": 1, "twist": 0.5, "direction": "backward"},
+  "Three-Step Ceiling Wall Flip Two-Step Walkdown": {"flip": 1, "twist": 0, "direction": "backward"},
+  "Double Kong Precision": {"flip": 0, "twist": 0, "direction": "none"}
+ }
+}
