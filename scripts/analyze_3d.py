@@ -32,7 +32,7 @@ from core.pose.rotation_tracker import (
     track_rotation,
 )
 from core.recognition.matcher import Matcher3D
-from ml.trick_physics import TrickContext
+from legacy.ml.trick_physics import TrickContext
 
 
 def load_gvhmr_output(pt_path: str) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
@@ -381,7 +381,7 @@ def main():
     print(f"  Found {len(segments)} trick segments")
 
     # Step 5: Match each segment
-    from ml.trick_physics import TRICK_DEFINITIONS
+    from legacy.ml.trick_physics import TRICK_DEFINITIONS
     matcher = Matcher3D()
 
     context_map = {

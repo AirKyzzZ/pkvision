@@ -53,7 +53,7 @@ def _load_ensemble(project_root: Path, confidence: float):
     mlp_path = project_root / "data" / "models" / "mlp_v1.pt"
     if mlp_path.exists():
         try:
-            from ml.mlp.inference import MLPStrategy
+            from legacy.ml.mlp.inference import MLPStrategy
             mlp_strategy = MLPStrategy(
                 checkpoint_path=mlp_path,
                 min_confidence=confidence * 0.5,

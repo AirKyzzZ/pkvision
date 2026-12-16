@@ -6,9 +6,9 @@ import numpy as np
 import pytest
 import torch
 
-from ml.augment import augment_sample, mirror_skeleton, random_crop, speed_variation
-from ml.stgcn.layers import STGCNBlock, build_coco_adjacency, normalize_adjacency
-from ml.stgcn.model import STGCN
+from legacy.ml.augment import augment_sample, mirror_skeleton, random_crop, speed_variation
+from legacy.ml.stgcn.layers import STGCNBlock, build_coco_adjacency, normalize_adjacency
+from legacy.ml.stgcn.model import STGCN
 
 
 class TestAdjacencyMatrix:

@@ -9,9 +9,9 @@ from pathlib import Path
 from sqlalchemy.orm import Session
 
 from core.recognition.classifier import TrickClassifier
-from db.models import Base, get_engine, get_session_factory
+from legacy.db.models import Base, get_engine, get_session_factory
 
-PROJECT_ROOT = Path(__file__).parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 CATALOG_DIR = PROJECT_ROOT / "data" / "tricks" / "catalog"
 MODEL_PATH = PROJECT_ROOT / "data" / "models" / "stgcn_best.pt"
 

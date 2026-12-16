@@ -10,9 +10,9 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
-from api.deps import get_db
+from legacy.api.deps import get_db
 from core.models import RunAnalysis
-from db.models import AuditEntryRecord, Run
+from legacy.db.models import AuditEntryRecord, Run
 
 router = APIRouter()
 

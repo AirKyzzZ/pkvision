@@ -13,7 +13,7 @@ by applying physically-plausible perturbations in feature space:
 From 3-4 real clips per trick → 500-1000 synthetic FeatureSequence variants.
 
 Usage:
-    from ml.feature_augment import augment_sequence, AugmentConfig
+    from legacy.ml.feature_augment import augment_sequence, AugmentConfig
 
     config = AugmentConfig(angle_noise_std=8.0, time_stretch_range=(0.6, 1.4))
     variants = augment_sequence(reference_features, n_variants=500, config=config)

@@ -1,5 +1,7 @@
 # PkVision: what is next
 
+Written on 2026-11-26, before the pivot of 2026-12-16 to an AI judge driven by a frontier model. The current direction is in `NEXT_SESSION_PROMPT.md`; the list below is kept for the items that still stand.
+
 The plan and its reasons are in `docs/research/2026-11-26-direction-review.md`. The older roadmap (Docker, live webcam, GVHMR) is dropped until one attribute is read reliably.
 
 ## Now

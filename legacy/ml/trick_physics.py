@@ -120,7 +120,7 @@ def load_fig_tricks(json_path: str | None = None) -> dict[str, TrickDefinition]:
     from pathlib import Path
 
     if json_path is None:
-        json_path = str(Path(__file__).parent.parent / "data" / "fig_tricks_2025.json")
+        json_path = str(Path(__file__).resolve().parents[2] / "data" / "fig_tricks_2025.json")
 
     path = Path(json_path)
     if not path.exists():

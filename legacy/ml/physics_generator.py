@@ -34,7 +34,7 @@ from core.pose.features import (
     N_VELOCITIES,
     N_WORLD_SCALARS,
 )
-from ml.trick_physics import (
+from legacy.ml.trick_physics import (
     TRICK_DEFINITIONS,
     BodyShape,
     Direction,

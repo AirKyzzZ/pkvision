@@ -50,7 +50,7 @@ from core.pose.rotation_tracker import (
     track_rotation,
 )
 from core.recognition.matcher import Matcher3D
-from ml.trick_physics import TRICK_DEFINITIONS, TrickContext
+from legacy.ml.trick_physics import TRICK_DEFINITIONS, TrickContext
 from scripts.analyze_3d import load_gvhmr_output, segment_tricks_3d, tracking_to_signature
 from core.scoring.competition import CompetitionScorer
 

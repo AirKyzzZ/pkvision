@@ -34,8 +34,8 @@ import numpy as np
 import torch
 import torch.nn as nn
 
-from ml.tcn.model import TemporalBlock
-from ml.trick_physics import (
+from legacy.ml.tcn.model import TemporalBlock
+from legacy.ml.trick_physics import (
     TRICK_DEFINITIONS,
     TrickDefinition,
     BodyShape,

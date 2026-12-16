@@ -14,7 +14,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from ml.trick_physics import TrickContext
+from legacy.ml.trick_physics import TrickContext
 
 
 # COCO-17 keypoint indices

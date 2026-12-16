@@ -6,8 +6,8 @@ import numpy as np
 import pytest
 
 from core.pose.features import FEATURES_PER_FRAME
-from ml.physics_generator import PhysicsFeatureGenerator
-from ml.trick_physics import TRICK_DEFINITIONS, RotationAxis
+from legacy.ml.physics_generator import PhysicsFeatureGenerator
+from legacy.ml.trick_physics import TRICK_DEFINITIONS, RotationAxis
 
 
 TARGET_FRAMES = 64

@@ -46,7 +46,7 @@ def main():
         print(f"  python scripts/extract_poses.py --clips-dir data/clips --labels data/clips/labels.json --output {keypoints_dir}")
         sys.exit(1)
 
-    from ml.synthetic import generate_synthetic_dataset
+    from legacy.ml.synthetic import generate_synthetic_dataset
 
     print()
     print("  PkVision — Synthetic Data Generator")

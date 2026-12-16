@@ -9,8 +9,8 @@ from fastapi import APIRouter, Depends
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
-from api.deps import get_db
-from db.models import SubmissionRecord
+from legacy.api.deps import get_db
+from legacy.db.models import SubmissionRecord
 
 router = APIRouter()
 

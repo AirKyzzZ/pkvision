@@ -10,8 +10,8 @@ import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader, random_split
 
-from ml.dataset import TrickDataset
-from ml.stgcn.model import STGCN
+from legacy.ml.dataset import TrickDataset
+from legacy.ml.stgcn.model import STGCN
 
 
 def get_device() -> torch.device:

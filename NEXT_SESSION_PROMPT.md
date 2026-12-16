@@ -1,8 +1,19 @@
 # Next session
 
-Start here: `docs/research/2026-11-26-direction-review.md`. It holds the diagnosis, the chosen direction and the four-week plan. The measured truth of the project lives in `docs/science-superpowers/` (survey, probes). The GVHMR and 3D-mesh pipeline described in older versions of this file is abandoned.
+**Direction since 2026-12-16: an AI judge driven by a frontier model.** In the owner's words, PkVision is research on "a potential AI judge in Parkour": from a video of an athlete in competition, name each trick, turn the names into points, give the athlete a score. A frontier Claude model reads the video, small tools measure, the FIG table scores. Training our own recogniser is paused.
 
-## State on 2026-11-26
+Start here:
+
+- `docs/science-superpowers/probes/2026-12-14-claude-names-the-trick-results.md`: first naming run, the exact name on 3 clips of 12.
+- `docs/science-superpowers/questions/2026-12-15-trick-namer-round-two.md`: three reading methods set against each other.
+- `docs/science-superpowers/probes/2026-12-16-construct-skeleton-counts-results.md`: flips and twists counted by geometry from Parkour Theory's Construct skeletons.
+- `.claude/skills/name-trick*/SKILL.md` are the reading methods. `scripts/probe_trick_namer.py` samples clips, searches the catalogue and scores; `scripts/probe_construct_rotation.py` counts rotation on a skeleton.
+
+Where things are: `legacy/` holds the training code, the unused web service and old notes (`legacy/README.md`). `core/`, `scripts/` and `paper/` stay in place for now.
+
+The diagnosis that led to the label repair is in `docs/research/2026-11-26-direction-review.md`. The measured truth of the project lives in `docs/science-superpowers/`. The GVHMR and 3D-mesh pipeline described in older versions of this file is abandoned.
+
+## State before the pivot (2026-11-26)
 
 - 2D skeletons (rtmlib, detector first) on 1,589 clips, a small transformer (CueModel) at gold macro-F1 0.37.
 - Direction: repair the labels before touching the model. First step: `docs/science-superpowers/probes/2026-11-26-pt-label-fix-prereg.md`.
@@ -17,6 +28,8 @@ Start here: `docs/research/2026-11-26-direction-review.md`. It holds the diagnos
 
 ## Commands
 
+    python scripts/probe_trick_namer.py search WORDS   # look a move up in the catalogue
+    python scripts/probe_construct_rotation.py count --root FOLDER --out counts.json
     python scripts/probe_pt_label_fix.py plan      # label changes, no training
     python scripts/probe_pt_label_fix.py train     # 11 runs, about 15 GPU-minutes
     python scripts/probe_pt_label_fix.py report    # verdict against the frozen rule
