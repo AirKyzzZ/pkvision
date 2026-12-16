@@ -1,0 +1,872 @@
+{
+ "source": "construct.parkourtheory.com, fetched 2026-12-16, credit Parkour Theory",
+ "index_generated_at": "2026-12-16T08:05:11.245172+00:00",
+ "status": "exploratory",
+ "scores": {
+  "counter_as_registered": {
+   "all": {
+    "scenes": 13,
+    "flip": 11,
+    "twist": 10,
+    "direction": 12,
+    "flip_and_twist": 8
+   },
+   "hand_made": {
+    "scenes": 3,
+    "flip": 2,
+    "twist": 1,
+    "direction": 3,
+    "flip_and_twist": 0
+   },
+   "agent": {
+    "scenes": 10,
+    "flip": 9,
+    "twist": 9,
+    "direction": 9,
+    "flip_and_twist": 8
+   }
+  },
+  "counter_after_flip_fix": {
+   "all": {
+    "scenes": 13,
+    "flip": 12,
+    "twist": 10,
+    "direction": 12,
+    "flip_and_twist": 9
+   },
+   "hand_made": {
+    "scenes": 3,
+    "flip": 2,
+    "twist": 1,
+    "direction": 3,
+    "flip_and_twist": 0
+   },
+   "agent": {
+    "scenes": 10,
+    "flip": 10,
+    "twist": 9,
+    "direction": 9,
+    "flip_and_twist": 9
+   }
+  },
+  "counter_after_flip_fix_and_one_name_reread": {
+   "all": {
+    "scenes": 13,
+    "flip": 12,
+    "twist": 12,
+    "direction": 12,
+    "flip_and_twist": 11
+   },
+   "hand_made": {
+    "scenes": 3,
+    "flip": 2,
+    "twist": 3,
+    "direction": 3,
+    "flip_and_twist": 2
+   },
+   "agent": {
+    "scenes": 10,
+    "flip": 10,
+    "twist": 9,
+    "direction": 9,
+    "flip_and_twist": 9
+   }
+  }
+ },
+ "name_reread": {
+  "Back Double Full-In Full-Out": {
+   "registered_twist": 2,
+   "reread_twist": 3,
+   "why": "the catalogue describes Back Full-In Back-Out as a Back Full into a back tuck, so Double Full-In Full-Out is a double full then a full"
+  }
+ },
+ "scenes": [
+  {
+   "name": "Back Double Full-In Full-Out",
+   "scene": "f9c7c791",
+   "made_by": "uploaded-blend",
+   "frames": 63,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 2.011,
+   "flip": 2.0,
+   "twist_raw": 3.008,
+   "twist": 3.0,
+   "twist_clip": 3.015,
+   "direction": "backward",
+   "window": [
+    1,
+    45
+   ],
+   "takeoff_frame": 3,
+   "axis_from_horizontal_deg": 29.0,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 1.767,
+    "flip": 2.0,
+    "twist": 3.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 2,
+    "twist": 2,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Back Double Full-In Full-Out",
+   "scene": "f9c7c791",
+   "made_by": "uploaded-blend",
+   "frames": 63,
+   "fps": 30,
+   "animation": 2,
+   "flip_raw": 2.124,
+   "flip": 2.0,
+   "twist_raw": 2.955,
+   "twist": 3.0,
+   "twist_clip": 2.92,
+   "direction": "side",
+   "window": [
+    1,
+    54
+   ],
+   "takeoff_frame": 3,
+   "axis_from_horizontal_deg": 28.1,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 1.823,
+    "flip": 2.0,
+    "twist": 3.0,
+    "direction": "side"
+   },
+   "scored": false
+  },
+  {
+   "name": "Tsukahara Double Full",
+   "scene": "47c25be7",
+   "made_by": "uploaded-blend",
+   "frames": 389,
+   "fps": 120,
+   "animation": 1,
+   "flip_raw": 1.882,
+   "flip": 2.0,
+   "twist_raw": 2.556,
+   "twist": 2.5,
+   "twist_clip": 2.552,
+   "direction": "forward",
+   "window": [
+    150,
+    335
+   ],
+   "takeoff_frame": 162,
+   "axis_from_horizontal_deg": 2.5,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 1.803,
+    "flip": 2.0,
+    "twist": 2.5,
+    "direction": "forward"
+   },
+   "scored": false
+  },
+  {
+   "name": "Inward Tsukahara-In Double Full-Out",
+   "scene": "55e046c4",
+   "made_by": "uploaded-blend",
+   "frames": 417,
+   "fps": 120,
+   "animation": 1,
+   "flip_raw": 2.881,
+   "flip": 3.0,
+   "twist_raw": 2.503,
+   "twist": 2.5,
+   "twist_clip": 2.552,
+   "direction": "forward",
+   "window": [
+    167,
+    352
+   ],
+   "takeoff_frame": 179,
+   "axis_from_horizontal_deg": 2.2,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 2.829,
+    "flip": 3.0,
+    "twist": 2.5,
+    "direction": "forward"
+   },
+   "scored": false
+  },
+  {
+   "name": "Standing Double Back",
+   "scene": "bfb95258",
+   "made_by": "gpt-6.3-astra",
+   "frames": 164,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 2.004,
+   "flip": 2.0,
+   "twist_raw": 0.029,
+   "twist": 0.0,
+   "twist_clip": 0.01,
+   "direction": "backward",
+   "window": [
+    110,
+    145
+   ],
+   "takeoff_frame": 113,
+   "axis_from_horizontal_deg": 3.5,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 2.002,
+    "flip": 2.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Triple Gaet Pimp",
+   "scene": "072e8a4c",
+   "made_by": "gpt-6.3-astra",
+   "frames": 93,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 2.852,
+   "flip": 3.0,
+   "twist_raw": 0.04,
+   "twist": 0.0,
+   "twist_clip": 0.161,
+   "direction": "backward",
+   "window": [
+    37,
+    74
+   ],
+   "takeoff_frame": 40,
+   "axis_from_horizontal_deg": 27.8,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 2.817,
+    "flip": 3.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "scored": false
+  },
+  {
+   "name": "Double Gaet Pimp",
+   "scene": "01171582",
+   "made_by": "gpt-6.3-astra",
+   "frames": 83,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 1.977,
+   "flip": 2.0,
+   "twist_raw": 0.004,
+   "twist": 0.0,
+   "twist_clip": 0.072,
+   "direction": "backward",
+   "window": [
+    38,
+    69
+   ],
+   "takeoff_frame": 41,
+   "axis_from_horizontal_deg": 21.0,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 1.951,
+    "flip": 2.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "scored": false
+  },
+  {
+   "name": "Triple Safety Vault",
+   "scene": "958ee86d",
+   "made_by": "gpt-6.3-astra",
+   "frames": 61,
+   "fps": 29.97,
+   "animation": 1,
+   "flip_raw": 0.189,
+   "flip": 0.0,
+   "twist_raw": 0.151,
+   "twist": 0.0,
+   "twist_clip": null,
+   "direction": "none",
+   "window": null,
+   "takeoff_frame": null,
+   "axis_from_horizontal_deg": null,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.189,
+    "flip": 0.0,
+    "twist": 0.0,
+    "direction": "none"
+   },
+   "scored": false
+  },
+  {
+   "name": "Wall Corkscrew-In Arabian Dive Roll-Out",
+   "scene": "edfcc4a9",
+   "made_by": "gpt-6.3-astra",
+   "frames": 80,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 2.066,
+   "flip": 2.0,
+   "twist_raw": 1.445,
+   "twist": 1.5,
+   "twist_clip": 1.815,
+   "direction": "side",
+   "window": [
+    21,
+    67
+   ],
+   "takeoff_frame": 24,
+   "axis_from_horizontal_deg": 35.7,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 1.58,
+    "flip": 1.5,
+    "twist": 1.5,
+    "direction": "backward"
+   },
+   "scored": false
+  },
+  {
+   "name": "Three-Step Ceiling Wall Flip Two-Step Walkdown",
+   "scene": "103b3c19",
+   "made_by": "gpt-6.3-astra",
+   "frames": 70,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 0.809,
+   "flip": 1.0,
+   "twist_raw": 0.015,
+   "twist": 0.0,
+   "twist_clip": 0.004,
+   "direction": "backward",
+   "window": [
+    5,
+    48
+   ],
+   "takeoff_frame": 8,
+   "axis_from_horizontal_deg": 2.7,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.806,
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Back Full Snapu",
+   "scene": "9be7a61e",
+   "made_by": "gpt-6.3-astra",
+   "frames": 35,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 1.07,
+   "flip": 1.0,
+   "twist_raw": 2.023,
+   "twist": 2.0,
+   "twist_clip": 2.023,
+   "direction": "backward",
+   "window": [
+    1,
+    35
+   ],
+   "takeoff_frame": 2,
+   "axis_from_horizontal_deg": 37.7,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.676,
+    "flip": 0.5,
+    "twist": 2.0,
+    "direction": "backward"
+   },
+   "scored": false
+  },
+  {
+   "name": "EW Gainer",
+   "scene": "b851b5cf",
+   "made_by": "gpt-6.3-astra",
+   "frames": 48,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 0.964,
+   "flip": 1.0,
+   "twist_raw": 0.01,
+   "twist": 0.0,
+   "twist_clip": 0.395,
+   "direction": "backward",
+   "window": [
+    20,
+    43
+   ],
+   "takeoff_frame": 23,
+   "axis_from_horizontal_deg": 7.9,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.976,
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Cork Zero",
+   "scene": "cacaa0ee",
+   "made_by": "gpt-6.3-astra",
+   "frames": 83,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 1.03,
+   "flip": 1.0,
+   "twist_raw": 0.823,
+   "twist": 1.0,
+   "twist_clip": 0.985,
+   "direction": "side",
+   "window": [
+    22,
+    60
+   ],
+   "takeoff_frame": 25,
+   "axis_from_horizontal_deg": 33.8,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 1.019,
+    "flip": 1.0,
+    "twist": 1.0,
+    "direction": "side"
+   },
+   "scored": false
+  },
+  {
+   "name": "Gargoyle Gainer Full",
+   "scene": "9fcf3d1c",
+   "made_by": "gpt-6.3-astra",
+   "frames": 60,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 0.753,
+   "flip": 1.0,
+   "twist_raw": 0.938,
+   "twist": 1.0,
+   "twist_clip": 0.98,
+   "direction": "backward",
+   "window": [
+    32,
+    57
+   ],
+   "takeoff_frame": 35,
+   "axis_from_horizontal_deg": 6.0,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.749,
+    "flip": 0.5,
+    "twist": 1.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 1,
+    "twist": 1,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Wall Gainer Unwind Half",
+   "scene": "75cb944d",
+   "made_by": "gpt-6.3-astra",
+   "frames": 57,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 0.875,
+   "flip": 1.0,
+   "twist_raw": 1.504,
+   "twist": 1.5,
+   "twist_clip": 1.536,
+   "direction": "forward",
+   "window": [
+    7,
+    56
+   ],
+   "takeoff_frame": 10,
+   "axis_from_horizontal_deg": 22.7,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.83,
+    "flip": 1.0,
+    "twist": 1.5,
+    "direction": "forward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 1,
+    "twist": 0.5,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Kong Gainer Full",
+   "scene": "2732694e",
+   "made_by": "gpt-6.3-astra",
+   "frames": 40,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 0.942,
+   "flip": 1.0,
+   "twist_raw": 0.911,
+   "twist": 1.0,
+   "twist_clip": 0.923,
+   "direction": "backward",
+   "window": [
+    7,
+    39
+   ],
+   "takeoff_frame": 10,
+   "axis_from_horizontal_deg": 11.2,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.89,
+    "flip": 1.0,
+    "twist": 1.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 1,
+    "twist": 1,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Corkscrew Counter Full-In Back-Out",
+   "scene": "21e76758",
+   "made_by": "gpt-6.3-astra",
+   "frames": 79,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 2.168,
+   "flip": 2.0,
+   "twist_raw": 1.16,
+   "twist": 1.0,
+   "twist_clip": 1.618,
+   "direction": "side",
+   "window": [
+    14,
+    62
+   ],
+   "takeoff_frame": 17,
+   "axis_from_horizontal_deg": 28.8,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 2.014,
+    "flip": 2.0,
+    "twist": 1.0,
+    "direction": "side"
+   },
+   "scored": false
+  },
+  {
+   "name": "Slant Kong Gainer",
+   "scene": "57930417",
+   "made_by": "gpt-6.3-astra",
+   "frames": 43,
+   "fps": 29.97,
+   "animation": 1,
+   "flip_raw": 1.044,
+   "flip": 1.0,
+   "twist_raw": 0.078,
+   "twist": 0.0,
+   "twist_clip": 0.08,
+   "direction": "backward",
+   "window": [
+    18,
+    43
+   ],
+   "takeoff_frame": 21,
+   "axis_from_horizontal_deg": 66.0,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 1.009,
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Kong Gainer Precision",
+   "scene": "c685e309",
+   "made_by": "gpt-6.3-astra",
+   "frames": 60,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 1.178,
+   "flip": 1.0,
+   "twist_raw": 0.032,
+   "twist": 0.0,
+   "twist_clip": 0.121,
+   "direction": "backward",
+   "window": [
+    15,
+    50
+   ],
+   "takeoff_frame": 18,
+   "axis_from_horizontal_deg": 24.8,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 1.165,
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Cast Gainer",
+   "scene": "3b523095",
+   "made_by": "gpt-6.3-astra",
+   "frames": 103,
+   "fps": 29.97,
+   "animation": 1,
+   "flip_raw": 0.847,
+   "flip": 1.0,
+   "twist_raw": 0.001,
+   "twist": 0.0,
+   "twist_clip": 0.011,
+   "direction": "backward",
+   "window": [
+    40,
+    59
+   ],
+   "takeoff_frame": 43,
+   "axis_from_horizontal_deg": 0.0,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.846,
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Swing Castaway Stall Layout",
+   "scene": "b3fe1ca9",
+   "made_by": "gpt-6.3-astra",
+   "frames": 74,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 0.719,
+   "flip": 0.5,
+   "twist_raw": 0.004,
+   "twist": 0.0,
+   "twist_clip": 0.011,
+   "direction": "backward",
+   "window": [
+    54,
+    74
+   ],
+   "takeoff_frame": 57,
+   "axis_from_horizontal_deg": 0.2,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.714,
+    "flip": 0.5,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "scored": false
+  },
+  {
+   "name": "Back Double Full-In Full-Out",
+   "scene": "ca91f335",
+   "made_by": "uploaded-blend",
+   "frames": 63,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 2.011,
+   "flip": 2.0,
+   "twist_raw": 3.008,
+   "twist": 3.0,
+   "twist_clip": 3.015,
+   "direction": "backward",
+   "window": [
+    1,
+    45
+   ],
+   "takeoff_frame": 3,
+   "axis_from_horizontal_deg": 29.0,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 1.767,
+    "flip": 2.0,
+    "twist": 3.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 2,
+    "twist": 2,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "Double Flyaway Catch",
+   "scene": "626db7b2",
+   "made_by": "uploaded-blend",
+   "frames": 98,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 2.466,
+   "flip": 2.5,
+   "twist_raw": 0.006,
+   "twist": 0.0,
+   "twist_clip": 0.011,
+   "direction": "backward",
+   "window": [
+    35,
+    95
+   ],
+   "takeoff_frame": 38,
+   "axis_from_horizontal_deg": 0.8,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 2.464,
+    "flip": 2.5,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "name": "270 Hurdle Glitch Gainer",
+   "scene": "1f02ca1a",
+   "made_by": "uploaded-blend",
+   "frames": 89,
+   "fps": 30,
+   "animation": 1,
+   "flip_raw": 0.776,
+   "flip": 1.0,
+   "twist_raw": 0.814,
+   "twist": 1.0,
+   "twist_clip": 2.291,
+   "direction": "backward",
+   "window": [
+    43,
+    76
+   ],
+   "takeoff_frame": 46,
+   "axis_from_horizontal_deg": 45.7,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.808,
+    "flip": 1.0,
+    "twist": 1.0,
+    "direction": "side"
+   },
+   "scored": false
+  },
+  {
+   "name": "270 Hurdle Glitch Gainer",
+   "scene": "1f02ca1a",
+   "made_by": "uploaded-blend",
+   "frames": 89,
+   "fps": 30,
+   "animation": 2,
+   "flip_raw": 0.776,
+   "flip": 1.0,
+   "twist_raw": 0.75,
+   "twist": 0.5,
+   "twist_clip": 2.29,
+   "direction": "backward",
+   "window": [
+    44,
+    75
+   ],
+   "takeoff_frame": 47,
+   "axis_from_horizontal_deg": 45.4,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.806,
+    "flip": 1.0,
+    "twist": 1.0,
+    "direction": "side"
+   },
+   "scored": false
+  },
+  {
+   "name": "Double Kong Precision",
+   "scene": "64f25432",
+   "made_by": "gpt-6.3-astra",
+   "frames": 51,
+   "fps": 29.97,
+   "animation": 1,
+   "flip_raw": 0.078,
+   "flip": 0.0,
+   "twist_raw": 0.009,
+   "twist": 0.0,
+   "twist_clip": null,
+   "direction": "none",
+   "window": null,
+   "takeoff_frame": null,
+   "axis_from_horizontal_deg": null,
+   "knees_bend_forward": 1.0,
+   "as_registered": {
+    "flip_raw": 0.078,
+    "flip": 0.0,
+    "twist": 0.0,
+    "direction": "none"
+   },
+   "scored": true,
+   "my_reading": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  }
+ ]
+}

@@ -136,3 +136,17 @@ def test_a_mirrored_skeleton_is_flagged_by_its_knees():
     points = motion(RIGHT, 1, 0)
     swapped = {name[:-1] + ("R" if name.endswith("L") else "L") if name[-2:] in (".L", ".R") else name: track for name, track in points.items()}
     assert counted(swapped, FPS)["knees_bend_forward"] == 0.0
+
+
+@pytest.mark.parametrize("tilt", [0.3, 0.6, 0.9])
+def test_a_lean_along_the_flip_axis_does_not_shrink_the_flip(tilt):
+    result = counted(motion(RIGHT, 2, 3, tilt=tilt), FPS)
+    assert result["flip_raw"] == pytest.approx(2.0, abs=0.05)
+    assert (result["flip"], result["twist"]) == (2, 3)
+
+
+def test_a_lean_that_turns_without_a_flip_stays_no_flip():
+    heading = np.linspace(0, np.pi, 40)
+    lean = turned(RIGHT, np.full(40, 0.5))
+    result = counted(figure(turned(UP, heading) @ lean), FPS)
+    assert (result["flip"], result["direction"]) == (0, "none")
