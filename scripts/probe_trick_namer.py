@@ -168,8 +168,15 @@ def owner_scores(answers: dict[str, dict], truth: dict[str, dict]) -> dict:
     return {**totals, "clips": rows}
 
 
+def sorted_out(entries: list[dict], wanted: list[str]) -> tuple[list[str], list[str]]:
+    known = set().union(*(tags(entry) for entry in entries))
+    return [tag for tag in wanted if key(tag) in known], [tag for tag in wanted if key(tag) not in known]
+
+
 def cmd_search(words: list[str], limit: int, wanted: list[str]) -> None:
-    for entry in ranked(typed(catalogue(), wanted), words, limit):
+    entries = catalogue()
+    kept, loose = sorted_out(entries, wanted)
+    for entry in ranked(typed(entries, kept), [*words, *loose], limit):
         print(" | ".join([entry["name"], entry.get("alias") or "-", entry.get("type") or "-", (entry.get("description") or "-")[:140]]))
 
 

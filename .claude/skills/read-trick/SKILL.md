@@ -80,7 +80,7 @@ First write what you would call the trick in your own words (`free_name`), built
 
 ```
 python3 scripts/probe_trick_namer.py search WORDS...
-python3 scripts/probe_trick_namer.py search --type TAG WORDS...
+python3 scripts/probe_trick_namer.py search WORDS... --type TAG
 python3 scripts/probe_trick_namer.py show "EXACT NAME"
 ```
 

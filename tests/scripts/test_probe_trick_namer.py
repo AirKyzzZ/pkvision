@@ -144,3 +144,8 @@ def test_owner_scores_cover_travel_and_entry_only_where_the_reader_gave_them(tmp
     scores = namer.owner_scores(answers, truth)
     assert (scores["travel_ok"], scores["travel_scored"], scores["entry_ok"], scores["entry_scored"]) == (1, 1, 0, 1)
     assert scores["clips"]["o2"] == {"flip": True, "twist": True}
+
+
+def test_words_given_after_the_tags_are_searched_and_not_taken_for_tags(entries):
+    assert namer.sorted_out(entries, ["Bar", "Flip", "flyaway", "full"]) == (["Bar", "Flip"], ["flyaway", "full"])
+    assert namer.sorted_out(entries, []) == ([], [])
