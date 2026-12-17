@@ -5,7 +5,7 @@
 Start here:
 
 - `docs/science-superpowers/probes/2026-12-14-claude-names-the-trick-results.md`: first naming run, the exact name on 3 clips of 12.
-- `docs/science-superpowers/questions/2026-12-15-trick-namer-round-two.md`: three reading methods set against each other.
+- `docs/science-superpowers/probes/2026-12-15-trick-namer-round-two-results.md`: three reading methods set against each other. None beats the control; flips are right on 9 clips of 10 against the owner's counts, twists on 6 or 7, the site's exact name on 2 or 3 of 12.
 - `docs/science-superpowers/probes/2026-12-16-construct-skeleton-counts-results.md`: flips and twists counted by geometry from Parkour Theory's Construct skeletons.
 - `.claude/skills/name-trick*/SKILL.md` are the reading methods. `scripts/probe_trick_namer.py` samples clips, searches the catalogue and scores; `scripts/probe_construct_rotation.py` counts rotation on a skeleton.
 

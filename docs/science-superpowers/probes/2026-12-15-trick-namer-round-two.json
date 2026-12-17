@@ -1,0 +1,1729 @@
+{
+ "date": "2026-12-17",
+ "status": "exploratory, 12 scored clips, three methods, one reader each",
+ "question": "docs/science-superpowers/questions/2026-12-15-trick-namer-round-two.md",
+ "command": "python3 scripts/probe_trick_namer.py score --map picked2.json --runs runs --out report.json --labels names_labels_2026-12.json",
+ "seed": 20261214,
+ "bar": 3,
+ "scores": {
+  "K": {
+   "method": "control",
+   "answered": 12,
+   "exact": 3,
+   "top3": 5,
+   "one_step": 1,
+   "in_catalogue": 12,
+   "flip_ok": 6,
+   "twist_ok": 5,
+   "direction_ok": 7,
+   "exact_or_one_step": 4,
+   "by_group": {
+    "twist_two_plus": {
+     "clips": 4,
+     "exact": 2,
+     "top3": 2
+    },
+    "twist_none": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 3
+    },
+    "twist_half_or_one": {
+     "clips": 4,
+     "exact": 0,
+     "top3": 0
+    }
+   },
+   "against_owner": {
+    "flip_ok": 9,
+    "flip_scored": 10,
+    "twist_ok": 7,
+    "twist_scored": 10,
+    "direction_ok": 0,
+    "direction_scored": 0
+   },
+   "without_flagged": {
+    "clips": 10,
+    "exact": 3,
+    "top3": 5,
+    "one_step": 1,
+    "in_catalogue": 10,
+    "flip_ok": 6,
+    "twist_ok": 5,
+    "direction_ok": 7
+   },
+   "shares_a_word_with_truth": 10
+  },
+  "D": {
+   "method": "dense",
+   "answered": 12,
+   "exact": 3,
+   "top3": 7,
+   "one_step": 3,
+   "in_catalogue": 12,
+   "flip_ok": 6,
+   "twist_ok": 6,
+   "direction_ok": 7,
+   "exact_or_one_step": 6,
+   "by_group": {
+    "twist_two_plus": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 2
+    },
+    "twist_none": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 4
+    },
+    "twist_half_or_one": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 1
+    }
+   },
+   "against_owner": {
+    "flip_ok": 9,
+    "flip_scored": 10,
+    "twist_ok": 6,
+    "twist_scored": 10,
+    "direction_ok": 0,
+    "direction_scored": 0
+   },
+   "without_flagged": {
+    "clips": 10,
+    "exact": 3,
+    "top3": 7,
+    "one_step": 3,
+    "in_catalogue": 10,
+    "flip_ok": 6,
+    "twist_ok": 6,
+    "direction_ok": 7
+   },
+   "shares_a_word_with_truth": 10
+  },
+  "G": {
+   "method": "glossary",
+   "answered": 12,
+   "exact": 2,
+   "top3": 5,
+   "one_step": 1,
+   "in_catalogue": 12,
+   "flip_ok": 6,
+   "twist_ok": 7,
+   "direction_ok": 7,
+   "exact_or_one_step": 3,
+   "by_group": {
+    "twist_two_plus": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 1
+    },
+    "twist_none": {
+     "clips": 4,
+     "exact": 1,
+     "top3": 4
+    },
+    "twist_half_or_one": {
+     "clips": 4,
+     "exact": 0,
+     "top3": 0
+    }
+   },
+   "against_owner": {
+    "flip_ok": 9,
+    "flip_scored": 10,
+    "twist_ok": 6,
+    "twist_scored": 10,
+    "direction_ok": 0,
+    "direction_scored": 0
+   },
+   "without_flagged": {
+    "clips": 10,
+    "exact": 2,
+    "top3": 5,
+    "one_step": 1,
+    "in_catalogue": 10,
+    "flip_ok": 6,
+    "twist_ok": 7,
+    "direction_ok": 7
+   },
+   "shares_a_word_with_truth": 9
+  }
+ },
+ "gaps_to_control": {
+  "D": {
+   "exact": 0,
+   "twist_against_owner": -1
+  },
+  "G": {
+   "exact": -1,
+   "twist_against_owner": -1
+  }
+ },
+ "cleared_the_bar": [],
+ "verdict": "H0",
+ "owner_labels": {
+  "file": "names_labels_2026-12.json",
+  "clips_with_counts": [
+   "o1",
+   "o2",
+   "o3",
+   "o4",
+   "t13",
+   "t16",
+   "t17",
+   "t18",
+   "t19",
+   "t21"
+  ],
+  "has_rotation": [],
+  "twist_differs_from_manifest": [
+   "t18",
+   "t19",
+   "t21"
+  ],
+  "sampled_with_counts": [
+   "t13",
+   "t16",
+   "t17",
+   "t18",
+   "t19",
+   "t21"
+  ]
+ },
+ "owner_clips_same_name_in_three_methods": [
+  "o1",
+  "o2"
+ ],
+ "predicted": {
+  "K": {
+   "exact": 2,
+   "top3": 3
+  },
+  "D": {
+   "exact": 2,
+   "top3": 4,
+   "twist_against_manifest": 7,
+   "K_twist_against_manifest": 5
+  },
+  "G": {
+   "exact": 3,
+   "top3": 5
+  },
+  "verdict": "H0",
+  "D_minus_K_twist_against_owner": "1 or 2",
+  "owner_clips_same_name": 2,
+  "owner_twist_differs_from_manifest": "3 or 4 of the twelve",
+  "cost": "D cheapest per clip, G dearest"
+ },
+ "clips": {
+  "t13": {
+   "file": null,
+   "site_name": "Two-Step Wall Double Full",
+   "group": "twist_two_plus",
+   "manifest": {
+    "flip": 1.0,
+    "twist": 2.0,
+    "direction": "backward"
+   },
+   "owner": {
+    "name": "wall double full",
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "use": "one trick",
+    "note": "entry on a wall then one flip two twists"
+   },
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Two-Step Wall Layout",
+    "alternates": [
+     "Wall Layout",
+     "Two-Step Wall Flip"
+    ],
+    "free_name": "two-step laid out wall flip off a tree",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "high",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Two-Step Wall Full",
+    "alternates": [
+     "Wall Full",
+     "Two-Step Wall Double Full"
+    ],
+    "free_name": "two-step wall flip with a full twist off a tree",
+    "flip": 1,
+    "twist": 1,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "medium",
+    "exact": false,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Two-Step Wall Layout",
+    "alternates": [
+     "Two-Step Wall Flip",
+     "Wall Layout"
+    ],
+    "free_name": "two-step wall flip off a tree, laid out with straight legs",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "medium",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "tree trunk (as a wall), after a run, two steps up the trunk (one foot then the other higher), pushing off the second foot, facing the trunk so back to the direction of travel of the flip",
+     "contacts": "feet only on the trunk at take-off: first foot low, second foot higher, no hands on the tree; nothing touched in flight",
+     "landing": "grass, both feet, facing the tree as at take-off"
+    },
+    "D": {
+     "entry": "the clip shows the same trick twice (frames 0-38 slowed from the side, frames 39-92 from behind); a short run at a tree, first foot on the trunk around frame 47-48, second foot planted higher around frame 52 and pushing until frame 57, arms thrown up and back",
+     "takeoff": "tree trunk used as a wall, one foot (the second of two steps up the trunk), after a short run, facing the tree",
+     "contacts": "two foot steps on the tree trunk before the flight (about frames 47-51 and 52-57), nothing during the flight",
+     "landing": "grass, two feet, facing the tree again"
+    },
+    "G": {
+     "takeoff": "tree trunk (used as a wall), one foot after a second step up the bark, after a run, facing the trunk and the direction of travel",
+     "contacts": "right foot then left foot higher on the trunk before the flip (side view frames 8 to 18), nothing after",
+     "landing": "grass, two feet, facing the tree, same way as at take-off",
+     "base_move": "Tic Tac"
+    }
+   }
+  },
+  "t14": {
+   "file": null,
+   "site_name": "Caster Valdez-In Back-Out",
+   "group": "twist_none",
+   "manifest": {
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "owner": {},
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Caster Valdez-In Back-Out",
+    "alternates": [
+     "Macaco-In Back-Out",
+     "Macaco Full-In Back-Out"
+    ],
+    "free_name": "sideways macaco (one-hand back handspring) off a ledge into a back tuck",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "mixed",
+    "confidence": "medium",
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Macaco-In Back-Out",
+    "alternates": [
+     "Caster Valdez-In Back-Out",
+     "Macaco"
+    ],
+    "free_name": "one-hand back handspring on the edge of a box into a back tuck down to the floor (macaco bomb)",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "mixed",
+    "confidence": "medium",
+    "exact": false,
+    "top3": true,
+    "one_step": true,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Macaco-In Back-Out",
+    "alternates": [
+     "Caster Valdez-In Back-Out",
+     "Macaco-In Full-Out"
+    ],
+    "free_name": "one-hand back handspring (macaco) on the edge of a box carried straight into a back tuck down to the floor",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "mixed",
+    "confidence": "high",
+    "exact": false,
+    "top3": true,
+    "one_step": true,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "top of a plywood box at its edge, two feet, standing still, body parallel to the edge (facing along it), throwing backward with a quarter turn so the trick leaves the box sideways compared with the starting stance",
+     "contacts": "one hand planted on the box edge at the half-way point of the first rotation (one-hand handstand, frames 38-46), no feet on the box after take-off",
+     "landing": "floor below the box, both feet, deep squat, facing the same way as at the start (along the box edge)"
+    },
+    "D": {
+     "entry": "walks along the top of a plywood box to its edge, stands still with his back three-quarters to the drop, swings both arms back then up and jumps backward off two feet",
+     "takeoff": "edge of a box about chest high, two feet, standing with an arm swing, back to the drop (turned about three quarters away from the camera)",
+     "contacts": "left hand on the box edge through the first rotation, frames 38-47, as a one-hand back handspring; nothing in the second rotation",
+     "landing": "floor below the box, two feet in a deep squat, facing along the box (right of frame)"
+    },
+    "G": {
+     "takeoff": "top of a tall box (ledge), two feet, standing, back to the direction of travel",
+     "contacts": "left hand alone on the box top while upside down in the first rotation (frames 39 to 46), nothing in the second",
+     "landing": "floor below the box, two feet, deep squat, facing the same way as at take-off",
+     "base_move": "none"
+    }
+   }
+  },
+  "t15": {
+   "file": null,
+   "site_name": "Double Figure 4 Twist Dismount",
+   "group": "twist_two_plus",
+   "manifest": {
+    "flip": 2.0,
+    "twist": 2.0,
+    "direction": "backward"
+   },
+   "owner": {},
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Double Figure 4 Twist Dismount",
+    "alternates": [
+     "Figure 4 Twist Dismount",
+     "Double Alien"
+    ],
+    "free_name": "double flat twist off a box with one knee held and the other leg straight (figure-4 pose), never inverted",
+    "flip": 0,
+    "twist": 2,
+    "direction": "none",
+    "axis": "off_axis",
+    "shape": "mixed",
+    "confidence": "medium",
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Figure 4 Twist Dismount",
+    "alternates": [
+     "Alien",
+     "Slant Gainer"
+    ],
+    "free_name": "cheat 360 spin off a plinth with one knee hugged and the other leg straight, body leaned back",
+    "flip": 0,
+    "twist": 1,
+    "direction": "none",
+    "axis": "off_axis",
+    "shape": "mixed",
+    "confidence": "medium",
+    "exact": false,
+    "top3": false,
+    "one_step": true,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Double Alien",
+    "alternates": [
+     "720 Precision",
+     "Alien"
+    ],
+    "free_name": "720 spin jump off a box with one knee hugged to the chest",
+    "flip": 0,
+    "twist": 2,
+    "direction": "none",
+    "axis": "upright",
+    "shape": "mixed",
+    "confidence": "medium",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "top of a high box at its edge, one foot, after a step-turn to the left (about 140 degrees turned on the box), other knee driven up, back to the direction of travel at the moment of leaving",
+     "contacts": "none after leaving the box",
+     "landing": "below the picture, on the floor or a mat in front of the box, feet first, facing the camera (the way he faced before the step-turn); the touch-down itself is not visible"
+    },
+    "D": {
+     "entry": "a few walking steps along the top of a high yellow plinth towards the camera, then on the last step he pivots to his left on the support foot, lifts the other knee and jumps off one leg with his back already turned to the direction of travel",
+     "takeoff": "top edge of a high plinth, one foot with the other knee driven up, after a few steps and a pivot to his left, back turned to the direction of travel when the foot leaves",
+     "contacts": "none in the air; both hands hold the folded shin from about frame 22 to 33",
+     "landing": "floor below the plinth next to the camera, on feet, facing the direction of travel (the camera); the touchdown is out of frame"
+    },
+    "G": {
+     "takeoff": "top of a gym box, one foot with the other knee driven up, from standing with a quarter turn wound up on the box, facing sideways to the drop",
+     "contacts": "none",
+     "landing": "not seen, he drops past the camera beside the box, chest to the camera and sitting back",
+     "base_move": "Alien"
+    }
+   }
+  },
+  "t16": {
+   "file": null,
+   "site_name": "Double Layout",
+   "group": "twist_none",
+   "manifest": {
+    "flip": 2.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "owner": {
+    "name": "round off double layout",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "use": "one trick",
+    "note": "roundoff entry on flat ground then double backflip layout variation"
+   },
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Back Layout-In Back-Out",
+    "alternates": [
+     "Double Back Flip",
+     "Double Layout"
+    ],
+    "free_name": "roundoff double back, first flip laid out, second flip tucked",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "mixed",
+    "confidence": "medium",
+    "exact": false,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Double Layout",
+    "alternates": [
+     "Back Layout-In Back-Out",
+     "Double Back Flip"
+    ],
+    "free_name": "round-off double back layout",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "high",
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Double Layout",
+    "alternates": [
+     "Back Layout-In Back-Out",
+     "Double Back Flip"
+    ],
+    "free_name": "round-off double back layout (second rotation looser, landed short)",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "medium",
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "sprung floor, two feet, out of a run and roundoff, back to the direction of travel (chest to the camera)",
+     "contacts": "none",
+     "landing": "raised landing mat, feet, facing the take-off spot, short with hands down then sits back"
+    },
+    "D": {
+     "entry": "a short run into a round-off on a sprung floor (hands down frames 3-10, both feet snap down at 12-13), rebound with the arms up and chest to the camera, last contact two feet on the floor at frame 16",
+     "takeoff": "sprung floor, two feet, punch out of a round-off, back to the direction of travel",
+     "contacts": "none",
+     "landing": "soft landing mat, feet into a deep crouch, facing the take-off spot"
+    },
+    "G": {
+     "takeoff": "sprung floor, two feet, out of a run and a round-off, back to the direction of travel (chest to the camera)",
+     "contacts": "none",
+     "landing": "raised crash mat, feet first but short of rotation, falls forward onto the hands and belly, facing back toward the take-off spot",
+     "base_move": "none"
+    }
+   }
+  },
+  "t17": {
+   "file": null,
+   "site_name": "Outside-Hand Pimp Flip",
+   "group": "twist_none",
+   "manifest": {
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "owner": {
+    "name": "one hand secret",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "use": "one trick",
+    "note": "secret pimp flip entry with one hand"
+   },
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Pimp Flip",
+    "alternates": [
+     "Outside-Hand Pimp Flip",
+     "Gaet Pimp"
+    ],
+    "free_name": "back tuck pushing off the top of a beam with one hand",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "medium",
+    "exact": false,
+    "top3": true,
+    "one_step": true,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Pimp Flip",
+    "alternates": [
+     "Outside-Hand Pimp Flip",
+     "Gaet Pimp"
+    ],
+    "free_name": "standing back tuck beside a beam with one hand pushing on top of it",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high",
+    "exact": false,
+    "top3": true,
+    "one_step": true,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Over-Hand Gaet Pimp",
+    "alternates": [
+     "Outside-Hand Pimp Flip",
+     "Pimp Flip"
+    ],
+    "free_name": "one-hand supported gainer tuck off the end of a beam (pimp flip with the far hand)",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "medium",
+    "exact": false,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "floor mat, two feet together, after a short step in alongside a beam, facing the beam end with the right hand pushing down on top of it, back to the direction of rotation",
+     "contacts": "right hand on top of the beam end from before take-off until about a quarter of the way round (source frame 31), left hand never touches",
+     "landing": "floor mat, feet, same spot, facing the beam as at take-off"
+    },
+    "D": {
+     "entry": "standing on the mat beside the end of a chest-high beam, filmed from above and behind; the left hand is placed flat on top of the beam end from frame 11, a small knee bend and two-foot jump with the right fist at the chest, feet last on the mat at frame 18",
+     "takeoff": "mat, two feet, standing beside and parallel to a chest-high beam with the left hand on top of it, facing forward and flipping backward on the spot",
+     "contacts": "left hand pushing down on top of the beam end from before the jump until about frame 32 (a quarter of the way round); nothing else",
+     "landing": "mat, two feet, beside the beam, facing the same way as at take-off"
+    },
+    "G": {
+     "takeoff": "mat, two feet together (punch), out of a short forward step-in, facing the direction of travel, one hand already pressing on the end of a beam",
+     "contacts": "right palm on the top corner (end) of the beam from before take-off until about a quarter of the rotation (f10 to f30); the left hand never touches it",
+     "landing": "mat, two feet, beside the end of the beam, facing the same way as at take-off, about half a metre further forward",
+     "base_move": "none"
+    }
+   }
+  },
+  "t18": {
+   "file": null,
+   "site_name": "360 Speed 180 Twist",
+   "group": "twist_half_or_one",
+   "manifest": {
+    "flip": 0.5,
+    "twist": 0.5,
+    "direction": "backward"
+   },
+   "owner": {
+    "name": "720 speed vault",
+    "flip": 0,
+    "twist": 2,
+    "direction": "forward",
+    "use": "one trick",
+    "note": "parkour trick one hand touch one twist before one after"
+   },
+   "flagged_by_owner": false,
+   "K": {
+    "name": "360 Dive One-Hand Reverse",
+    "alternates": [
+     "One-Hand Reverse",
+     "One-Hand Palm Spin Raiz"
+    ],
+    "free_name": "spin-in one-hand reverse vault over the end of a bench: a full turn wound up mostly on the ground, hand down, then a second full turn with the seat passing over the bench",
+    "flip": 0,
+    "twist": 2,
+    "direction": "none",
+    "axis": "off_axis",
+    "shape": "tuck",
+    "confidence": "low",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Reverse Hyper",
+    "alternates": [
+     "One-Hand Reverse",
+     "One-Hand Reverse Alien"
+    ],
+    "free_name": "one-hand reverse vault over a bench, over-rotated by a half turn and landed on the jump leg",
+    "flip": 0,
+    "twist": 1,
+    "direction": "none",
+    "axis": "off_axis",
+    "shape": "tuck",
+    "confidence": "medium",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "540 One-Hand Reverse Crescent Kick Vault",
+    "alternates": [
+     "One-Hand Reverse Crowd Awakener",
+     "One-Hand Reverse"
+    ],
+    "free_name": "540 kick over a bench with one hand down (one-hand reverse vault with a crescent kick and hyper landing)",
+    "flip": 0,
+    "twist": 1,
+    "direction": "none",
+    "axis": "off_axis",
+    "shape": "mixed",
+    "confidence": "medium",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "ground behind a low bench, one foot (the left) after a run and a spinning step: he turns about two thirds of a full turn to his left while still on the ground and leaves it with his back to the direction of travel, leaning back",
+     "contacts": "left hand on the bench top near its end from just after take-off until he is face down past it (source frames 19 to 28); the right hand never touches",
+     "landing": "pavement beyond the bench end, right foot then left, turned back toward the bench and still spinning, then steps out and runs on"
+    },
+    "D": {
+     "entry": "a run straight at a concrete bench facing the camera, a planting step and a half turn to the left on the ground behind the bench (side-on at frame 10, back with the number 5 to the camera at 12-15), then a lean back over the bench, the left leg kicked up first (off the ground at 17) and the right foot pushing off last at about frame 18",
+     "takeoff": "ground behind the bench, one foot after the other (left leg swings up, right leg pushes last), after a run and a half turn on the ground, back turned to the direction of travel as the jump starts",
+     "contacts": "left hand on the bench top from frame 20 to about frame 28, carrying the body over the bench; the right hand never touches",
+     "landing": "ground on the camera side of the bench, on the right (jump) leg alone, facing back toward the bench, then pivoting on to face the camera"
+    },
+    "G": {
+     "takeoff": "ground, one foot, after a run and a half turn to the left on the ground, so back to the direction of travel at take-off",
+     "contacts": "left hand on the bench top from just after take-off (f18-f19) until the body is past it (f28); nothing else touches",
+     "landing": "ground past the end of the bench, on one foot (the kicking leg), facing back along the run and still spinning, second foot down half a turn later facing the direction of travel",
+     "base_move": "One-Hand Reverse"
+    }
+   }
+  },
+  "t19": {
+   "file": null,
+   "site_name": "Punch Wall Inward Rudi",
+   "group": "twist_half_or_one",
+   "manifest": {
+    "flip": 1.0,
+    "twist": 0.5,
+    "direction": "backward"
+   },
+   "owner": {
+    "name": "wall side full",
+    "flip": 1,
+    "twist": 1,
+    "direction": "side",
+    "note": "wall entry sideflip with a full"
+   },
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Palm Side",
+    "alternates": [
+     "Side Flip",
+     "Front Half"
+    ],
+    "free_name": "running side flip set off a tree with one hand, rotating toward the tree, open then tucked",
+    "flip": 1,
+    "twist": 0,
+    "direction": "side",
+    "axis": "side",
+    "shape": "mixed",
+    "confidence": "medium",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Punch Wall Inward Front Half",
+    "alternates": [
+     "Wall Inward Front Half",
+     "Front Half"
+    ],
+    "free_name": "two-foot punch off a tree into a front flip that travels back from the tree, with a late half twist (punch wall inward front half)",
+    "flip": 1,
+    "twist": 0.5,
+    "direction": "forward",
+    "axis": "on_axis",
+    "shape": "mixed",
+    "confidence": "medium",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Palm Side",
+    "alternates": [
+     "Side Flip",
+     "Palm Side Half"
+    ],
+    "free_name": "running side flip into a tree with one hand pushing off the trunk, quarter turn in and quarter turn out",
+    "flip": 1,
+    "twist": 0.5,
+    "direction": "side",
+    "axis": "side",
+    "shape": "tuck",
+    "confidence": "low",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "ground at the foot of a thin tree, two feet, after a run and a hurdle step, facing the tree, then a quarter turn as the feet leave so the side leads into the tree",
+     "contacts": "one hand seems to press on the thin tree trunk between hip and shoulder height as the feet leave (f17 to f20); the footage is too soft to see the palm on the bark",
+     "landing": "ground, feet, back on the run-up side of the tree, turned to face away from it"
+    },
+    "D": {
+     "entry": "a few running steps across the grass towards a tree, a long jump from one foot with both legs thrown forward together (airborne 8-11), both feet hit the base of the trunk at frame 12 and stay on it through 15-16 while the hips rise over them and the arms reach towards the trunk",
+     "takeoff": "tree trunk (as a wall), two feet punching the base of the trunk together, after a run and a long jump, facing the tree, which is the direction of travel",
+     "contacts": "both feet on the tree trunk for the take-off punch (12 to 16); the feet pass very close to the trunk again on the way down at 37-38",
+     "landing": "grass at the foot of the tree, on both feet, bent forward, back to the tree, facing the way the run came from"
+    },
+    "G": {
+     "takeoff": "grass at the foot of a leaning tree, two feet, after a run and a hurdle step, facing the tree (the direction of travel) and turning a quarter as the feet leave, lead hand at the trunk",
+     "contacts": "lead hand reaches the trunk at take-off (frames 17-18), contact probable but not resolved at this resolution; no hands on the tree while inverted",
+     "landing": "grass at the base of the tree, two feet, bent forward, facing away from the tree (opposite to the run)",
+     "base_move": "none"
+    }
+   }
+  },
+  "t20": {
+   "file": null,
+   "site_name": "Trapdoor Wall Double Full",
+   "group": "twist_two_plus",
+   "manifest": {
+    "flip": 1.0,
+    "twist": 2.0,
+    "direction": "backward"
+   },
+   "owner": {
+    "note": "can't see anything wrong focus person"
+   },
+   "flagged_by_owner": true,
+   "K": {
+    "name": "Precision",
+    "alternates": [
+     "Crane Step",
+     "Lache"
+    ],
+    "free_name": "no acrobatic trick visible: a still shot of a person standing on a bench holding a pipe, flash cuts, then another person standing up from a squat on a bench",
+    "flip": 0,
+    "twist": 0,
+    "direction": "none",
+    "axis": "upright",
+    "shape": "open",
+    "confidence": "low",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Lache",
+    "alternates": [
+     "Lache Catch",
+     "Flyaway"
+    ],
+    "free_name": "trick not shown: a release from a hang on an overhead pipe, no flight or landing in the clip",
+    "flip": 0,
+    "twist": 0,
+    "direction": "none",
+    "axis": "upright",
+    "shape": "tuck",
+    "confidence": "low",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Front Flip",
+    "alternates": [
+     "Gainer",
+     "Back Flip"
+    ],
+    "free_name": "no trick shown: a sit to stand on a door canopy, the clip stops before any jump",
+    "flip": 0,
+    "twist": 0,
+    "direction": "none",
+    "axis": "upright",
+    "shape": "open",
+    "confidence": "low",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "none seen: nobody leaves the bench in this clip",
+     "contacts": "feet on a bench the whole time; one person holds a wall pipe with one hand",
+     "landing": "none seen: the last movement is a person rising from a squat to standing on a bench bar"
+    },
+    "D": {
+     "entry": "the camera whips across a ceiling pipe (frames 0-1) and for one frame (2) shows a performer in a white vest and dark shorts hanging in a deep crouch from the pipe with both arms straight, head just under the pipe, looking left; it then swings away to two boys on a scaffold bench and never shows him again",
+     "takeoff": "ceiling pipe (bar), both hands, from a crouched hang or a squat under the pipe, facing along the pipe to the picture's left; the release is the only part seen",
+     "contacts": "both hands on the ceiling pipe at frames 2-3, released by frame 4; nothing else is on camera",
+     "landing": "not on camera"
+    },
+    "G": {
+     "takeoff": "none seen: the boy in the striped shirt only rises from sitting to standing on the canopy slab, two feet, facing out toward the camera",
+     "contacts": "seat on the bar, then both feet on the slab the whole time; nobody leaves the structure",
+     "landing": "none seen",
+     "base_move": "none"
+    }
+   }
+  },
+  "t21": {
+   "file": null,
+   "site_name": "Double Back Flip",
+   "group": "twist_two_plus",
+   "manifest": {
+    "flip": 2,
+    "twist": 2,
+    "direction": "backward"
+   },
+   "owner": {
+    "name": "double backflip",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "use": "one trick"
+   },
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Double Back Flip",
+    "alternates": [
+     "Back Flip",
+     "Double Pistol Back"
+    ],
+    "free_name": "standing double back tuck off a railing, as a drop to the ground",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high",
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Double Back Flip",
+    "alternates": [
+     "Back-In Stall-Out",
+     "Back Flip"
+    ],
+    "free_name": "standing double back tuck off a rail to the sand",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high",
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Double Back Flip",
+    "alternates": [
+     "Double Gainer",
+     "Back Flip"
+    ],
+    "free_name": "standing double back tuck off a railing to sand",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high",
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "top of a wooden railing, two feet, standing crouch with an arm swing, back to the direction of travel",
+     "contacts": "none in flight",
+     "landing": "sand below the railing, feet first then hands touch down, facing the railing he left"
+    },
+    "D": {
+     "entry": "standing in a half squat on top of a wooden boardwalk rail, back to the camera, arms swing from behind (4) past the hips (5) forward (6-7) and up overhead (8-9) while the legs extend and the body leans back off the rail",
+     "takeoff": "top of a rail (ledge), two feet, standing, back to the direction of travel",
+     "contacts": "none",
+     "landing": "sand below the boardwalk, on both feet with the hands coming down, facing the same way as at take-off (towards the rail)"
+    },
+    "G": {
+     "takeoff": "top of a boardwalk handrail, two feet, standing, back to the direction of travel (jumps backward off the rail toward the beach)",
+     "contacts": "none",
+     "landing": "sand below the boardwalk, feet, a little short of rotation, folded forward with hands going down, facing the same way as at take-off",
+     "base_move": "none"
+    }
+   }
+  },
+  "t22": {
+   "file": null,
+   "site_name": "Double Kong Gainer Full",
+   "group": "twist_half_or_one",
+   "manifest": {
+    "flip": 2.0,
+    "twist": 1.0,
+    "direction": "backward"
+   },
+   "owner": {
+    "name": "double kong gainer full",
+    "note": "wrong focus can't see the full trick"
+   },
+   "flagged_by_owner": true,
+   "K": {
+    "name": "Double Kong",
+    "alternates": [
+     "Dive Kong",
+     "Kong Vault"
+    ],
+    "free_name": "double kong: kong over the bench back, dive, kong over the wall",
+    "flip": 0,
+    "twist": 0,
+    "direction": "none",
+    "axis": "on_axis",
+    "shape": "mixed",
+    "confidence": "high",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Double Kong",
+    "alternates": [
+     "Dive Kong",
+     "Kong Vault"
+    ],
+    "free_name": "double kong: kong over a bench into a long dive to a second kong over a wall",
+    "flip": 0,
+    "twist": 0,
+    "direction": "none",
+    "axis": "upright",
+    "shape": "mixed",
+    "confidence": "high",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Double Kong",
+    "alternates": [
+     "Kash Vault",
+     "Dive Kong"
+    ],
+    "free_name": "double kong: kong off a bench backrest, dive to a second kong over a block, falling back into a roll on the sand",
+    "flip": 0,
+    "twist": 0,
+    "direction": "none",
+    "axis": "upright",
+    "shape": "tuck",
+    "confidence": "medium",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "ground, one foot from a run, hands onto the bench backrest, facing the direction of travel",
+     "contacts": "both hands push off the bench backrest (f7-f12), then a flat dive across the gap and both hands push off the top of the wall (f20-f29) with the legs tucked through",
+     "landing": "sand below the far side of the wall, on the feet facing the direction of travel, then sits back and rolls out backwards"
+    },
+    "D": {
+     "entry": "a few running steps toward a park bench, both hands reach for the top of the bench backrest (from frame 7) and the last foot leaves the ground at about frame 10",
+     "takeoff": "ground, one foot after a run, hands onto the bench backrest, facing the direction of travel",
+     "contacts": "both hands on the bench backrest (about frames 7-13), then both hands on the top of the wall (about frames 20-29), legs tucked through between the arms",
+     "landing": "sand beyond the wall, on feet in a deep squat facing the direction of travel, then falls back and rolls onto the back"
+    },
+    "G": {
+     "takeoff": "ground, one foot, after a run, facing the direction of travel, both hands onto a bench backrest",
+     "contacts": "both hands on the bench backrest (frames 8 to 12), then both hands on the top of a stone block after a horizontal dive (frames 19 to 26), right hand last to leave at frame 30",
+     "landing": "sand below the block, feet first leaning back, falling onto the back into a backward roll, facing the direction of travel",
+     "base_move": "Double Kong"
+    }
+   }
+  },
+  "t23": {
+   "file": null,
+   "site_name": "Skin The Cat Gainer",
+   "group": "twist_none",
+   "manifest": {
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward"
+   },
+   "owner": {},
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Skin The Cat-In Back-Out",
+    "alternates": [
+     "Skin The Cat",
+     "Double Flyaway"
+    ],
+    "free_name": "skin the cat (shrimp flip) released above the bar into a back tuck dismount, no regrab",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Skin The Cat-In Back-Out",
+    "alternates": [
+     "Skin The Cat Gainer",
+     "Skin The Cat"
+    ],
+    "free_name": "skin the cat from a dead hang released into a back tuck: two backward rotations from hang to feet",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "medium",
+    "exact": false,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Skin The Cat-In Back-Out",
+    "alternates": [
+     "Skin The Cat Gainer",
+     "Skin The Cat"
+    ],
+    "free_name": "skin the cat release into a back tuck off a high bar (shrimp flip to back flip dismount)",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high",
+    "exact": false,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "high bar, both hands, from a jump to the bar and a pull-up with almost no swing, hanging with the chest toward the landing side; legs tucked and pulled between the arms under the bar",
+     "contacts": "both hands on the bar through the first backward turn (legs through the arms) until about f44, when he is above the bar; no regrab, nothing touched after that",
+     "landing": "ground, feet, in front of the bar, facing the same way as in the hang (toward the camera)"
+    },
+    "D": {
+     "entry": "from standing under a high bar he jumps to a two-hand hang facing the camera (frames 14-18), pulls up to chin over the bar (22-28), then tucks the knees and pulls the legs up between the arms, rotating backward to an inverted tuck hang with his back to the camera (30-41), both hands on the bar until about frame 42 and the last hand until 44",
+     "takeoff": "high bar, two hands, from a still hang after a pull-up, facing the landing side (the camera); legs pulled through between the arms before the release",
+     "contacts": "both hands on the bar through the first half turn, last hand leaves at about frame 44-45; no clear regrab afterwards",
+     "landing": "ground in front of the bar, on feet, facing the camera, the same way as in the starting hang"
+    },
+    "G": {
+     "takeoff": "high bar, both hands, from a dead hang after a pull-up, facing the side he lands on",
+     "contacts": "both hands on the bar through the first three quarters of the first turn (to about frame 45), hands by the bar again as he passes upright above it (frames 46 to 49), nothing during the second turn",
+     "landing": "ground in front of the bar, feet, facing the same way as in the hang",
+     "base_move": "none"
+    }
+   }
+  },
+  "t24": {
+   "file": null,
+   "site_name": "Flyaway Double Flash Kick-In Full-Out",
+   "group": "twist_half_or_one",
+   "manifest": {
+    "flip": 2.0,
+    "twist": 1.0,
+    "direction": "backward"
+   },
+   "owner": {},
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Flyaway Spider-Man-In Layout-Out",
+    "alternates": [
+     "Flyaway Double Layout",
+     "Flyaway-In Layout-Out"
+    ],
+    "free_name": "double flyaway from giants, first rotation in a split-leg pose with one arm overhead, second rotation laid out, no twist",
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "mixed",
+    "confidence": "medium",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "D": {
+    "name": "Flyaway Double Flash Kick-In Full-Out",
+    "alternates": [
+     "Flyaway Flash Kick-In Full-Out",
+     "Flyaway Layout-In Full-Out"
+    ],
+    "free_name": "double layout flyaway from giants with two leg splits (flash kicks) in the first somersault and a full twist in the second",
+    "flip": 2,
+    "twist": 1,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "medium",
+    "exact": true,
+    "top3": true,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "G": {
+    "name": "Flyaway Layout-In Full-Out",
+    "alternates": [
+     "Flyaway-In Full-Out",
+     "Flyaway Double Layout"
+    ],
+    "free_name": "giant into a double layout flyaway with a full twist in the second somersault (layout full-out dismount), legs split in the first somersault",
+    "flip": 2,
+    "twist": 1,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "medium",
+    "exact": false,
+    "top3": false,
+    "one_step": false,
+    "in_catalogue": true
+   },
+   "prose": {
+    "K": {
+     "takeoff": "high bar, two hands, released on the front upswing of a backward giant swing, chest up with feet leading, back to the direction of travel",
+     "contacts": "none after the hands leave the bar",
+     "landing": "mat in the foam pit, feet, facing away from the bar"
+    },
+    "D": {
+     "entry": "backward giant swings around a high bar seen end-on (clockwise in the picture): down the right side (frames 20-39), through the bottom at about frame 41 moving left, up the left side feet first with the legs starting to split, both hands on the bar until about frame 63",
+     "takeoff": "high bar, two hands, from backward giant swings, chest facing the direction of travel at the bottom, released on the upswing with the body near inverted",
+     "contacts": "none after the hands leave the bar",
+     "landing": "mat on a foam pit, on feet, bent forward, facing the direction of travel with the bar behind"
+    },
+    "G": {
+     "takeoff": "high bar, both hands, from a giant swing, released on the forward upswing facing the direction of travel",
+     "contacts": "none after the release at about frame 57",
+     "landing": "soft mat on a foam pit, feet, deep crouch, facing away from the bar",
+     "base_move": "Giant"
+    }
+   }
+  },
+  "o1": {
+   "file": "IMG_2537",
+   "site_name": null,
+   "group": null,
+   "manifest": null,
+   "owner": {
+    "name": "gainer",
+    "flip": 1,
+    "twist": 0,
+    "direction": "forward",
+    "note": "entry jump forward back flip"
+   },
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Back Flip",
+    "alternates": [
+     "Stall Back Flip",
+     "Back Layout"
+    ],
+    "free_name": "standing back tuck",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high"
+   },
+   "D": {
+    "name": "Back Flip",
+    "alternates": [
+     "Gainer",
+     "Stall Back Flip"
+    ],
+    "free_name": "standing back tuck",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high"
+   },
+   "G": {
+    "name": "Back Flip",
+    "alternates": [
+     "Stall Back Flip",
+     "Back Layout"
+    ],
+    "free_name": "standing back tuck",
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "high"
+   },
+   "prose": {
+    "K": {
+     "takeoff": "flat gym floor, two feet, standing with an arm swing, back to the direction of rotation (no travel to speak of)",
+     "contacts": "none",
+     "landing": "floor, both feet, facing the same way as at take-off, low and bent forward, a hand goes down to the floor after the feet"
+    },
+    "D": {
+     "entry": "standing still on the gym floor with his back three-quarters to the camera, he hinges forward with both arms swung high behind him (frames 40-57), swings them down and up and jumps off two feet",
+     "takeoff": "floor, two feet, standing with a big arm swing, no travel, facing away from the camera",
+     "contacts": "none",
+     "landing": "floor, two feet, about where he took off, facing the same way as at take-off"
+    },
+    "G": {
+     "takeoff": "flat floor, two feet, standing with an arm swing, no travel, back to the camera",
+     "contacts": "none",
+     "landing": "floor, two feet on the take-off spot, facing the same way as at take-off, crouching forward",
+     "base_move": "none"
+    }
+   }
+  },
+  "o2": {
+   "file": "IMG_2882",
+   "site_name": null,
+   "group": null,
+   "manifest": null,
+   "owner": {
+    "name": "scoot double full",
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "use": "one trick",
+    "note": "scoot entry with one hand on the ground and legs force swing then double full so two twist and one flip"
+   },
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Back Double Full",
+    "alternates": [
+     "Back One And A Half Full",
+     "Back Full"
+    ],
+    "free_name": "roundoff back double full (double twisting back layout), landed short",
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "high"
+   },
+   "D": {
+    "name": "Back Double Full",
+    "alternates": [
+     "Back One And A Half Full",
+     "Back Full"
+    ],
+    "free_name": "round-off back double full, landed short",
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "high"
+   },
+   "G": {
+    "name": "Back Double Full",
+    "alternates": [
+     "Back One And A Half Full",
+     "Back Full"
+    ],
+    "free_name": "round-off back double full, laid out",
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "axis": "on_axis",
+    "shape": "layout",
+    "confidence": "high"
+   },
+   "prose": {
+    "K": {
+     "takeoff": "sprung floor, two feet, rebounding out of a run and roundoff, back to the direction of travel, twist started as the feet leave",
+     "contacts": "none",
+     "landing": "landing mat, feet first, facing the take-off spot, under-rotated so he falls forward onto hands and knees"
+    },
+    "D": {
+     "entry": "slow-motion clip filmed from the side: a few steps and a round-off travelling to the left, feet together on the red floor strip at about frame 121 facing right (back to the direction of travel), a rebound with the arms swinging up while the body already turns a quarter to its left on the floor, so the back is to the camera from 146, toes last on the floor at 153",
+     "takeoff": "sprung floor, two feet, punch out of a round-off, back to the direction of travel and already a quarter turn into the twist as the feet leave",
+     "contacts": "none",
+     "landing": "landing mat, feet first and short of rotation, facing back toward the take-off spot, then falling forward onto the hands and a knee"
+    },
+    "G": {
+     "takeoff": "sprung floor, two feet, out of a round-off, back to the direction of travel, with the turn started on the toes",
+     "contacts": "none",
+     "landing": "mat, feet first, facing the take-off spot (same way as at take-off), a little short so the hands go down in front",
+     "base_move": "none"
+    }
+   }
+  },
+  "o3": {
+   "file": "IMG_5985",
+   "site_name": null,
+   "group": null,
+   "manifest": null,
+   "owner": {
+    "name": "double cork",
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "use": "one trick",
+    "note": "one leg entry then double cork so two twist unaxis on cork"
+   },
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Double Corkscrew",
+    "alternates": [
+     "Triple Corkscrew",
+     "Double Butterfly Twist"
+    ],
+    "free_name": "running double cork off a box, first twist wrapped in a tuck, second twist laid out flat, landed short and folded",
+    "flip": 1,
+    "twist": 2,
+    "direction": "backward",
+    "axis": "off_axis",
+    "shape": "mixed",
+    "confidence": "medium"
+   },
+   "D": {
+    "name": "Triple Corkscrew",
+    "alternates": [
+     "Double Corkscrew",
+     "Gainer Triple Full"
+    ],
+    "free_name": "triple cork off a box: one full twist upright on the way up, then two more while laid back flat and off-axis, never inverted",
+    "flip": 1,
+    "twist": 3,
+    "direction": "backward",
+    "axis": "off_axis",
+    "shape": "mixed",
+    "confidence": "medium"
+   },
+   "G": {
+    "name": "Triple Corkscrew",
+    "alternates": [
+     "Triple Aerial Twist",
+     "Double Corkscrew"
+    ],
+    "free_name": "running triple cork off a box: first twist upright and tucked, two more twists lying flat, never inverted",
+    "flip": 1,
+    "twist": 3,
+    "direction": "backward",
+    "axis": "off_axis",
+    "shape": "mixed",
+    "confidence": "low"
+   },
+   "prose": {
+    "K": {
+     "takeoff": "end of a waist-high box, one foot (left) with the right leg swinging up and both arms thrown up, after a short run along the box, chest turned side-on to the direction of travel with the swing-leg side leading",
+     "contacts": "none in flight",
+     "landing": "floor below the box, feet first, folded forward at the hips with the hands down, turning to face the same way as at take-off, then a roll out toward the camera"
+    },
+    "D": {
+     "entry": "stands on top of a box, takes a lunge step along it onto the left foot with the right leg trailing high (43-46), swings the right leg through while pivoting left on the left foot until the back is to the camera (48-52), arms thrown up overhead, and leaves the end of the box from the left foot",
+     "takeoff": "top of a box (ledge), one foot (left) with the right leg swung through, after two steps and a pivot (cheat set), back turned towards the direction of travel",
+     "contacts": "none",
+     "landing": "floor beyond the end of the box, both feet, folded forward, a quarter turn short at touchdown and turned out on the floor to finish with the back to the camera, as at take-off"
+    },
+    "G": {
+     "takeoff": "top of a plyo box at its right end, one foot (left) after a short run along the box, right leg kicked toward the direction of travel, body turned a quarter left of the run so the back is to the camera and the right side faces the direction of travel",
+     "contacts": "none",
+     "landing": "floor beside the box, feet first in a deep forward bend, back to the camera as at take-off and about an eighth of a turn short of the third twist; he keeps turning on the floor and falls sideways onto his hands around frame 90",
+     "base_move": "none"
+    }
+   }
+  },
+  "o4": {
+   "file": "IMG_8049",
+   "site_name": null,
+   "group": null,
+   "manifest": null,
+   "owner": {
+    "name": "b twist",
+    "flip": 0,
+    "twist": 1,
+    "direction": "forward",
+    "use": "one trick"
+   },
+   "flagged_by_owner": false,
+   "K": {
+    "name": "Webster Half",
+    "alternates": [
+     "Frisbee",
+     "Aerial"
+    ],
+    "free_name": "one-leg kick front flip off a ledge with an early half twist, finished as a back tuck (webster half)",
+    "flip": 1,
+    "twist": 0.5,
+    "direction": "forward",
+    "axis": "on_axis",
+    "shape": "tuck",
+    "confidence": "medium"
+   },
+   "D": {
+    "name": "Aerial Twist",
+    "alternates": [
+     "Butterfly Twist",
+     "Webster Half"
+    ],
+    "free_name": "aerial twist off a ledge: one-leg sideways take-off, flat twist with the back turning to the sky, legs over the top, tucked finish facing the take-off",
+    "flip": 1,
+    "twist": 1,
+    "direction": "side",
+    "axis": "side",
+    "shape": "mixed",
+    "confidence": "medium"
+   },
+   "G": {
+    "name": "Aerial Twist",
+    "alternates": [
+     "Butterfly Twist",
+     "Webster Half"
+    ],
+    "free_name": "standing aerial twist (one-leg sideways take-off, full twist, legs over the top) off a deck edge down to sand",
+    "flip": 1,
+    "twist": 1,
+    "direction": "side",
+    "axis": "off_axis",
+    "shape": "mixed",
+    "confidence": "medium"
+   },
+   "prose": {
+    "K": {
+     "takeoff": "ledge (top of a sea wall), one foot with the other leg kicking up behind, after a standing sideways wind-up and a step, chest down and facing the direction of travel",
+     "contacts": "none",
+     "landing": "sand below the ledge, both feet, facing back toward the take-off spot"
+    },
+    "D": {
+     "entry": "standing in a lunge on the edge of a raised wooden platform above the sand, chest to the camera, he dips to his right with a windmill of the arms (right arm down, left arm up and over, frames 72-107) while the back leg lifts behind (from frame 100), and the last foot leaves the edge at about frame 113",
+     "takeoff": "edge of a raised platform, one foot with the other leg swinging up behind, from a standing lunge with an arm wind-up, side-on to the direction of travel (chest to the camera, travelling toward his right)",
+     "contacts": "none",
+     "landing": "sand below the platform, on both feet, bent forward, facing back toward the take-off platform"
+    },
+    "G": {
+     "takeoff": "edge of a raised deck, one foot, from standing with a sideways lunge and arm wind-up, side-on to the direction of travel with the chest to the camera",
+     "contacts": "none",
+     "landing": "sand below the deck, feet, bent forward, facing back along the line of travel, a quarter turn from the take-off facing",
+     "base_move": "none"
+    }
+   }
+  }
+ },
+ "first_run_on_owner_clips": {
+  "o1": {
+   "name": "Back Flip",
+   "flip": 1,
+   "twist": 0,
+   "direction": "backward",
+   "flip_ok": true,
+   "twist_ok": true
+  },
+  "o2": {
+   "name": "Back Double Full",
+   "flip": 1,
+   "twist": 2,
+   "direction": "backward",
+   "flip_ok": true,
+   "twist_ok": true
+  },
+  "o3": {
+   "name": "Triple Corkscrew",
+   "flip": 1,
+   "twist": 3,
+   "direction": "backward",
+   "flip_ok": true,
+   "twist_ok": false
+  },
+  "o4": {
+   "name": "Webster Half",
+   "flip": 1,
+   "twist": 0.5,
+   "direction": "forward",
+   "flip_ok": false,
+   "twist_ok": false
+  }
+ },
+ "usage": {
+  "launches": [
+   {
+    "date": "2026-12-15",
+    "agents_started": 12,
+    "finished": 1,
+    "refused": 11,
+    "tokens_reported": 386420,
+    "note": "account error; one batch kept, one half-read clip set aside"
+   },
+   {
+    "date": "2026-12-16",
+    "agents_started": 11,
+    "finished": 7,
+    "refused": 4,
+    "tokens_reported": 2444629,
+    "minutes": 107,
+    "note": "account error again; two refused batches had already written 5 answers, kept; two half-read clips set aside"
+   },
+   {
+    "date": "2026-12-17",
+    "agents_started": 4,
+    "finished": 4,
+    "refused": 0,
+    "tokens_reported": 1005876,
+    "minutes": 40
+   }
+  ],
+  "tokens_reported": 3836925,
+  "cap": "12 agents, at most 4 million tokens as the tool reports them",
+  "agents_started": 27,
+  "what_the_reported_figure_is": "the size each reader's context reached, summed over readers; it matches the sum of peak contexts in the transcripts to within 0.01 %",
+  "fresh_input_plus_output": 5935924,
+  "output_only": 1625455,
+  "per_method": {
+   "K": {
+    "agents": 6,
+    "reported": 1346289,
+    "fresh_in_plus_out": 2379349,
+    "output": 609705,
+    "reported_per_clip": 84143,
+    "fresh_in_plus_out_per_clip": 148709,
+    "uninterrupted_batches_of_4_clips": {
+     "reported": [
+      245568,
+      314951,
+      311488
+     ],
+     "fresh_in_plus_out": [
+      342170,
+      701462,
+      708373
+     ],
+     "mean_reported": 290669,
+     "mean_fresh_in_plus_out": 584002
+    }
+   },
+   "D": {
+    "agents": 4,
+    "reported": 1265851,
+    "fresh_in_plus_out": 1681385,
+    "output": 475958,
+    "reported_per_clip": 79116,
+    "fresh_in_plus_out_per_clip": 105087,
+    "uninterrupted_batches_of_4_clips": {
+     "reported": [
+      309734,
+      297490,
+      322773,
+      335854
+     ],
+     "fresh_in_plus_out": [
+      401859,
+      400112,
+      456358,
+      423056
+     ],
+     "mean_reported": 316463,
+     "mean_fresh_in_plus_out": 420346
+    }
+   },
+   "G": {
+    "agents": 5,
+    "reported": 1224498,
+    "fresh_in_plus_out": 1875190,
+    "output": 539792,
+    "reported_per_clip": 76531,
+    "fresh_in_plus_out_per_clip": 117199,
+    "uninterrupted_batches_of_4_clips": {
+     "reported": [
+      220955,
+      243656,
+      237737
+     ],
+     "fresh_in_plus_out": [
+      277889,
+      328727,
+      320729
+     ],
+     "mean_reported": 234116,
+     "mean_fresh_in_plus_out": 309115
+    }
+   }
+  },
+  "per_method_note": "per-clip totals include clips read twice after the account stops; the uninterrupted batches are the fair comparison"
+ }
+}
