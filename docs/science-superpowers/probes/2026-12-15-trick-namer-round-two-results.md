@@ -110,7 +110,7 @@ The glossary method was not tested as designed. Its skill writes the class-limit
 
 - The numbers above are what was measured and they do not change. The fault is in the tool, not in the scoring.
 - G's line is a test of the glossary list followed mostly by a plain search, not of the search limited to a class. "G does not beat K" holds for what ran; it says less about the method as written.
-- K and D never use `--type` and are not touched. H0 stands on D alone as well.
+- The skills of K and D do not mention `--type`. One K reader used it on its own, with the words first, which works; no D reader used it. Neither is touched by the fault, and H0 stands on D alone as well.
 - The tool is fixed in the same change as this note: words after `--type` that are not tags are searched as words, with a test. The check before the run tested the filter function and not the command as the skill writes it.
 - G is not run again: the exact name is no longer the target.
 
