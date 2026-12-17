@@ -104,6 +104,16 @@ The figure the tool reports is the size each reader's context reached, summed ov
 - **Two batches were finished by a second reader:** K's fourth (t22 and t23 by one reader, t24 and o4 by another) and G's third (t19 to t21 by one, o3 by another). Three clips half-read when a refusal came (K t13, K t24, G o3) were set aside and read again from scratch.
 - **Direction is not compared with the owner's labels.** His file, dated 2026-12-15 14:38, has no rotation answers yet. It has counts for 10 clips, 2 flagged clips and no answer for t14, t15, t23 and t24.
 
+## Found on 2026-12-17, after the scores were published
+
+The glossary method was not tested as designed. Its skill writes the class-limited search as `search --type TAG Flip Twist WORDS...`, and the tool took every word after `--type` for a tag, so that form returned nothing. In the readers' transcripts, 23 of the 31 class-limited searches were in that form and came back empty. Two readers noticed and put the words first (7 searches that worked); the others fell back on the plain search. The list of base moves (`glossary`) worked throughout.
+
+- The numbers above are what was measured and they do not change. The fault is in the tool, not in the scoring.
+- G's line is a test of the glossary list followed mostly by a plain search, not of the search limited to a class. "G does not beat K" holds for what ran; it says less about the method as written.
+- The skills of K and D do not mention `--type`. One K reader used it on its own, with the words first, which works; no D reader used it. Neither is touched by the fault, and H0 stands on D alone as well.
+- The tool is fixed in the same change as this note: words after `--type` that are not tags are searched as words, with a test. The check before the run tested the filter function and not the command as the skill writes it.
+- G is not run again: the exact name is no longer the target.
+
 ## What this changes
 
 - The site's exact name stops being the target. Two runs and five readings agree on where it sits.

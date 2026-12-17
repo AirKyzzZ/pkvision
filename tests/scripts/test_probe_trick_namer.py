@@ -130,5 +130,22 @@ def test_owner_scores_count_only_what_the_owner_labelled(tmp_path):
     assert truth == {"o1": {"flip": 1, "twist": 2, "direction": "backward"}, "t13": {"twist": 0.5}, "t14": {"flip": 1}}
     answers = {"o1": {"flip": 1.0, "twist": 1, "direction": "Backward"}, "t13": {"flip": 1, "twist": 0.5, "direction": "side"}}
     scores = namer.owner_scores(answers, truth)
-    assert {name: value for name, value in scores.items() if name != "clips"} == {"flip_ok": 1, "flip_scored": 1, "twist_ok": 1, "twist_scored": 2, "direction_ok": 1, "direction_scored": 1}
+    assert {name: value for name, value in scores.items() if name != "clips"} == {"flip_ok": 1, "flip_scored": 1, "twist_ok": 1, "twist_scored": 2, "direction_ok": 1, "direction_scored": 1, "travel_ok": 0, "travel_scored": 0, "entry_ok": 0, "entry_scored": 0}
     assert namer.owner_truth(None) == {}
+
+
+def test_owner_scores_cover_travel_and_entry_only_where_the_reader_gave_them(tmp_path):
+    path = tmp_path / "labels.json"
+    path.write_text(json.dumps({"o1": {"flip": 1, "twist": 0, "rotation": "backward", "travel": "forward", "entry": "flat ground"}, "o2": {"flip": 1, "twist": 1, "rotation": "unsure", "travel": "on the spot", "entry": "wall"}}))
+    truth = namer.owner_truth(path)
+    assert truth["o1"] == {"flip": 1, "twist": 0, "direction": "backward", "travel": "forward", "entry": "flat ground"}
+    assert "direction" not in truth["o2"]
+    answers = {"o1": {"flip": 1, "twist": 0, "direction": "backward", "travel": "Forward", "entry": "ledge or drop"}, "o2": {"flip": 1, "twist": 1, "direction": "side"}}
+    scores = namer.owner_scores(answers, truth)
+    assert (scores["travel_ok"], scores["travel_scored"], scores["entry_ok"], scores["entry_scored"]) == (1, 1, 0, 1)
+    assert scores["clips"]["o2"] == {"flip": True, "twist": True}
+
+
+def test_words_given_after_the_tags_are_searched_and_not_taken_for_tags(entries):
+    assert namer.sorted_out(entries, ["Bar", "Flip", "flyaway", "full"]) == (["Bar", "Flip"], ["flyaway", "full"])
+    assert namer.sorted_out(entries, []) == ([], [])

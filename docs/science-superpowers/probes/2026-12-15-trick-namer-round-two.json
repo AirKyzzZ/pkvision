@@ -1725,5 +1725,14 @@
    }
   },
   "per_method_note": "per-clip totals include clips read twice after the account stops; the uninterrupted batches are the fair comparison"
+ },
+ "found_after_publication": {
+  "date": "2026-12-17",
+  "what": "the class-limited search of the glossary method returned nothing in the form its skill writes it (words after --type were taken for tags)",
+  "class_limited_searches": 31,
+  "returned_nothing": 23,
+  "reordered_by_the_reader_and_worked": 7,
+  "tags_only": 1,
+  "effect": "scores unchanged; the G line tests the glossary list followed mostly by a plain search; the skills of K and D do not mention --type (one K reader used it once, in the form that works)"
  }
 }
