@@ -16,6 +16,8 @@ SEED, PER_GROUP = 20261214, 4
 STEPS = ("prerequisites", "subsequents")
 LINKS = (*STEPS, "explore_related")
 ATTRIBUTES = ("flip", "twist", "direction")
+OWNER_FIELDS = (*ATTRIBUTES, "travel", "entry")
+WORDED = ("direction", "travel", "entry")
 
 
 def key(text: object) -> str:
@@ -111,7 +113,7 @@ def picked(order: dict[str, list[str]], clips: Path, seen: frozenset[str] = froz
 def same(attribute: str, given: object, wanted: object) -> bool:
     if given is None or wanted is None:
         return False
-    return str(given).lower() == str(wanted).lower() if attribute == "direction" else float(given) == float(wanted)
+    return str(given).lower() == str(wanted).lower() if attribute in WORDED else float(given) == float(wanted)
 
 
 def agreement(pairs: list[tuple[dict, dict]]) -> dict:
@@ -157,12 +159,12 @@ def cmd_pick(order: Path, clips: Path, out: Path, mapping: Path, seen: list[Path
 
 def owner_truth(path: Path | None) -> dict[str, dict]:
     rows = json.loads(path.read_text()) if path else {}
-    return {clip: {a: value for a in ATTRIBUTES if (value := row.get("rotation" if a == "direction" else a)) not in (None, "unsure")} for clip, row in rows.items()}
+    return {clip: {a: value for a in OWNER_FIELDS if (value := row.get("rotation" if a == "direction" else a)) not in (None, "unsure")} for clip, row in rows.items()}
 
 
 def owner_scores(answers: dict[str, dict], truth: dict[str, dict]) -> dict:
-    rows = {clip: {a: same(a, answers[clip].get(a), wanted) for a, wanted in labels.items()} for clip, labels in truth.items() if clip in answers}
-    totals = {f"{a}_{part}": sum(row[a] if part == "ok" else 1 for row in rows.values() if a in row) for a in ATTRIBUTES for part in ("ok", "scored")}
+    rows = {clip: {a: same(a, answers[clip][a], wanted) for a, wanted in labels.items() if answers[clip].get(a) is not None} for clip, labels in truth.items() if clip in answers}
+    totals = {f"{a}_{part}": sum(row[a] if part == "ok" else 1 for row in rows.values() if a in row) for a in OWNER_FIELDS for part in ("ok", "scored")}
     return {**totals, "clips": rows}
 
 
