@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-19",
+ "status": "exploratory, development check",
+ "namer": "Claude Opus 5.5, text only",
+ "readings": "K of the second run (Fable 5.2)",
+ "scores": {
+  "K": {
+   "exact": 3,
+   "top3": 5,
+   "one_step": 1
+  },
+  "N": {
+   "exact": 2,
+   "top3": 4,
+   "one_step": 1
+  }
+ },
+ "tokens_reported": 135841,
+ "minutes": 3,
+ "clips": {
+  "t13": {
+   "site_name": "Two-Step Wall Double Full",
+   "K": "Two-Step Wall Layout",
+   "N": {
+    "parts": [
+     "tree trunk as a wall, after a run, two steps up (one foot then the other higher), no hands",
+     "one back flip, laid out",
+     "no twist",
+     "grass, both feet, facing the trunk"
+    ],
+    "name": "Two-Step Wall Layout",
+    "alternates": [
+     "Two-Step Wall Flip",
+     "Wall Layout"
+    ],
+    "decided_by": "two feet placed one after the other on the trunk rules out the one-step Wall Layout; body straight through inversion rules out the tucked Two-Step Wall Flip; no twist, one flip",
+    "confidence": "high"
+   }
+  },
+  "t14": {
+   "site_name": "Caster Valdez-In Back-Out",
+   "K": "Caster Valdez-In Back-Out",
+   "N": {
+    "parts": [
+     "top of a box at its edge, two feet, standing, stance parallel to the edge, leaving the box sideways to the stance",
+     "two back rotations: first a one-hand back handspring with the hand on the box edge, second a back tuck in the air",
+     "no twist",
+     "floor below, both feet, deep squat"
+    ],
+    "name": "Caster Valdez-In Back-Out",
+    "alternates": [
+     "Macaco-In Back-Out",
+     "Macaco"
+    ],
+    "decided_by": "one hand on the ledge mid first rotation (Valdez/Macaco) then a free tucked rotation off the ledge (Back-Out); stance along the edge with the trick leaving the box sideways makes it Caster rather than plain Macaco-In Back-Out",
+    "confidence": "medium"
+   }
+  },
+  "t15": {
+   "site_name": "Double Figure 4 Twist Dismount",
+   "K": "Double Figure 4 Twist Dismount",
+   "N": {
+    "parts": [
+     "top of a high box at its edge, one foot, after a step-turn, other knee driven up",
+     "no flip; body tilts to horizontal face down then face up, never inverted",
+     "two twists, off axis",
+     "floor in front of the box, feet, not visible"
+    ],
+    "name": "Double Butterfly Twist",
+    "alternates": [
+     "Butterfly Twist",
+     "Double Corkscrew"
+    ],
+    "decided_by": "flip 0 with an off-axis flat spin (horizontal face down, then face up) is the butterfly-twist family rather than a Corkscrew, which carries a flip; two twists makes it Double; the box only serves as a raised take-off and no catalogue word covers it here",
+    "confidence": "low"
+   }
+  },
+  "t16": {
+   "site_name": "Double Layout",
+   "K": "Back Layout-In Back-Out",
+   "N": {
+    "parts": [
+     "sprung floor, two feet, out of a run and roundoff",
+     "two back flips: first laid out, second tucked",
+     "no twist",
+     "raised mat, feet, short with hands down"
+    ],
+    "name": "Back Layout-In Back-Out",
+    "alternates": [
+     "Double Back Flip",
+     "Back-In Stall-Out"
+    ],
+    "decided_by": "two backward rotations of different shape (straight body through the first, tuck in the second) makes it X-In Y-Out rather than Double Back Flip; no twist; the upright stretch between the rotations coincides with slowed footage, so a stall is not read",
+    "confidence": "medium"
+   }
+  },
+  "t17": {
+   "site_name": "Outside-Hand Pimp Flip",
+   "K": "Pimp Flip",
+   "N": {
+    "parts": [
+     "floor mat, two feet together, beside a beam end, right hand pushing down on top of the beam",
+     "one back flip, tucked",
+     "no twist",
+     "floor mat, feet, same spot, facing the beam"
+    ],
+    "name": "Pimp Flip",
+    "alternates": [
+     "Gaet Pimp",
+     "Outside-Hand Pimp Flip"
+    ],
+    "decided_by": "back tuck set by pushing down on top of the obstacle with one hand only (left hand never touches) rules out the two-hand Gaet Pimp; the reading does not say whether the pushing hand is the outside one, so the simpler Pimp Flip is kept",
+    "confidence": "medium"
+   }
+  },
+  "t18": {
+   "site_name": "360 Speed 180 Twist",
+   "K": "360 Dive One-Hand Reverse",
+   "N": {
+    "parts": [
+     "ground behind a low bench, one foot after a run and a spinning step, back to the travel; left hand only on the bench top",
+     "no flip",
+     "two spins, off axis, tucked (sitting shape)",
+     "pavement beyond the bench end, right foot then left, still spinning"
+    ],
+    "name": "One-Hand Reverse Double Alien",
+    "alternates": [
+     "One-Hand Reverse Alien",
+     "One-Hand Reverse"
+    ],
+    "decided_by": "a spinning vault over the obstacle with one hand (right never touches) is One-Hand Reverse; tucked sitting shape makes it Alien; the reading counts two twists, which is the Double; if only the one spin over the bench counts, it is the One-Hand Reverse Alien",
+    "confidence": "medium"
+   }
+  },
+  "t19": {
+   "site_name": "Punch Wall Inward Rudi",
+   "K": "Palm Side",
+   "N": {
+    "parts": [
+     "ground at the foot of a thin tree, two feet after a run and hurdle, quarter turn so the side leads into the trunk, one hand pressing the trunk at take-off",
+     "one side flip, head dropping toward the tree, mixed shape (straight then tucked)",
+     "no twist",
+     "ground, feet, back on the run-up side, away from the tree"
+    ],
+    "name": "Palm Inward Side",
+    "alternates": [
+     "Palm Side",
+     "Inward Side"
+    ],
+    "decided_by": "one hand on the vertical trunk sets a side flip (Palm Side family); the rotation goes toward the tree while the body lands back on the run-up side, away from it, which is the Inward version; if the hand contact is not real it would be a plain Inward Side",
+    "confidence": "medium"
+   }
+  },
+  "t20": {
+   "site_name": "Trapdoor Wall Double Full",
+   "K": "Precision",
+   "N": {
+    "parts": [
+     "bench; no take-off seen, feet stay on the bench throughout",
+     "no flip",
+     "no twist",
+     "no landing seen; a person rises from a squat to standing on a bench bar"
+    ],
+    "name": "Precision",
+    "alternates": [
+     "Sitting Gainer",
+     "Pistol Squat Back Flip"
+    ],
+    "decided_by": "the reading describes no airborne movement at all; every flip or vault entry requires a take-off it does not have; Precision (standing placed on an object) is the least demanding entry, and the alternates are what a seated or squatting start on a ledge most often sets into; the clip appears to stop before any trick",
+    "confidence": "low"
+   }
+  },
+  "t21": {
+   "site_name": "Double Back Flip",
+   "K": "Double Back Flip",
+   "N": {
+    "parts": [
+     "top of a wooden railing, two feet, standing with an arm swing, back to the travel",
+     "two back flips, both tucked",
+     "no twist",
+     "sand below, feet then hands, facing the railing"
+    ],
+    "name": "Double Back Flip",
+    "alternates": [
+     "Back-In Stall-Out",
+     "Back Flip"
+    ],
+    "decided_by": "two backward rotations, same tucked shape in both, so Double rather than X-In Y-Out; no twist, no hand contact; the second rotation flows straight on, so no stall",
+    "confidence": "high"
+   }
+  },
+  "t22": {
+   "site_name": "Double Kong Gainer Full",
+   "K": "Double Kong",
+   "N": {
+    "parts": [
+     "ground, one foot from a run, both hands onto a bench backrest, facing the travel",
+     "no flip; two-hand push off the bench, flat dive across the gap, two-hand push off the wall top with the legs tucked through",
+     "no twist",
+     "sand beyond the wall, feet, then sits back and rolls (bailed)"
+    ],
+    "name": "Double Kong",
+    "alternates": [
+     "Kash Vault",
+     "Dive Kong"
+    ],
+    "decided_by": "two consecutive two-hand push-offs (bench, then wall) before landing makes it a Double Kong rather than a single Dive Kong; the legs pass between the arms tucked on the second obstacle, not a feet-first Dash, which rules out Kash",
+    "confidence": "high"
+   }
+  },
+  "t23": {
+   "site_name": "Skin The Cat Gainer",
+   "K": "Skin The Cat-In Back-Out",
+   "N": {
+    "parts": [
+     "high bar, both hands, dead hang after a pull-up with almost no swing",
+     "two back rotations: first with the legs tucked and pulled between the arms on the bar (skin the cat), second a free back tuck after release",
+     "no twist",
+     "ground in front of the bar, feet, squat"
+    ],
+    "name": "Skin The Cat-In Back-Out",
+    "alternates": [
+     "Skin The Cat",
+     "Skin The Cat Gainer"
+    ],
+    "decided_by": "the legs pass between the arms from a still hang (Skin the Cat), and after letting go above the bar a second full tucked backward rotation follows before landing, which is the Back-Out; no swing so not a Flyaway; no seat circle so not the Gainer",
+    "confidence": "high"
+   }
+  },
+  "t24": {
+   "site_name": "Flyaway Double Flash Kick-In Full-Out",
+   "K": "Flyaway Spider-Man-In Layout-Out",
+   "N": {
+    "parts": [
+     "high bar, two hands, released on the upswing of a giant swing, feet leading",
+     "two backward rotations: first with legs in a wide front-back split and one arm overhead, second laid out (straight body)",
+     "no twist",
+     "foam-pit mat, feet, facing away from the bar"
+    ],
+    "name": "Flyaway Spider-Man-In Layout-Out",
+    "alternates": [
+     "Flyaway-In Layout-Out",
+     "Flyaway Layout-In Layout-Out"
+    ],
+    "decided_by": "swing released into backward rotation away from the bar is a Flyaway; two rotations of different shape: the first in a front-back split with one arm up (Spider-Man pose), the second straight (Layout-Out); without the pose it would be Flyaway-In Layout-Out",
+    "confidence": "medium"
+   }
+  }
+ }
+}
