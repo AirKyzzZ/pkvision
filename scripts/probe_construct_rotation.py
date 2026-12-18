@@ -232,6 +232,7 @@ def cmd_count(root: Path, out: Path) -> None:
                     "name": clip["name"],
                     "scene": clip["uid"][:8],
                     "made_by": clip["model"],
+                    "variant": clip.get("versionLabel") or "Original",
                     "frames": clip["numFrames"],
                     "fps": clip["fps"],
                     "animation": order + 1,
@@ -244,7 +245,7 @@ def cmd_count(root: Path, out: Path) -> None:
 
 
 def scores(rows: list[dict], truth: dict[str, dict]) -> dict:
-    kept = [row for row in rows if row["animation"] == 1 and row["name"] in truth]
+    kept = [row for row in rows if row["animation"] == 1 and row["name"] in truth and row.get("variant", "Original") == "Original"]
     lines = []
     for row in kept:
         want = truth[row["name"]]
