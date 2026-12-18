@@ -150,3 +150,11 @@ def test_a_lean_that_turns_without_a_flip_stays_no_flip():
     lean = turned(RIGHT, np.full(40, 0.5))
     result = counted(figure(turned(UP, heading) @ lean), FPS)
     assert (result["flip"], result["direction"]) == (0, "none")
+
+
+def test_a_variant_of_a_scene_is_not_scored_twice():
+    rows = [
+        {"name": "A", "scene": "1", "made_by": "gpt-6.3-astra", "animation": 1, "variant": "Original", "flip": 0.0, "twist": 0.0, "direction": "none"},
+        {"name": "A", "scene": "2", "made_by": "gpt-6.3-astra", "animation": 1, "variant": "Mesh v1", "flip": 0.0, "twist": 0.0, "direction": "none"},
+    ]
+    assert scores(rows, {"A": {"flip": 0, "twist": 0, "direction": "none"}})["summary"]["all"]["scenes"] == 1

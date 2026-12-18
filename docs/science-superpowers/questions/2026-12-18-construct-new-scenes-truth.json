@@ -1,0 +1,134 @@
+{
+ "read_by": "Claude, from the move names and the catalogue's descriptions, on 2026-12-18, before any of these scenes was counted. The owner's labels replace these when he gives them.",
+ "moves": {
+  "Straddle Vault": {
+   "flip": 0,
+   "twist": 0,
+   "direction": "none"
+  },
+  "Precision": {
+   "flip": 0,
+   "twist": 0,
+   "direction": "none"
+  },
+  "Tic Tac": {
+   "flip": 0,
+   "twist": 0,
+   "direction": "none"
+  },
+  "Thief Vault": {
+   "flip": 0,
+   "twist": 0,
+   "direction": "none"
+  },
+  "Lazy Vault": {
+   "flip": 0,
+   "twist": 0,
+   "direction": "none"
+  },
+  "Dash Vault": {
+   "flip": 0,
+   "twist": 0,
+   "direction": "none"
+  },
+  "Safety Vault": {
+   "flip": 0,
+   "twist": 0,
+   "direction": "none"
+  },
+  "Kong Vault": {
+   "flip": 0,
+   "twist": 0,
+   "direction": "none"
+  },
+  "Speed Vault": {
+   "flip": 0,
+   "twist": 0,
+   "direction": "none"
+  },
+  "Horizontal Wall Run": {
+   "flip": 0,
+   "twist": 0,
+   "direction": "none"
+  },
+  "Reverse Vault": {
+   "flip": 0,
+   "twist": 1,
+   "direction": "none"
+  },
+  "One-Hand Reverse": {
+   "flip": 0,
+   "twist": 1,
+   "direction": "none"
+  },
+  "Two-Step 360 Horizontal Wall Run": {
+   "flip": 0,
+   "twist": 1,
+   "direction": "none"
+  },
+  "One-Step 360 Horizontal Wall Run Precision": {
+   "flip": 0,
+   "twist": 1,
+   "direction": "none"
+  },
+  "Triple Side Flip": {
+   "flip": 3,
+   "twist": 0,
+   "direction": "side"
+  },
+  "Triple Back Flip": {
+   "flip": 3,
+   "twist": 0,
+   "direction": "backward"
+  },
+  "Wall Gainer": {
+   "flip": 1,
+   "twist": 0,
+   "direction": "backward"
+  },
+  "Gaet Pimp Full-In Back-Out": {
+   "flip": 2,
+   "twist": 1,
+   "direction": "backward"
+  }
+ },
+ "shown_not_scored": {
+  "bar moves, where the swing adds trunk rotation (the name's flips, twists)": {
+   "Triple Flyaway": [
+    3,
+    0
+   ],
+   "Quadruple Flyaway": [
+    4,
+    0
+   ],
+   "Flyaway Full-In Double Back-Out": [
+    3,
+    1
+   ],
+   "Double Flyaway-In Punch Wall Flip-Out": [
+    3,
+    0
+   ],
+   "Kovac": [
+    1,
+    0
+   ],
+   "Giant Regrab": [
+    0,
+    0
+   ]
+  },
+  "names I cannot turn into counts with confidence": [
+   "Cast Gainer Side Vault",
+   "Two-Step 360 Horizontal Wall Run Gainer",
+   "Inward Tsukahara Double Full"
+  ],
+  "a roll turns the trunk head over heels on the ground": [
+   "Shoulder Roll"
+  ],
+  "second version of a scored scene": [
+   "Straddle Vault, Mesh v1"
+  ]
+ }
+}
