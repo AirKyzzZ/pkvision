@@ -180,6 +180,21 @@ def cmd_search(words: list[str], limit: int, wanted: list[str]) -> None:
         print(" | ".join([entry["name"], entry.get("alias") or "-", entry.get("type") or "-", (entry.get("description") or "-")[:140]]))
 
 
+def vocabulary(entries: list[dict], limit: int) -> list[tuple[str, int, dict]]:
+    held = [(tokens(entry["name"]), entry) for entry in entries]
+    counts: dict[str, int] = {}
+    for words, _ in held:
+        for word in words:
+            counts[word] = counts.get(word, 0) + 1
+    common = sorted(counts, key=lambda word: (-counts[word], word))[:limit]
+    return [(word, counts[word], min((entry for words, entry in held if word in words), key=lambda entry: (len(tokens(entry["name"])), len(entry["name"])))) for word in common]
+
+
+def cmd_vocabulary(limit: int) -> None:
+    for word, count, entry in vocabulary(catalogue(), limit):
+        print(" | ".join([word, f"{count} names", entry["name"], (entry.get("description") or "-")[:160]]))
+
+
 def cmd_show(name: str) -> None:
     entry = index(catalogue()).get(key(name))
     if entry is None:
@@ -222,7 +237,7 @@ def cmd_score(mapping: Path, runs: Path, out: Path, labels_path: Path | None = N
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("cmd", choices=["sample", "pick", "search", "show", "glossary", "score"])
+    parser.add_argument("cmd", choices=["sample", "pick", "search", "show", "glossary", "vocabulary", "score"])
     parser.add_argument("words", nargs="*")
     parser.add_argument("--out", type=Path)
     parser.add_argument("--order", type=Path)
@@ -243,6 +258,8 @@ def main() -> None:
         cmd_search(args.words, args.limit, args.type)
     elif args.cmd == "show":
         cmd_show(" ".join(args.words))
+    elif args.cmd == "vocabulary":
+        cmd_vocabulary(args.limit)
     elif args.cmd == "glossary":
         cmd_glossary(args.words)
     else:

@@ -149,3 +149,10 @@ def test_owner_scores_cover_travel_and_entry_only_where_the_reader_gave_them(tmp
 def test_words_given_after_the_tags_are_searched_and_not_taken_for_tags(entries):
     assert namer.sorted_out(entries, ["Bar", "Flip", "flyaway", "full"]) == (["Bar", "Flip"], ["flyaway", "full"])
     assert namer.sorted_out(entries, []) == ([], [])
+
+
+def test_vocabulary_gives_each_common_word_with_its_simplest_entry(entries):
+    rows = namer.vocabulary(entries, 3)
+    assert [word for word, _, _ in rows][0] == "back"
+    word, count, entry = next(row for row in rows if row[0] == "full")
+    assert count >= 2 and entry["name"] == "Back Full"
