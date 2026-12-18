@@ -23,7 +23,7 @@ Claude Opus 5.5, given only the written readings of the control (no video, no na
 
 ## What it says
 
-- **The reading is the limit, not the naming.** Ten of the twelve names are the same word for word. Where the reading has the twist count wrong (t13, t24), misses how the wall or obstacle is used (t17, t19) or shows no trick (t20, t22), the namer lands where the control did.
+- **The reading is the limit, not the naming.** Nine of the twelve names are the same word for word. Where the reading has the twist count wrong (t13, t24), misses how the wall or obstacle is used (t17, t19) or shows no trick (t20, t22), the namer lands where the control did.
 - **Seeing the frames still helps the name.** On t15 the control named the dismount exactly; from the fields alone (no flip, two twists) the namer went to a butterfly twist. The control's reading had no field for what the trick starts from.
 - **The grammar rule was not enough on t16.** Two laid out flips are `Double Layout` on the site; both the control and the namer chose `Back Layout-In Back-Out`.
 - So the next gain has to come from what the reader sees: larger frames, what the trick starts from as its own field, and the twist count.
