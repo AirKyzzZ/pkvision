@@ -19,3 +19,12 @@
 **Limits:** one reading per clip. Short clips cut by the site, one move each. My count readings come from names. Gemini runs through the Antigravity tool on the owner's account, whose quota may stop the run; what is read by then is reported.
 
 **Cost:** Gemini calls on the owner's account; three Opus 5.5 naming agents, text only, expected 0.45 million tokens as the tool reports them.
+
+## Added on 2026-12-20, before any of the 39 clips was read
+
+The Antigravity tool refused the first call: the account's quota was reached for both Gemini models, so none of the 39 was read. The owner then asked to reach Gemini through his OpenRouter key, with a budget of 7 dollars.
+
+- **Reader:** `google/gemini-helium` on OpenRouter, reasoning effort high, the whole video in one request, the same prompt. As in the earlier OpenRouter probes, the video is slowed ten times because the model samples about one frame per second, and the prompt says so.
+- **Clips:** all 49, the first ten included, so that one reader covers the whole set. The nine readings made through the Antigravity tool stay as they are, and the two readings of those nine clips are compared: it is the first measure of how much one model differs from itself.
+- **The hypothesis and the predictions for the 39 are unchanged.**
+- **Stop:** the run stops by itself when the spend reported by the gateway reaches 6 dollars.
