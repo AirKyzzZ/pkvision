@@ -5,7 +5,8 @@ import json
 import re
 from pathlib import Path
 
-FIELDS = ("flip", "twist", "direction")
+FIELDS = ("flip", "twist", "direction", "travel", "entry")
+WORDED = ("direction", "travel", "entry")
 GROUPS = ("all", "no flip", "one flip", "two flips or more", "with a twist")
 
 
@@ -26,7 +27,7 @@ def groups(truth: dict) -> list[str]:
 def same(field: str, given: object, wanted: object) -> bool:
     if given is None:
         return False
-    if field == "direction":
+    if field in WORDED:
         return str(given).lower() == str(wanted).lower()
     try:
         return float(given) == float(wanted)
@@ -65,11 +66,11 @@ def markdown(manifest: dict, table: dict, notes: dict[str, dict]) -> str:
     part = lambda pair: f"{pair[0]} of {pair[1]}" if pair[1] else "-"
     lines = [f"# {manifest['title']}", "", manifest["about"], "", f"{total} clips. A strategy is scored on the clips it read; compare two strategies only where they read the same clips.", ""]
     for group in GROUPS:
-        lines += [f"## {group.capitalize()}", "", "| Strategy | Clips read | Exact name | Name in its three | Flips | Twists | Rotation |", "|---|---|---|---|---|---|---|"]
+        lines += [f"## {group.capitalize()}", "", "| Strategy | Clips read | Exact name | Name in its three | Flips | Twists | Rotation | Travel | Start |", "|---|---|---|---|---|---|---|---|---|"]
         for strategy, row in table.items():
             line = row[group]
             if line["read"]:
-                lines.append(f"| {strategy} | {line['read']} | {'-' if line['exact'] is None else line['exact']} | {'-' if line['top3'] is None else line['top3']} | {part(line['flip'])} | {part(line['twist'])} | {part(line['direction'])} |")
+                lines.append(f"| {strategy} | {line['read']} | {'-' if line['exact'] is None else line['exact']} | {'-' if line['top3'] is None else line['top3']} | {part(line['flip'])} | {part(line['twist'])} | {part(line['direction'])} | {part(line['travel'])} | {part(line['entry'])} |")
         lines.append("")
     lines += ["## Strategies", ""] + [f"- **{strategy}:** {note.get('what', '')} {note.get('cost', '')}".rstrip() for strategy, note in notes.items()]
     return "\n".join(lines) + "\n"

@@ -31,14 +31,20 @@ def test_a_field_without_truth_is_not_scored_and_a_missing_answer_is_wrong():
 def test_the_board_counts_each_strategy_on_the_clips_it_read():
     results = {"s1": {"a": {"name": "Kong Gainer Full", "flip": 1, "twist": 0, "direction": "backward"}, "b": {"name": "Lazy Vault", "alternates": ["Dash Vault"], "flip": 0, "twist": 0, "direction": "none"}}, "s2": {"c": {"name": "Triple Gaet Pimp"}}}
     table = board(MANIFEST, results)
-    assert table["s1"]["all"] == {"read": 2, "exact": 1, "top3": 2, "flip": [2, 2], "twist": [1, 2], "direction": [2, 2]}
+    assert table["s1"]["all"] == {"read": 2, "exact": 1, "top3": 2, "flip": [2, 2], "twist": [1, 2], "direction": [2, 2], "travel": [0, 0], "entry": [0, 0]}
     assert table["s1"]["with a twist"]["twist"] == [0, 1]
-    assert table["s2"]["all"] == {"read": 1, "exact": 1, "top3": 1, "flip": [0, 0], "twist": [0, 0], "direction": [0, 0]}
+    assert table["s2"]["all"]["flip"] == [0, 0] and table["s2"]["all"]["exact"] == 1
     text = markdown(MANIFEST, table, {"s1": {"what": "first"}, "s2": {}})
-    assert "| s1 | 2 | 1 | 2 | 2 of 2 | 1 of 2 | 2 of 2 |" in text and "| s2 | 1 | 1 | 1 | - | - | - |" in text
+    assert "| s1 | 2 | 1 | 2 | 2 of 2 | 1 of 2 | 2 of 2 | - | - |" in text and "| s2 | 1 | 1 | 1 | - | - | - | - | - |" in text
 
 
 def test_a_strategy_that_gives_no_name_shows_no_name_score():
     table = board(MANIFEST, {"counter": {"a": {"flip": 1, "twist": 1, "direction": "backward"}}})
     assert table["counter"]["all"]["exact"] is None and table["counter"]["all"]["flip"] == [1, 1]
-    assert "| counter | 1 | - | - | 1 of 1 | 1 of 1 | 1 of 1 |" in markdown(MANIFEST, table, {"counter": {}})
+    assert "| counter | 1 | - | - | 1 of 1 | 1 of 1 | 1 of 1 | - | - |" in markdown(MANIFEST, table, {"counter": {}})
+
+
+def test_travel_and_start_are_scored_when_the_truth_has_them():
+    clip = {"id": "x", "name": "Wall cork", "truth": {"flip": 1, "twist": 1, "direction": "backward", "travel": "backward", "entry": "wall"}}
+    row = judged({"name": "wall full", "flip": 1, "twist": 1, "direction": "backward", "travel": "Backward", "entry": "flat ground"}, clip)
+    assert (row["travel"], row["entry"]) == (True, False)
