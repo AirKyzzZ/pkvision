@@ -6,7 +6,7 @@
 
 **Why:** this is the first truth that comes from a judge and the first footage from a real competition: broadcast video at 25 or 50 frames per second, a camera that follows the athlete, corks and twisting doubles. The Construct truth was my reading of names.
 
-**Clips and truth:** `benchmarks/fig_tricks_v1/manifest.json`. 13 of the 20 tricks have a twist, 5 have two flips. The runs are not fully labelled: the owner left out connecting moves, so this scores the tricks he marked, not whether a reader finds every trick of a run.
+**Clips and truth:** `benchmarks/fig_tricks_v1/manifest.json`. 11 of the 20 tricks have a twist, 4 have two flips. The runs are not fully labelled: the owner left out connecting moves, so this scores the tricks he marked, not whether a reader finds every trick of a run.
 
 **Scores:** `scripts/benchmark.py`: flips, twists, rotation, travel, start. Names are in the owner's words and the readers have no catalogue, so names are shown side by side and not scored beyond a word-for-word match.
 
