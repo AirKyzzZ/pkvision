@@ -1,0 +1,65 @@
+{
+ "source": {
+  "url": "https://www.youtube.com/watch?v=QixKd6W4-wI",
+  "channel": "World Gymnastics Channel",
+  "title": "WATANABE Takeo (JPN) - 2022 Parkour Worlds, Tokyo (JPN) Qualification Parkour Freestyle Run 1",
+  "uploaded": "20221017",
+  "seconds": 99,
+  "fps": 25,
+  "height": 1080
+ },
+ "labelled_by": "the owner, 2026-12-21",
+ "complete": false,
+ "view": "front",
+ "judges_score": null,
+ "tricks": [
+  {
+   "start": 8.05,
+   "end": 10.24,
+   "name": "Triple Cork",
+   "flip": 1.0,
+   "twist": 3.0,
+   "rotation": "backward",
+   "travel": "backward",
+   "entry": "ledge or drop",
+   "landing": "step or hop",
+   "note": ""
+  },
+  {
+   "start": 36.26,
+   "end": 37.53,
+   "name": "Double Cork",
+   "flip": 1.0,
+   "twist": 2.0,
+   "rotation": "backward",
+   "travel": "sideways",
+   "entry": "ledge or drop",
+   "landing": "step or hop",
+   "note": ""
+  },
+  {
+   "start": 42.8,
+   "end": 43.9,
+   "name": "A twist",
+   "flip": 1.0,
+   "twist": 0.5,
+   "rotation": "forward",
+   "travel": "forward",
+   "entry": "ledge or drop",
+   "landing": "clean",
+   "note": ""
+  },
+  {
+   "start": 66.5,
+   "end": 68.03,
+   "name": "Double Cork",
+   "flip": 1.0,
+   "twist": 2.0,
+   "rotation": "backward",
+   "travel": "sideways",
+   "entry": "ledge or drop",
+   "landing": "clean",
+   "note": ""
+  }
+ ]
+}

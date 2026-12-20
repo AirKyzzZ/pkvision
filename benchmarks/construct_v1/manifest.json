@@ -1,0 +1,781 @@
+{
+ "title": "Construct v1: one named parkour move per clip",
+ "about": "49 source videos from Parkour Theory's Construct (https://construct.parkourtheory.com, credit: Parkour Theory), fetched on 2026-12-20. The videos are not in this repository. Truth for the name is the site's name. Truth for flips, twists and rotation is Claude's reading of the name, written before any count, for the names that can be read with confidence; the owner's labels will replace it. Clips are short, cut by the site, mostly 30 frames per second, one camera.",
+ "truth_sources": [
+  "docs/science-superpowers/questions/2026-12-16-construct-skeleton-counts-truth.json",
+  "docs/science-superpowers/questions/2026-12-18-construct-new-scenes-truth.json"
+ ],
+ "clips": [
+  {
+   "id": "c01",
+   "name": "Reverse Vault",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "c478a6b8",
+   "scene_made_by": "agent",
+   "frames": 32,
+   "fps": 29.97,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 0,
+    "twist": 1,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c02",
+   "name": "One-Step 360 Horizontal Wall Run Precision",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "0574663e",
+   "scene_made_by": "agent",
+   "frames": 97,
+   "fps": 30,
+   "width": 720,
+   "height": 960,
+   "truth": {
+    "flip": 0,
+    "twist": 1,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c03",
+   "name": "Double Flyaway Catch",
+   "in_catalogue": true,
+   "category": "Bar",
+   "scene": "626db7b2",
+   "scene_made_by": "hand",
+   "frames": 98,
+   "fps": 30,
+   "width": 480,
+   "height": 852,
+   "truth": {
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c04",
+   "name": "Gaet Pimp Full-In Back-Out",
+   "in_catalogue": true,
+   "category": "Beam",
+   "scene": "515b6340",
+   "scene_made_by": "agent",
+   "frames": 81,
+   "fps": 30,
+   "width": 720,
+   "height": 960,
+   "truth": {
+    "flip": 2,
+    "twist": 1,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c05",
+   "name": "Two-Step 360 Horizontal Wall Run",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "e3d729b5",
+   "scene_made_by": "agent",
+   "frames": 30,
+   "fps": 30,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 0,
+    "twist": 1,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c06",
+   "name": "Cast Gainer",
+   "in_catalogue": true,
+   "category": "Bar",
+   "scene": "3b523095",
+   "scene_made_by": "agent",
+   "frames": 103,
+   "fps": 29.97,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c07",
+   "name": "Kong Gainer Full",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "2732694e",
+   "scene_made_by": "agent",
+   "frames": 40,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 1,
+    "twist": 1,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c08",
+   "name": "Precision",
+   "in_catalogue": true,
+   "category": "Beam",
+   "scene": "48941480",
+   "scene_made_by": "agent",
+   "frames": 65,
+   "fps": 29.97,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c09",
+   "name": "Triple Back Flip",
+   "in_catalogue": true,
+   "category": "Flip",
+   "scene": "58b82d73",
+   "scene_made_by": "agent",
+   "frames": 137,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 3,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c10",
+   "name": "Triple Side Flip",
+   "in_catalogue": true,
+   "category": "Flip",
+   "scene": "a14e86e8",
+   "scene_made_by": "agent",
+   "frames": 92,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 3,
+    "twist": 0,
+    "direction": "side"
+   }
+  },
+  {
+   "id": "c11",
+   "name": "Double Flyaway-In Punch Wall Flip-Out",
+   "in_catalogue": false,
+   "category": "Bar",
+   "scene": "2f5d7bdc",
+   "scene_made_by": "agent",
+   "frames": 127,
+   "fps": 30,
+   "width": 480,
+   "height": 852,
+   "truth": {
+    "flip": 3,
+    "twist": 0
+   }
+  },
+  {
+   "id": "c12",
+   "name": "Standing Double Back",
+   "in_catalogue": false,
+   "category": "Flip",
+   "scene": "bfb95258",
+   "scene_made_by": "agent",
+   "frames": 164,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 2,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c13",
+   "name": "Three-Step Ceiling Wall Flip Two-Step Walkdown",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "103b3c19",
+   "scene_made_by": "agent",
+   "frames": 70,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c14",
+   "name": "Horizontal Wall Run",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "58957fd9",
+   "scene_made_by": "agent",
+   "frames": 34,
+   "fps": 29.97,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c15",
+   "name": "Corkscrew Counter Full-In Back-Out",
+   "in_catalogue": true,
+   "category": "Flip",
+   "scene": "21e76758",
+   "scene_made_by": "agent",
+   "frames": 79,
+   "fps": 30,
+   "width": 480,
+   "height": 852,
+   "truth": {}
+  },
+  {
+   "id": "c16",
+   "name": "Triple Gaet Pimp",
+   "in_catalogue": false,
+   "category": "Beam",
+   "scene": "072e8a4c",
+   "scene_made_by": "agent",
+   "frames": 93,
+   "fps": 30,
+   "width": 1080,
+   "height": 1920,
+   "truth": {}
+  },
+  {
+   "id": "c17",
+   "name": "Triple Safety Vault",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "958ee86d",
+   "scene_made_by": "agent",
+   "frames": 61,
+   "fps": 29.97,
+   "width": 1280,
+   "height": 720,
+   "truth": {}
+  },
+  {
+   "id": "c18",
+   "name": "Straddle Vault",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "17fad32e",
+   "scene_made_by": "agent",
+   "frames": 28,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c19",
+   "name": "Back Full Snapu",
+   "in_catalogue": false,
+   "category": "Flip",
+   "scene": "9be7a61e",
+   "scene_made_by": "agent",
+   "frames": 35,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {}
+  },
+  {
+   "id": "c20",
+   "name": "Cork Zero",
+   "in_catalogue": true,
+   "category": "Flip",
+   "scene": "cacaa0ee",
+   "scene_made_by": "agent",
+   "frames": 83,
+   "fps": 30,
+   "width": 960,
+   "height": 720,
+   "truth": {}
+  },
+  {
+   "id": "c21",
+   "name": "Flyaway Full-In Double Back-Out",
+   "in_catalogue": true,
+   "category": "Bar",
+   "scene": "3e8465a5",
+   "scene_made_by": "agent",
+   "frames": 82,
+   "fps": 29.97,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 3,
+    "twist": 1
+   }
+  },
+  {
+   "id": "c22",
+   "name": "Two-Step 360 Horizontal Wall Run Gainer",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "4db73f0b",
+   "scene_made_by": "agent",
+   "frames": 68,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {}
+  },
+  {
+   "id": "c23",
+   "name": "Swing Castaway Stall Layout",
+   "in_catalogue": true,
+   "category": "Bar",
+   "scene": "b3fe1ca9",
+   "scene_made_by": "agent",
+   "frames": 74,
+   "fps": 30,
+   "width": 480,
+   "height": 852,
+   "truth": {}
+  },
+  {
+   "id": "c24",
+   "name": "Slant Kong Gainer",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "57930417",
+   "scene_made_by": "agent",
+   "frames": 43,
+   "fps": 29.97,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c25",
+   "name": "Raiz Twist Dismount",
+   "in_catalogue": true,
+   "category": "Flip",
+   "scene": "8352f5e2",
+   "scene_made_by": "agent",
+   "frames": 58,
+   "fps": 29.97,
+   "width": 1280,
+   "height": 720,
+   "truth": {}
+  },
+  {
+   "id": "c26",
+   "name": "Safety Vault",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "2c137795",
+   "scene_made_by": "agent",
+   "frames": 29,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c27",
+   "name": "Giant Regrab",
+   "in_catalogue": false,
+   "category": "Bar",
+   "scene": "4a07bad7",
+   "scene_made_by": "agent",
+   "frames": 142,
+   "fps": 30,
+   "width": 1080,
+   "height": 1920,
+   "truth": {
+    "flip": 0,
+    "twist": 0
+   }
+  },
+  {
+   "id": "c28",
+   "name": "Shoulder Roll",
+   "in_catalogue": true,
+   "category": "Roll",
+   "scene": "e6c7f116",
+   "scene_made_by": "agent",
+   "frames": 27,
+   "fps": 23.976,
+   "width": 1920,
+   "height": 1080,
+   "truth": {}
+  },
+  {
+   "id": "c29",
+   "name": "Back Double Full-In Full-Out",
+   "in_catalogue": false,
+   "category": "Flip",
+   "scene": "ca91f335",
+   "scene_made_by": "hand",
+   "frames": 63,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {}
+  },
+  {
+   "id": "c30",
+   "name": "Cast Gainer Side Vault",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "55a883d6",
+   "scene_made_by": "agent",
+   "frames": 71,
+   "fps": 30,
+   "width": 1280,
+   "height": 720,
+   "truth": {}
+  },
+  {
+   "id": "c31",
+   "name": "Wall Gainer Unwind Half",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "75cb944d",
+   "scene_made_by": "agent",
+   "frames": 57,
+   "fps": 30,
+   "width": 480,
+   "height": 852,
+   "truth": {
+    "flip": 1,
+    "twist": 0.5,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c32",
+   "name": "Double Kong Precision",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "64f25432",
+   "scene_made_by": "agent",
+   "frames": 51,
+   "fps": 29.97,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c33",
+   "name": "Dash Vault",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "80073159",
+   "scene_made_by": "agent",
+   "frames": 51,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c34",
+   "name": "Triple Flyaway",
+   "in_catalogue": true,
+   "category": "Bar",
+   "scene": "59ec5b75",
+   "scene_made_by": "agent",
+   "frames": 81,
+   "fps": 30,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 3,
+    "twist": 0
+   }
+  },
+  {
+   "id": "c35",
+   "name": "Gargoyle Gainer Full",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "9fcf3d1c",
+   "scene_made_by": "agent",
+   "frames": 60,
+   "fps": 30,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 1,
+    "twist": 1,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c36",
+   "name": "Lazy Vault",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "63288d67",
+   "scene_made_by": "agent",
+   "frames": 70,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c37",
+   "name": "Tic Tac",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "c9479a29",
+   "scene_made_by": "agent",
+   "frames": 36,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c38",
+   "name": "Wall Corkscrew-In Arabian Dive Roll-Out",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "edfcc4a9",
+   "scene_made_by": "agent",
+   "frames": 80,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {}
+  },
+  {
+   "id": "c39",
+   "name": "270 Hurdle Glitch Gainer",
+   "in_catalogue": false,
+   "category": "Wall",
+   "scene": "1f02ca1a",
+   "scene_made_by": "hand",
+   "frames": 89,
+   "fps": 30,
+   "width": 1080,
+   "height": 1350,
+   "truth": {}
+  },
+  {
+   "id": "c40",
+   "name": "Quadruple Flyaway",
+   "in_catalogue": true,
+   "category": "Bar",
+   "scene": "8b3f4af0",
+   "scene_made_by": "agent",
+   "frames": 91,
+   "fps": 30,
+   "width": 480,
+   "height": 852,
+   "truth": {
+    "flip": 4,
+    "twist": 0
+   }
+  },
+  {
+   "id": "c41",
+   "name": "One-Hand Reverse",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "6dcbe530",
+   "scene_made_by": "agent",
+   "frames": 81,
+   "fps": 29.97,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 0,
+    "twist": 1,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c42",
+   "name": "Wall Gainer",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "a3436243",
+   "scene_made_by": "agent",
+   "frames": 43,
+   "fps": 23.976,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c43",
+   "name": "Double Gaet Pimp",
+   "in_catalogue": true,
+   "category": "Beam",
+   "scene": "01171582",
+   "scene_made_by": "agent",
+   "frames": 83,
+   "fps": 30,
+   "width": 480,
+   "height": 852,
+   "truth": {}
+  },
+  {
+   "id": "c44",
+   "name": "Kong Vault",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "e4dd5900",
+   "scene_made_by": "agent",
+   "frames": 65,
+   "fps": 25,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c45",
+   "name": "Kovac",
+   "in_catalogue": true,
+   "category": "Bar",
+   "scene": "1dad3f22",
+   "scene_made_by": "agent",
+   "frames": 64,
+   "fps": 30,
+   "width": 480,
+   "height": 852,
+   "truth": {
+    "flip": 1,
+    "twist": 0
+   }
+  },
+  {
+   "id": "c46",
+   "name": "Speed Vault",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "ed1fd0ce",
+   "scene_made_by": "agent",
+   "frames": 37,
+   "fps": 29.97,
+   "width": 1280,
+   "height": 720,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c47",
+   "name": "Thief Vault",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "5d3b576a",
+   "scene_made_by": "agent",
+   "frames": 34,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 0,
+    "twist": 0,
+    "direction": "none"
+   }
+  },
+  {
+   "id": "c48",
+   "name": "Kong Gainer Precision",
+   "in_catalogue": true,
+   "category": "Vault",
+   "scene": "c685e309",
+   "scene_made_by": "agent",
+   "frames": 60,
+   "fps": 30,
+   "width": 480,
+   "height": 852,
+   "truth": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  },
+  {
+   "id": "c49",
+   "name": "EW Gainer",
+   "in_catalogue": true,
+   "category": "Wall",
+   "scene": "b851b5cf",
+   "scene_made_by": "agent",
+   "frames": 48,
+   "fps": 30,
+   "width": 1920,
+   "height": 1080,
+   "truth": {
+    "flip": 1,
+    "twist": 0,
+    "direction": "backward"
+   }
+  }
+ ]
+}

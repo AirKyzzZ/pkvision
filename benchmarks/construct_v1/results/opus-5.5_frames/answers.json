@@ -1,0 +1,142 @@
+{
+ "c01": {
+  "name": "Side Vault",
+  "alternates": [
+   "Lazy Vault",
+   "Speed Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "sideways",
+  "approach": "run, two-hand plant on the end of a waist-high wall",
+  "confidence": "medium"
+ },
+ "c02": {
+  "name": "360 Precision",
+  "alternates": [
+   "Stride 360 Precision",
+   "540 Precision"
+  ],
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "entry": "flat ground",
+  "travel": "forward",
+  "approach": "run along a low block, one-foot stride take-off from its top",
+  "confidence": "high"
+ },
+ "c03": {
+  "name": "Reverse Lache",
+  "alternates": [
+   "Lache Catch",
+   "Dive Catch Reverse Giant"
+  ],
+  "flip": 0.5,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "backward",
+  "approach": "handstand on the low bar, drop into a full backward giant swing",
+  "confidence": "low"
+ },
+ "c04": {
+  "name": "Hang Castaway Double Back",
+  "alternates": [
+   "Hang Castaway Stall Back",
+   "Wall Double Back"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "backward",
+  "approach": "standing on a high ledge, jump to hang from the top of a taller block, feet brought up onto its face (cast)",
+  "confidence": "low"
+ },
+ "c05": {
+  "name": "Front Flip",
+  "alternates": [
+   "Webster Front",
+   "Dive Front Flip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "flat ground",
+  "travel": "forward",
+  "approach": "drop off a rounded block at the start of the clip, land, then a short run and a one-foot stride take-off",
+  "confidence": "low"
+ },
+ "c06": {
+  "name": "Standing Cast Gainer",
+  "alternates": [
+   "Cast Gainer",
+   "Monkey Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "standing behind a waist-high wall, hands on top, cast (legs kicked up high behind) then legs pulled through between the arms",
+  "confidence": "high"
+ },
+ "c07": {
+  "name": "Gainer",
+  "alternates": [
+   "Running Gainer",
+   "Back Flip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "a few steps along the top of a high block, two-foot jump off its edge",
+  "confidence": "medium"
+ },
+ "c08": {
+  "name": "Precision",
+  "alternates": [
+   "Stride Precision",
+   "Hurdle Precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "other",
+  "travel": "forward",
+  "approach": "standing on the edge of a low wall, arm swings and a crouch, two-foot standing jump",
+  "confidence": "high"
+ },
+ "c09": {
+  "name": "Triple Back Flip",
+  "alternates": [
+   "Double Back Flip",
+   "Back Flip"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "backward",
+  "approach": "standing on the top edge of a high wall above a sand pit, arm swings and a crouch",
+  "confidence": "medium"
+ },
+ "c10": {
+  "name": "Triple Side Flip",
+  "alternates": [
+   "Double Side Flip",
+   "Side Flip"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "side",
+  "entry": "ledge or drop",
+  "travel": "sideways",
+  "approach": "run, step up onto a concrete barrier on top of the seawall, turn to face the sea, side set off the top",
+  "confidence": "high"
+ }
+}

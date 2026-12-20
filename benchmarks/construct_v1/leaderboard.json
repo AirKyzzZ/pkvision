@@ -1,0 +1,1018 @@
+{
+ "gemini-helium_video": {
+  "all": {
+   "read": 49,
+   "exact": 5,
+   "top3": 10,
+   "flip": [
+    31,
+    35
+   ],
+   "twist": [
+    28,
+    35
+   ],
+   "direction": [
+    24,
+    29
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 16,
+   "exact": 5,
+   "top3": 8,
+   "flip": [
+    15,
+    16
+   ],
+   "twist": [
+    15,
+    16
+   ],
+   "direction": [
+    15,
+    15
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 10,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    9,
+    10
+   ],
+   "twist": [
+    6,
+    10
+   ],
+   "direction": [
+    5,
+    9
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 9,
+   "exact": 0,
+   "top3": 1,
+   "flip": [
+    7,
+    9
+   ],
+   "twist": [
+    7,
+    9
+   ],
+   "direction": [
+    4,
+    5
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 9,
+   "exact": 1,
+   "top3": 1,
+   "flip": [
+    9,
+    9
+   ],
+   "twist": [
+    5,
+    9
+   ],
+   "direction": [
+    7,
+    8
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
+ "gemini-helium_video+opus-5.5_namer": {
+  "all": {
+   "read": 49,
+   "exact": 15,
+   "top3": 25,
+   "flip": [
+    31,
+    35
+   ],
+   "twist": [
+    28,
+    35
+   ],
+   "direction": [
+    24,
+    29
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 16,
+   "exact": 8,
+   "top3": 14,
+   "flip": [
+    15,
+    16
+   ],
+   "twist": [
+    15,
+    16
+   ],
+   "direction": [
+    15,
+    15
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 10,
+   "exact": 2,
+   "top3": 4,
+   "flip": [
+    9,
+    10
+   ],
+   "twist": [
+    6,
+    10
+   ],
+   "direction": [
+    5,
+    9
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 9,
+   "exact": 3,
+   "top3": 5,
+   "flip": [
+    7,
+    9
+   ],
+   "twist": [
+    7,
+    9
+   ],
+   "direction": [
+    4,
+    5
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 9,
+   "exact": 2,
+   "top3": 4,
+   "flip": [
+    9,
+    9
+   ],
+   "twist": [
+    5,
+    9
+   ],
+   "direction": [
+    7,
+    8
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
+ "gemini-helium_video_agy": {
+  "all": {
+   "read": 9,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    8,
+    9
+   ],
+   "twist": [
+    7,
+    9
+   ],
+   "direction": [
+    7,
+    9
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 3,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    2,
+    3
+   ],
+   "twist": [
+    2,
+    3
+   ],
+   "direction": [
+    2,
+    3
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 2,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    2,
+    2
+   ],
+   "twist": [
+    2,
+    2
+   ],
+   "direction": [
+    2,
+    2
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 4,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    4,
+    4
+   ],
+   "twist": [
+    3,
+    4
+   ],
+   "direction": [
+    3,
+    4
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 4,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    3,
+    4
+   ],
+   "twist": [
+    2,
+    4
+   ],
+   "direction": [
+    2,
+    4
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
+ "gemini-helium_video_agy+opus-5.5_namer": {
+  "all": {
+   "read": 9,
+   "exact": 5,
+   "top3": 5,
+   "flip": [
+    8,
+    9
+   ],
+   "twist": [
+    7,
+    9
+   ],
+   "direction": [
+    7,
+    9
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 3,
+   "exact": 2,
+   "top3": 2,
+   "flip": [
+    2,
+    3
+   ],
+   "twist": [
+    2,
+    3
+   ],
+   "direction": [
+    2,
+    3
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 2,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    2,
+    2
+   ],
+   "twist": [
+    2,
+    2
+   ],
+   "direction": [
+    2,
+    2
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 4,
+   "exact": 3,
+   "top3": 3,
+   "flip": [
+    4,
+    4
+   ],
+   "twist": [
+    3,
+    4
+   ],
+   "direction": [
+    3,
+    4
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 4,
+   "exact": 1,
+   "top3": 1,
+   "flip": [
+    3,
+    4
+   ],
+   "twist": [
+    2,
+    4
+   ],
+   "direction": [
+    2,
+    4
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
+ "opus-5.5_frames": {
+  "all": {
+   "read": 10,
+   "exact": 3,
+   "top3": 4,
+   "flip": [
+    8,
+    10
+   ],
+   "twist": [
+    6,
+    10
+   ],
+   "direction": [
+    9,
+    10
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 4,
+   "exact": 1,
+   "top3": 1,
+   "flip": [
+    3,
+    4
+   ],
+   "twist": [
+    2,
+    4
+   ],
+   "direction": [
+    3,
+    4
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 2,
+   "exact": 0,
+   "top3": 1,
+   "flip": [
+    2,
+    2
+   ],
+   "twist": [
+    1,
+    2
+   ],
+   "direction": [
+    2,
+    2
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 4,
+   "exact": 2,
+   "top3": 2,
+   "flip": [
+    3,
+    4
+   ],
+   "twist": [
+    3,
+    4
+   ],
+   "direction": [
+    4,
+    4
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 5,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    4,
+    5
+   ],
+   "twist": [
+    1,
+    5
+   ],
+   "direction": [
+    4,
+    5
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
+ "qwen4-35b-a3b_video": {
+  "all": {
+   "read": 48,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    18,
+    34
+   ],
+   "twist": [
+    25,
+    34
+   ],
+   "direction": [
+    20,
+    28
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 16,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    9,
+    16
+   ],
+   "twist": [
+    12,
+    16
+   ],
+   "direction": [
+    9,
+    15
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 9,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    9,
+    9
+   ],
+   "twist": [
+    6,
+    9
+   ],
+   "direction": [
+    7,
+    8
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 9,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    0,
+    9
+   ],
+   "twist": [
+    7,
+    9
+   ],
+   "direction": [
+    4,
+    5
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 9,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    5,
+    9
+   ],
+   "twist": [
+    0,
+    9
+   ],
+   "direction": [
+    6,
+    8
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
+ "qwen4-max_video": {
+  "all": {
+   "read": 44,
+   "exact": 3,
+   "top3": 3,
+   "flip": [
+    25,
+    31
+   ],
+   "twist": [
+    24,
+    31
+   ],
+   "direction": [
+    21,
+    26
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 14,
+   "exact": 3,
+   "top3": 3,
+   "flip": [
+    12,
+    14
+   ],
+   "twist": [
+    12,
+    14
+   ],
+   "direction": [
+    12,
+    14
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 8,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    8,
+    8
+   ],
+   "twist": [
+    5,
+    8
+   ],
+   "direction": [
+    6,
+    7
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 9,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    5,
+    9
+   ],
+   "twist": [
+    7,
+    9
+   ],
+   "direction": [
+    3,
+    5
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 9,
+   "exact": 0,
+   "top3": 0,
+   "flip": [
+    7,
+    9
+   ],
+   "twist": [
+    2,
+    9
+   ],
+   "direction": [
+    6,
+    8
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
+ "skeleton-counter_on-site-skeletons": {
+  "all": {
+   "read": 48,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    26,
+    35
+   ],
+   "twist": [
+    32,
+    35
+   ],
+   "direction": [
+    25,
+    29
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 16,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    13,
+    16
+   ],
+   "twist": [
+    16,
+    16
+   ],
+   "direction": [
+    14,
+    15
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 10,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    9,
+    10
+   ],
+   "twist": [
+    8,
+    10
+   ],
+   "direction": [
+    7,
+    9
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 9,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    4,
+    9
+   ],
+   "twist": [
+    8,
+    9
+   ],
+   "direction": [
+    4,
+    5
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 9,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    7,
+    9
+   ],
+   "twist": [
+    8,
+    9
+   ],
+   "direction": [
+    7,
+    8
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ }
+}

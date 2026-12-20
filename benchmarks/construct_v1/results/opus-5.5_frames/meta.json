@@ -1,0 +1,4 @@
+{
+ "what": "Claude Opus 5.5 reads sampled frames with the read-trick skill and names from the catalogue itself.",
+ "cost": "About 39,000 tool-reported Claude tokens a clip."
+}

@@ -1,0 +1,4 @@
+{
+ "what": "Qwen4-35B-A3B (open weights) gets the whole slowed clip through OpenRouter, no catalogue.",
+ "cost": "Well under a cent a clip."
+}

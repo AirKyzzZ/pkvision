@@ -1,0 +1,688 @@
+{
+ "c01": {
+  "name": "reverse vault",
+  "alternates": [
+   "turn vault",
+   "side vault"
+  ],
+  "flip": 0,
+  "twist": 0.5,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short run-up from the right toward the low concrete wall",
+  "confidence": "medium"
+ },
+ "c02": {
+  "name": "tic tac 360 precision",
+  "alternates": [
+   "tic tac 360",
+   "wall kick 360 precision"
+  ],
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "entry": "wall",
+  "travel": "sideways",
+  "approach": "running along a low concrete ledge and jumping onto the slanted brick wall",
+  "confidence": "high"
+ },
+ "c03": {
+  "name": "double backflip lache",
+  "alternates": [
+   "double flyaway to bar",
+   "double back lache"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "handstand cast into a large swing on the first bar",
+  "confidence": "high"
+ },
+ "c04": {
+  "name": "double backflip",
+  "alternates": [
+   "double gainer",
+   "double back"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "standing squat and jump from the platform edge",
+  "confidence": "medium"
+ },
+ "c05": {
+  "name": "wall 360",
+  "alternates": [
+   "360 wall spin",
+   "wall pop 360"
+  ],
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "entry": "wall",
+  "travel": "sideways",
+  "approach": "running along a steep curved wall",
+  "confidence": "low"
+ },
+ "c06": {
+  "name": "standing kong gainer",
+  "alternates": [
+   "monkey gainer",
+   "kong backflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "standing still behind the wall with hands placed on top, kicking legs up behind",
+  "confidence": "high"
+ },
+ "c07": {
+  "name": "gainer full",
+  "alternates": [
+   "gainer 360",
+   "back full off a ledge"
+  ],
+  "flip": 1,
+  "twist": 1,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "steps toward the edge of the high concrete ledge",
+  "confidence": "medium"
+ },
+ "c08": {
+  "name": "standing precision jump",
+  "alternates": [
+   "precision jump",
+   "broad jump precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "wall",
+  "travel": "forward",
+  "approach": "standing still on the wall edge, squatting and swinging arms",
+  "confidence": "high"
+ },
+ "c09": {
+  "name": "triple backflip off a ledge",
+  "alternates": [
+   "triple back tuck",
+   "triple back"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "backward",
+  "approach": "steps backward to the ledge edge, pauses, crouches with an arm swing",
+  "confidence": "high"
+ },
+ "c10": {
+  "name": "triple front flip",
+  "alternates": [
+   "triple front tuck",
+   "drop triple front flip"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "run-up jumping onto a wooden ramp leaned against a ledge",
+  "confidence": "high"
+ },
+ "c11": {
+  "name": "tucked triple flyaway",
+  "alternates": [
+   "triple back off bar",
+   "two-and-a-half flyaway"
+  ],
+  "flip": 2.5,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "cast swing from atop high scaffolding bar into under-bar swing",
+  "confidence": "medium"
+ },
+ "c12": {
+  "name": "standing double backflip",
+  "alternates": [
+   "standing double back tuck",
+   "standing double back somersault"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "flat ground",
+  "travel": "on the spot",
+  "approach": "standing facing camera, small adjustment step into a two-foot countermovement jump",
+  "confidence": "high"
+ },
+ "c13": {
+  "name": "loop-the-loop run",
+  "alternates": [
+   "human loop-the-loop",
+   "360 wall loop run"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "other",
+  "travel": "forward",
+  "approach": "sprinting from the right into the bottom of a circular loop",
+  "confidence": "high"
+ },
+ "c14": {
+  "name": "tic tac",
+  "alternates": [
+   "wall stride",
+   "wall kick"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "wall",
+  "travel": "forward",
+  "approach": "short diagonal run-up, jumping off the ground toward the wall",
+  "confidence": "high"
+ },
+ "c15": {
+  "name": "full-in double back",
+  "alternates": [
+   "double backflip with a full twist",
+   "double back full"
+  ],
+  "flip": 2,
+  "twist": 1,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "standing setup on the ledge edge, two-foot takeoff",
+  "confidence": "medium"
+ },
+ "c16": {
+  "name": "triple kong gainer",
+  "alternates": [
+   "triple kash gainer",
+   "triple dash gainer"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short run-up along the elevated platform toward the tall black block",
+  "confidence": "high"
+ },
+ "c17": {
+  "name": "double speed vault",
+  "alternates": [
+   "speed vault to step vault",
+   "gap speed vault transfer"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "climbs over first brick wall and jumps across the first gap",
+  "confidence": "medium"
+ },
+ "c18": {
+  "name": "straddle vault",
+  "alternates": [
+   "leapfrog",
+   "split vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "run-up with single-foot take-off",
+  "confidence": "high"
+ },
+ "c19": {
+  "name": "double full",
+  "alternates": [
+   "dub cork",
+   "backflip 2.5 twist"
+  ],
+  "flip": 1,
+  "twist": 2,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "sideways",
+  "approach": "pivots out of a crouch at the ledge edge and jumps off",
+  "confidence": "medium"
+ },
+ "c20": {
+  "name": "standing gainer tuck off a drop",
+  "alternates": [
+   "drop gainer",
+   "gainer backflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "standing takeoff from the ledge with a knee bend and arm swing",
+  "confidence": "high"
+ },
+ "c21": {
+  "name": "tucked triple flyaway",
+  "alternates": [
+   "triple backflip dismount",
+   "triple back tuck off bar"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "backward",
+  "approach": "giant swing on a high bar",
+  "confidence": "high"
+ },
+ "c22": {
+  "name": "wall sideflip",
+  "alternates": [
+   "wall flip",
+   "wall frontflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "side",
+  "entry": "wall",
+  "travel": "sideways",
+  "approach": "run up to the sloped wall, jump onto it, and spin 180 degrees to face away from the wall",
+  "confidence": "medium"
+ },
+ "c23": {
+  "name": "flyaway tuck",
+  "alternates": [
+   "bar backflip",
+   "laché backflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "backward",
+  "approach": "Starts hanging from the bar with feet on the brick wall behind him, then swings down and forward under the bar",
+  "confidence": "high"
+ },
+ "c24": {
+  "name": "reverse vault flip",
+  "alternates": [
+   "vault sideflip",
+   "palm flip"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "side",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "runs straight at the low wall and jumps to place both hands on top",
+  "confidence": "medium"
+ },
+ "c25": {
+  "name": "butterfly twist 540 (1.5 b-twist) off drop",
+  "alternates": [
+   "b-twist (butterfly twist)",
+   "double b-twist (under-rotated)"
+  ],
+  "flip": 0,
+  "twist": 1.5,
+  "direction": "none",
+  "entry": "ledge or drop",
+  "travel": "sideways",
+  "approach": "short run-up and dip setup across the top of the box",
+  "confidence": "medium"
+ },
+ "c26": {
+  "name": "speed vault drop",
+  "alternates": [
+   "safety vault",
+   "lazy vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "approaches the ledge from the upper level toward the camera",
+  "confidence": "medium"
+ },
+ "c27": {
+  "name": "Layout Tkatchev (Straight Tkatchev)",
+  "alternates": [
+   "Tkatchev",
+   "Stretched Tkatchev"
+  ],
+  "flip": 0.5,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "two backward giant swings on high bar",
+  "confidence": "high"
+ },
+ "c28": {
+  "name": "parkour roll",
+  "alternates": [
+   "shoulder roll",
+   "forward roll"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "flat ground",
+  "travel": "forward",
+  "approach": "standing lunge and forward reach into the grass",
+  "confidence": "high"
+ },
+ "c29": {
+  "name": "double front flip",
+  "alternates": [
+   "double front tuck",
+   "double front off ledge"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "steps and jumps forward off a stone ledge",
+  "confidence": "medium"
+ },
+ "c30": {
+  "name": "speed vault to gainer",
+  "alternates": [
+   "speed vault back tuck",
+   "lazy vault gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "sideways",
+  "approach": "running approach towards the vaulting table",
+  "confidence": "medium"
+ },
+ "c31": {
+  "name": "wall flip half twist",
+  "alternates": [
+   "wall backflip 180",
+   "wall flash"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "forward",
+  "entry": "wall",
+  "travel": "backward",
+  "approach": "short run-up onto flat mat, stepping onto angled wall mat with right foot",
+  "confidence": "medium"
+ },
+ "c32": {
+  "name": "Double Kong Precision",
+  "alternates": [
+   "Double Cat Pass Precision",
+   "Double Kong Vault to Precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "two-foot takeoff from flat ground",
+  "confidence": "high"
+ },
+ "c33": {
+  "name": "dash vault",
+  "alternates": [
+   "dash",
+   "lazy vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "running straight at the wall, single-leg takeoff",
+  "confidence": "high"
+ },
+ "c34": {
+  "name": "triple tuck flyaway",
+  "alternates": [
+   "triple flyaway",
+   "triple backflip dismount"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "high bar tap swing",
+  "confidence": "high"
+ },
+ "c35": {
+  "name": "wall gainer",
+  "alternates": [
+   "castaway",
+   "drop backflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "forward",
+  "approach": "drops from sitting on ledge into hand hang",
+  "confidence": "medium"
+ },
+ "c36": {
+  "name": "dash vault drop",
+  "alternates": [
+   "dash drop",
+   "lazy vault drop"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "steps forward on the upper platform and jumps feet-first toward the rail",
+  "confidence": "medium"
+ },
+ "c37": {
+  "name": "tic-tac to precision",
+  "alternates": [
+   "tic-tac",
+   "wall kick to precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "wall",
+  "travel": "sideways",
+  "approach": "running toward the stone wall",
+  "confidence": "medium"
+ },
+ "c38": {
+  "name": "wall double flip with 1.5 twist (attempted)",
+  "alternates": [
+   "wall double back half-in",
+   "wall full into front flip"
+  ],
+  "flip": 2,
+  "twist": 1.5,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "backward",
+  "approach": "runs toward the angled wall mat and kicks off it with his left foot",
+  "confidence": "low"
+ },
+ "c39": {
+  "name": "Off-axis back full",
+  "alternates": [
+   "Side full",
+   "Cork (corkscrew) off ledge"
+  ],
+  "flip": 1,
+  "twist": 1,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "sideways",
+  "approach": "runs forward and pivots at the edge into the jump",
+  "confidence": "medium"
+ },
+ "c40": {
+  "name": "3.5 lache gainer tuck",
+  "alternates": [
+   "triple-and-a-half flyaway",
+   "triple-and-a-half gainer off bar"
+  ],
+  "flip": 3.5,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "jumps to the bar and swings forward into a lache",
+  "confidence": "high"
+ },
+ "c41": {
+  "name": "one-handed reverse vault",
+  "alternates": [
+   "reverse vault",
+   "one-handed palm spin"
+  ],
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short jog straight toward the stone block",
+  "confidence": "medium"
+ },
+ "c42": {
+  "name": "wall front flip half twist",
+  "alternates": [
+   "wall flip half",
+   "wall front half"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "forward",
+  "entry": "wall",
+  "travel": "backward",
+  "approach": "runs straight toward the brick wall",
+  "confidence": "medium"
+ },
+ "c43": {
+  "name": "double palm flip",
+  "alternates": [
+   "double wall flip",
+   "double back tuck off obstacle"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "backward",
+  "approach": "run-up on grass toward the box",
+  "confidence": "medium"
+ },
+ "c44": {
+  "name": "kong vault drop",
+  "alternates": [
+   "cat pass",
+   "dive kong"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "running approach with a split-step dive",
+  "confidence": "high"
+ },
+ "c45": {
+  "name": "tucked Kovacs",
+  "alternates": [
+   "double backflip regrab",
+   "tucked double flyaway regrab"
+  ],
+  "flip": 1.5,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "on the spot",
+  "approach": "swings down from above the bar into a forward swing underneath",
+  "confidence": "high"
+ },
+ "c46": {
+  "name": "speed vault",
+  "alternates": [
+   "thief vault",
+   "side vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "running approach into a one-foot takeoff",
+  "confidence": "medium"
+ },
+ "c47": {
+  "name": "lazy vault",
+  "alternates": [
+   "thief vault",
+   "dash vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "running diagonally along the ramp, one-foot takeoff",
+  "confidence": "medium"
+ },
+ "c48": {
+  "name": "kong front precision",
+  "alternates": [
+   "kong front flip to rail",
+   "cat pass front flip precision"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short run-up straight toward the green box",
+  "confidence": "medium"
+ },
+ "c49": {
+  "name": "wall 180 gainer",
+  "alternates": [
+   "wall 180 backflip",
+   "wall run 180 to back tuck"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "forward",
+  "approach": "short run-up to the padded wall with a 180-degree turn",
+  "confidence": "medium"
+ }
+}

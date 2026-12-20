@@ -1,0 +1,179 @@
+{
+ "f01": {
+  "name": "front flip from a high drop (drop front flip)",
+  "alternates": [
+   "forward somersault off a ledge",
+   "front tuck/layout flip down"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "a couple of steps along the top of the raised platform",
+  "landing": "on the flat ground, both feet, facing the same way as the travel (forward)",
+  "confidence": "medium"
+ },
+ "f05": {
+  "name": "back tuck (backflip off a platform)",
+  "alternates": [
+   "back somersault",
+   "backward tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "short run-up across the top of the raised platform",
+  "landing": "on the ground mat, on both feet, facing the direction of the original run",
+  "confidence": "medium"
+ },
+ "f07": {
+  "name": "backflip dismount from bar",
+  "alternates": [
+   "back layout bar dismount",
+   "giant-swing backflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "on the spot",
+  "entry": "bar",
+  "approach": "handstand on the bar, lower to a hang and swing",
+  "landing": "on feet on a low mat platform, facing the camera (forward)",
+  "confidence": "low"
+ },
+ "f10": {
+  "name": "block vault to bar swing with backflip dismount",
+  "alternates": [
+   "swing 8 dismount",
+   "bar circle to backflip"
+  ],
+  "flip": 0.5,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "bar",
+  "approach": "running approach, hand-vault onto a white block, then jump to grab an overhead bar",
+  "landing": "on flat ground, on feet, facing roughly the direction of travel",
+  "confidence": "low"
+ },
+ "f12": {
+  "name": "backflip (afterflip) off a drop",
+  "alternates": [
+   "backward somersault",
+   "back tuck from a ledge"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "walks along the top edge of the raised block, then jumps off",
+  "landing": "on the black mat floor, on both feet, facing the direction of travel (left)",
+  "confidence": "medium"
+ },
+ "f14": {
+  "name": "back tuck / backflip off a block",
+  "alternates": [
+   "backward somersault from a ledge",
+   "dropped back flip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "ledge or drop",
+  "approach": "lands on a raised block from a bar swing, sets feet and swings arms to load",
+  "landing": "flat ground, on both feet, body roughly facing the direction of the block after the flip",
+  "confidence": "medium"
+ },
+ "f15": {
+  "name": "back tuck (backflip) off a rail",
+  "alternates": [
+   "backward somersault",
+   "back flip from a bar"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "bar",
+  "approach": "a couple of steps along the platform toward the rail",
+  "landing": "on the next platform surface, feet with a hand-down roll, facing away from the start",
+  "confidence": "low"
+ },
+ "f16": {
+  "name": "bar-assisted backflip",
+  "alternates": [
+   "back tuck",
+   "rear somersault off bar"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "bar",
+  "approach": "running approach from the right, then a step/plant onto the angled ramp to reach the overhead bar",
+  "landing": "on feet on the flat ground, facing back toward the ramp/structure",
+  "confidence": "low"
+ },
+ "f17": {
+  "name": "front handspring",
+  "alternates": [
+   "forward handspring",
+   "front walkover"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "flat ground",
+  "approach": "short running approach across the mat, then a two-foot take-off",
+  "landing": "On feet on the flat mat, facing the direction of travel (forward).",
+  "confidence": "low"
+ },
+ "f18": {
+  "name": "bar swing backflip dismount",
+  "alternates": [
+   "giant swing dismount",
+   "horizontal bar back tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "bar",
+  "approach": "already hanging from the bar, swinging the legs to build momentum",
+  "landing": "flat ground, on feet, facing away from the bar (forward)",
+  "confidence": "medium"
+ },
+ "f19": {
+  "name": "back handspring (backward tuck flip with hand contact)",
+  "alternates": "backward tuck flip, postal back flip",
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "on the spot",
+  "entry": "flat ground",
+  "approach": "short step-in with preparatory arm and leg swings",
+  "landing": "on both feet on the flat mat, chest facing roughly the original starting orientation",
+  "confidence": "low"
+ },
+ "f20": {
+  "name": "backflip off a box (back tuck to open)",
+  "alternates": [
+   "backward somersault from a ledge",
+   "back tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "vault or obstacle",
+  "approach": "walks to the edge of an elevated box and plants one hand on it",
+  "landing": "on feet on the lower ground, facing forward",
+  "confidence": "medium"
+ }
+}

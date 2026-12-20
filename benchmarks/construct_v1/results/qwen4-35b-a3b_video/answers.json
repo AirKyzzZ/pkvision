@@ -1,0 +1,666 @@
+{
+ "c01": {
+  "name": "Kong vault (crouch vault)",
+  "alternates": [
+   "Dash vault",
+   "Speed vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short running approach from the right toward the low wall",
+  "confidence": "medium"
+ },
+ "c02": {
+  "name": "wall-flip back tuck",
+  "alternates": [
+   "backflip off the wall",
+   "wall-run back tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "forward",
+  "approach": "short run along the low ledge then a plant step toward the brick wall",
+  "confidence": "low"
+ },
+ "c03": {
+  "name": "tuck giant swing / bar flip to hang",
+  "alternates": [
+   "kipping bar swing",
+   "swing-through bar flip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "sideways",
+  "approach": "from a wall-assisted handstand on the same low wall bar",
+  "confidence": "low"
+ },
+ "c04": {
+  "name": "back tuck (backflip) off a drop",
+  "alternates": "backflip",
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "short step on the raised platform then a jump off the edge",
+  "confidence": "low"
+ },
+ "c05": {
+  "name": "running front flip (front tuck)",
+  "alternates": [
+   "forward somersault",
+   "front aerial"
+  ],
+  "flip": 0.5,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "flat ground",
+  "travel": "forward",
+  "approach": "running approach across slanted concrete",
+  "confidence": "low"
+ },
+ "c06": {
+  "name": "backflip off a ledge/wall (wall flip)",
+  "alternates": [
+   "back tuck from a ledge",
+   "reverse-vault backflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "stands at the wall on the upper path, places both hands on the wall top and leans over",
+  "confidence": "medium"
+ },
+ "c07": {
+  "name": "backflip off a drop (back tuck from a ledge)",
+  "alternates": [
+   "back somersault from a wall",
+   "rear flip off a platform"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "stood and crouched on top of a concrete wall/pillar",
+  "confidence": "medium"
+ },
+ "c08": {
+  "name": "front flip off a ledge to a lower ledge",
+  "alternates": [
+   "front tuck",
+   "forward somersault drop"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "standing on a raised stone ledge, small crouch and backward arm swing then launch",
+  "confidence": "medium"
+ },
+ "c09": {
+  "name": "double backflip (double back tuck) off a ledge into a sand pit",
+  "alternates": [
+   "double back tuck",
+   "backflip from a platform"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "a few walking steps along the raised ledge, then a two-arm swing and jump",
+  "confidence": "medium"
+ },
+ "c10": {
+  "name": "back tuck (backflip off a ledge)",
+  "alternates": [
+   "backflip from a drop",
+   "backward somersault"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "short run on the seaside platform then a step up onto the raised edge",
+  "confidence": "medium"
+ },
+ "c11": {
+  "name": "back tuck (backflip) off the ledge into the foam pit",
+  "alternates": [
+   "back somersault",
+   "ledge backflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "backward",
+  "approach": "swings down from the wall-mounted bar and hops onto the wooden ledge at the top of the wall",
+  "confidence": "low"
+ },
+ "c12": {
+  "name": "standing back tuck (backflip)",
+  "alternates": [
+   "backflip",
+   "back somersault / back tuck saltation"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "flat ground",
+  "travel": "on the spot",
+  "approach": "standing still, then a small hurdle step and arm swing into a two-foot jump",
+  "confidence": "medium"
+ },
+ "c13": {
+  "name": "wheel run backflip",
+  "alternates": [
+   "backflip wall run",
+   "wheel back tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "forward",
+  "approach": "sprints into the wheel and runs up the inner curved wall",
+  "confidence": "medium"
+ },
+ "c14": {
+  "name": "wall-run backflip (back tuck off a wall plant)",
+  "alternates": [
+   "wall flip",
+   "back tuck wall run"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "backward",
+  "approach": "short running approach toward the back wall, then a two-foot plant onto the wall",
+  "confidence": "medium"
+ },
+ "c15": {
+  "name": "backflip off a wall/ledge",
+  "alternates": [
+   "back tuck from a roof",
+   "aft flip off a drop"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "walks along the top edge, then leaps off",
+  "confidence": "medium"
+ },
+ "c16": {
+  "name": "back tuck (backflip) off a high platform drop",
+  "alternates": [
+   "high drop backflip",
+   "back tuck from a ledge"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "takes a couple of steps along the top of the high platform to the edge and leaps off",
+  "confidence": "medium"
+ },
+ "c17": {
+  "name": "front flip off a ledge into a one-hand vault down to the ground",
+  "alternates": [
+   "front flip with dash vault",
+   "front aerial vault drop"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "a couple of steps and a jump from the top of the raised brick ledge",
+  "confidence": "low"
+ },
+ "c18": {
+  "name": "Kong vault",
+  "alternates": [
+   "dash vault",
+   "speed vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short step-in placing both hands on the white block",
+  "confidence": "medium"
+ },
+ "c19": {
+  "name": "standing back tuck (backflip)",
+  "alternates": [
+   "backflip",
+   "back tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "flat ground",
+  "travel": "forward",
+  "approach": "small hop/hurdle step on a concrete pad",
+  "confidence": "medium"
+ },
+ "c20": {
+  "name": "backflip off a ledge (back tuck)",
+  "alternates": [
+   "back tuck",
+   "reverse flip off a wall",
+   "backward somersault from a drop"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "standing still on the ledge edge, then a two-arm swing to launch",
+  "confidence": "medium"
+ },
+ "c21": {
+  "name": "giant swing back tuck dismount",
+  "alternates": [
+   "bar backflip",
+   "swung back tuck"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "jumps up to hang from the horizontal bar and swings the body",
+  "confidence": "low"
+ },
+ "c22": {
+  "name": "wall-run back tuck (backflip off a wall)",
+  "alternates": [
+   "wall flip",
+   "back tuck wall run"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "backward",
+  "approach": "running approach along the path, then a two-hand/two-foot wall contact",
+  "confidence": "medium"
+ },
+ "c23": {
+  "name": "back tuck dismount from a bar swing",
+  "alternates": [
+   "bar backflip",
+   "dismount back somersault"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "hangs from the bar and swings to build momentum",
+  "confidence": "medium"
+ },
+ "c25": {
+  "name": "Round-off back tuck (backflip) off a box/ledge",
+  "alternates": [
+   "backflip from a vault",
+   "back tuck off an obstacle"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "brief step/run along the top of the louvered box",
+  "confidence": "medium"
+ },
+ "c26": {
+  "name": "tuck jump down from a ledge",
+  "alternates": [
+   "ledge drop",
+   "front tuck dismount"
+  ],
+  "flip": 0.5,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "short hop on the upper level, then leaping off the raised edge",
+  "confidence": "low"
+ },
+ "c27": {
+  "name": "hang giant swing (bar circle)",
+  "alternates": [
+   "giant swing",
+   "hang 360"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "on the spot",
+  "approach": "not shown; already gripping the top of the pole and swinging",
+  "confidence": "low"
+ },
+ "c28": {
+  "name": "dive roll",
+  "alternates": [
+   "forward roll",
+   "front dive roll"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "flat ground",
+  "travel": "forward",
+  "approach": "short crouch from a stand",
+  "confidence": "medium"
+ },
+ "c29": {
+  "name": "backflip off a ledge",
+  "alternates": [
+   "back tuck from an elevated ledge",
+   "rear somersault off a wall/ledge"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "a couple of steps along the stone ledge, then a jump from its edge",
+  "confidence": "low"
+ },
+ "c30": {
+  "name": "dash vault into front tuck",
+  "alternates": "front handspring vault back tuck",
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short running approach on flat floor",
+  "confidence": "low"
+ },
+ "c31": {
+  "name": "wall flip (backflip off a wall run)",
+  "alternates": [
+   "wall run backflip",
+   "back tuck wall flip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "backward",
+  "approach": "short run across the floor and onto the angled padded mat",
+  "confidence": "medium"
+ },
+ "c32": {
+  "name": "kong vault onto a ledge",
+  "alternates": [
+   "dash vault",
+   "two-hand vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short running approach on flat ground",
+  "confidence": "low"
+ },
+ "c33": {
+  "name": "side vault",
+  "alternates": [
+   "wall vault",
+   "lazy vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short running approach along the concrete path from the left",
+  "confidence": "medium"
+ },
+ "c34": {
+  "name": "kong vault into back tuck/back flip",
+  "alternates": [
+   "kong vault backflip",
+   "dive roll into double backflip"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "running dive toward the vertical pole, hands placed on it",
+  "confidence": "low"
+ },
+ "c35": {
+  "name": "backflip from a high ledge (dropped back tuck)",
+  "alternates": [
+   "back tuck off a block",
+   "ledge backflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "sits on top of a high block, swings legs to load and push off the edge",
+  "confidence": "low"
+ },
+ "c36": {
+  "name": "Ledge drop with tuck jump",
+  "alternates": [
+   "Rail drop",
+   "Precision drop from ledge"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "standing on the raised platform by the railing",
+  "confidence": "low"
+ },
+ "c37": {
+  "name": "tic-tac wall run up onto ledge",
+  "alternates": [
+   "wall run",
+   "tic-tac jump up"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "wall",
+  "travel": "forward",
+  "approach": "short running approach toward the sunken stair area",
+  "confidence": "medium"
+ },
+ "c38": {
+  "name": "wall flip (back tuck)",
+  "alternates": [
+   "backflip off wall",
+   "wall back tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "backward",
+  "approach": "short running approach from flat ground onto the slanted padded wall",
+  "confidence": "medium"
+ },
+ "c39": {
+  "name": "back tuck flip off a ledge (dropped backflip)",
+  "alternates": [
+   "backflip from a drop",
+   "dropped back tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "short running approach on flat gym floor, then steps off the raised mat block",
+  "confidence": "medium"
+ },
+ "c40": {
+  "name": "back tuck dismount from bar",
+  "alternates": [
+   "backflip off the bar",
+   "bar back-handspring dismount"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "already hanging by both hands on the diagonal bar, swinging before release",
+  "confidence": "medium"
+ },
+ "c41": {
+  "name": "dash vault",
+  "alternates": [
+   "speed vault",
+   "kong vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short running approach from behind the block",
+  "confidence": "low"
+ },
+ "c42": {
+  "name": "wall flip (front flip off the wall)",
+  "alternates": [
+   "front wall flip",
+   "wall run flip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "wall",
+  "travel": "backward",
+  "approach": "short running approach toward the brick wall",
+  "confidence": "medium"
+ },
+ "c43": {
+  "name": "box-assisted back tuck (wall/box flip)",
+  "alternates": "backflip off a wall, wall flip",
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "backward",
+  "approach": "short running approach from the left toward a stacked box",
+  "confidence": "medium"
+ },
+ "c44": {
+  "name": "side vault over a railing",
+  "alternates": [
+   "lateral rail vault",
+   "rail vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short running approach along the deck toward the side railing",
+  "confidence": "medium"
+ },
+ "c45": {
+  "name": "swing backflip dismount from the bar",
+  "alternates": [
+   "bar afterflip",
+   "giant-swing back toss"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "on the spot",
+  "approach": "hangs from the bar and swings to build momentum",
+  "confidence": "medium"
+ },
+ "c46": {
+  "name": "one-handed speed vault over a block",
+  "alternates": [
+   "tic-tac vault",
+   "cartwheel vault"
+  ],
+  "flip": 0.5,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short running approach from the right",
+  "confidence": "low"
+ },
+ "c47": {
+  "name": "wall vault",
+  "alternates": [
+   "side vault",
+   "lazy vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short run-in along the ramp toward the wall end",
+  "confidence": "low"
+ },
+ "c48": {
+  "name": "back tuck vault (backflip launched from a hands-on vault)",
+  "alternates": [
+   "kong vault backflip",
+   "dash vault back tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short run-up to the green block",
+  "confidence": "low"
+ },
+ "c49": {
+  "name": "wall flip (back tuck off a wall run)",
+  "alternates": [
+   "backflip off the wall",
+   "wall-run back tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "wall",
+  "travel": "on the spot",
+  "approach": "short running approach then a one-foot plant on the wall pad",
+  "confidence": "medium"
+ }
+}

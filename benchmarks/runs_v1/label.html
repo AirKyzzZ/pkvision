@@ -1,0 +1,107 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>PKVision: label a run</title>
+<style>
+body{font:15px/1.4 system-ui;margin:0;background:#111;color:#eee;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:16px;padding:16px;height:100vh;box-sizing:border-box}
+video{width:100%;max-height:70vh;background:#000}
+h1{font-size:18px;margin:0 0 8px}
+button,select,input,textarea{font:inherit;background:#222;color:#eee;border:1px solid #444;border-radius:6px;padding:5px 8px}
+button{cursor:pointer}button.go{background:#2563eb;border-color:#2563eb}
+label{display:block;margin:6px 0 2px;color:#aaa;font-size:13px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.side{overflow:auto}.side input,.side textarea,.side select{width:100%;box-sizing:border-box}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}td{border-top:1px solid #333;padding:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#clock{font-variant-numeric:tabular-nums;color:#9ca3af}
+</style>
+<div>
+<h1>Label a run</h1>
+<div class="row"><input type="file" id="file" accept="video/*"><span id="clock"></span></div>
+<video id="video" controls playsinline></video>
+<div class="row">
+<button id="back">&#9664; frame</button><button id="next">frame &#9654;</button>
+<select id="speed"><option value="1">1x</option><option value="0.5">0.5x</option><option value="0.25">0.25x</option><option value="0.1">0.1x</option></select>
+<button id="start" class="go">Trick starts here (S)</button><button id="end" class="go">Trick ends here (E)</button>
+<span id="span"></span>
+</div>
+<table id="list"></table>
+</div>
+<div class="side">
+<h1>This trick</h1>
+<label>Name, in your words</label><input id="name">
+<div class="two">
+<div><label>Flips</label><select id="flip"></select></div>
+<div><label>Twists</label><select id="twist"></select></div>
+<div><label>Rotates</label><select id="rotation"><option></option><option>backward</option><option>forward</option><option>side</option><option>none</option></select></div>
+<div><label>Travels</label><select id="travel"><option></option><option>forward</option><option>backward</option><option>sideways</option><option>on the spot</option></select></div>
+<div><label>Starts from</label><select id="entry"><option></option><option>flat ground</option><option>wall</option><option>bar</option><option>vault or obstacle</option><option>ledge or drop</option><option>other</option></select></div>
+<div><label>Landing</label><select id="landing"><option></option><option>clean</option><option>step or hop</option><option>hands down</option><option>fall</option></select></div>
+</div>
+<label>Note</label><textarea id="note" rows="2"></textarea>
+<div class="row"><button id="save" class="go">Save trick</button><button id="clear">New trick</button></div>
+<h1 style="margin-top:14px">The run</h1>
+<div class="two">
+<div><label>Frames per second</label><input id="fps" type="number" value="30"></div>
+<div><label>Camera</label><select id="camera"><option></option><option>fixed</option><option>handheld</option><option>follows the athlete</option></select></div>
+<div><label>View</label><select id="view"><option></option><option>side</option><option>front</option><option>back</option><option>diagonal</option><option>above</option><option>changes</option></select></div>
+<div><label>Judges' score, if any</label><input id="score"></div>
+</div>
+<label>Event, athlete, anything else</label><textarea id="about" rows="2"></textarea>
+<div class="row"><button id="download" class="go">Download labels</button><span id="status"></span></div>
+</div>
+<script>
+const $ = id => document.getElementById(id), video = $("video");
+const TRICK = ["name", "flip", "twist", "rotation", "travel", "entry", "landing", "note"], RUN = ["fps", "camera", "view", "score", "about"];
+for (const id of ["flip", "twist"]) { $(id).innerHTML = "<option></option>" + Array.from({length: 11}, (_, i) => `<option>${i / 2}</option>`).join(""); }
+let state = {file: null, run: {}, tricks: []}, mark = {}, editing = null, storeKey = null;
+const clock = t => t == null ? "?" : t.toFixed(2) + " s";
+const persist = () => { RUN.forEach(id => state.run[id] = $(id).value); if (storeKey) localStorage.setItem(storeKey, JSON.stringify(state)); };
+function draw() {
+  $("span").textContent = mark.start == null && mark.end == null ? "" : `${clock(mark.start)} to ${clock(mark.end)}`;
+  $("list").innerHTML = state.tricks.map((t, i) => `<tr><td>${i + 1}</td><td>${clock(t.start)} to ${clock(t.end)}</td><td>${t.name || ""}</td><td>${t.flip || "?"} flip, ${t.twist || "?"} twist</td><td><button data-go="${i}">go</button> <button data-edit="${i}">edit</button> <button data-del="${i}">delete</button></td></tr>`).join("");
+  $("status").textContent = state.file ? `${state.tricks.length} tricks saved for ${state.file.name}` : "choose a video first";
+}
+function reset() { mark = {}; editing = null; TRICK.forEach(id => $(id).value = ""); draw(); }
+$("file").onchange = () => {
+  const file = $("file").files[0]; if (!file) return;
+  video.src = URL.createObjectURL(file); storeKey = `pkv_run_${file.name}_${file.size}`;
+  const kept = localStorage.getItem(storeKey);
+  state = kept ? JSON.parse(kept) : {file: {name: file.name, size: file.size}, run: {}, tricks: []};
+  RUN.forEach(id => { if (state.run[id] != null) $(id).value = state.run[id]; });
+  reset();
+};
+video.onloadedmetadata = () => { Object.assign(state.file, {duration: video.duration, width: video.videoWidth, height: video.videoHeight}); persist(); };
+video.ontimeupdate = () => $("clock").textContent = `${clock(video.currentTime)} of ${clock(video.duration || 0)}`;
+const step = dir => { video.pause(); video.currentTime = Math.max(0, video.currentTime + dir / (Number($("fps").value) || 30)); };
+$("back").onclick = () => step(-1); $("next").onclick = () => step(1);
+$("speed").onchange = () => video.playbackRate = Number($("speed").value);
+$("start").onclick = () => { mark.start = video.currentTime; draw(); };
+$("end").onclick = () => { mark.end = video.currentTime; video.pause(); draw(); };
+$("save").onclick = () => {
+  if (!state.file || mark.start == null || mark.end == null) { $("status").textContent = "mark where the trick starts and ends first"; return; }
+  const trick = {start: mark.start, end: mark.end}; TRICK.forEach(id => trick[id] = $(id).value);
+  if (editing == null) state.tricks.push(trick); else state.tricks[editing] = trick;
+  state.tricks.sort((a, b) => a.start - b.start); persist(); reset();
+};
+$("clear").onclick = reset;
+$("list").onclick = event => {
+  const d = event.target.dataset;
+  if (d.go) video.currentTime = state.tricks[d.go].start;
+  if (d.edit) { editing = Number(d.edit); const t = state.tricks[editing]; mark = {start: t.start, end: t.end}; TRICK.forEach(id => $(id).value = t[id] || ""); video.currentTime = t.start; draw(); }
+  if (d.del) { state.tricks.splice(d.del, 1); persist(); reset(); }
+};
+RUN.forEach(id => $(id).onchange = persist);
+$("download").onclick = () => {
+  if (!state.file) return; persist();
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([JSON.stringify({...state, saved_at: new Date().toISOString()}, null, 1)], {type: "application/json"}));
+  link.download = `run_labels_${state.file.name.replace(/\.[^.]+$/, "")}.json`; link.click();
+};
+document.onkeydown = event => {
+  if (["INPUT", "TEXTAREA", "SELECT"].includes(event.target.tagName)) return;
+  if (event.key === "s") $("start").click(); if (event.key === "e") $("end").click();
+  if (event.key === "ArrowLeft") step(-1); if (event.key === "ArrowRight") step(1);
+  if (event.key === " ") { event.preventDefault(); video.paused ? video.play() : video.pause(); }
+};
+draw();
+</script>

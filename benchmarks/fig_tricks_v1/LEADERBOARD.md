@@ -1,0 +1,43 @@
+# FIG tricks v1: tricks cut from competition runs, labelled by a judge
+
+Tricks the owner, a former national judge, marked in four FIG freestyle runs (2022 Worlds qualification and 2025 World Cup winners). Each clip runs from 1.5 seconds before the marked start to 0.75 second after the marked end. Broadcast footage at 25 or 50 frames per second, camera following the athlete. The videos belong to the FIG and FISE and are not in this repository: each clip is given as a link and a time range. Names are the owner's own words, not catalogue names, so the name columns only count a word-for-word match.
+
+20 clips. A strategy is scored on the clips it read; compare two strategies only where they read the same clips.
+
+## All
+
+| Strategy | Clips read | Exact name | Name in its three | Flips | Twists | Rotation | Travel | Start |
+|---|---|---|---|---|---|---|---|---|
+| gemini-helium_video | 20 | 2 | 2 | 20 of 20 | 14 of 20 | 18 of 20 | 13 of 20 | 19 of 20 |
+| qwen4-35b-a3b_video | 12 | 0 | 0 | 9 of 12 | 5 of 12 | 6 of 12 | 4 of 12 | 8 of 12 |
+
+## No flip
+
+| Strategy | Clips read | Exact name | Name in its three | Flips | Twists | Rotation | Travel | Start |
+|---|---|---|---|---|---|---|---|---|
+
+## One flip
+
+| Strategy | Clips read | Exact name | Name in its three | Flips | Twists | Rotation | Travel | Start |
+|---|---|---|---|---|---|---|---|---|
+| gemini-helium_video | 16 | 1 | 1 | 16 of 16 | 10 of 16 | 15 of 16 | 10 of 16 | 15 of 16 |
+| qwen4-35b-a3b_video | 10 | 0 | 0 | 9 of 10 | 4 of 10 | 5 of 10 | 4 of 10 | 6 of 10 |
+
+## Two flips or more
+
+| Strategy | Clips read | Exact name | Name in its three | Flips | Twists | Rotation | Travel | Start |
+|---|---|---|---|---|---|---|---|---|
+| gemini-helium_video | 4 | 1 | 1 | 4 of 4 | 4 of 4 | 3 of 4 | 3 of 4 | 4 of 4 |
+| qwen4-35b-a3b_video | 2 | 0 | 0 | 0 of 2 | 1 of 2 | 1 of 2 | 0 of 2 | 2 of 2 |
+
+## With a twist
+
+| Strategy | Clips read | Exact name | Name in its three | Flips | Twists | Rotation | Travel | Start |
+|---|---|---|---|---|---|---|---|---|
+| gemini-helium_video | 11 | 0 | 0 | 11 of 11 | 5 of 11 | 9 of 11 | 7 of 11 | 11 of 11 |
+| qwen4-35b-a3b_video | 7 | 0 | 0 | 5 of 7 | 0 of 7 | 4 of 7 | 1 of 7 | 4 of 7 |
+
+## Strategies
+
+- **gemini-helium_video:** Gemini Helium gets the whole clip, slowed ten times, through OpenRouter at reasoning effort medium, no catalogue. About 3 cents a clip.
+- **qwen4-35b-a3b_video:** Qwen4-35B-A3B (open weights) gets the whole slowed clip through OpenRouter, no catalogue. Well under a cent a clip.

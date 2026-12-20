@@ -1,0 +1,446 @@
+{
+ "title": "FIG tricks v1: tricks cut from competition runs, labelled by a judge",
+ "about": "Tricks the owner, a former national judge, marked in four FIG freestyle runs (2022 Worlds qualification and 2025 World Cup winners). Each clip runs from 1.5 seconds before the marked start to 0.75 second after the marked end. Broadcast footage at 25 or 50 frames per second, camera following the athlete. The videos belong to the FIG and FISE and are not in this repository: each clip is given as a link and a time range. Names are the owner's own words, not catalogue names, so the name columns only count a word-for-word match.",
+ "clips": [
+  {
+   "id": "f01",
+   "name": "Round off full in",
+   "video": "https://www.youtube.com/watch?v=ImaNu5NQArs",
+   "cut": [
+    1.28,
+    5.78
+   ],
+   "labelled": [
+    2.78,
+    5.03
+   ],
+   "fps": 25,
+   "landing": "clean",
+   "truth": {
+    "flip": 2.0,
+    "twist": 1.0,
+    "direction": "backward",
+    "travel": "backward",
+    "entry": "ledge or drop"
+   }
+  },
+  {
+   "id": "f02",
+   "name": "Double Webster",
+   "video": "https://www.youtube.com/watch?v=ImaNu5NQArs",
+   "cut": [
+    16.17,
+    19.87
+   ],
+   "labelled": [
+    17.67,
+    19.12
+   ],
+   "fps": 25,
+   "landing": "hands down",
+   "truth": {
+    "flip": 2.0,
+    "twist": 0.0,
+    "direction": "forward",
+    "travel": "forward",
+    "entry": "ledge or drop"
+   }
+  },
+  {
+   "id": "f03",
+   "name": "Round Off Triple Full",
+   "video": "https://www.youtube.com/watch?v=ImaNu5NQArs",
+   "cut": [
+    24.73,
+    30.57
+   ],
+   "labelled": [
+    26.23,
+    29.82
+   ],
+   "fps": 25,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 3.0,
+    "direction": "backward",
+    "travel": "backward",
+    "entry": "flat ground"
+   }
+  },
+  {
+   "id": "f04",
+   "name": "Swing Arabian In",
+   "video": "https://www.youtube.com/watch?v=A0DBn3opmZ0",
+   "cut": [
+    11.27,
+    15.09
+   ],
+   "labelled": [
+    12.77,
+    14.34
+   ],
+   "fps": 50,
+   "landing": "hands down",
+   "truth": {
+    "flip": 2.0,
+    "twist": 0.5,
+    "direction": "backward",
+    "travel": "forward",
+    "entry": "bar"
+   }
+  },
+  {
+   "id": "f05",
+   "name": "Webster",
+   "video": "https://www.youtube.com/watch?v=A0DBn3opmZ0",
+   "cut": [
+    15.77,
+    19.7
+   ],
+   "labelled": [
+    17.27,
+    18.95
+   ],
+   "fps": 50,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "forward",
+    "travel": "forward",
+    "entry": "ledge or drop"
+   }
+  },
+  {
+   "id": "f06",
+   "name": "Swing Cast",
+   "video": "https://www.youtube.com/watch?v=A0DBn3opmZ0",
+   "cut": [
+    20.15,
+    23.98
+   ],
+   "labelled": [
+    21.65,
+    23.23
+   ],
+   "fps": 50,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward",
+    "travel": "backward",
+    "entry": "bar"
+   }
+  },
+  {
+   "id": "f07",
+   "name": "Swing Double Gainer",
+   "video": "https://www.youtube.com/watch?v=A0DBn3opmZ0",
+   "cut": [
+    31.59,
+    35.46
+   ],
+   "labelled": [
+    33.09,
+    34.71
+   ],
+   "fps": 50,
+   "landing": "hands down",
+   "truth": {
+    "flip": 2.0,
+    "twist": 0.0,
+    "direction": "backward",
+    "travel": "forward",
+    "entry": "bar"
+   }
+  },
+  {
+   "id": "f08",
+   "name": "Cartwheel Flip",
+   "video": "https://www.youtube.com/watch?v=A0DBn3opmZ0",
+   "cut": [
+    34.86,
+    39.29
+   ],
+   "labelled": [
+    36.36,
+    38.54
+   ],
+   "fps": 50,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward",
+    "travel": "backward",
+    "entry": "flat ground"
+   }
+  },
+  {
+   "id": "f09",
+   "name": "Triple Cork",
+   "video": "https://www.youtube.com/watch?v=QixKd6W4-wI",
+   "cut": [
+    6.55,
+    10.99
+   ],
+   "labelled": [
+    8.05,
+    10.24
+   ],
+   "fps": 25,
+   "landing": "step or hop",
+   "truth": {
+    "flip": 1.0,
+    "twist": 3.0,
+    "direction": "backward",
+    "travel": "backward",
+    "entry": "ledge or drop"
+   }
+  },
+  {
+   "id": "f10",
+   "name": "Double Cork",
+   "video": "https://www.youtube.com/watch?v=QixKd6W4-wI",
+   "cut": [
+    34.76,
+    38.28
+   ],
+   "labelled": [
+    36.26,
+    37.53
+   ],
+   "fps": 25,
+   "landing": "step or hop",
+   "truth": {
+    "flip": 1.0,
+    "twist": 2.0,
+    "direction": "backward",
+    "travel": "sideways",
+    "entry": "ledge or drop"
+   }
+  },
+  {
+   "id": "f11",
+   "name": "A twist",
+   "video": "https://www.youtube.com/watch?v=QixKd6W4-wI",
+   "cut": [
+    41.3,
+    44.65
+   ],
+   "labelled": [
+    42.8,
+    43.9
+   ],
+   "fps": 25,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 0.5,
+    "direction": "forward",
+    "travel": "forward",
+    "entry": "ledge or drop"
+   }
+  },
+  {
+   "id": "f12",
+   "name": "Double Cork",
+   "video": "https://www.youtube.com/watch?v=QixKd6W4-wI",
+   "cut": [
+    65.0,
+    68.78
+   ],
+   "labelled": [
+    66.5,
+    68.03
+   ],
+   "fps": 25,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 2.0,
+    "direction": "backward",
+    "travel": "sideways",
+    "entry": "ledge or drop"
+   }
+  },
+  {
+   "id": "f13",
+   "name": "Backflip",
+   "video": "https://www.youtube.com/watch?v=vj4Ri4PDSko",
+   "cut": [
+    2.1,
+    5.95
+   ],
+   "labelled": [
+    3.6,
+    5.2
+   ],
+   "fps": 25,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward",
+    "travel": "backward",
+    "entry": "flat ground"
+   }
+  },
+  {
+   "id": "f14",
+   "name": "A twist",
+   "video": "https://www.youtube.com/watch?v=vj4Ri4PDSko",
+   "cut": [
+    6.95,
+    10.81
+   ],
+   "labelled": [
+    8.45,
+    10.06
+   ],
+   "fps": 25,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 0.5,
+    "direction": "forward",
+    "travel": "forward",
+    "entry": "ledge or drop"
+   }
+  },
+  {
+   "id": "f15",
+   "name": "Sideflip",
+   "video": "https://www.youtube.com/watch?v=vj4Ri4PDSko",
+   "cut": [
+    14.12,
+    17.96
+   ],
+   "labelled": [
+    15.62,
+    17.21
+   ],
+   "fps": 25,
+   "landing": "fall",
+   "truth": {
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "side",
+    "travel": "forward",
+    "entry": "ledge or drop"
+   }
+  },
+  {
+   "id": "f16",
+   "name": "Wall cork",
+   "video": "https://www.youtube.com/watch?v=vj4Ri4PDSko",
+   "cut": [
+    24.92,
+    28.22
+   ],
+   "labelled": [
+    26.42,
+    27.47
+   ],
+   "fps": 25,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 1.0,
+    "direction": "backward",
+    "travel": "backward",
+    "entry": "wall"
+   }
+  },
+  {
+   "id": "f17",
+   "name": "Swing gainer to swing gainer",
+   "video": "https://www.youtube.com/watch?v=vj4Ri4PDSko",
+   "cut": [
+    30.64,
+    35.66
+   ],
+   "labelled": [
+    32.14,
+    34.91
+   ],
+   "fps": 25,
+   "landing": "hands down",
+   "truth": {
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward",
+    "travel": "backward",
+    "entry": "flat ground"
+   }
+  },
+  {
+   "id": "f18",
+   "name": "Swing back",
+   "video": "https://www.youtube.com/watch?v=vj4Ri4PDSko",
+   "cut": [
+    39.12,
+    42.41
+   ],
+   "labelled": [
+    40.62,
+    41.66
+   ],
+   "fps": 25,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 0.0,
+    "direction": "backward",
+    "travel": "forward",
+    "entry": "bar"
+   }
+  },
+  {
+   "id": "f19",
+   "name": "Touchdown Raiz Full",
+   "video": "https://www.youtube.com/watch?v=vj4Ri4PDSko",
+   "cut": [
+    42.7,
+    47.18
+   ],
+   "labelled": [
+    44.2,
+    46.43
+   ],
+   "fps": 25,
+   "landing": "hands down",
+   "truth": {
+    "flip": 1.0,
+    "twist": 1.0,
+    "direction": "backward",
+    "travel": "backward",
+    "entry": "flat ground"
+   }
+  },
+  {
+   "id": "f20",
+   "name": "A twist",
+   "video": "https://www.youtube.com/watch?v=vj4Ri4PDSko",
+   "cut": [
+    56.05,
+    59.65
+   ],
+   "labelled": [
+    57.55,
+    58.9
+   ],
+   "fps": 25,
+   "landing": "clean",
+   "truth": {
+    "flip": 1.0,
+    "twist": 0.5,
+    "direction": "forward",
+    "travel": "forward",
+    "entry": "ledge or drop"
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "source": {
+  "url": "https://www.youtube.com/watch?v=ImaNu5NQArs",
+  "channel": "FISE",
+  "title": "1ST PLACE - FIG PARKOUR FREESTYLE WORLD CUP",
+  "uploaded": "20250531",
+  "seconds": 41,
+  "fps": 25,
+  "height": 1080
+ },
+ "labelled_by": "the owner, 2026-12-21",
+ "complete": false,
+ "view": "front",
+ "judges_score": null,
+ "tricks": [
+  {
+   "start": 2.78,
+   "end": 5.03,
+   "name": "Round off full in",
+   "flip": 2.0,
+   "twist": 1.0,
+   "rotation": "backward",
+   "travel": "backward",
+   "entry": "ledge or drop",
+   "landing": "clean",
+   "note": ""
+  },
+  {
+   "start": 17.67,
+   "end": 19.12,
+   "name": "Double Webster",
+   "flip": 2.0,
+   "twist": 0.0,
+   "rotation": "forward",
+   "travel": "forward",
+   "entry": "ledge or drop",
+   "landing": "hands down",
+   "note": ""
+  },
+  {
+   "start": 26.23,
+   "end": 29.82,
+   "name": "Round Off Triple Full",
+   "flip": 1.0,
+   "twist": 3.0,
+   "rotation": "backward",
+   "travel": "backward",
+   "entry": "flat ground",
+   "landing": "clean",
+   "note": ""
+  }
+ ]
+}
