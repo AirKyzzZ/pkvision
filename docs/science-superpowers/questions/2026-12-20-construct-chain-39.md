@@ -28,3 +28,13 @@ The Antigravity tool refused the first call: the account's quota was reached for
 - **Clips:** all 49, the first ten included, so that one reader covers the whole set. The nine readings made through the Antigravity tool stay as they are, and the two readings of those nine clips are compared: it is the first measure of how much one model differs from itself.
 - **The hypothesis and the predictions for the 39 are unchanged.**
 - **Stop:** the run stops by itself when the spend reported by the gateway reaches 6 dollars.
+
+## Added on 2026-12-21, before any of these calls: the 25 unread clips, and two Qwen readers
+
+The owner approved more spending on Gemini and asked whether the latest Qwen video model does better, with a view to fine-tuning an open model on rented hardware later.
+
+- **Gemini, the 25 clips left:** same model and prompt, with the thinking capped at 12,000 tokens and the reply at 16,000, and no retry on an empty reply. The first 24 were read with reasoning effort high and a reply limit of 8,192. Cap: 3 dollars.
+- **Qwen, all 49 clips:** `qwen/qwen4-35b-a3b`, the open-weight model one could fine-tune, and `qwen/qwen4-max`, both on OpenRouter with the same prompt and the same slowed videos. Caps: 0.25 and 1.50 dollars.
+- **Scores:** flips, twists and rotation against the same truth for every reader. Names are looked up by Opus only for Gemini's 25, to complete the chain; Qwen's names are compared in its own words.
+- **Predictions:** Gemini on the 25 hard clips, among those with counts: flips right on 70 %, twists on 55 %; the chain's exact name on 7 of 25. `qwen4-35b-a3b`: flips 60 %, twists 45 %. `qwen4-max`: flips 75 %, twists 55 %. Neither Qwen beats Gemini on twists.
+- Each reader is tried once on c07 before its batch, to check the settings on a twisting flip.
