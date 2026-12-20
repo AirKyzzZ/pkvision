@@ -28,3 +28,10 @@ The owner asked for Gemini through the Antigravity command-line tool (`agy` 1.5.
 - **Scores:** flips, twists and rotation against the same truth. The name counts as exact when it equals the site's name once case and punctuation are dropped; with no catalogue to search, this is a harder task than the one Opus had, and it is reported as such.
 - **Predictions, both arms alike:** flips 8 of 10, twists 5, rotation 8, exact name 2.
 - **What it is for:** a second way of seeing on the same clips (every frame of the video, not 24 crops), at no cost in Claude tokens.
+
+## Added on 2026-12-20, after the Gemini fields were scored and before any name was looked up
+
+`gemini-helium-high` answered 9 clips (one call failed with an invalid argument error). `gemini-4-hydrogen-high` answered 2, then the account's quota was reached; it is not scored. Gemini had no catalogue, so its names are in its own words and none equals a site name.
+
+- **One more step, committed here first:** Gemini's nine readings (its fields and its own words for the move, no video) go to Claude Opus 5.5 with `.claude/skills/name-from-fields/SKILL.md`, which searches the catalogue. This is the chain the owner described: one model sees, another names.
+- **Prediction:** exact name on 4 of the 9, truth among the three names on 6. Opus alone from frames had 3 and 4 on these nine.
