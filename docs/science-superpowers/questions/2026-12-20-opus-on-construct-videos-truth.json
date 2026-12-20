@@ -1,0 +1,98 @@
+{
+ "c01": {
+  "name": "Reverse Vault",
+  "scene": "c478a6b8",
+  "category": "Vault",
+  "scene_frames": 32,
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "entry": "vault or obstacle"
+ },
+ "c02": {
+  "name": "One-Step 360 Horizontal Wall Run Precision",
+  "scene": "0574663e",
+  "category": "Wall",
+  "scene_frames": 97,
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "entry": "wall"
+ },
+ "c03": {
+  "name": "Double Flyaway Catch",
+  "scene": "626db7b2",
+  "category": "Bar",
+  "scene_frames": 98,
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar"
+ },
+ "c04": {
+  "name": "Gaet Pimp Full-In Back-Out",
+  "scene": "515b6340",
+  "category": "Beam",
+  "scene_frames": 81,
+  "flip": 2,
+  "twist": 1,
+  "direction": "backward"
+ },
+ "c05": {
+  "name": "Two-Step 360 Horizontal Wall Run",
+  "scene": "e3d729b5",
+  "category": "Wall",
+  "scene_frames": 30,
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "entry": "wall"
+ },
+ "c06": {
+  "name": "Cast Gainer",
+  "scene": "3b523095",
+  "category": "Bar",
+  "scene_frames": 103,
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar"
+ },
+ "c07": {
+  "name": "Kong Gainer Full",
+  "scene": "2732694e",
+  "category": "Vault",
+  "scene_frames": 40,
+  "flip": 1,
+  "twist": 1,
+  "direction": "backward",
+  "entry": "vault or obstacle"
+ },
+ "c08": {
+  "name": "Precision",
+  "scene": "48941480",
+  "category": "Beam",
+  "scene_frames": 65,
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c09": {
+  "name": "Triple Back Flip",
+  "scene": "58b82d73",
+  "category": "Flip",
+  "scene_frames": 137,
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward"
+ },
+ "c10": {
+  "name": "Triple Side Flip",
+  "scene": "a14e86e8",
+  "category": "Flip",
+  "scene_frames": 92,
+  "flip": 3,
+  "twist": 0,
+  "direction": "side"
+ }
+}
