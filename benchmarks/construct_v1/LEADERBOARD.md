@@ -14,7 +14,7 @@
 | gemini-helium_video_agy+opus-5.5_namer | 9 | 5 | 5 | 8 of 9 | 7 of 9 | 7 of 9 | - | - |
 | opus-5.5_frames | 10 | 3 | 4 | 8 of 10 | 6 of 10 | 9 of 10 | - | - |
 | qwen4-35b-a3b_video | 48 | 0 | 0 | 18 of 34 | 25 of 34 | 20 of 28 | - | - |
-| qwen4-max_video | 14 | 1 | 1 | 10 of 14 | 10 of 14 | 9 of 13 | - | - |
+| qwen4-max_video | 44 | 3 | 3 | 25 of 31 | 24 of 31 | 21 of 26 | - | - |
 | skeleton-counter_on-site-skeletons | 48 | - | - | 26 of 35 | 32 of 35 | 25 of 29 | - | - |
 
 ## No flip
@@ -27,7 +27,7 @@
 | gemini-helium_video_agy+opus-5.5_namer | 3 | 2 | 2 | 2 of 3 | 2 of 3 | 2 of 3 | - | - |
 | opus-5.5_frames | 4 | 1 | 1 | 3 of 4 | 2 of 4 | 3 of 4 | - | - |
 | qwen4-35b-a3b_video | 16 | 0 | 0 | 9 of 16 | 12 of 16 | 9 of 15 | - | - |
-| qwen4-max_video | 5 | 1 | 1 | 3 of 5 | 3 of 5 | 3 of 5 | - | - |
+| qwen4-max_video | 14 | 3 | 3 | 12 of 14 | 12 of 14 | 12 of 14 | - | - |
 | skeleton-counter_on-site-skeletons | 16 | - | - | 13 of 16 | 16 of 16 | 14 of 15 | - | - |
 
 ## One flip
@@ -40,7 +40,7 @@
 | gemini-helium_video_agy+opus-5.5_namer | 2 | 0 | 0 | 2 of 2 | 2 of 2 | 2 of 2 | - | - |
 | opus-5.5_frames | 2 | 0 | 1 | 2 of 2 | 1 of 2 | 2 of 2 | - | - |
 | qwen4-35b-a3b_video | 9 | 0 | 0 | 9 of 9 | 6 of 9 | 7 of 8 | - | - |
-| qwen4-max_video | 3 | 0 | 0 | 3 of 3 | 2 of 3 | 3 of 3 | - | - |
+| qwen4-max_video | 8 | 0 | 0 | 8 of 8 | 5 of 8 | 6 of 7 | - | - |
 | skeleton-counter_on-site-skeletons | 10 | - | - | 9 of 10 | 8 of 10 | 7 of 9 | - | - |
 
 ## Two flips or more
@@ -53,7 +53,7 @@
 | gemini-helium_video_agy+opus-5.5_namer | 4 | 3 | 3 | 4 of 4 | 3 of 4 | 3 of 4 | - | - |
 | opus-5.5_frames | 4 | 2 | 2 | 3 of 4 | 3 of 4 | 4 of 4 | - | - |
 | qwen4-35b-a3b_video | 9 | 0 | 0 | 0 of 9 | 7 of 9 | 4 of 5 | - | - |
-| qwen4-max_video | 6 | 0 | 0 | 4 of 6 | 5 of 6 | 3 of 5 | - | - |
+| qwen4-max_video | 9 | 0 | 0 | 5 of 9 | 7 of 9 | 3 of 5 | - | - |
 | skeleton-counter_on-site-skeletons | 9 | - | - | 4 of 9 | 8 of 9 | 4 of 5 | - | - |
 
 ## With a twist
@@ -66,7 +66,7 @@
 | gemini-helium_video_agy+opus-5.5_namer | 4 | 1 | 1 | 3 of 4 | 2 of 4 | 2 of 4 | - | - |
 | opus-5.5_frames | 5 | 0 | 0 | 4 of 5 | 1 of 5 | 4 of 5 | - | - |
 | qwen4-35b-a3b_video | 9 | 0 | 0 | 5 of 9 | 0 of 9 | 6 of 8 | - | - |
-| qwen4-max_video | 5 | 0 | 0 | 4 of 5 | 1 of 5 | 3 of 5 | - | - |
+| qwen4-max_video | 9 | 0 | 0 | 7 of 9 | 2 of 9 | 6 of 8 | - | - |
 | skeleton-counter_on-site-skeletons | 9 | - | - | 7 of 9 | 8 of 9 | 7 of 8 | - | - |
 
 ## Strategies

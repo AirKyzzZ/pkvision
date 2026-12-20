@@ -763,20 +763,20 @@
  },
  "qwen4-max_video": {
   "all": {
-   "read": 14,
-   "exact": 1,
-   "top3": 1,
+   "read": 44,
+   "exact": 3,
+   "top3": 3,
    "flip": [
-    10,
-    14
+    25,
+    31
    ],
    "twist": [
-    10,
-    14
+    24,
+    31
    ],
    "direction": [
-    9,
-    13
+    21,
+    26
    ],
    "travel": [
     0,
@@ -788,20 +788,20 @@
    ]
   },
   "no flip": {
-   "read": 5,
-   "exact": 1,
-   "top3": 1,
+   "read": 14,
+   "exact": 3,
+   "top3": 3,
    "flip": [
-    3,
-    5
+    12,
+    14
    ],
    "twist": [
-    3,
-    5
+    12,
+    14
    ],
    "direction": [
-    3,
-    5
+    12,
+    14
    ],
    "travel": [
     0,
@@ -813,20 +813,20 @@
    ]
   },
   "one flip": {
-   "read": 3,
+   "read": 8,
    "exact": 0,
    "top3": 0,
    "flip": [
-    3,
-    3
+    8,
+    8
    ],
    "twist": [
-    2,
-    3
+    5,
+    8
    ],
    "direction": [
-    3,
-    3
+    6,
+    7
    ],
    "travel": [
     0,
@@ -838,16 +838,16 @@
    ]
   },
   "two flips or more": {
-   "read": 6,
+   "read": 9,
    "exact": 0,
    "top3": 0,
    "flip": [
-    4,
-    6
+    5,
+    9
    ],
    "twist": [
-    5,
-    6
+    7,
+    9
    ],
    "direction": [
     3,
@@ -863,20 +863,20 @@
    ]
   },
   "with a twist": {
-   "read": 5,
+   "read": 9,
    "exact": 0,
    "top3": 0,
    "flip": [
-    4,
-    5
+    7,
+    9
    ],
    "twist": [
-    1,
-    5
+    2,
+    9
    ],
    "direction": [
-    3,
-    5
+    6,
+    8
    ],
    "travel": [
     0,
