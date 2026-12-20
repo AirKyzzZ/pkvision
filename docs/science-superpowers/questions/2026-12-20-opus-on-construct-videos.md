@@ -19,3 +19,12 @@
 **Limits:** ten clips, one reader. The clips are short and hold one move each, cut as the site cut them, which is easier than a run. I know the names and the skeleton counts of these scenes; the reader does not.
 
 **Cost:** two Opus 5.5 agents, five clips each, expected 0.5 to 0.8 million tokens as the tool reports them.
+
+## Added on 2026-12-20, before any Gemini reading: a second way of seeing
+
+The owner asked for Gemini through the Antigravity command-line tool (`agy` 1.5.25, signed in on his machine; which Google account it uses could not be checked from the files). A trial on c08 showed it takes a video file as it is and describes it, in 18 seconds. That trial is the only output seen at this commit.
+
+- **Arms:** `gemini-helium-high` and `gemini-4-hydrogen-high`, the same ten clips, one call per clip, the whole video as input, no tool, no catalogue. The prompt gives the field definitions of `read-trick` and asks for the fields and the name in the model's own words.
+- **Scores:** flips, twists and rotation against the same truth. The name counts as exact when it equals the site's name once case and punctuation are dropped; with no catalogue to search, this is a harder task than the one Opus had, and it is reported as such.
+- **Predictions, both arms alike:** flips 8 of 10, twists 5, rotation 8, exact name 2.
+- **What it is for:** a second way of seeing on the same clips (every frame of the video, not 24 crops), at no cost in Claude tokens.
