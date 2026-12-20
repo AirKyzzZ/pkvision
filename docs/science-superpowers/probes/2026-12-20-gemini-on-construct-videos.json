@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-20",
+ "status": "exploratory",
+ "clips_answered": [
+  "c01",
+  "c03",
+  "c04",
+  "c05",
+  "c06",
+  "c07",
+  "c08",
+  "c09",
+  "c10"
+ ],
+ "not_answered": {
+  "gemini-helium-high": {
+   "c02": "INVALID_ARGUMENT (code 400)"
+  },
+  "gemini-4-hydrogen-high": "2 clips answered, then 'Individual quota reached', not scored"
+ },
+ "tool": "agy 1.5.25, --print --mode plan, one call per clip, whole video file, no tool, no catalogue",
+ "on_the_same_nine": {
+  "opus_5_5_from_frames": {
+   "exact": 3,
+   "top3": 4,
+   "flip_ok": 7,
+   "twist_ok": 5,
+   "direction_ok": 8
+  },
+  "gemini_helium_high_whole_video": {
+   "exact": 0,
+   "top3": 0,
+   "flip_ok": 8,
+   "twist_ok": 7,
+   "direction_ok": 7
+  },
+  "gemini_sees_opus_names": {
+   "exact": 5,
+   "top3": 5,
+   "flip_ok": 8,
+   "twist_ok": 7,
+   "direction_ok": 7
+  }
+ },
+ "predicted": {
+  "gemini": {
+   "flip_ok": "8 of 10",
+   "twist_ok": 5,
+   "direction_ok": 8,
+   "exact": 2
+  },
+  "chain": {
+   "exact": "4 of 9",
+   "top3": 6
+  }
+ },
+ "namer_tokens_reported": 101019,
+ "gemini_seconds_per_clip": [
+  47,
+  144
+ ],
+ "answers": {
+  "c01": {
+   "entry": "vault or obstacle",
+   "approach": "runs straight at the wall, single-foot takeoff",
+   "travel": "sideways",
+   "direction": "none",
+   "flip": 0,
+   "twist": 1,
+   "axis": "off_axis",
+   "shape": "mixed",
+   "contacts": "left hand plants on the near edge of the wall cap (~0.17s) before takeoff, right hand plants further along the wall cap (~0.42s), left hand releases (~0.54s), right hand remains planted as the pivot through the spin and releases last (~0.87s); feet do not touch the wall",
+   "landing": "dirt ground on the far side of the wall next to the tree, on both feet, facing mostly forward toward the tree (slightly angled away from the camera)",
+   "name": "Reverse Vault",
+   "alternates": [
+    "One-Hand Reverse",
+    "Palm Spin"
+   ],
+   "confidence": "high",
+   "note": "Motion blur in the black clothing briefly obscures the exact left-hand release around mid-spin, which foot drives the takeoff, and whether the rotation finishes a full 360° or stops slightly short.",
+   "seen_as": "two-hand reverse vault",
+   "decided_by": "two hands push off the obstacle and the body spins 360 over it to land on the far side; One-Hand Reverse needs one hand only (both hands plant here); Palm Spin is a 180 on a ledge, not a full spin over"
+  },
+  "c03": {
+   "entry": "bar",
+   "approach": "downswing from a near-handstand on top of the first bar into a forward lache swing",
+   "travel": "forward",
+   "direction": "backward",
+   "flip": 2,
+   "twist": 0,
+   "axis": "on_axis",
+   "shape": "mixed",
+   "contacts": "both hands on the first bar for the downswing and lache release (~0.00–1.71 s), no contacts during flight, both hands catch the second bar (~2.58 s)",
+   "landing": "on the second (far) bar, hanging by both hands, facing forward away from the takeoff bar (back to camera)",
+   "name": "Double Flyaway Catch",
+   "alternates": [
+    "Double Flyaway",
+    "Flyaway Catch"
+   ],
+   "confidence": "medium",
+   "note": "Motion blur and small framing during the inverted peak of the second flip (~2.25–2.42 s) made front-vs-back torso detail slightly harder to read directly, though shoulder alignment stayed square to the bar plane throughout.",
+   "seen_as": "lache double backflip to bar",
+   "decided_by": "forward swing released into back rotation is a Flyaway; two flips makes it Double; ending hanging on the second bar is the Catch; Double Flyaway lacks the catch, Flyaway Catch has one flip only"
+  },
+  "c04": {
+   "entry": "vault or obstacle",
+   "approach": "stands on an elevated ledge, jumps into a rapid 360-degree turn, and presses the left hand on the tall side block",
+   "travel": "forward",
+   "direction": "side",
+   "flip": 2,
+   "twist": 0,
+   "axis": "side",
+   "shape": "mixed",
+   "contacts": "left hand touches and pushes off the corner of the tall black padded block at takeoff (~0.58-0.71s); no other contacts mid-trick",
+   "landing": "on an inflatable airbag, on knees/shins and hands with feet dropping near-simultaneously (slightly under-rotated), facing sideways to the right of the frame (~90 degrees left from the camera)",
+   "name": "Full-Up Side-In Side-Out",
+   "alternates": [
+    "Double Side Flip",
+    "Full-Up Side"
+   ],
+   "confidence": "medium",
+   "note": "The rapid 360-degree turn off the ledge (0.42-0.58s) and how firmly the left hand pushed off the dark block edge were hard to read clearly, as was exact foot versus knee contact deep in the airbag.",
+   "seen_as": "open-to-tuck double sideflip",
+   "decided_by": "the 360 turn up into a stalled open first side rotation then a tucked second is the Full-Up Side first and side tuck second; Double Side Flip lacks the 360 up; Full-Up Side has one rotation only. The reading's twist count of 0 omits the 360 its own approach describes; the single hand touch on the block is not a Palm set"
+  },
+  "c05": {
+   "entry": "wall",
+   "approach": "lands low, pivots 180 degrees upright, steps sideways",
+   "travel": "sideways",
+   "direction": "side",
+   "flip": 1,
+   "twist": 0,
+   "axis": "side",
+   "shape": "mixed",
+   "contacts": "right foot lands and pivots on the sloped concrete surface (0.17s-0.75s) before launching off it; hands do not visibly touch anything before disappearing behind the foreground block at 1.00s",
+   "landing": "not visible; clip cuts off mid-air behind a foreground concrete block",
+   "name": "Wall Side Flip",
+   "alternates": [
+    "Side Flip",
+    "Wall Inward Side"
+   ],
+   "confidence": "low",
+   "note": "The 1.13s low-resolution black-and-white clip has heavy camera roll and cuts off mid-flight behind a foreground concrete block, hiding the completion of rotation, any hand contact, and the landing, as well as whether the slope is a steep bank or level ground tilted by the camera.",
+   "seen_as": "side flip",
+   "decided_by": "a single foot step off the wall face set into a side rotation; Side Flip would need the take-off from flat ground, which the reading's wall entry rules out unless the slope is tilted ground; Wall Inward Side needs the rotation against the travel, which the reading does not say. Rotation completion and landing are missing"
+  },
+  "c06": {
+   "entry": "vault or obstacle",
+   "approach": "walks up, plants both hands on wall, kicks legs up",
+   "travel": "forward",
+   "direction": "backward",
+   "flip": 1,
+   "twist": 0,
+   "axis": "on_axis",
+   "shape": "tuck",
+   "contacts": "both hands on top of the concrete wall from setup through take-off push; no other obstacle contacts in flight",
+   "landing": "sloped ivy ground, feet first facing forward (away from the wall), then falls forward onto both hands and knees",
+   "name": "Monkey Gainer",
+   "alternates": [
+    "Standing Cast Gainer",
+    "Kong Gainer"
+   ],
+   "confidence": "high",
+   "note": "The overexposed bright background washes out the edges of his light blue shirt and arms near the apex, and the dark ivy obscures exact foot and knee contact during the landing.",
+   "seen_as": "standing tucked kong gainer",
+   "decided_by": "a two-hand vault from standing (Monkey Vault, no run and dive) into a forward-travelling back tuck; Kong Gainer needs a running dive onto the hands, the reading has a walk-up; Standing Cast Gainer needs a cast toward handstand before the flip, the reading only says legs kicked up, so the simpler name is kept"
+  },
+  "c07": {
+   "entry": "ledge or drop",
+   "approach": "short approach to ledge edge with a brief gather",
+   "travel": "forward",
+   "direction": "backward",
+   "flip": 1,
+   "twist": 1,
+   "axis": "on_axis",
+   "shape": "mixed",
+   "contacts": "none during flight; feet push off the ledge edge at takeoff",
+   "landing": "into bushes below the ledge, on feet, facing forward-right (same direction as takeoff, slightly toward the camera); clip cuts off as he drops into the foliage",
+   "name": "Gainer Full",
+   "alternates": [
+    "Corkscrew",
+    "Back Full"
+   ],
+   "confidence": "medium",
+   "note": "The feet at takeoff are partially hidden behind the concrete ledge rim (making exact one-foot vs two-foot push hard to confirm), and the clip ends just as the athlete sinks into the bushes so the completed landing is not visible.",
+   "seen_as": "gainer full",
+   "decided_by": "a back rotation travelling forward is a Gainer, with one twist a Full; Corkscrew needs a one-foot cheat set, which the reading cannot confirm; Back Full needs no forward travel, but the reading says forward"
+  },
+  "c08": {
+   "entry": "ledge or drop",
+   "approach": "standing still, arm-swing squat preload",
+   "travel": "forward",
+   "direction": "none",
+   "flip": 0,
+   "twist": 0,
+   "axis": "upright",
+   "shape": "tuck",
+   "contacts": "none during flight; both feet leave the takeoff wall edge at ~0.62s and land together on the opposite ledge edge at ~1.08s",
+   "landing": "on the narrow concrete edge of the opposite planter ledge, on both feet together, facing forward",
+   "name": "Precision",
+   "alternates": [
+    "Stride Precision",
+    "Hurdle Precision"
+   ],
+   "confidence": "high",
+   "note": "The angled perspective makes the exact height difference between takeoff and landing ledges hard to measure precisely, and the athlete's hands are briefly obscured behind his body at the bottom of the landing squat.",
+   "seen_as": "standing precision jump",
+   "decided_by": "a plain two-foot jump with no flip or twist landing on a narrow edge; Stride Precision needs a running stride take-off and Hurdle Precision a hurdle, the reading has a standing two-foot jump"
+  },
+  "c09": {
+   "entry": "ledge or drop",
+   "approach": "steps backward onto the concrete ledge edge, stops facing away from the drop, swings arms down and up",
+   "travel": "backward",
+   "direction": "backward",
+   "flip": 3,
+   "twist": 0,
+   "axis": "on_axis",
+   "shape": "tuck",
+   "contacts": "none during flight",
+   "landing": "in the sand pit, on both feet (slightly under-rotated, hands touch down in the sand right after to catch balance), facing back toward the concrete ledge",
+   "name": "Triple Back Flip",
+   "alternates": [
+    "Double Back Flip",
+    "Triple Flyaway"
+   ],
+   "confidence": "high",
+   "note": "Exact knee and hand contact depth in the sand on the slightly under-rotated touchdown is partly obscured by the deep sand and forward torso lean.",
+   "seen_as": "triple backflip off a drop",
+   "decided_by": "three tucked backward rotations with backward travel from a standing take-off; Double Back Flip has two rotations, not three; Triple Flyaway needs a bar swing release, the reading has none"
+  },
+  "c10": {
+   "entry": "ledge or drop",
+   "approach": "barefoot run-up and jump punch onto an angled wooden ramp",
+   "travel": "sideways",
+   "direction": "side",
+   "flip": 3,
+   "twist": 0,
+   "axis": "side",
+   "shape": "tuck",
+   "contacts": "none in flight (two-foot takeoff from the top edge of the angled wooden ramp; right hand briefly touches the sand during landing recovery)",
+   "landing": "on beach sand, feet landing staggered right foot first then both feet in a deep squat, facing away from the camera toward the ocean and slightly right before pivoting out to the left",
+   "name": "Triple Side Flip",
+   "alternates": [
+    "Double Side Flip",
+    "Triple Back Flip"
+   ],
+   "confidence": "high",
+   "note": "Because the athlete approaches facing left and turns his chest away from the camera right as he pushes off the ramp, the exact takeoff angle and the slight under-rotation into the staggered sand landing happen very fast and are the hardest details to read.",
+   "seen_as": "triple sideflip",
+   "decided_by": "three tucked rotations about the side axis from a two-foot ramp take-off; Double Side Flip has two rotations; Triple Back Flip needs backward rotation, the reading says side axis. The ramp is the take-off surface, not a wall, so no Punch Wall prefix"
+  }
+ }
+}
