@@ -1,0 +1,16 @@
+{
+ "c07": {
+  "name": "backflip off a wall (drop back tuck)",
+  "alternates": [
+   "back tuck drop",
+   "wall backflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "backward",
+  "approach": "stands on top of the high concrete wall, brief crouch/set at the edge, then jumps back off it",
+  "confidence": "medium"
+ }
+}

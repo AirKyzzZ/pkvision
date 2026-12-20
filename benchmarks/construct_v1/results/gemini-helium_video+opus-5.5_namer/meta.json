@@ -1,0 +1,4 @@
+{
+ "what": "The OpenRouter readings, then Claude Opus 5.5 finds the catalogue name from the written reading (name-from-fields).",
+ "cost": "Adds about 9,000 Claude tokens a clip."
+}

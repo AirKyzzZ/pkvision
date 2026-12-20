@@ -1,0 +1,137 @@
+{
+ "c01": {
+  "name": "Reverse Vault",
+  "alternates": [
+   "One-Hand Reverse",
+   "Palm Spin"
+  ],
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "sideways",
+  "approach": "runs straight at the wall, single-foot takeoff",
+  "confidence": "high",
+  "seen_as": "two-hand reverse vault"
+ },
+ "c03": {
+  "name": "Double Flyaway Catch",
+  "alternates": [
+   "Double Flyaway",
+   "Flyaway Catch"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "downswing from a near-handstand on top of the first bar into a forward lache swing",
+  "confidence": "medium",
+  "seen_as": "lache double backflip to bar"
+ },
+ "c04": {
+  "name": "Full-Up Side-In Side-Out",
+  "alternates": [
+   "Double Side Flip",
+   "Full-Up Side"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "side",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "stands on an elevated ledge, jumps into a rapid 360-degree turn, and presses the left hand on the tall side block",
+  "confidence": "medium",
+  "seen_as": "open-to-tuck double sideflip"
+ },
+ "c05": {
+  "name": "Wall Side Flip",
+  "alternates": [
+   "Side Flip",
+   "Wall Inward Side"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "side",
+  "entry": "wall",
+  "travel": "sideways",
+  "approach": "lands low, pivots 180 degrees upright, steps sideways",
+  "confidence": "low",
+  "seen_as": "side flip"
+ },
+ "c06": {
+  "name": "Monkey Gainer",
+  "alternates": [
+   "Standing Cast Gainer",
+   "Kong Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "walks up, plants both hands on wall, kicks legs up",
+  "confidence": "high",
+  "seen_as": "standing tucked kong gainer"
+ },
+ "c07": {
+  "name": "Gainer Full",
+  "alternates": [
+   "Corkscrew",
+   "Back Full"
+  ],
+  "flip": 1,
+  "twist": 1,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "short approach to ledge edge with a brief gather",
+  "confidence": "medium",
+  "seen_as": "gainer full"
+ },
+ "c08": {
+  "name": "Precision",
+  "alternates": [
+   "Stride Precision",
+   "Hurdle Precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "standing still, arm-swing squat preload",
+  "confidence": "high",
+  "seen_as": "standing precision jump"
+ },
+ "c09": {
+  "name": "Triple Back Flip",
+  "alternates": [
+   "Double Back Flip",
+   "Triple Flyaway"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "backward",
+  "approach": "steps backward onto the concrete ledge edge, stops facing away from the drop, swings arms down and up",
+  "confidence": "high",
+  "seen_as": "triple backflip off a drop"
+ },
+ "c10": {
+  "name": "Triple Side Flip",
+  "alternates": [
+   "Double Side Flip",
+   "Triple Back Flip"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "side",
+  "entry": "ledge or drop",
+  "travel": "sideways",
+  "approach": "barefoot run-up and jump punch onto an angled wooden ramp",
+  "confidence": "high",
+  "seen_as": "triple sideflip"
+ }
+}

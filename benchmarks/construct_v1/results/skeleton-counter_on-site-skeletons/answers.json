@@ -1,0 +1,242 @@
+{
+ "c01": {
+  "flip": 0.5,
+  "twist": 1.0,
+  "direction": "none"
+ },
+ "c02": {
+  "flip": 0.0,
+  "twist": 1.0,
+  "direction": "none"
+ },
+ "c03": {
+  "flip": 2.5,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c04": {
+  "flip": 2.0,
+  "twist": 1.0,
+  "direction": "backward"
+ },
+ "c05": {
+  "flip": 0.0,
+  "twist": 1.0,
+  "direction": "none"
+ },
+ "c06": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c07": {
+  "flip": 1.0,
+  "twist": 1.0,
+  "direction": "backward"
+ },
+ "c08": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c09": {
+  "flip": 3.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c10": {
+  "flip": 1.0,
+  "twist": 3.0,
+  "direction": "forward"
+ },
+ "c11": {
+  "flip": 3.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c12": {
+  "flip": 2.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c13": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c14": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c15": {
+  "flip": 2.0,
+  "twist": 1.0,
+  "direction": "side"
+ },
+ "c16": {
+  "flip": 3.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c17": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c18": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c19": {
+  "flip": 1.0,
+  "twist": 2.0,
+  "direction": "backward"
+ },
+ "c20": {
+  "flip": 1.0,
+  "twist": 1.0,
+  "direction": "side"
+ },
+ "c21": {
+  "flip": 3.5,
+  "twist": 1.0,
+  "direction": "backward"
+ },
+ "c22": {
+  "flip": 1.0,
+  "twist": 1.0,
+  "direction": "side"
+ },
+ "c23": {
+  "flip": 0.5,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c24": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c26": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c27": {
+  "flip": 3.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c28": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "forward"
+ },
+ "c29": {
+  "flip": 2.0,
+  "twist": 3.0,
+  "direction": "backward"
+ },
+ "c30": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "side"
+ },
+ "c31": {
+  "flip": 1.0,
+  "twist": 1.5,
+  "direction": "forward"
+ },
+ "c32": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c33": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c34": {
+  "flip": 3.5,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c35": {
+  "flip": 1.0,
+  "twist": 1.0,
+  "direction": "backward"
+ },
+ "c36": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c37": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c38": {
+  "flip": 2.0,
+  "twist": 1.5,
+  "direction": "side"
+ },
+ "c39": {
+  "flip": 1.0,
+  "twist": 1.0,
+  "direction": "backward"
+ },
+ "c40": {
+  "flip": 4.5,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c41": {
+  "flip": 0.0,
+  "twist": 1.0,
+  "direction": "none"
+ },
+ "c42": {
+  "flip": 1.0,
+  "twist": 0.5,
+  "direction": "forward"
+ },
+ "c43": {
+  "flip": 2.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c44": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "forward"
+ },
+ "c45": {
+  "flip": 2.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c46": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c47": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none"
+ },
+ "c48": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward"
+ },
+ "c49": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward"
+ }
+}

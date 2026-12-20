@@ -1,0 +1,362 @@
+{
+ "c06": {
+  "name": "Standing Cast Gainer",
+  "alternates": [
+   "Monkey Gainer",
+   "Kong Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "standing still behind the wall with hands placed on top, kicking legs up behind",
+  "confidence": "high",
+  "seen_as": "standing kong gainer"
+ },
+ "c08": {
+  "name": "Precision",
+  "alternates": [
+   "Hurdle Precision",
+   "Stride Precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "wall",
+  "travel": "forward",
+  "approach": "standing still on the wall edge, squatting and swinging arms",
+  "confidence": "high",
+  "seen_as": "standing precision jump"
+ },
+ "c09": {
+  "name": "Triple Back Flip",
+  "alternates": [
+   "Double Back Flip",
+   "Back Triple Full"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "backward",
+  "approach": "steps backward to the ledge edge, pauses, crouches with an arm swing",
+  "confidence": "high",
+  "seen_as": "triple backflip off a ledge"
+ },
+ "c10": {
+  "name": "Double Front Flip",
+  "alternates": [
+   "Dive Double Front",
+   "Front Two And A Half Dive Roll"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "run-up jumping onto a wooden ramp leaned against a ledge",
+  "confidence": "high",
+  "seen_as": "triple front flip"
+ },
+ "c11": {
+  "name": "Triple Flyaway",
+  "alternates": [
+   "Double Flyaway",
+   "Flyaway"
+  ],
+  "flip": 2.5,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "cast swing from atop high scaffolding bar into under-bar swing",
+  "confidence": "medium",
+  "seen_as": "tucked triple flyaway"
+ },
+ "c12": {
+  "name": "Double Back Flip",
+  "alternates": [
+   "Back Flip",
+   "Triple Back Flip"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "flat ground",
+  "travel": "on the spot",
+  "approach": "standing facing camera, small adjustment step into a two-foot countermovement jump",
+  "confidence": "high",
+  "seen_as": "standing double backflip"
+ },
+ "c13": {
+  "name": "Three-Step Ceiling Wall Flip Two-Step Walkdown",
+  "alternates": [
+   "Three-Step Ceiling Wall Flip",
+   "Three-Step Wall Flip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "other",
+  "travel": "forward",
+  "approach": "sprinting from the right into the bottom of a circular loop",
+  "confidence": "high",
+  "seen_as": "loop-the-loop run"
+ },
+ "c14": {
+  "name": "Tic Tac",
+  "alternates": [
+   "Horizontal Wall Run",
+   "Tic Tac Precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "wall",
+  "travel": "forward",
+  "approach": "short diagonal run-up, jumping off the ground toward the wall",
+  "confidence": "high",
+  "seen_as": "tic tac"
+ },
+ "c16": {
+  "name": "Kong Double Gainer",
+  "alternates": [
+   "Triple Kong Gainer",
+   "Kong Gainer"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short run-up along the elevated platform toward the tall black block",
+  "confidence": "high",
+  "seen_as": "triple kong gainer"
+ },
+ "c17": {
+  "name": "Speed Safety",
+  "alternates": [
+   "Double Speed",
+   "Double Safety Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "climbs over first brick wall and jumps across the first gap",
+  "confidence": "medium",
+  "seen_as": "double speed vault"
+ },
+ "c18": {
+  "name": "Straddle Vault",
+  "alternates": [
+   "Side Vault",
+   "Kong Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "run-up with single-foot take-off",
+  "confidence": "high",
+  "seen_as": "straddle vault"
+ },
+ "c20": {
+  "name": "Gainer",
+  "alternates": [
+   "Gainer Layout",
+   "Gainer Pike"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "standing takeoff from the ledge with a knee bend and arm swing",
+  "confidence": "high",
+  "seen_as": "standing gainer tuck off a drop"
+ },
+ "c23": {
+  "name": "Flyaway",
+  "alternates": [
+   "Hang Gainer",
+   "Flyaway Layout"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "backward",
+  "approach": "Starts hanging from the bar with feet on the brick wall behind him, then swings down and forward under the bar",
+  "confidence": "high",
+  "seen_as": "flyaway tuck"
+ },
+ "c26": {
+  "name": "Speed Vault",
+  "alternates": [
+   "Safety Vault",
+   "Lazy Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "approaches the ledge from the upper level toward the camera",
+  "confidence": "medium",
+  "seen_as": "speed vault drop"
+ },
+ "c28": {
+  "name": "Shoulder Roll",
+  "alternates": [
+   "Forward Roll",
+   "Dive Roll"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "entry": "flat ground",
+  "travel": "forward",
+  "approach": "standing lunge and forward reach into the grass",
+  "confidence": "high",
+  "seen_as": "parkour roll"
+ },
+ "c32": {
+  "name": "Double Kong Precision",
+  "alternates": [
+   "Double Kong",
+   "Kong Precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "two-foot takeoff from flat ground",
+  "confidence": "high",
+  "seen_as": "Double Kong Precision"
+ },
+ "c33": {
+  "name": "Dash Vault",
+  "alternates": [
+   "Thief Vault",
+   "Lazy Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "running straight at the wall, single-leg takeoff",
+  "confidence": "high",
+  "seen_as": "dash vault"
+ },
+ "c34": {
+  "name": "Triple Flyaway",
+  "alternates": [
+   "Double Flyaway",
+   "Quadruple Flyaway"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "bar",
+  "travel": "forward",
+  "approach": "high bar tap swing",
+  "confidence": "high",
+  "seen_as": "triple tuck flyaway"
+ },
+ "c36": {
+  "name": "Dash Vault",
+  "alternates": [
+   "Lazy Vault",
+   "Thief Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "steps forward on the upper platform and jumps feet-first toward the rail",
+  "confidence": "medium",
+  "seen_as": "dash vault drop"
+ },
+ "c37": {
+  "name": "Tic Tac Precision",
+  "alternates": [
+   "Tic Tac",
+   "Punch Tic Tac Precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "wall",
+  "travel": "sideways",
+  "approach": "running toward the stone wall",
+  "confidence": "medium",
+  "seen_as": "tic-tac to precision"
+ },
+ "c41": {
+  "name": "One-Hand Reverse",
+  "alternates": [
+   "Reverse Vault",
+   "Rolling Reverse Vault"
+  ],
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "short jog straight toward the stone block",
+  "confidence": "medium",
+  "seen_as": "one-handed reverse vault"
+ },
+ "c43": {
+  "name": "Double Gaet Pimp",
+  "alternates": [
+   "Double Palm Flip",
+   "Gaet Pimp"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "vault or obstacle",
+  "travel": "backward",
+  "approach": "run-up on grass toward the box",
+  "confidence": "medium",
+  "seen_as": "double palm flip"
+ },
+ "c44": {
+  "name": "Kong Vault",
+  "alternates": [
+   "Dive Kong",
+   "Kong Dive Roll"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "running approach with a split-step dive",
+  "confidence": "high",
+  "seen_as": "kong vault drop"
+ },
+ "c46": {
+  "name": "Speed Vault",
+  "alternates": [
+   "Side Vault",
+   "Thief Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "entry": "vault or obstacle",
+  "travel": "forward",
+  "approach": "running approach into a one-foot takeoff",
+  "confidence": "medium",
+  "seen_as": "speed vault"
+ }
+}

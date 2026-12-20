@@ -1,0 +1,16 @@
+{
+ "c07": {
+  "name": "backflip off a drop (back tuck from a ledge)",
+  "alternates": [
+   "back somersault from a wall",
+   "rear flip off a platform"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "entry": "ledge or drop",
+  "travel": "forward",
+  "approach": "stood and crouched on top of a concrete wall/pillar",
+  "confidence": "medium"
+ }
+}
