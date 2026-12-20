@@ -1,0 +1,77 @@
+{
+ "source": {
+  "url": "https://www.youtube.com/watch?v=A0DBn3opmZ0",
+  "channel": "FISE",
+  "title": "1ST - Final Parkour Freestyle World Cup Women",
+  "uploaded": "20250601",
+  "seconds": 53,
+  "fps": 50,
+  "height": 1080
+ },
+ "labelled_by": "the owner, 2026-12-21",
+ "complete": false,
+ "view": "front",
+ "judges_score": null,
+ "tricks": [
+  {
+   "start": 12.77,
+   "end": 14.34,
+   "name": "Swing Arabian In",
+   "flip": 2.0,
+   "twist": 0.5,
+   "rotation": "backward",
+   "travel": "forward",
+   "entry": "bar",
+   "landing": "hands down",
+   "note": ""
+  },
+  {
+   "start": 17.27,
+   "end": 18.95,
+   "name": "Webster",
+   "flip": 1.0,
+   "twist": 0.0,
+   "rotation": "forward",
+   "travel": "forward",
+   "entry": "ledge or drop",
+   "landing": "clean",
+   "note": ""
+  },
+  {
+   "start": 21.65,
+   "end": 23.23,
+   "name": "Swing Cast",
+   "flip": 1.0,
+   "twist": 0.0,
+   "rotation": "backward",
+   "travel": "backward",
+   "entry": "bar",
+   "landing": "clean",
+   "note": ""
+  },
+  {
+   "start": 33.09,
+   "end": 34.71,
+   "name": "Swing Double Gainer",
+   "flip": 2.0,
+   "twist": 0.0,
+   "rotation": "backward",
+   "travel": "forward",
+   "entry": "bar",
+   "landing": "hands down",
+   "note": ""
+  },
+  {
+   "start": 36.36,
+   "end": 38.54,
+   "name": "Cartwheel Flip",
+   "flip": 1.0,
+   "twist": 0.0,
+   "rotation": "backward",
+   "travel": "backward",
+   "entry": "flat ground",
+   "landing": "clean",
+   "note": ""
+  }
+ ]
+}

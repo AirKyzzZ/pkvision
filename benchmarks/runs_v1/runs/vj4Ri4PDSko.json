@@ -1,0 +1,113 @@
+{
+ "source": {
+  "url": "https://www.youtube.com/watch?v=vj4Ri4PDSko",
+  "channel": "World Gymnastics Channel",
+  "title": "FELTON Kent (AUS) - 2022 Parkour Worlds, Tokyo (JPN) Qualification Parkour Freestyle Run 1",
+  "uploaded": "20221017",
+  "seconds": 87,
+  "fps": 25,
+  "height": 1080
+ },
+ "labelled_by": "the owner, 2026-12-21",
+ "complete": false,
+ "view": "front",
+ "judges_score": null,
+ "tricks": [
+  {
+   "start": 3.6,
+   "end": 5.2,
+   "name": "Backflip",
+   "flip": 1.0,
+   "twist": 0.0,
+   "rotation": "backward",
+   "travel": "backward",
+   "entry": "flat ground",
+   "landing": "clean",
+   "note": ""
+  },
+  {
+   "start": 8.45,
+   "end": 10.06,
+   "name": "A twist",
+   "flip": 1.0,
+   "twist": 0.5,
+   "rotation": "forward",
+   "travel": "forward",
+   "entry": "ledge or drop",
+   "landing": "clean",
+   "note": ""
+  },
+  {
+   "start": 15.62,
+   "end": 17.21,
+   "name": "Sideflip",
+   "flip": 1.0,
+   "twist": 0.0,
+   "rotation": "side",
+   "travel": "forward",
+   "entry": "ledge or drop",
+   "landing": "fall",
+   "note": ""
+  },
+  {
+   "start": 26.42,
+   "end": 27.47,
+   "name": "Wall cork",
+   "flip": 1.0,
+   "twist": 1.0,
+   "rotation": "backward",
+   "travel": "backward",
+   "entry": "wall",
+   "landing": "clean",
+   "note": ""
+  },
+  {
+   "start": 32.14,
+   "end": 34.91,
+   "name": "Swing gainer to swing gainer",
+   "flip": 1.0,
+   "twist": 0.0,
+   "rotation": "backward",
+   "travel": "backward",
+   "entry": "flat ground",
+   "landing": "hands down",
+   "note": "Two swing gainers in a row"
+  },
+  {
+   "start": 40.62,
+   "end": 41.66,
+   "name": "Swing back",
+   "flip": 1.0,
+   "twist": 0.0,
+   "rotation": "backward",
+   "travel": "forward",
+   "entry": "bar",
+   "landing": "clean",
+   "note": ""
+  },
+  {
+   "start": 44.2,
+   "end": 46.43,
+   "name": "Touchdown Raiz Full",
+   "flip": 1.0,
+   "twist": 1.0,
+   "rotation": "backward",
+   "travel": "backward",
+   "entry": "flat ground",
+   "landing": "hands down",
+   "note": "Raiz is the technique to get the swing"
+  },
+  {
+   "start": 57.55,
+   "end": 58.9,
+   "name": "A twist",
+   "flip": 1.0,
+   "twist": 0.5,
+   "rotation": "forward",
+   "travel": "forward",
+   "entry": "ledge or drop",
+   "landing": "clean",
+   "note": ""
+  }
+ ]
+}
