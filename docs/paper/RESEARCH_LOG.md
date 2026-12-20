@@ -14,6 +14,9 @@ One entry per experiment, newest last, for the paper. Each line says what was as
 | 12-20 | How does Opus 5.5 read ten full-size videos? | Exact name 3 of 10, flips 8, twists 6. Full size alone does not help. | `probes/2026-12-20-opus-on-construct-videos-results.md` |
 | 12-20 | Does a model that takes the whole video see more? | Gemini Helium on nine clips: flips 8, twists 7 (Opus from frames: 7 and 5). Gemini sees, Opus names: 5 exact of 9 against 3. | same page |
 | 12-20 | Does the two-model chain hold on more clips? | 12 exact of 24 read; the 25 unread clips were the hard ones, so the question stays open. | `probes/2026-12-20-construct-chain-39-results.md` |
+| 12-21 | Does the chain hold on all 49 Construct clips? | Exact name 15 of 49, 3 of the 25 hard ones; flips 31 of 35, twists 28 of 35. It does not name complex tricks yet. | `benchmarks/construct_v1/LEADERBOARD.md` |
+| 12-21 | First truth from a judge: 20 tricks the owner labelled in four FIG runs | Gemini on whole clips: flips 20 of 20, start 19, twists 14, wrong on every multiple twist. Qwen4-35B far behind. | `probes/2026-12-21-fig-tricks-v1-results.md` |
+| 12-21 | Is our copy of the catalogue complete? | No: 1,837 of the site's 2,088 moves. Brought up to date, with the full graph of links between moves. | `data/parkourtheory_graph.json` |
 | 12-21 | One scorer for every strategy | `benchmarks/construct_v1`: 49 clips, a leaderboard rebuilt by `scripts/benchmark.py`. `benchmarks/runs_v1`: a page to label whole runs. | `benchmarks/` |
 
 All pages are under `docs/science-superpowers/`. Each has its question and predictions committed before the run.
