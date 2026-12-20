@@ -1,0 +1,344 @@
+{
+ "c11": {
+  "name": "Double Flyaway-In Punch Wall Flip-Out",
+  "in_catalogue": false,
+  "scene": "2f5d7bdc",
+  "category": "Bar",
+  "made_by": "agent",
+  "flip": 3,
+  "twist": 0
+ },
+ "c12": {
+  "name": "Standing Double Back",
+  "in_catalogue": false,
+  "scene": "bfb95258",
+  "category": "Flip",
+  "made_by": "agent",
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward"
+ },
+ "c13": {
+  "name": "Three-Step Ceiling Wall Flip Two-Step Walkdown",
+  "in_catalogue": true,
+  "scene": "103b3c19",
+  "category": "Wall",
+  "made_by": "agent",
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward"
+ },
+ "c14": {
+  "name": "Horizontal Wall Run",
+  "in_catalogue": true,
+  "scene": "58957fd9",
+  "category": "Wall",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c15": {
+  "name": "Corkscrew Counter Full-In Back-Out",
+  "in_catalogue": true,
+  "scene": "21e76758",
+  "category": "Flip",
+  "made_by": "agent"
+ },
+ "c16": {
+  "name": "Triple Gaet Pimp",
+  "in_catalogue": false,
+  "scene": "072e8a4c",
+  "category": "Beam",
+  "made_by": "agent"
+ },
+ "c17": {
+  "name": "Triple Safety Vault",
+  "in_catalogue": true,
+  "scene": "958ee86d",
+  "category": "Vault",
+  "made_by": "agent"
+ },
+ "c18": {
+  "name": "Straddle Vault",
+  "in_catalogue": true,
+  "scene": "17fad32e",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c19": {
+  "name": "Back Full Snapu",
+  "in_catalogue": false,
+  "scene": "9be7a61e",
+  "category": "Flip",
+  "made_by": "agent"
+ },
+ "c20": {
+  "name": "Cork Zero",
+  "in_catalogue": true,
+  "scene": "cacaa0ee",
+  "category": "Flip",
+  "made_by": "agent"
+ },
+ "c21": {
+  "name": "Flyaway Full-In Double Back-Out",
+  "in_catalogue": true,
+  "scene": "3e8465a5",
+  "category": "Bar",
+  "made_by": "agent",
+  "flip": 3,
+  "twist": 1
+ },
+ "c22": {
+  "name": "Two-Step 360 Horizontal Wall Run Gainer",
+  "in_catalogue": true,
+  "scene": "4db73f0b",
+  "category": "Wall",
+  "made_by": "agent"
+ },
+ "c23": {
+  "name": "Swing Castaway Stall Layout",
+  "in_catalogue": true,
+  "scene": "b3fe1ca9",
+  "category": "Bar",
+  "made_by": "agent"
+ },
+ "c24": {
+  "name": "Slant Kong Gainer",
+  "in_catalogue": true,
+  "scene": "57930417",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward"
+ },
+ "c25": {
+  "name": "Raiz Twist Dismount",
+  "in_catalogue": true,
+  "scene": "8352f5e2",
+  "category": "Flip",
+  "made_by": "agent"
+ },
+ "c26": {
+  "name": "Safety Vault",
+  "in_catalogue": true,
+  "scene": "2c137795",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c27": {
+  "name": "Giant Regrab",
+  "in_catalogue": false,
+  "scene": "4a07bad7",
+  "category": "Bar",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0
+ },
+ "c28": {
+  "name": "Shoulder Roll",
+  "in_catalogue": true,
+  "scene": "e6c7f116",
+  "category": "Roll",
+  "made_by": "agent"
+ },
+ "c29": {
+  "name": "Back Double Full-In Full-Out",
+  "in_catalogue": false,
+  "scene": "ca91f335",
+  "category": "Flip",
+  "made_by": "hand"
+ },
+ "c30": {
+  "name": "Cast Gainer Side Vault",
+  "in_catalogue": true,
+  "scene": "55a883d6",
+  "category": "Vault",
+  "made_by": "agent"
+ },
+ "c31": {
+  "name": "Wall Gainer Unwind Half",
+  "in_catalogue": true,
+  "scene": "75cb944d",
+  "category": "Wall",
+  "made_by": "agent",
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "backward"
+ },
+ "c32": {
+  "name": "Double Kong Precision",
+  "in_catalogue": true,
+  "scene": "64f25432",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c33": {
+  "name": "Dash Vault",
+  "in_catalogue": true,
+  "scene": "80073159",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c34": {
+  "name": "Triple Flyaway",
+  "in_catalogue": true,
+  "scene": "59ec5b75",
+  "category": "Bar",
+  "made_by": "agent",
+  "flip": 3,
+  "twist": 0
+ },
+ "c35": {
+  "name": "Gargoyle Gainer Full",
+  "in_catalogue": true,
+  "scene": "9fcf3d1c",
+  "category": "Wall",
+  "made_by": "agent",
+  "flip": 1,
+  "twist": 1,
+  "direction": "backward"
+ },
+ "c36": {
+  "name": "Lazy Vault",
+  "in_catalogue": true,
+  "scene": "63288d67",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c37": {
+  "name": "Tic Tac",
+  "in_catalogue": true,
+  "scene": "c9479a29",
+  "category": "Wall",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c38": {
+  "name": "Wall Corkscrew-In Arabian Dive Roll-Out",
+  "in_catalogue": true,
+  "scene": "edfcc4a9",
+  "category": "Wall",
+  "made_by": "agent"
+ },
+ "c39": {
+  "name": "270 Hurdle Glitch Gainer",
+  "in_catalogue": false,
+  "scene": "1f02ca1a",
+  "category": "Wall",
+  "made_by": "hand"
+ },
+ "c40": {
+  "name": "Quadruple Flyaway",
+  "in_catalogue": true,
+  "scene": "8b3f4af0",
+  "category": "Bar",
+  "made_by": "agent",
+  "flip": 4,
+  "twist": 0
+ },
+ "c41": {
+  "name": "One-Hand Reverse",
+  "in_catalogue": true,
+  "scene": "6dcbe530",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 1,
+  "direction": "none"
+ },
+ "c42": {
+  "name": "Wall Gainer",
+  "in_catalogue": true,
+  "scene": "a3436243",
+  "category": "Wall",
+  "made_by": "agent",
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward"
+ },
+ "c43": {
+  "name": "Double Gaet Pimp",
+  "in_catalogue": true,
+  "scene": "01171582",
+  "category": "Beam",
+  "made_by": "agent"
+ },
+ "c44": {
+  "name": "Kong Vault",
+  "in_catalogue": true,
+  "scene": "e4dd5900",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c45": {
+  "name": "Kovac",
+  "in_catalogue": true,
+  "scene": "1dad3f22",
+  "category": "Bar",
+  "made_by": "agent",
+  "flip": 1,
+  "twist": 0
+ },
+ "c46": {
+  "name": "Speed Vault",
+  "in_catalogue": true,
+  "scene": "ed1fd0ce",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c47": {
+  "name": "Thief Vault",
+  "in_catalogue": true,
+  "scene": "5d3b576a",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 0,
+  "twist": 0,
+  "direction": "none"
+ },
+ "c48": {
+  "name": "Kong Gainer Precision",
+  "in_catalogue": true,
+  "scene": "c685e309",
+  "category": "Vault",
+  "made_by": "agent",
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward"
+ },
+ "c49": {
+  "name": "EW Gainer",
+  "in_catalogue": true,
+  "scene": "b851b5cf",
+  "category": "Wall",
+  "made_by": "agent",
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward"
+ }
+}

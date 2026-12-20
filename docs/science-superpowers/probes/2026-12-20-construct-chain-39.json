@@ -1,0 +1,665 @@
+{
+ "date": "2026-12-20",
+ "status": "exploratory, run cut short",
+ "reader": "google/gemini-helium on OpenRouter, reasoning effort high, video slowed ten times",
+ "namer": "Claude Opus 5.5, name-from-fields, text only",
+ "totals": {
+  "all 49": {
+   "clips": 24,
+   "exact": 12,
+   "top3": 16,
+   "flips": [
+    17,
+    18
+   ],
+   "twists": [
+    18,
+    18
+   ],
+   "rotation": [
+    15,
+    16
+   ]
+  },
+  "first ten": {
+   "clips": 4,
+   "exact": 2,
+   "top3": 2,
+   "flips": [
+    4,
+    4
+   ],
+   "twists": [
+    4,
+    4
+   ],
+   "rotation": [
+    3,
+    4
+   ]
+  },
+  "the 39": {
+   "clips": 20,
+   "exact": 10,
+   "top3": 14,
+   "flips": [
+    13,
+    14
+   ],
+   "twists": [
+    14,
+    14
+   ],
+   "rotation": [
+    12,
+    12
+   ]
+  },
+  "no flip": {
+   "clips": 11,
+   "exact": 7,
+   "top3": 11,
+   "flips": [
+    11,
+    11
+   ],
+   "twists": [
+    11,
+    11
+   ],
+   "rotation": [
+    11,
+    11
+   ]
+  },
+  "one flip": {
+   "clips": 2,
+   "exact": 1,
+   "top3": 1,
+   "flips": [
+    2,
+    2
+   ],
+   "twists": [
+    2,
+    2
+   ],
+   "rotation": [
+    2,
+    2
+   ]
+  },
+  "two flips or more": {
+   "clips": 5,
+   "exact": 2,
+   "top3": 2,
+   "flips": [
+    4,
+    5
+   ],
+   "twists": [
+    5,
+    5
+   ],
+   "rotation": [
+    2,
+    3
+   ]
+  },
+  "no count": {
+   "clips": 6,
+   "exact": 2,
+   "top3": 2,
+   "flips": [
+    0,
+    0
+   ],
+   "twists": [
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0
+   ]
+  }
+ },
+ "facts": {
+  "answered": 24,
+  "answered_with_a_twist": 1,
+  "answered_with_a_flip": 7,
+  "unanswered": 25,
+  "unanswered_with_a_twist": 8,
+  "unanswered_with_a_flip": 12,
+  "unanswered_names": [
+   "Reverse Vault",
+   "One-Step 360 Horizontal Wall Run Precision",
+   "Double Flyaway Catch",
+   "Gaet Pimp Full-In Back-Out",
+   "Two-Step 360 Horizontal Wall Run",
+   "Kong Gainer Full",
+   "Corkscrew Counter Full-In Back-Out",
+   "Back Full Snapu",
+   "Flyaway Full-In Double Back-Out",
+   "Two-Step 360 Horizontal Wall Run Gainer",
+   "Slant Kong Gainer",
+   "Raiz Twist Dismount",
+   "Giant Regrab",
+   "Back Double Full-In Full-Out",
+   "Cast Gainer Side Vault",
+   "Wall Gainer Unwind Half",
+   "Gargoyle Gainer Full",
+   "Wall Corkscrew-In Arabian Dive Roll-Out",
+   "270 Hurdle Glitch Gainer",
+   "Quadruple Flyaway",
+   "Wall Gainer",
+   "Kovac",
+   "Thief Vault",
+   "Kong Gainer Precision",
+   "EW Gainer"
+  ],
+  "answered_not_in_catalogue": [
+   "Double Flyaway-In Punch Wall Flip-Out",
+   "Standing Double Back",
+   "Triple Gaet Pimp"
+  ],
+  "same_model_two_routes": {
+   "c06": {
+    "antigravity": [
+     "standing tucked kong gainer",
+     1,
+     0,
+     "backward"
+    ],
+    "openrouter": [
+     "standing kong gainer",
+     1,
+     0,
+     "backward"
+    ]
+   },
+   "c08": {
+    "antigravity": [
+     "standing precision jump",
+     0,
+     0,
+     "none"
+    ],
+    "openrouter": [
+     "standing precision jump",
+     0,
+     0,
+     "none"
+    ]
+   },
+   "c09": {
+    "antigravity": [
+     "triple backflip off a drop",
+     3,
+     0,
+     "backward"
+    ],
+    "openrouter": [
+     "triple backflip off a ledge",
+     3,
+     0,
+     "backward"
+    ]
+   },
+   "c10": {
+    "antigravity": [
+     "triple sideflip",
+     3,
+     0,
+     "side"
+    ],
+    "openrouter": [
+     "triple front flip",
+     3,
+     0,
+     "forward"
+    ]
+   }
+  }
+ },
+ "predicted_for_the_39": {
+  "exact": 16,
+  "top3": 20
+ },
+ "spent_usd": 6.16,
+ "namer_tokens_reported": 218187,
+ "clips": {
+  "c06": {
+   "answered": "Standing Cast Gainer",
+   "in_catalogue": true,
+   "exact": false,
+   "top3": false,
+   "one_step": false,
+   "flip": 1,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "backward",
+   "direction_ok": true,
+   "site_name": "Cast Gainer",
+   "kind": "one flip",
+   "seen_as": "standing kong gainer",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c08": {
+   "answered": "Precision",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "Precision",
+   "kind": "no flip",
+   "seen_as": "standing precision jump",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c09": {
+   "answered": "Triple Back Flip",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 3,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "backward",
+   "direction_ok": true,
+   "site_name": "Triple Back Flip",
+   "kind": "two flips or more",
+   "seen_as": "triple backflip off a ledge",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c10": {
+   "answered": "Double Front Flip",
+   "in_catalogue": true,
+   "exact": false,
+   "top3": false,
+   "one_step": false,
+   "flip": 3,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "forward",
+   "direction_ok": false,
+   "site_name": "Triple Side Flip",
+   "kind": "two flips or more",
+   "seen_as": "triple front flip",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c11": {
+   "answered": "Triple Flyaway",
+   "in_catalogue": false,
+   "exact": false,
+   "top3": false,
+   "one_step": false,
+   "flip": 2.5,
+   "flip_ok": false,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "backward",
+   "direction_ok": false,
+   "site_name": "Double Flyaway-In Punch Wall Flip-Out",
+   "kind": "two flips or more",
+   "seen_as": "tucked triple flyaway",
+   "has_counts": true,
+   "has_direction": false
+  },
+  "c12": {
+   "answered": "Double Back Flip",
+   "in_catalogue": false,
+   "exact": false,
+   "top3": false,
+   "one_step": false,
+   "flip": 2,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "backward",
+   "direction_ok": true,
+   "site_name": "Standing Double Back",
+   "kind": "two flips or more",
+   "seen_as": "standing double backflip",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c13": {
+   "answered": "Three-Step Ceiling Wall Flip Two-Step Walkdown",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 1,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "backward",
+   "direction_ok": true,
+   "site_name": "Three-Step Ceiling Wall Flip Two-Step Walkdown",
+   "kind": "one flip",
+   "seen_as": "loop-the-loop run",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c14": {
+   "answered": "Tic Tac",
+   "in_catalogue": true,
+   "exact": false,
+   "top3": true,
+   "one_step": true,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "Horizontal Wall Run",
+   "kind": "no flip",
+   "seen_as": "tic tac",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c16": {
+   "answered": "Kong Double Gainer",
+   "in_catalogue": false,
+   "exact": false,
+   "top3": false,
+   "one_step": false,
+   "flip": 3,
+   "flip_ok": false,
+   "twist": 0,
+   "twist_ok": false,
+   "direction": "backward",
+   "direction_ok": false,
+   "site_name": "Triple Gaet Pimp",
+   "kind": "no count",
+   "seen_as": "triple kong gainer",
+   "has_counts": false,
+   "has_direction": false
+  },
+  "c17": {
+   "answered": "Speed Safety",
+   "in_catalogue": true,
+   "exact": false,
+   "top3": false,
+   "one_step": false,
+   "flip": 0,
+   "flip_ok": false,
+   "twist": 0,
+   "twist_ok": false,
+   "direction": "none",
+   "direction_ok": false,
+   "site_name": "Triple Safety Vault",
+   "kind": "no count",
+   "seen_as": "double speed vault",
+   "has_counts": false,
+   "has_direction": false
+  },
+  "c18": {
+   "answered": "Straddle Vault",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "Straddle Vault",
+   "kind": "no flip",
+   "seen_as": "straddle vault",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c20": {
+   "answered": "Gainer",
+   "in_catalogue": true,
+   "exact": false,
+   "top3": false,
+   "one_step": false,
+   "flip": 1,
+   "flip_ok": false,
+   "twist": 0,
+   "twist_ok": false,
+   "direction": "backward",
+   "direction_ok": false,
+   "site_name": "Cork Zero",
+   "kind": "no count",
+   "seen_as": "standing gainer tuck off a drop",
+   "has_counts": false,
+   "has_direction": false
+  },
+  "c23": {
+   "answered": "Flyaway",
+   "in_catalogue": true,
+   "exact": false,
+   "top3": false,
+   "one_step": false,
+   "flip": 1,
+   "flip_ok": false,
+   "twist": 0,
+   "twist_ok": false,
+   "direction": "backward",
+   "direction_ok": false,
+   "site_name": "Swing Castaway Stall Layout",
+   "kind": "no count",
+   "seen_as": "flyaway tuck",
+   "has_counts": false,
+   "has_direction": false
+  },
+  "c26": {
+   "answered": "Speed Vault",
+   "in_catalogue": true,
+   "exact": false,
+   "top3": true,
+   "one_step": true,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "Safety Vault",
+   "kind": "no flip",
+   "seen_as": "speed vault drop",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c28": {
+   "answered": "Shoulder Roll",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 1,
+   "flip_ok": false,
+   "twist": 0,
+   "twist_ok": false,
+   "direction": "forward",
+   "direction_ok": false,
+   "site_name": "Shoulder Roll",
+   "kind": "no count",
+   "seen_as": "parkour roll",
+   "has_counts": false,
+   "has_direction": false
+  },
+  "c32": {
+   "answered": "Double Kong Precision",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "Double Kong Precision",
+   "kind": "no flip",
+   "seen_as": "Double Kong Precision",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c33": {
+   "answered": "Dash Vault",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "Dash Vault",
+   "kind": "no flip",
+   "seen_as": "dash vault",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c34": {
+   "answered": "Triple Flyaway",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 3,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "backward",
+   "direction_ok": false,
+   "site_name": "Triple Flyaway",
+   "kind": "two flips or more",
+   "seen_as": "triple tuck flyaway",
+   "has_counts": true,
+   "has_direction": false
+  },
+  "c36": {
+   "answered": "Dash Vault",
+   "in_catalogue": true,
+   "exact": false,
+   "top3": true,
+   "one_step": false,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "Lazy Vault",
+   "kind": "no flip",
+   "seen_as": "dash vault drop",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c37": {
+   "answered": "Tic Tac Precision",
+   "in_catalogue": true,
+   "exact": false,
+   "top3": true,
+   "one_step": true,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "Tic Tac",
+   "kind": "no flip",
+   "seen_as": "tic-tac to precision",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c41": {
+   "answered": "One-Hand Reverse",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 1,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "One-Hand Reverse",
+   "kind": "no flip",
+   "seen_as": "one-handed reverse vault",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c43": {
+   "answered": "Double Gaet Pimp",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 2,
+   "flip_ok": false,
+   "twist": 0,
+   "twist_ok": false,
+   "direction": "backward",
+   "direction_ok": false,
+   "site_name": "Double Gaet Pimp",
+   "kind": "no count",
+   "seen_as": "double palm flip",
+   "has_counts": false,
+   "has_direction": false
+  },
+  "c44": {
+   "answered": "Kong Vault",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "Kong Vault",
+   "kind": "no flip",
+   "seen_as": "kong vault drop",
+   "has_counts": true,
+   "has_direction": true
+  },
+  "c46": {
+   "answered": "Speed Vault",
+   "in_catalogue": true,
+   "exact": true,
+   "top3": true,
+   "one_step": false,
+   "flip": 0,
+   "flip_ok": true,
+   "twist": 0,
+   "twist_ok": true,
+   "direction": "none",
+   "direction_ok": true,
+   "site_name": "Speed Vault",
+   "kind": "no flip",
+   "seen_as": "speed vault",
+   "has_counts": true,
+   "has_direction": true
+  }
+ }
+}
