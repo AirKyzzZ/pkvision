@@ -18,6 +18,7 @@ One entry per experiment, newest last, for the paper. Each line says what was as
 | 12-21 | First truth from a judge: 20 tricks the owner labelled in four FIG runs | Gemini on whole clips: flips 20 of 20, start 19, twists 14, wrong on every multiple twist. Qwen4-35B far behind. | `probes/2026-12-21-fig-tricks-v1-results.md` |
 | 12-21 | Is our copy of the catalogue complete? | No: 1,837 of the site's 2,088 moves. Brought up to date, with the full graph of links between moves. | `data/parkourtheory_graph.json` |
 | 12-21 | One scorer for every strategy | `benchmarks/construct_v1`: 49 clips, a leaderboard rebuilt by `scripts/benchmark.py`. `benchmarks/runs_v1`: a page to label whole runs. | `benchmarks/` |
+| 12-21 | Does a second Gemini pass that only counts twists, on every frame and cropped on the athlete, fix the twist count on the FIG tricks? | No: 12 of 20 against 14. It fixes the triple cork and one double cork, breaks four counts that were right, and its errors go both ways. The twist count goes to a skeleton. | `probes/2026-12-21-fig-twist-pass-results.md` |
 
 All pages are under `docs/science-superpowers/`. Each has its question and predictions committed before the run.
 
@@ -28,10 +29,12 @@ All pages are under `docs/science-superpowers/`. Each has its question and predi
 - **A reply limit too low for a thinking model** (12-20): 25 of 49 paid calls came back empty, three times each. Now a hard clip is tried first and an empty reply is not retried.
 - **My own reading of a name** (12-16): Back Double Full-In Full-Out has three twists, not two. Truth read from names needs the owner's check.
 - **Work kept in a temporary folder** (12-19): the system cleared it after three days. Nothing published was lost. Work now lives in a durable folder.
+- **A crop that followed the wrong person** (12-21): the first athlete picker locked on the crowd or a cameraman on 2 clips of 20. Found on contact sheets before any paid call; the athlete was marked by hand on those two. Crops are looked at before a run.
 
 ## What is not known yet
 
 - Whether any strategy names complex tricks: the hardest Construct clips are the least read.
+- Whether another twist prompt, or several readings voted, does better than the one tried on 12-21.
 - Whether a body model run on video gives skeletons good enough for the counter. Parkour Theory's skeletons are the reference to test against.
 - Anything about whole runs, high frame rates or several cameras: no such data is labelled yet.
 - How faithful Parkour Theory's reconstructions are to their videos.

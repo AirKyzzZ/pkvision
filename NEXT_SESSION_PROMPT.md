@@ -2,6 +2,8 @@
 
 **Direction since 2026-12-16: an AI judge driven by a frontier model.** In the owner's words, PkVision is research on "a potential AI judge in Parkour": from a video of an athlete in competition, name each trick, turn the names into points, give the athlete a score. A frontier Claude model reads the video, small tools measure, the FIG table scores. Training our own recogniser is paused.
 
+**Next step (set 2026-12-21):** the body-model step. Gemini reads flips and the starting point on real footage (20 and 19 of 20 on `benchmarks/fig_tricks_v1`) but not twists, and a twist-only second pass made it worse (12 of 20 against 14, `docs/science-superpowers/probes/2026-12-21-fig-twist-pass-results.md`). So: run a body model on the Construct source videos on a rented GPU, feed its skeletons to `scripts/probe_construct_rotation.py`, and score them against Parkour Theory's own skeletons on `benchmarks/construct_v1`. The log of every experiment is `docs/paper/RESEARCH_LOG.md`; every strategy is scored by `scripts/benchmark.py`.
+
 Start here:
 
 - `docs/science-superpowers/probes/2026-12-14-claude-names-the-trick-results.md`: first naming run, the exact name on 3 clips of 12.
