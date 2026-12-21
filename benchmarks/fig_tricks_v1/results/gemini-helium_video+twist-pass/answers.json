@@ -1,0 +1,482 @@
+{
+ "f01": {
+  "name": "double front flip with twist",
+  "alternates": [
+   "double front flip",
+   "front full off drop"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "leaps from a tall box onto the edge of a lower square box",
+  "landing": "on the yellow ground mat near the trees, partially obscured",
+  "confidence": "low",
+  "twist_first_pass": 1,
+  "twist_pass": {
+   "takeoff_frame": 26,
+   "landing_frame": 48,
+   "twist": 0,
+   "twist_way": "none",
+   "confidence": "high",
+   "note": "The final descent and landing around frames 45–48 are partially obscured by foliage and motion blur, though the white back stripe confirms the same orientation at take-off and landing."
+  }
+ },
+ "f02": {
+  "name": "double webster",
+  "alternates": [
+   "double front flip",
+   "webster double front"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "climbs onto high box and steps forward to edge",
+  "landing": "flat ground on both feet facing forward, into a forward roll",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 13,
+   "landing_frame": 34,
+   "twist": 0,
+   "twist_way": "none",
+   "confidence": "high",
+   "note": "In frames 27-28, the wide cowboy tuck and camera perspective briefly make his chest angle slightly toward the camera, though he completes no twist."
+  }
+ },
+ "f03": {
+  "name": "round-off back full",
+  "alternates": [
+   "back full",
+   "back flip 360"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "flat ground",
+  "approach": "comes off an obstacle, runs forward, and performs a round-off",
+  "landing": "on the flat mat, on both feet, facing slightly away before turning toward the camera",
+  "confidence": "medium",
+  "twist_first_pass": 1,
+  "twist_pass": {
+   "takeoff_frame": 48,
+   "landing_frame": 71,
+   "twist": 0.5,
+   "twist_way": "left",
+   "confidence": "medium",
+   "note": "Motion blur and the side-on angle during the inverted phase (frames 56-65) made it slightly difficult to track the exact torso angle mid-flip, though no additional full revolution occurs."
+  }
+ },
+ "f04": {
+  "name": "half-in front-out bar dismount",
+  "alternates": [
+   "double flyaway half twist",
+   "arabian double front dismount"
+  ],
+  "flip": 2,
+  "twist": 0.5,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "bar",
+  "approach": "giant swing on the high bar into a forward swing release",
+  "landing": "on the flat landing mat, on feet followed by a forward roll, facing away from the camera toward the bar",
+  "confidence": "medium",
+  "twist_first_pass": 0.5,
+  "twist_pass": {
+   "takeoff_frame": 18,
+   "landing_frame": 76,
+   "twist": 0.5,
+   "twist_way": "right",
+   "confidence": "high",
+   "note": "The athlete's legs and hair briefly obscure her torso right at bar release between frames 16 and 18."
+  }
+ },
+ "f05": {
+  "name": "Webster off a box",
+  "alternates": [
+   "front tuck drop",
+   "one-foot front flip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "forward roll onto the box into a squat at the edge",
+  "landing": "on the flat mat below, on both feet, facing forward",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 42,
+   "landing_frame": 70,
+   "twist": 0,
+   "twist_way": "none",
+   "confidence": "high",
+   "note": "The exact frames of toe-off and initial ground contact are slightly blurred, though the body orientation is completely clear throughout."
+  }
+ },
+ "f06": {
+  "name": "castaway",
+  "alternates": [
+   "bar backflip",
+   "flyaway"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "bar",
+  "approach": "swings back and forward hanging from the high bar",
+  "landing": "on feet on the ground behind the angled wall, occluded at impact, facing left as she runs out",
+  "confidence": "medium",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 39,
+   "landing_frame": 69,
+   "twist": 0,
+   "twist_way": "none",
+   "confidence": "high",
+   "note": "The lower body and exact moment of foot contact on landing are occluded by the obstacle box and the camera operator."
+  }
+ },
+ "f07": {
+  "name": "double flyaway",
+  "alternates": [
+   "double backflip bar dismount",
+   "tucked double back off bar"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "bar",
+  "approach": "drops from handstand on bar into swing and release",
+  "landing": "on both feet on the flat mat facing forward, rolling forward to dissipate momentum",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 20,
+   "landing_frame": 71,
+   "twist": 0,
+   "twist_way": "none",
+   "confidence": "high",
+   "note": "Her exact hand-release instant is briefly obscured by her legs rising past the bar around frames 16-19, though the zero-twist rotation is completely clear throughout the flight."
+  }
+ },
+ "f08": {
+  "name": "back handspring step-out",
+  "alternates": [
+   "flic-flac step-out",
+   "back walkover"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "flat ground",
+  "approach": "forward roll, small jump, roundoff",
+  "landing": "flat ground, on feet (one foot then the other), facing away from camera",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 58,
+   "landing_frame": 90,
+   "twist": 0,
+   "twist_way": "none",
+   "confidence": "high",
+   "note": "The athlete's hands and feet are cropped below the bottom edge of the frame during the inverted phase and landing, making the exact landing frame hard to see precisely."
+  }
+ },
+ "f09": {
+  "name": "back layout",
+  "alternates": [
+   "layout backflip",
+   "straight backflip"
+  ],
+  "flip": 1,
+  "twist": 3,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "ledge or drop",
+  "approach": "walks across the raised platform to the edge and pivots slightly to face the obstacle before jumping off",
+  "landing": "on the black floor mat below, on both feet in a deep squat, facing right toward the white ramp",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 19,
+   "landing_frame": 42,
+   "twist": 3,
+   "twist_way": "left",
+   "confidence": "high",
+   "note": "The dark navy shirt against the black background drape in the middle of the flight made the side-on transitions slightly less distinct, though the white 'JAPAN' lettering and face/chest views clearly mark all three rotations."
+  }
+ },
+ "f10": {
+  "name": "back half",
+  "alternates": [
+   "backflip half twist",
+   "kong to back half"
+  ],
+  "flip": 1,
+  "twist": 1,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "ledge or drop",
+  "approach": "running kong vault onto top of box",
+  "landing": "on flat ground, on feet, facing forward (right) with hands catching momentum",
+  "confidence": "medium",
+  "twist_first_pass": 0.5,
+  "twist_pass": {
+   "takeoff_frame": 13,
+   "landing_frame": 31,
+   "twist": 1,
+   "twist_way": "left",
+   "confidence": "medium",
+   "note": "The metal scaffolding and the lower white box partially obscure the athlete's feet and lower torso around take-off and landing, and the twist finishes slightly short of a full turn at foot contact."
+  }
+ },
+ "f11": {
+  "name": "Webster half",
+  "alternates": [
+   "One-foot front half",
+   "Webster barani"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "runs up, vaults onto the top of the white box, and takes a one-foot step forward to the edge",
+  "landing": "on the flat black ground mat, on both feet, facing backward toward the box",
+  "confidence": "high",
+  "twist_first_pass": 0.5,
+  "twist_pass": {
+   "takeoff_frame": 8,
+   "landing_frame": 24,
+   "twist": 0.5,
+   "twist_way": "left",
+   "confidence": "medium",
+   "note": "The vertical scaffolding bar partially obscures the athlete's torso during the middle of the flip (frames 13-16), making the exact twist initiation and direction slightly harder to track."
+  }
+ },
+ "f12": {
+  "name": "castaway full",
+  "alternates": [
+   "back full",
+   "corkscrew"
+  ],
+  "flip": 1,
+  "twist": 2,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "ledge or drop",
+  "approach": "steps along the box, pivots onto left foot and swings right leg up at the edge",
+  "landing": "on the black mat on both feet, facing back toward the box",
+  "confidence": "medium",
+  "twist_first_pass": 1,
+  "twist_pass": {
+   "takeoff_frame": 12,
+   "landing_frame": 34,
+   "twist": 2,
+   "twist_way": "left",
+   "confidence": "high",
+   "note": "The athlete begins rotating before fully leaving the box, making it slightly subtle whether the exact start is frame 11 or 12, though the two full twists in flight are very clear."
+  }
+ },
+ "f13": {
+  "name": "standing back tuck",
+  "alternates": [
+   "standing backflip",
+   "back tuck"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "on the spot",
+  "entry": "flat ground",
+  "approach": "takes a couple of small steps forward, stops, and sets from standing",
+  "landing": "on both feet on the same flat elevated platform, facing forward toward the bar",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 19,
+   "landing_frame": 36,
+   "twist": 0,
+   "twist_way": "none",
+   "confidence": "high",
+   "note": "The horizontal scaffolding bar briefly crosses in front of parts of the body, but the torso orientation remains clearly visible throughout the entire flip."
+  }
+ },
+ "f14": {
+  "name": "Webster half",
+  "alternates": [
+   "one-foot barani off a box",
+   "Webster 180"
+  ],
+  "flip": 1,
+  "twist": 1,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "lache swing from a horizontal bar onto the white box, stepping straight into a one-foot takeoff",
+  "landing": "on the black floor below, on both feet, facing away from the camera",
+  "confidence": "medium",
+  "twist_first_pass": 0.5,
+  "twist_pass": {
+   "takeoff_frame": 19,
+   "landing_frame": 37,
+   "twist": 1,
+   "twist_way": "left",
+   "confidence": "high",
+   "note": "The transition from chest-facing to back-facing between frames 27 and 31 is slightly obscured by the athlete's arms and horizontal tuck."
+  }
+ },
+ "f15": {
+  "name": "sideflip",
+  "alternates": [
+   "gap sideflip",
+   "sideflip precision"
+  ],
+  "flip": 1,
+  "twist": 1,
+  "direction": "side",
+  "travel": "sideways",
+  "entry": "flat ground",
+  "approach": "steps across platform and turns sideways at the edge",
+  "landing": "on elevated platform, on feet and hands in a low crouch, facing right back toward the take-off",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 11,
+   "landing_frame": 26,
+   "twist": 1,
+   "twist_way": "left",
+   "confidence": "medium",
+   "note": "During the inverted tuck around frames 18–20, his bent legs and the horizontal camera angle partly hide the second half of the twist from chest back to back."
+  }
+ },
+ "f16": {
+  "name": "wall flip",
+  "alternates": [
+   "wall backflip",
+   "single-foot wall flip"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "wall",
+  "approach": "recovers from a roll and runs up to the slanted wall",
+  "landing": "on flat ground on both feet, facing toward the slanted wall",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 15,
+   "landing_frame": 28,
+   "twist": 0.5,
+   "twist_way": "right",
+   "confidence": "medium",
+   "note": "The metal scaffolding rails and motion blur around frames 15–17 partially obscure the exact moment the chest turns to the back, and the athlete starts turning his chest back toward the wall/camera slightly during landing recovery."
+  }
+ },
+ "f17": {
+  "name": "gainer flash",
+  "alternates": [
+   "cheat gainer",
+   "swing gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "flat ground",
+  "approach": "run curving into a J-step and single-leg swing",
+  "landing": "flat ground, on feet (left foot first, swinging into a second gainer), facing away from the camera",
+  "confidence": "medium",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 32,
+   "landing_frame": 44,
+   "twist": 0,
+   "twist_way": "none",
+   "confidence": "high",
+   "note": "The athlete's slight sideways lean during the one-foot gainer takeoff and leg split mid-air initially resemble a partial turn, and a second move (a handspring) follows shortly after landing."
+  }
+ },
+ "f18": {
+  "name": "tucked flyaway",
+  "alternates": [
+   "flyaway",
+   "lache backflip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "bar",
+  "approach": "hangs from bar, swings back then forward under the bar",
+  "landing": "flat mat, on both feet, facing away from the camera in the same direction as the start",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "twist_pass": {
+   "takeoff_frame": 14,
+   "landing_frame": 27,
+   "twist": 0,
+   "twist_way": "none",
+   "confidence": "high",
+   "note": "The bar's tripod frame slightly passes in front of the athlete during the flight, and the dark shoes against the dark mat make the exact touchdown frame between 26 and 27 slightly close to call."
+  }
+ },
+ "f19": {
+  "name": "off-axis back flip with half twist",
+  "alternates": [
+   "back full",
+   "arabian"
+  ],
+  "flip": 1,
+  "twist": 1.5,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "flat ground",
+  "approach": "kicking transition into a touchdown raiz",
+  "landing": "on the flat floor, on feet with hands catching balance, facing away and to the right",
+  "confidence": "medium",
+  "twist_first_pass": 0.5,
+  "twist_pass": {
+   "takeoff_frame": 30,
+   "landing_frame": 46,
+   "twist": 1.5,
+   "twist_way": "left",
+   "confidence": "medium",
+   "note": "The athlete takes off obliquely with the chest angled slightly toward the camera and lands with the back facing the camera, making the total rotation around 1.3 to 1.4 turns (nearest half is 1.5)."
+  }
+ },
+ "f20": {
+  "name": "side aerial drop",
+  "alternates": [
+   "aerial off a ledge",
+   "side flip half twist"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "side",
+  "travel": "sideways",
+  "entry": "ledge or drop",
+  "approach": "drops onto the elevated platform and steps sideways to the right edge",
+  "landing": "on the black ground mat below, on both feet, facing away from the camera",
+  "confidence": "medium",
+  "twist_first_pass": 0.5,
+  "twist_pass": {
+   "takeoff_frame": 13,
+   "landing_frame": 31,
+   "twist": 0,
+   "twist_way": "none",
+   "confidence": "high",
+   "note": "The athlete turns slightly sideways in the middle of the flip while inverted, making it briefly look like he might begin a twist, but his chest never turns to face the camera."
+  }
+ }
+}
