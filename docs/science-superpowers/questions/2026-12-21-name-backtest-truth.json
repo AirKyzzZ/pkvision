@@ -1,0 +1,177 @@
+{
+ "about": "Flips and twists read from the names of Parkour Theory moves whose name states them, before any count, and checked against the catalogue descriptions. A corkscrew is one flip and one twist, the owner's convention. Credit: Parkour Theory. Clips are not in the repository.",
+ "moves": {
+  "angel_double_corkscrew": {
+   "flip": 1,
+   "twist": 2
+  },
+  "angel_drop_full_in_back_out": {
+   "flip": 2,
+   "twist": 1
+  },
+  "angel_triple_corkscrew": {
+   "flip": 1,
+   "twist": 3
+  },
+  "back_double_full_in_full_out": {
+   "flip": 2,
+   "twist": 3
+  },
+  "back_flip": {
+   "flip": 1,
+   "twist": 0
+  },
+  "back_full": {
+   "flip": 1,
+   "twist": 1
+  },
+  "back_full_in_double_full_out": {
+   "flip": 2,
+   "twist": 3
+  },
+  "cat_hang_ew_gainer_full": {
+   "flip": 1,
+   "twist": 1
+  },
+  "commando_pull_up_caster_gainer_full": {
+   "flip": 1,
+   "twist": 1
+  },
+  "dive_half_in_back_out": {
+   "flip": 2,
+   "twist": 0.5
+  },
+  "double_kong_double_gainer": {
+   "flip": 2,
+   "twist": 0
+  },
+  "flamingo_gainer": {
+   "flip": 1,
+   "twist": 0
+  },
+  "flash_kick_double_full": {
+   "flip": 1,
+   "twist": 2
+  },
+  "flyaway_half_catch": {
+   "flip": 1,
+   "twist": 0.5
+  },
+  "flyaway_one_and_a_half_full_nose_grab": {
+   "flip": 1,
+   "twist": 1.5
+  },
+  "flyaway_stretched_one_and_a_half_full": {
+   "flip": 1,
+   "twist": 1.5
+  },
+  "front_flip": {
+   "flip": 1,
+   "twist": 0
+  },
+  "gainer_double_full": {
+   "flip": 1,
+   "twist": 2
+  },
+  "gargoyle_double_gainer": {
+   "flip": 2,
+   "twist": 0
+  },
+  "inverted_koala_gainer": {
+   "flip": 1,
+   "twist": 0
+  },
+  "inward_double_side_flip": {
+   "flip": 2,
+   "twist": 0
+  },
+  "knee_gainer_full": {
+   "flip": 1,
+   "twist": 1
+  },
+  "knee_hang_flash_kick": {
+   "flip": 1,
+   "twist": 0
+  },
+  "kong_gainer": {
+   "flip": 1,
+   "twist": 0
+  },
+  "kong_glitch_gainer_full": {
+   "flip": 1,
+   "twist": 1
+  },
+  "one_hand_double_kong_gainer": {
+   "flip": 1,
+   "twist": 0
+  },
+  "parallel_bar_double_gainer": {
+   "flip": 2,
+   "twist": 0
+  },
+  "parallel_bar_gainer": {
+   "flip": 1,
+   "twist": 0
+  },
+  "ping_gainer": {
+   "flip": 1,
+   "twist": 0
+  },
+  "quadruple_kong_gainer": {
+   "flip": 1,
+   "twist": 0
+  },
+  "rail_front_handspring_full": {
+   "flip": 1,
+   "twist": 1
+  },
+  "russian_ew_gainer": {
+   "flip": 1,
+   "twist": 0
+  },
+  "side_flip": {
+   "flip": 1,
+   "twist": 0
+  },
+  "side_full": {
+   "flip": 1,
+   "twist": 1
+  },
+  "sitting_double_side_flip": {
+   "flip": 2,
+   "twist": 0
+  },
+  "straddle_hang_gainer_full": {
+   "flip": 1,
+   "twist": 1
+  },
+  "wall_corkscrew_hyperhook": {
+   "flip": 1,
+   "twist": 1
+  },
+  "wall_corkscrew_snapu": {
+   "flip": 1,
+   "twist": 2
+  },
+  "wall_double_corkscrew_hyperhook": {
+   "flip": 1,
+   "twist": 2
+  },
+  "wall_double_corkscrew_swipe_scissor": {
+   "flip": 1,
+   "twist": 2
+  },
+  "wall_flash_kick_full": {
+   "flip": 1,
+   "twist": 1
+  },
+  "wall_flip_cat": {
+   "flip": 1,
+   "twist": 0
+  },
+  "wall_inward_double_front": {
+   "flip": 2,
+   "twist": 0
+  }
+ }
+}
