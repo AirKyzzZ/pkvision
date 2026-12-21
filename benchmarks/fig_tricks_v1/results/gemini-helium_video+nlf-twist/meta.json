@@ -1,0 +1,4 @@
+{
+ "what": "The first Gemini reading, with its twist replaced by a count on 3D joints from the NLF body model (four image rotations per frame), over the flight Gemini marked in the twist pass. Registered version, untuned.",
+ "cost": "Body model free on an RTX 2060, about 7 frames a second. The flight marks cost about 4 cents a clip."
+}
