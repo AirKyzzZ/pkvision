@@ -55,7 +55,7 @@ def board(manifest: dict, results: dict[str, dict]) -> dict:
             named = any(row["named"] for row in held)
             line = {"read": len(held), "exact": sum(row["exact"] for row in held) if named else None, "top3": sum(row["top3"] for row in held) if named else None}
             for field in FIELDS:
-                scored = [row[field] for row in held if field in row]
+                scored = [row[field] for row in held if field in row] if any(field in answer for answer in answers.values()) else []
                 line[field] = [sum(scored), len(scored)]
             table[strategy][group] = line
     return table

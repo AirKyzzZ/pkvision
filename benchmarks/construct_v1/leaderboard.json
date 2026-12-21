@@ -507,6 +507,133 @@
    ]
   }
  },
+ "nlf-twist": {
+  "all": {
+   "read": 35,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    0,
+    0
+   ],
+   "twist": [
+    23,
+    35
+   ],
+   "direction": [
+    0,
+    0
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 16,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    0,
+    0
+   ],
+   "twist": [
+    12,
+    16
+   ],
+   "direction": [
+    0,
+    0
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 10,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    0,
+    0
+   ],
+   "twist": [
+    7,
+    10
+   ],
+   "direction": [
+    0,
+    0
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 9,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    0,
+    0
+   ],
+   "twist": [
+    4,
+    9
+   ],
+   "direction": [
+    0,
+    0
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 9,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    0,
+    0
+   ],
+   "twist": [
+    4,
+    9
+   ],
+   "direction": [
+    0,
+    0
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
  "opus-5.5_frames": {
   "all": {
    "read": 10,
@@ -623,6 +750,260 @@
    "direction": [
     4,
     5
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
+ "opus-5.6_frame-sheets": {
+  "all": {
+   "read": 35,
+   "exact": 7,
+   "top3": 7,
+   "flip": [
+    34,
+    35
+   ],
+   "twist": [
+    31,
+    35
+   ],
+   "direction": [
+    27,
+    29
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 16,
+   "exact": 5,
+   "top3": 5,
+   "flip": [
+    16,
+    16
+   ],
+   "twist": [
+    16,
+    16
+   ],
+   "direction": [
+    15,
+    15
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 10,
+   "exact": 1,
+   "top3": 1,
+   "flip": [
+    9,
+    10
+   ],
+   "twist": [
+    8,
+    10
+   ],
+   "direction": [
+    7,
+    9
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 9,
+   "exact": 1,
+   "top3": 1,
+   "flip": [
+    9,
+    9
+   ],
+   "twist": [
+    7,
+    9
+   ],
+   "direction": [
+    5,
+    5
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 9,
+   "exact": 2,
+   "top3": 2,
+   "flip": [
+    9,
+    9
+   ],
+   "twist": [
+    7,
+    9
+   ],
+   "direction": [
+    8,
+    8
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
+ "panel-of-three": {
+  "all": {
+   "read": 35,
+   "exact": 7,
+   "top3": 7,
+   "flip": [
+    34,
+    35
+   ],
+   "twist": [
+    32,
+    35
+   ],
+   "direction": [
+    27,
+    29
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 16,
+   "exact": 5,
+   "top3": 5,
+   "flip": [
+    16,
+    16
+   ],
+   "twist": [
+    16,
+    16
+   ],
+   "direction": [
+    15,
+    15
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 10,
+   "exact": 1,
+   "top3": 1,
+   "flip": [
+    9,
+    10
+   ],
+   "twist": [
+    8,
+    10
+   ],
+   "direction": [
+    7,
+    9
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 9,
+   "exact": 1,
+   "top3": 1,
+   "flip": [
+    9,
+    9
+   ],
+   "twist": [
+    8,
+    9
+   ],
+   "direction": [
+    5,
+    5
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 9,
+   "exact": 2,
+   "top3": 2,
+   "flip": [
+    9,
+    9
+   ],
+   "twist": [
+    8,
+    9
+   ],
+   "direction": [
+    8,
+    8
    ],
    "travel": [
     0,

@@ -19,6 +19,9 @@ One entry per experiment, newest last, for the paper. Each line says what was as
 | 12-21 | Is our copy of the catalogue complete? | No: 1,837 of the site's 2,088 moves. Brought up to date, with the full graph of links between moves. | `data/parkourtheory_graph.json` |
 | 12-21 | One scorer for every strategy | `benchmarks/construct_v1`: 49 clips, a leaderboard rebuilt by `scripts/benchmark.py`. `benchmarks/runs_v1`: a page to label whole runs. | `benchmarks/` |
 | 12-21 | Does a second Gemini pass that only counts twists, on every frame and cropped on the athlete, fix the twist count on the FIG tricks? | No: 12 of 20 against 14. It fixes the triple cork and one double cork, breaks four counts that were right, and its errors go both ways. The twist count goes to a skeleton. | `probes/2026-12-21-fig-twist-pass-results.md` |
+| 12-21 | Does a body model run on video give a skeleton good enough to count twists? | On the FIG tricks 15 of 20 against 14 for Gemini, 8 of the 11 twisting ones against 5. Triple cork measured at 3.10 turns. Weak on side flips and bar moves. | `probes/2026-12-21-panel-of-three-results.md` |
+| 12-21 | What does Opus 5.6 read from one sheet of numbered frames per trick? | FIG: flips 20 of 20, twists 17. Construct: flips 34 of 35, twists 31. The best single reader so far. | same page |
+| 12-21 | Is the median of Gemini, Opus 5.6 and the skeleton better than one reader? | Rule chosen on the FIG tricks (18 of 20), then frozen and tested on Construct: 32 of 35 against 28 for Gemini and 31 for Opus alone. | same page |
 
 All pages are under `docs/science-superpowers/`. Each has its question and predictions committed before the run.
 
@@ -35,7 +38,7 @@ All pages are under `docs/science-superpowers/`. Each has its question and predi
 
 - Whether any strategy names complex tricks: the hardest Construct clips are the least read.
 - Whether another twist prompt, or several readings voted, does better than the one tried on 12-21.
-- Whether a body model run on video gives skeletons good enough for the counter. Parkour Theory's skeletons are the reference to test against.
+- Whether the panel of three beats Opus 5.6 alone: one clip of difference on each set.
 - Anything about whole runs, high frame rates or several cameras: no such data is labelled yet.
 - How faithful Parkour Theory's reconstructions are to their videos.
 
