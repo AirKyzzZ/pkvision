@@ -1,0 +1,4 @@
+{
+ "what": "One Claude Opus 5.6 agent reads one image per trick: up to 40 numbered crops of the marked stretch, shuffled and unnamed, no catalogue.",
+ "cost": "One agent for all 20 clips, on the Claude subscription."
+}

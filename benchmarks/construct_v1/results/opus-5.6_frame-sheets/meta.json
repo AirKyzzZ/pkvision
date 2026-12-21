@@ -1,0 +1,4 @@
+{
+ "what": "Claude Opus 5.6 reads one image per clip: up to 48 numbered crops of the athlete, shuffled and unnamed, no catalogue. Read on the 35 clips with a truth for twists.",
+ "cost": "About 6,800 tool-reported Claude tokens a clip."
+}

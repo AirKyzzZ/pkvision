@@ -1,0 +1,522 @@
+{
+ "f01": {
+  "name": "double front flip with twist",
+  "alternates": [
+   "double front flip",
+   "front full off drop"
+  ],
+  "flip": 2,
+  "twist": 1.0,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "leaps from a tall box onto the edge of a lower square box",
+  "landing": "on the yellow ground mat near the trees, partially obscured",
+  "confidence": "low",
+  "twist_first_pass": 1,
+  "skeleton": {
+   "twist": 1.0,
+   "twist_raw": 0.948,
+   "carried_raw": 1.533,
+   "flip_raw": 1.599,
+   "window": [
+    25,
+    49
+   ]
+  }
+ },
+ "f02": {
+  "name": "double webster",
+  "alternates": [
+   "double front flip",
+   "webster double front"
+  ],
+  "flip": 2,
+  "twist": 0.0,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "climbs onto high box and steps forward to edge",
+  "landing": "flat ground on both feet facing forward, into a forward roll",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 0.0,
+   "twist_raw": 0.148,
+   "carried_raw": 0.815,
+   "flip_raw": 1.681,
+   "window": [
+    12,
+    35
+   ]
+  }
+ },
+ "f03": {
+  "name": "round-off back full",
+  "alternates": [
+   "back full",
+   "back flip 360"
+  ],
+  "flip": 1,
+  "twist": 2.5,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "flat ground",
+  "approach": "comes off an obstacle, runs forward, and performs a round-off",
+  "landing": "on the flat mat, on both feet, facing slightly away before turning toward the camera",
+  "confidence": "medium",
+  "twist_first_pass": 1,
+  "skeleton": {
+   "twist": 2.5,
+   "twist_raw": 2.692,
+   "carried_raw": 2.119,
+   "flip_raw": 1.007,
+   "window": [
+    47,
+    72
+   ]
+  }
+ },
+ "f04": {
+  "name": "half-in front-out bar dismount",
+  "alternates": [
+   "double flyaway half twist",
+   "arabian double front dismount"
+  ],
+  "flip": 2,
+  "twist": 0.5,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "bar",
+  "approach": "giant swing on the high bar into a forward swing release",
+  "landing": "on the flat landing mat, on feet followed by a forward roll, facing away from the camera toward the bar",
+  "confidence": "medium",
+  "twist_first_pass": 0.5,
+  "skeleton": {
+   "twist": 0.5,
+   "twist_raw": 0.283,
+   "carried_raw": 0.311,
+   "flip_raw": 1.499,
+   "window": [
+    16,
+    78
+   ]
+  }
+ },
+ "f05": {
+  "name": "Webster off a box",
+  "alternates": [
+   "front tuck drop",
+   "one-foot front flip"
+  ],
+  "flip": 1,
+  "twist": 0.0,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "forward roll onto the box into a squat at the edge",
+  "landing": "on the flat mat below, on both feet, facing forward",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 0.0,
+   "twist_raw": 0.032,
+   "carried_raw": 0.05,
+   "flip_raw": 0.613,
+   "window": [
+    40,
+    72
+   ]
+  }
+ },
+ "f06": {
+  "name": "castaway",
+  "alternates": [
+   "bar backflip",
+   "flyaway"
+  ],
+  "flip": 1,
+  "twist": 0.0,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "bar",
+  "approach": "swings back and forward hanging from the high bar",
+  "landing": "on feet on the ground behind the angled wall, occluded at impact, facing left as she runs out",
+  "confidence": "medium",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 0.0,
+   "twist_raw": 0.053,
+   "carried_raw": 0.053,
+   "flip_raw": 0.238,
+   "window": [
+    37,
+    71
+   ]
+  }
+ },
+ "f07": {
+  "name": "double flyaway",
+  "alternates": [
+   "double backflip bar dismount",
+   "tucked double back off bar"
+  ],
+  "flip": 2,
+  "twist": 0.0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "bar",
+  "approach": "drops from handstand on bar into swing and release",
+  "landing": "on both feet on the flat mat facing forward, rolling forward to dissipate momentum",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 0.0,
+   "twist_raw": 0.021,
+   "carried_raw": 0.048,
+   "flip_raw": 1.605,
+   "window": [
+    18,
+    73
+   ]
+  }
+ },
+ "f08": {
+  "name": "back handspring step-out",
+  "alternates": [
+   "flic-flac step-out",
+   "back walkover"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "flat ground",
+  "approach": "forward roll, small jump, roundoff",
+  "landing": "flat ground, on feet (one foot then the other), facing away from camera",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 0.5,
+   "twist_raw": 0.671,
+   "carried_raw": 0.429,
+   "flip_raw": 1.036,
+   "window": [
+    56,
+    92
+   ]
+  }
+ },
+ "f09": {
+  "name": "back layout",
+  "alternates": [
+   "layout backflip",
+   "straight backflip"
+  ],
+  "flip": 1,
+  "twist": 3.0,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "ledge or drop",
+  "approach": "walks across the raised platform to the edge and pivots slightly to face the obstacle before jumping off",
+  "landing": "on the black floor mat below, on both feet in a deep squat, facing right toward the white ramp",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 3.0,
+   "twist_raw": 3.1,
+   "carried_raw": 3.431,
+   "flip_raw": 0.776,
+   "window": [
+    18,
+    43
+   ]
+  }
+ },
+ "f10": {
+  "name": "back half",
+  "alternates": [
+   "backflip half twist",
+   "kong to back half"
+  ],
+  "flip": 1,
+  "twist": 2.0,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "ledge or drop",
+  "approach": "running kong vault onto top of box",
+  "landing": "on flat ground, on feet, facing forward (right) with hands catching momentum",
+  "confidence": "medium",
+  "twist_first_pass": 0.5,
+  "skeleton": {
+   "twist": 2.0,
+   "twist_raw": 2.038,
+   "carried_raw": 2.344,
+   "flip_raw": 0.783,
+   "window": [
+    12,
+    32
+   ]
+  }
+ },
+ "f11": {
+  "name": "Webster half",
+  "alternates": [
+   "One-foot front half",
+   "Webster barani"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "runs up, vaults onto the top of the white box, and takes a one-foot step forward to the edge",
+  "landing": "on the flat black ground mat, on both feet, facing backward toward the box",
+  "confidence": "high",
+  "twist_first_pass": 0.5,
+  "skeleton": {
+   "twist": 0.5,
+   "twist_raw": 0.69,
+   "carried_raw": 0.836,
+   "flip_raw": 0.629,
+   "window": [
+    7,
+    25
+   ]
+  }
+ },
+ "f12": {
+  "name": "castaway full",
+  "alternates": [
+   "back full",
+   "corkscrew"
+  ],
+  "flip": 1,
+  "twist": 2.0,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "ledge or drop",
+  "approach": "steps along the box, pivots onto left foot and swings right leg up at the edge",
+  "landing": "on the black mat on both feet, facing back toward the box",
+  "confidence": "medium",
+  "twist_first_pass": 1,
+  "skeleton": {
+   "twist": 2.0,
+   "twist_raw": 2.141,
+   "carried_raw": 2.436,
+   "flip_raw": 0.737,
+   "window": [
+    11,
+    35
+   ]
+  }
+ },
+ "f13": {
+  "name": "standing back tuck",
+  "alternates": [
+   "standing backflip",
+   "back tuck"
+  ],
+  "flip": 1,
+  "twist": 0.0,
+  "direction": "backward",
+  "travel": "on the spot",
+  "entry": "flat ground",
+  "approach": "takes a couple of small steps forward, stops, and sets from standing",
+  "landing": "on both feet on the same flat elevated platform, facing forward toward the bar",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 0.0,
+   "twist_raw": 0.056,
+   "carried_raw": 0.079,
+   "flip_raw": 0.793,
+   "window": [
+    18,
+    37
+   ]
+  }
+ },
+ "f14": {
+  "name": "Webster half",
+  "alternates": [
+   "one-foot barani off a box",
+   "Webster 180"
+  ],
+  "flip": 1,
+  "twist": 1.0,
+  "direction": "forward",
+  "travel": "forward",
+  "entry": "ledge or drop",
+  "approach": "lache swing from a horizontal bar onto the white box, stepping straight into a one-foot takeoff",
+  "landing": "on the black floor below, on both feet, facing away from the camera",
+  "confidence": "medium",
+  "twist_first_pass": 0.5,
+  "skeleton": {
+   "twist": 1.0,
+   "twist_raw": 0.913,
+   "carried_raw": 1.096,
+   "flip_raw": 0.611,
+   "window": [
+    18,
+    38
+   ]
+  }
+ },
+ "f15": {
+  "name": "sideflip",
+  "alternates": [
+   "gap sideflip",
+   "sideflip precision"
+  ],
+  "flip": 1,
+  "twist": 1.0,
+  "direction": "side",
+  "travel": "sideways",
+  "entry": "flat ground",
+  "approach": "steps across platform and turns sideways at the edge",
+  "landing": "on elevated platform, on feet and hands in a low crouch, facing right back toward the take-off",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 1.0,
+   "twist_raw": 0.759,
+   "carried_raw": 0.759,
+   "flip_raw": 0.286,
+   "window": [
+    10,
+    27
+   ]
+  }
+ },
+ "f16": {
+  "name": "wall flip",
+  "alternates": [
+   "wall backflip",
+   "single-foot wall flip"
+  ],
+  "flip": 1,
+  "twist": 1.0,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "wall",
+  "approach": "recovers from a roll and runs up to the slanted wall",
+  "landing": "on flat ground on both feet, facing toward the slanted wall",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 1.0,
+   "twist_raw": 0.939,
+   "carried_raw": 1.002,
+   "flip_raw": 0.552,
+   "window": [
+    14,
+    29
+   ]
+  }
+ },
+ "f17": {
+  "name": "gainer flash",
+  "alternates": [
+   "cheat gainer",
+   "swing gainer"
+  ],
+  "flip": 1,
+  "twist": 0.0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "flat ground",
+  "approach": "run curving into a J-step and single-leg swing",
+  "landing": "flat ground, on feet (left foot first, swinging into a second gainer), facing away from the camera",
+  "confidence": "medium",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 0.0,
+   "twist_raw": 0.105,
+   "carried_raw": 0.109,
+   "flip_raw": 0.705,
+   "window": [
+    31,
+    45
+   ]
+  }
+ },
+ "f18": {
+  "name": "tucked flyaway",
+  "alternates": [
+   "flyaway",
+   "lache backflip"
+  ],
+  "flip": 1,
+  "twist": 0.0,
+  "direction": "backward",
+  "travel": "forward",
+  "entry": "bar",
+  "approach": "hangs from bar, swings back then forward under the bar",
+  "landing": "flat mat, on both feet, facing away from the camera in the same direction as the start",
+  "confidence": "high",
+  "twist_first_pass": 0,
+  "skeleton": {
+   "twist": 0.0,
+   "twist_raw": 0.016,
+   "carried_raw": 0.036,
+   "flip_raw": 0.627,
+   "window": [
+    13,
+    28
+   ]
+  }
+ },
+ "f19": {
+  "name": "off-axis back flip with half twist",
+  "alternates": [
+   "back full",
+   "arabian"
+  ],
+  "flip": 1,
+  "twist": 1.0,
+  "direction": "backward",
+  "travel": "backward",
+  "entry": "flat ground",
+  "approach": "kicking transition into a touchdown raiz",
+  "landing": "on the flat floor, on feet with hands catching balance, facing away and to the right",
+  "confidence": "medium",
+  "twist_first_pass": 0.5,
+  "skeleton": {
+   "twist": 1.0,
+   "twist_raw": 1.053,
+   "carried_raw": 1.291,
+   "flip_raw": 0.773,
+   "window": [
+    29,
+    47
+   ]
+  }
+ },
+ "f20": {
+  "name": "side aerial drop",
+  "alternates": [
+   "aerial off a ledge",
+   "side flip half twist"
+  ],
+  "flip": 1,
+  "twist": 1.0,
+  "direction": "side",
+  "travel": "sideways",
+  "entry": "ledge or drop",
+  "approach": "drops onto the elevated platform and steps sideways to the right edge",
+  "landing": "on the black ground mat below, on both feet, facing away from the camera",
+  "confidence": "medium",
+  "twist_first_pass": 0.5,
+  "skeleton": {
+   "twist": 1.0,
+   "twist_raw": 0.826,
+   "carried_raw": 0.954,
+   "flip_raw": 0.541,
+   "window": [
+    12,
+    32
+   ]
+  }
+ }
+}
