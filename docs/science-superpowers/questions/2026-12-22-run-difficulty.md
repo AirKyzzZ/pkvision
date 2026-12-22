@@ -21,3 +21,23 @@
 **Known limits, before the run:** one competition, one camera, 2022 rules, part of the D score is opinion (technique, placement adjustments). The model may have seen these public videos or results in training; names are covered, but this cannot be excluded.
 
 Credit: FIG, World Gymnastics Channel.
+
+## Dev results and what is fixed before the test (2026-12-22)
+
+| 10 dev runs | Spearman | Mean error | Bias |
+|---|---|---|---|
+| D, `three` | 0.81 | 3.10 | +3.00 |
+| D, constant answer | | 3.40 | |
+| E, `three` | 0.81 | 1.10 | +0.40 |
+| E, constant answer | | 1.86 | |
+
+- **The order is right, the scale is not.** On the six runs the panel put at 10.5 or more, the AI is 0.5 below to 2.5 above. On the four it put at 5 or less, the AI is 5 to 6 points too high.
+- **Why:** the code gives placement and variety points for "a trick", without saying how hard. The AI pays them for flips worth 0 in the table; the panel clearly did not.
+- **The AI judges agree with each other** more than people do: 0.23 apart on D, against 0.46 for two human judges.
+
+**Fixed now, nothing changes in what the judges are asked.** The primary analysis stays as written above. Two corrections, computed from the same judgments, are reported beside it:
+
+1. `line`: D = -12.84 + 1.894 x (D of `three`), kept between 0 and 15. Leave-one-out error on dev: 1.68.
+2. `strict`: for each judge, only landed tricks worth at least 1 in the table are hard. D = trick box + number of thirds of the run (from first step to end) that hold a hard trick + time points x min(1, hard tricks / 3) + 0.5 x hard tricks, at most 3 + technique. Then the middle of the three judges. Error on dev: 1.33, chosen among three thresholds (0.5, 1, 1.5), so flattering.
+
+**Predictions on test, revised after dev:** Spearman of `three` 0.75. Its raw error 2.8 will not clearly beat the constant. `strict` 1.8, `line` 1.9, constant 2.9.
