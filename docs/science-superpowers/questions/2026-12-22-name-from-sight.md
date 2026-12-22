@@ -33,3 +33,5 @@ The readers searched an older copy of the catalogue with 1,837 moves, not the cu
 
 - Among the 42 names that could be found: **25 exact for the new way, 15 for the old one**, which searched the same copy. The comparison between the two does not change; the ceiling was 42, not 49.
 - The next runs use one catalogue of 2,103 moves with every entry in the same format.
+
+**Second correction (2026-12-22, after an audit).** c11 should not be in that list. Its video on the site is the catalogue's own video for "Double Flyaway-In Trapdoor-Out", which is the name Opus gave. So six names could not be found, 43 could, and with c11 counted as right the result is 26 against 15 (p = 0.007). The first count, 25 against 15, stays the headline. Two of the method's example names, `Gargoyle Gainer Full` and `Triple Side Flip`, are also answers (c35 and c10); the older method had the same lines. Without those two clips: 24 against 15, p = 0.022.

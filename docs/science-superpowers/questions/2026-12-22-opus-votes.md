@@ -24,7 +24,7 @@
 Flips: 54, 53, 53 and 53 of 55 for R1, R2, R3 and Z.
 
 - **Three readings by Opus match the panel.** Gemini and the skeleton add nothing measurable on these clips once Opus reads three times.
-- **Zooming in does not help.** The limit is not the size or the number of frames.
+- **Zooming in shows no gain here:** it wins 2 clips and loses 1. A gain of about 10 points, or a loss of about 6, is still possible.
 - **Agreement says how sure to be.** The three readings give the same twist on 49 clips and are right on 45 of those. On the other 6 clips their median is right on 5.
 - On five clips the median is wrong: c21, c24, c42, f03 and f15. On c24 and c42 every reader and the skeleton see some twist where the truth, read from the name, says none.
 - One FIG sheet carries a broadcast caption with part of an athlete's name. The three readers that reported it say they did not use it.
