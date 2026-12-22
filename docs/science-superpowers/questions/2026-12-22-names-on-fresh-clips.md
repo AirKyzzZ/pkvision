@@ -44,3 +44,12 @@ Credit: Parkour Theory.
 **Added strategy, tried on dev only:** `final`, one agent per clip that reads the frames first, then gets every name proposed by the three `batch` runs and by `solo`, in random order, and settles with a list of detail questions written from the dev errors (take-off, shape, twists, second part, landing). It goes to the test in place of `solo` only if it has more exact names on dev. Prediction: 34 of 60. The dev clips taught it the list, so its dev score is flattering.
 
 **Pictures:** on 8 test clips the athlete was found in less than 20% of the frames, and the readers get the whole picture instead of the crop. No dev clip is in that case. The rule uses the detector's count only, not the answers.
+
+## Frozen for the test (2026-12-22, before any test clip is read)
+
+`final` finds **33 of 60** exact names on dev (42 in its three) against 29 for `solo`, so it goes to the test. It is right on 33 of the 45 clips where the right name was proposed, and on none of the other 15.
+
+- **Baseline on test:** the first `batch` run. **Chosen:** `final`, fed by three `batch` runs and `solo`, exactly as on dev. All of them are read once and all are reported.
+- **Primary:** exact names of 142 for `final`, and `final` against the first `batch` run, two-sided sign test.
+- **Counts:** flips and twists of the median of the three `batch` runs, of `solo` and of `final` on the 57 test clips with a usable truth, beside the constant answers.
+- **Predictions:** `batch` 38%, `solo` 45%, `final` 50%; `final` twists 45 of 57.
