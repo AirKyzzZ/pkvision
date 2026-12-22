@@ -4,7 +4,7 @@
 
 **Question:** how many exact catalogue names does Opus 5.6 find when it looks at one sheet of up to 48 numbered frames and can search the catalogue while it looks? Until now the namer worked from a written reading and never saw the clip.
 
-**Method:** 49 sheets in a new shuffled order under neutral names, five agents of 9 or 10 clips, the steps of `name-from-fields` rewritten for frames. The catalogue has every name, so the right one can always be found.
+**Method:** 49 sheets in a new shuffled order under neutral names, five agents of 9 or 10 clips, the steps of `name-from-fields` rewritten for frames. The catalogue has every name, so the right one can always be found. *(Wrong, see the correction at the end.)*
 
 **To beat:** Gemini's reading plus Opus 5.5 as the namer, 15 exact of 49 and 25 with the name in its three. Opus 5.6 on the frames with no catalogue: 7 of 35.
 
@@ -26,3 +26,10 @@ Credit: Parkour Theory.
 - **Its second and third guesses add little** (3 clips), less than the old namer's (10).
 
 **Limits:** two things changed at once, the reader's model and seeing the frames, so the gain cannot be given to one of them. At least two of the five agents also enlarged parts of their own images, which the method did not ask for. The clips are development clips: the method was written after earlier naming runs on them. About 21,000 tool-reported tokens a clip. Credit: Parkour Theory.
+
+## Correction (2026-12-22, same day)
+
+The readers searched an older copy of the catalogue with 1,837 moves, not the current one with 2,103. Seven of the 49 Construct names are not in that copy, so they could not be found: c11, c12, c16, c19, c27, c29 and c39. Six of them are not on Parkour Theory's site list at all.
+
+- Among the 42 names that could be found: **25 exact for the new way, 15 for the old one**, which searched the same copy. The comparison between the two does not change; the ceiling was 42, not 49.
+- The next runs use one catalogue of 2,103 moves with every entry in the same format.

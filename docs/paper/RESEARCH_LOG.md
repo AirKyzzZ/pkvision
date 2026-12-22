@@ -26,7 +26,7 @@ One entry per experiment, newest last, for the paper. Each line says what was as
 | 12-22 | Can tricks be found in a whole run from the skeleton alone? | Yes for recall: 20 of 20 labelled tricks in 4 runs, among 43 windows. About half the windows on new runs are rolls, cartwheels, logos or lost tracking, so a look is still needed. 40 clips read and sealed for a blind test. | `questions/2026-12-22-blind-runs.md` |
 | 12-22 | How close is the skeleton from video to Parkour Theory's 3D scenes? | 18 degrees off in trunk orientation, median of 32 clips. Weak on bar moves, where the body sometimes faces the wrong way. | `probes/2026-12-22-body-model-vs-construct-results.md` |
 | 12-22 | Is Opus 5.6 better when it reads three times, or sees the flight larger? | The median of three readings gets 50 of 55 twists, the same as the panel, with no Gemini and no skeleton. Zooming does not help (49). | `questions/2026-12-22-opus-votes.md` |
-| 12-22 | Does the name get better when Opus 5.6 sees the frames and the catalogue together? | Yes: 25 exact names of 49 against 15, right alone on 12 clips and wrong alone on 2. | `questions/2026-12-22-name-from-sight.md` |
+| 12-22 | Does the name get better when Opus 5.6 sees the frames and the catalogue together? | Yes: 25 exact names of 49 against 15, right alone on 12 clips and wrong alone on 2. Seven of the 49 names were missing from the catalogue copy, so 42 was the most possible. | `questions/2026-12-22-name-from-sight.md` |
 
 All pages are under `docs/science-superpowers/`. Each has its question and predictions committed before the run.
 
@@ -38,6 +38,7 @@ All pages are under `docs/science-superpowers/`. Each has its question and predi
 - **My own reading of a name** (12-16): Back Double Full-In Full-Out has three twists, not two. Truth read from names needs the owner's check.
 - **Work kept in a temporary folder** (12-19): the system cleared it after three days. Nothing published was lost. Work now lives in a durable folder.
 - **A crop that followed the wrong person** (12-21): the first athlete picker locked on the crowd or a cameraman on 2 clips of 20. Found on contact sheets before any paid call; the athlete was marked by hand on those two. Crops are looked at before a run.
+- **An old catalogue in the reader's folder** (12-22): the naming readers searched a copy without 266 newer moves, so 7 of the 49 Construct names could not be found. Found before the next run, when its answers were checked against the catalogue. Now that check runs first.
 
 ## What is not known yet
 
