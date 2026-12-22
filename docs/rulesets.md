@@ -1,0 +1,34 @@
+# Judging modes
+
+One description of a run goes in, and each mode turns it into its own score sheet. A mode is one file in `data/rulesets/`; the scorer (`core/scoring/rules.py`) is shared. To add a federation or a season, copy a file, change the numbers and the trick table, and run `python -m pytest tests/unit/test_rules.py`.
+
+| | `ffgym_2027` | `fig_2026` |
+|---|---|---|
+| Difficulty | 5 best tricks, no cap | 3 best tricks, at most 2 from one category |
+| Composition | 9: movement, connections, diversity | none |
+| Execution | 45: safety 30, landings 2.5, flow 10, flow quality 2.5 | 15: safety 6, landings 3, flow 5, flow quality 1 |
+| Repeated trick | counts once more with a clear variation, once per run | never counts |
+| Two linked tricks | one raised trick, or two, whichever is better for the athlete | two tricks, the second one raised by the judge |
+| Heavy fall | costs points, the trick still counts | costs points, the trick does not count |
+| After 45 s | nothing is judged | only execution is judged |
+| Slow to start | -2 after 30 s, out after 120 s | out after 30 s |
+
+The French mode is for the Fédérale and Performance levels. Elite uses an adapted FIG grid that we do not have.
+
+## What the scorer needs to be told
+
+- **Tricks:** name, start time, and `adjust`, the points a judge adds or takes off for take-off, landing surface, distance, body shape and links. Neither code gives amounts for these.
+- **Events:** what went wrong and when, in neutral words (`imbalance`, `one_knee`, `stop`...), with a size from 1.
+- **Overall ratings:** landings, flow and, in France, the three composition boxes.
+
+Tricks missing from the table and events a code has no rule for are listed on the sheet, never dropped in silence.
+
+## Readings to confirm
+
+- Hands down and both knees have no line in the French code. They are read as the largest imbalance (1) and a fall after the feet (3). The file marks such readings with `reading`.
+- The French code does not say that a fallen trick loses its difficulty, so it keeps it.
+- A trick above the level's limit gives a warning, not a deduction: the French code forbids it without naming a cost.
+- Final score is taken as difficulty plus composition plus execution minus time penalties.
+- The French grid has yellow cells that its colour key does not explain. They carry no direction.
+
+Sources: FFGym, Règlement technique Parkour 2026-2027 and Grille de difficulté 2027; FIG, Code of Points 2025-2028 and Table of Tricks 2026.
