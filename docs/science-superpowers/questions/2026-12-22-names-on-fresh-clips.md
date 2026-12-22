@@ -26,3 +26,21 @@
 - Predictions on test: `batch` flips 50 of 57, twists 43 of 57. "No twist" gets 29 of 57 by construction.
 
 Credit: Parkour Theory.
+
+## Dev results and changes before the test (2026-12-22)
+
+| 60 dev clips | Exact | In its three | Fresh tokens a clip |
+|---|---|---|---|
+| `batch`, three runs | 23, 27, 25 | 29, 34, 33 | 26,000 |
+| most frequent name of the three | 26 | 31 | 78,000 |
+| `solo` | **29** | 36 | 88,000 |
+| `referee` | **29** | 39 | 111,000 |
+
+- Some reader proposed the right name on 45 of the 60 clips. Choosing is the weak step.
+- `solo` and `referee` are each right alone on 7 clips. By the rule, the tie goes to `solo`.
+- Counts on the 28 dev clips with a usable truth: `solo` flips 26, twists 25; the constant answers 19 and 17. On the 11 clips with a twist: 8.
+- The agents share one scratch folder and overwrote each other's enlarged pictures a few times. They noticed and redid them. From now on each one uses its own file names.
+
+**Added strategy, tried on dev only:** `final`, one agent per clip that reads the frames first, then gets every name proposed by the three `batch` runs and by `solo`, in random order, and settles with a list of detail questions written from the dev errors (take-off, shape, twists, second part, landing). It goes to the test in place of `solo` only if it has more exact names on dev. Prediction: 34 of 60. The dev clips taught it the list, so its dev score is flattering.
+
+**Pictures:** on 8 test clips the athlete was found in less than 20% of the frames, and the readers get the whole picture instead of the crop. No dev clip is in that case. The rule uses the detector's count only, not the answers.
