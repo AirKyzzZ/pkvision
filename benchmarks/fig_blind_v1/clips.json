@@ -1,0 +1,376 @@
+{
+ "source": "FIG and FISE competition videos, no video in the repo",
+ "finder": {
+  "trunk_over_degrees": 110,
+  "join_gap_s": 0.45,
+  "least_upside_down_s": 0.12,
+  "least_sweep_turns": 0.4,
+  "most_upside_down_s": 1.2,
+  "proposed": 119,
+  "flip_by_eye": 52,
+  "drawn": 40,
+  "seed": 20261222
+ },
+ "clips": [
+  {
+   "id": "b01",
+   "run": "z1w7HyrEL40",
+   "fps": 25.0,
+   "first_frame": 515,
+   "last_frame": 577,
+   "start": 20.6,
+   "end": 23.12
+  },
+  {
+   "id": "b02",
+   "run": "t0pKNu6501E",
+   "fps": 25.0,
+   "first_frame": 218,
+   "last_frame": 262,
+   "start": 8.72,
+   "end": 10.52
+  },
+  {
+   "id": "b03",
+   "run": "D25nj-WjGj4",
+   "fps": 25.0,
+   "first_frame": 183,
+   "last_frame": 255,
+   "start": 7.32,
+   "end": 10.24
+  },
+  {
+   "id": "b04",
+   "run": "_2nshp1FDM0",
+   "fps": 25.0,
+   "first_frame": 155,
+   "last_frame": 197,
+   "start": 6.2,
+   "end": 7.92
+  },
+  {
+   "id": "b05",
+   "run": "j6eEmSsQYPA",
+   "fps": 25.0,
+   "first_frame": 793,
+   "last_frame": 832,
+   "start": 31.72,
+   "end": 33.32
+  },
+  {
+   "id": "b06",
+   "run": "3UMeGfRDiGI",
+   "fps": 25.0,
+   "first_frame": 1097,
+   "last_frame": 1141,
+   "start": 43.88,
+   "end": 45.68
+  },
+  {
+   "id": "b07",
+   "run": "_2nshp1FDM0",
+   "fps": 25.0,
+   "first_frame": 869,
+   "last_frame": 915,
+   "start": 34.76,
+   "end": 36.64
+  },
+  {
+   "id": "b08",
+   "run": "NSfmZLIVmuQ",
+   "fps": 25.0,
+   "first_frame": 1370,
+   "last_frame": 1418,
+   "start": 54.8,
+   "end": 56.76
+  },
+  {
+   "id": "b09",
+   "run": "KXR3qvHuhqQ",
+   "fps": 25.0,
+   "first_frame": 1096,
+   "last_frame": 1137,
+   "start": 43.84,
+   "end": 45.52
+  },
+  {
+   "id": "b10",
+   "run": "opum7y3oMV4",
+   "fps": 25.0,
+   "first_frame": 879,
+   "last_frame": 922,
+   "start": 35.16,
+   "end": 36.92
+  },
+  {
+   "id": "b11",
+   "run": "j6eEmSsQYPA",
+   "fps": 25.0,
+   "first_frame": 1045,
+   "last_frame": 1084,
+   "start": 41.8,
+   "end": 43.4
+  },
+  {
+   "id": "b12",
+   "run": "KXR3qvHuhqQ",
+   "fps": 25.0,
+   "first_frame": 299,
+   "last_frame": 338,
+   "start": 11.96,
+   "end": 13.56
+  },
+  {
+   "id": "b13",
+   "run": "NSfmZLIVmuQ",
+   "fps": 25.0,
+   "first_frame": 298,
+   "last_frame": 338,
+   "start": 11.92,
+   "end": 13.56
+  },
+  {
+   "id": "b14",
+   "run": "NSfmZLIVmuQ",
+   "fps": 25.0,
+   "first_frame": 812,
+   "last_frame": 853,
+   "start": 32.48,
+   "end": 34.16
+  },
+  {
+   "id": "b15",
+   "run": "EFf12fto4bQ",
+   "fps": 25.0,
+   "first_frame": 879,
+   "last_frame": 929,
+   "start": 35.16,
+   "end": 37.2
+  },
+  {
+   "id": "b16",
+   "run": "_2nshp1FDM0",
+   "fps": 25.0,
+   "first_frame": 272,
+   "last_frame": 311,
+   "start": 10.88,
+   "end": 12.48
+  },
+  {
+   "id": "b17",
+   "run": "z1w7HyrEL40",
+   "fps": 25.0,
+   "first_frame": 922,
+   "last_frame": 995,
+   "start": 36.88,
+   "end": 39.84
+  },
+  {
+   "id": "b18",
+   "run": "3UMeGfRDiGI",
+   "fps": 25.0,
+   "first_frame": 119,
+   "last_frame": 160,
+   "start": 4.76,
+   "end": 6.44
+  },
+  {
+   "id": "b19",
+   "run": "j6eEmSsQYPA",
+   "fps": 25.0,
+   "first_frame": 615,
+   "last_frame": 668,
+   "start": 24.6,
+   "end": 26.76
+  },
+  {
+   "id": "b20",
+   "run": "3UMeGfRDiGI",
+   "fps": 25.0,
+   "first_frame": 1163,
+   "last_frame": 1208,
+   "start": 46.52,
+   "end": 48.36
+  },
+  {
+   "id": "b21",
+   "run": "3UMeGfRDiGI",
+   "fps": 25.0,
+   "first_frame": 372,
+   "last_frame": 418,
+   "start": 14.88,
+   "end": 16.76
+  },
+  {
+   "id": "b22",
+   "run": "3UMeGfRDiGI",
+   "fps": 25.0,
+   "first_frame": 95,
+   "last_frame": 135,
+   "start": 3.8,
+   "end": 5.44
+  },
+  {
+   "id": "b23",
+   "run": "NSfmZLIVmuQ",
+   "fps": 25.0,
+   "first_frame": 1117,
+   "last_frame": 1160,
+   "start": 44.68,
+   "end": 46.44
+  },
+  {
+   "id": "b24",
+   "run": "KXR3qvHuhqQ",
+   "fps": 25.0,
+   "first_frame": 719,
+   "last_frame": 763,
+   "start": 28.76,
+   "end": 30.56
+  },
+  {
+   "id": "b25",
+   "run": "t0pKNu6501E",
+   "fps": 25.0,
+   "first_frame": 349,
+   "last_frame": 408,
+   "start": 13.96,
+   "end": 16.36
+  },
+  {
+   "id": "b26",
+   "run": "_2nshp1FDM0",
+   "fps": 25.0,
+   "first_frame": 385,
+   "last_frame": 425,
+   "start": 15.4,
+   "end": 17.04
+  },
+  {
+   "id": "b27",
+   "run": "EFf12fto4bQ",
+   "fps": 25.0,
+   "first_frame": 218,
+   "last_frame": 255,
+   "start": 8.72,
+   "end": 10.24
+  },
+  {
+   "id": "b28",
+   "run": "KXR3qvHuhqQ",
+   "fps": 25.0,
+   "first_frame": 128,
+   "last_frame": 167,
+   "start": 5.12,
+   "end": 6.72
+  },
+  {
+   "id": "b29",
+   "run": "D25nj-WjGj4",
+   "fps": 25.0,
+   "first_frame": 732,
+   "last_frame": 775,
+   "start": 29.28,
+   "end": 31.04
+  },
+  {
+   "id": "b30",
+   "run": "t0pKNu6501E",
+   "fps": 25.0,
+   "first_frame": 1090,
+   "last_frame": 1132,
+   "start": 43.6,
+   "end": 45.32
+  },
+  {
+   "id": "b31",
+   "run": "3UMeGfRDiGI",
+   "fps": 25.0,
+   "first_frame": 905,
+   "last_frame": 944,
+   "start": 36.2,
+   "end": 37.8
+  },
+  {
+   "id": "b32",
+   "run": "3UMeGfRDiGI",
+   "fps": 25.0,
+   "first_frame": 487,
+   "last_frame": 559,
+   "start": 19.48,
+   "end": 22.4
+  },
+  {
+   "id": "b33",
+   "run": "opum7y3oMV4",
+   "fps": 25.0,
+   "first_frame": 733,
+   "last_frame": 784,
+   "start": 29.32,
+   "end": 31.4
+  },
+  {
+   "id": "b34",
+   "run": "EFf12fto4bQ",
+   "fps": 25.0,
+   "first_frame": 461,
+   "last_frame": 506,
+   "start": 18.44,
+   "end": 20.28
+  },
+  {
+   "id": "b35",
+   "run": "EFf12fto4bQ",
+   "fps": 25.0,
+   "first_frame": 1255,
+   "last_frame": 1304,
+   "start": 50.2,
+   "end": 52.2
+  },
+  {
+   "id": "b36",
+   "run": "KXR3qvHuhqQ",
+   "fps": 25.0,
+   "first_frame": 191,
+   "last_frame": 231,
+   "start": 7.64,
+   "end": 9.28
+  },
+  {
+   "id": "b37",
+   "run": "EFf12fto4bQ",
+   "fps": 25.0,
+   "first_frame": 1338,
+   "last_frame": 1400,
+   "start": 53.52,
+   "end": 56.04
+  },
+  {
+   "id": "b38",
+   "run": "j6eEmSsQYPA",
+   "fps": 25.0,
+   "first_frame": 179,
+   "last_frame": 218,
+   "start": 7.16,
+   "end": 8.76
+  },
+  {
+   "id": "b39",
+   "run": "opum7y3oMV4",
+   "fps": 25.0,
+   "first_frame": 434,
+   "last_frame": 493,
+   "start": 17.36,
+   "end": 19.76
+  },
+  {
+   "id": "b40",
+   "run": "EFf12fto4bQ",
+   "fps": 25.0,
+   "first_frame": 1074,
+   "last_frame": 1118,
+   "start": 42.96,
+   "end": 44.76
+  }
+ ]
+}
