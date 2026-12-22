@@ -29,3 +29,21 @@ Against the constant answer the majority is right alone on 5 clips and wrong alo
 - **The fifth is the only fall.** The readers saw a hand touch before the feet, then both hands carrying the weight, and wrote "hands down".
 - **Three readers are not three opinions:** they agree on 17 of 20, wrong answers included.
 - **What it costs:** calling a chosen roll a fall takes 5 points in the French code. The sheet needs a separate box, "chosen or saved", before any score is trusted.
+
+## The owner looked again (2026-12-22, ten landings)
+
+Five clips where he and the readers differed and five others, mixed, under new numbers. He gave a word, chosen or save, and the points he would take off in the French code. He was not told which were which.
+
+- **One judge's word moves:** 6 of 10 match his first label. A fall became hands down, two hands down became clean, one became a step or hop.
+- **Against his new words the readers are right on 3 of 10, not 5.** Hands on the ground are often a chosen exit: a macaco, a turn, a roll out of a hard trick.
+- **The amounts were far off.** He takes 0 on six clips and 0.1 to 0.5 on the other four. The events the readers wrote, put through the French mode, took 1 to 2 points for clean rolls, 8 to 11 for the macaco and 31 to 32 on two saves, because "a hand touched before the feet" was scored as a crash.
+
+**Changed:** hands that save cost 0.1 to 0.5 in the French mode instead of 1; an event can be `chosen` and then costs nothing; the readers' method explains chosen and save, and keeps `no_feet_first` for crashes.
+
+## Second reading, with the new method (predictions before the run)
+
+Same 20 clips, three fresh readers each. The method was written from ten of them, so this can only show whether the distinction can be read at all, not how well it works on new clips.
+
+- Truth: his new answers on the ten, his first label on the other ten.
+- Reported: exact word, chosen or save on the clips where something touched, and the points taken off against the middle of his range, beside the answer "always 0", whose mean error on the ten is 0.09.
+- Predictions: 8 of 10 words on the ten, 7 of 10 on the others; mean error 0.15, so not better than always 0.

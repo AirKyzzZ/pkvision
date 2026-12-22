@@ -110,3 +110,12 @@ def test_bad_input_is_refused():
         score_run(run(), "nope")
     with pytest.raises(ValueError, match="movement must go"):
         score_run(run(composition={"movement": 3.2, "connections": 0, "diversity": 0}), FRENCH)
+
+
+@pytest.mark.parametrize("ruleset", ["ffgym_2027", "fig_2026"])
+def test_a_chosen_roll_costs_nothing_and_keeps_the_trick(ruleset):
+    base = {"seconds": 30, "tricks": [{"name": "Double cork", "start_s": 5}], "quality": {"landings": {"points": 1}, "flow": {"points": 1}}, "composition": {"movement": 1, "connections": 1, "diversity": 1}}
+    rolled = base | {"events": [{"kind": "fall_lying", "at_s": 6, "trick": 0, "chosen": True}]}
+    fallen = base | {"events": [{"kind": "fall_lying", "at_s": 6, "trick": 0}]}
+    assert score_run(rolled, ruleset)["total"] == score_run(base, ruleset)["total"]
+    assert score_run(fallen, ruleset)["total"] < score_run(base, ruleset)["total"]

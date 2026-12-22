@@ -50,6 +50,8 @@ def execution(rules: dict, run: dict) -> dict:
     left = {"safety": float(rules["execution"]["safety"]), "flow": float(rules["execution"]["flow"])}
     faults, no_rule = [], []
     for event in run.get("events", []):
+        if event.get("chosen"):
+            continue
         if event.get("at_s", 0) > late and not rules["time"]["execution_after_max"]:
             continue
         rule = rules["events"].get(event["kind"])
@@ -95,7 +97,7 @@ def difficulty(rules: dict, run: dict, level: str | None) -> dict:
 
 def best_tricks(rules: dict, run: dict, level: str | None) -> dict:
     rule, limits = rules["difficulty"], rules["levels"][level] if level else {}
-    voided = {event["trick"] for event in run.get("events", []) if event["kind"] in rule["voided_by"] and "trick" in event}
+    voided = {event["trick"] for event in run.get("events", []) if event["kind"] in rule["voided_by"] and "trick" in event and not event.get("chosen")}
     valued, dropped, warnings = [], [], []
     for index, trick in enumerate(run["tricks"]):
         if trick.get("part_of_combo"):

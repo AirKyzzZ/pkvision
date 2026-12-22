@@ -25,7 +25,8 @@ Tricks missing from the table and events a code has no rule for are listed on th
 
 ## Readings to confirm
 
-- Hands down and both knees have no line in the French code. They are read as the largest imbalance (1) and a fall after the feet (3). The file marks such readings with `reading`.
+- Hands down and both knees have no line in the French code. Hands that save a landing are read as an imbalance of 0.1 to 0.5, from the amounts one trained judge gave on ten landings. Both knees are read as a fall after the feet (3). The file marks such readings with `reading`.
+- A roll, a macaco or hands used to turn are part of the movement when the athlete chose them. The event is sent with `chosen: true` and costs nothing.
 - The French code does not say that a fallen trick loses its difficulty, so it keeps it.
 - A trick above the level's limit gives a warning, not a deduction: the French code forbids it without naming a cost.
 - Final score is taken as difficulty plus composition plus execution minus time penalties.

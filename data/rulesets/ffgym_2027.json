@@ -69,8 +69,8 @@
   "hands_down": {
    "box": "safety",
    "rule": "Déséquilibre",
-   "cost": [1],
-   "reading": "no line of its own; read as the largest imbalance"
+   "cost": [0.1, 0.3, 0.5],
+   "reading": "no line of its own; a trained judge took 0.1 to 0.5 for hands that save a landing, nothing for hands the athlete chose"
   },
   "one_knee": {
    "box": "safety",
