@@ -15,6 +15,7 @@
 | nlf-twist | 35 | - | - | - | 23 of 35 | - | - | - |
 | opus-5.5_frames | 10 | 3 | 4 | 8 of 10 | 6 of 10 | 9 of 10 | - | - |
 | opus-5.6_frame-sheets | 35 | 7 | 7 | 34 of 35 | 31 of 35 | 27 of 29 | - | - |
+| opus-5.6_sight+catalogue | 49 | 25 | 28 | 35 of 35 | 30 of 35 | 29 of 29 | - | - |
 | panel-of-three | 35 | 7 | 7 | 34 of 35 | 32 of 35 | 27 of 29 | - | - |
 | qwen4-35b-a3b_video | 48 | 0 | 0 | 18 of 34 | 25 of 34 | 20 of 28 | - | - |
 | qwen4-max_video | 44 | 3 | 3 | 25 of 31 | 24 of 31 | 21 of 26 | - | - |
@@ -31,6 +32,7 @@
 | nlf-twist | 16 | - | - | - | 12 of 16 | - | - | - |
 | opus-5.5_frames | 4 | 1 | 1 | 3 of 4 | 2 of 4 | 3 of 4 | - | - |
 | opus-5.6_frame-sheets | 16 | 5 | 5 | 16 of 16 | 16 of 16 | 15 of 15 | - | - |
+| opus-5.6_sight+catalogue | 16 | 12 | 12 | 16 of 16 | 15 of 16 | 15 of 15 | - | - |
 | panel-of-three | 16 | 5 | 5 | 16 of 16 | 16 of 16 | 15 of 15 | - | - |
 | qwen4-35b-a3b_video | 16 | 0 | 0 | 9 of 16 | 12 of 16 | 9 of 15 | - | - |
 | qwen4-max_video | 14 | 3 | 3 | 12 of 14 | 12 of 14 | 12 of 14 | - | - |
@@ -47,6 +49,7 @@
 | nlf-twist | 10 | - | - | - | 7 of 10 | - | - | - |
 | opus-5.5_frames | 2 | 0 | 1 | 2 of 2 | 1 of 2 | 2 of 2 | - | - |
 | opus-5.6_frame-sheets | 10 | 1 | 1 | 9 of 10 | 8 of 10 | 7 of 9 | - | - |
+| opus-5.6_sight+catalogue | 10 | 5 | 6 | 10 of 10 | 7 of 10 | 9 of 9 | - | - |
 | panel-of-three | 10 | 1 | 1 | 9 of 10 | 8 of 10 | 7 of 9 | - | - |
 | qwen4-35b-a3b_video | 9 | 0 | 0 | 9 of 9 | 6 of 9 | 7 of 8 | - | - |
 | qwen4-max_video | 8 | 0 | 0 | 8 of 8 | 5 of 8 | 6 of 7 | - | - |
@@ -63,6 +66,7 @@
 | nlf-twist | 9 | - | - | - | 4 of 9 | - | - | - |
 | opus-5.5_frames | 4 | 2 | 2 | 3 of 4 | 3 of 4 | 4 of 4 | - | - |
 | opus-5.6_frame-sheets | 9 | 1 | 1 | 9 of 9 | 7 of 9 | 5 of 5 | - | - |
+| opus-5.6_sight+catalogue | 9 | 6 | 7 | 9 of 9 | 8 of 9 | 5 of 5 | - | - |
 | panel-of-three | 9 | 1 | 1 | 9 of 9 | 8 of 9 | 5 of 5 | - | - |
 | qwen4-35b-a3b_video | 9 | 0 | 0 | 0 of 9 | 7 of 9 | 4 of 5 | - | - |
 | qwen4-max_video | 9 | 0 | 0 | 5 of 9 | 7 of 9 | 3 of 5 | - | - |
@@ -79,6 +83,7 @@
 | nlf-twist | 9 | - | - | - | 4 of 9 | - | - | - |
 | opus-5.5_frames | 5 | 0 | 0 | 4 of 5 | 1 of 5 | 4 of 5 | - | - |
 | opus-5.6_frame-sheets | 9 | 2 | 2 | 9 of 9 | 7 of 9 | 8 of 8 | - | - |
+| opus-5.6_sight+catalogue | 9 | 4 | 5 | 9 of 9 | 5 of 9 | 8 of 8 | - | - |
 | panel-of-three | 9 | 2 | 2 | 9 of 9 | 8 of 9 | 8 of 8 | - | - |
 | qwen4-35b-a3b_video | 9 | 0 | 0 | 5 of 9 | 0 of 9 | 6 of 8 | - | - |
 | qwen4-max_video | 9 | 0 | 0 | 7 of 9 | 2 of 9 | 6 of 8 | - | - |
@@ -93,6 +98,7 @@
 - **nlf-twist:** Twist only: the rotation counter on 3D joints from the NLF body model, over the flight Opus 5.6 marks. Body model free on an RTX 2060.
 - **opus-5.5_frames:** Claude Opus 5.5 reads sampled frames with the read-trick skill and names from the catalogue itself. About 39,000 tool-reported Claude tokens a clip.
 - **opus-5.6_frame-sheets:** Claude Opus 5.6 reads one image per clip: up to 48 numbered crops of the athlete, shuffled and unnamed, no catalogue. Read on the 35 clips with a truth for twists. About 6,800 tool-reported Claude tokens a clip.
+- **opus-5.6_sight+catalogue:** Claude Opus 5.6 looks at one sheet of up to 48 numbered crops per clip and searches the catalogue while it looks. Two or more of the five agents also enlarged parts of their own images. About 21,000 tool-reported Claude tokens a clip.
 - **panel-of-three:** Opus 5.6 frame sheets, with the twist replaced by the median of Gemini Helium on the video, Opus 5.6 and the count on an NLF skeleton. Rule frozen before this test. A Gemini reading, a sheet reading and a body model run.
 - **qwen4-35b-a3b_video:** Qwen4-35B-A3B (open weights) gets the whole slowed video through OpenRouter, no catalogue. Well under a cent a clip.
 - **qwen4-max_video:** Qwen4-Max gets the whole slowed video through OpenRouter, no catalogue. About 1.5 cents a clip.
