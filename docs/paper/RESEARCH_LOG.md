@@ -23,6 +23,7 @@ One entry per experiment, newest last, for the paper. Each line says what was as
 | 12-21 | What does Opus 5.6 read from one sheet of numbered frames per trick? | FIG: flips 20 of 20, twists 17. Construct: flips 34 of 35, twists 31. The best single reader so far. | same page |
 | 12-21 | Is the median of Gemini, Opus 5.6 and the skeleton better than one reader? | Rule chosen on the FIG tricks (18 of 20), then frozen and tested on Construct: 32 of 35 against 28 for Gemini and 31 for Opus alone. | same page |
 | 12-22 | Can the skeleton count twists with no flight marks? | Not reliably: 27 of 43 named moves, 22 of 35 on Construct. Close when the flight is found (2.85 for a triple), so the reader keeps marking take-off and landing. | `probes/2026-12-22-name-backtest-results.md` |
+| 12-22 | Can tricks be found in a whole run from the skeleton alone? | Yes for recall: 20 of 20 labelled tricks in 4 runs, among 43 windows. About half the windows on new runs are rolls, cartwheels, logos or lost tracking, so a look is still needed. 40 clips read and sealed for a blind test. | `questions/2026-12-22-blind-runs.md` |
 
 All pages are under `docs/science-superpowers/`. Each has its question and predictions committed before the run.
 
