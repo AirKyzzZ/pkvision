@@ -11,3 +11,24 @@
 **Predictions, twists on the 55 clips:** R2 and R3 each 46 to 49. Median of three Opus readings 49. Z 50. The panel with Z in place of R1: 51. R1, R2 and R3 agree on 44 clips.
 
 **Choice rule, fixed now:** the arm with the most twists right on the 55 clips goes on. On a tie, the cheaper one. Differences of one or two clips are reported as no difference.
+
+## Result on the 55 clips, and what goes on (2026-12-22)
+
+| Twists right | FIG (20) | Construct (35) | All (55) | With a twist (20) |
+|---|---|---|---|---|
+| R1 / R2 / R3 | 17 / 17 / 18 | 31 / 31 / 31 | 48 / 48 / 49 | 16 / 17 / 17 |
+| Z, zoomed on the flight | 18 | 31 | 49 | 17 |
+| **Median of R1, R2, R3** | 18 | 32 | **50** | 18 |
+| Panel of three (Gemini, R1, skeleton) | 18 | 32 | 50 | 18 |
+
+Flips: 54, 53, 53 and 53 of 55 for R1, R2, R3 and Z.
+
+- **Three readings by Opus match the panel.** Gemini and the skeleton add nothing measurable on these clips once Opus reads three times.
+- **Zooming in does not help.** The limit is not the size or the number of frames.
+- **Agreement says how sure to be.** The three readings give the same twist on 49 clips and are right on 45 of those. On the other 6 clips their median is right on 5.
+- On five clips the median is wrong: c21, c24, c42, f03 and f15. On c24 and c42 every reader and the skeleton see some twist where the truth, read from the name, says none.
+- One FIG sheet carries a broadcast caption with part of an athlete's name. The three readers that reported it say they did not use it.
+
+Predicted: R2 and R3 46 to 49 (right), median 49 (50), Z 50 (49), panel with Z 51 (49), agreement on 44 clips (49).
+
+**By the choice rule, the median of three Opus readings goes on.** R2 and R3 are read on the 40 sealed FIG clips, same sheets in a new order. The strategy is sealed before it is compared with any label.
