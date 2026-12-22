@@ -32,3 +32,14 @@ Flips: 54, 53, 53 and 53 of 55 for R1, R2, R3 and Z.
 Predicted: R2 and R3 46 to 49 (right), median 49 (50), Z 50 (49), panel with Z 51 (49), agreement on 44 clips (49).
 
 **By the choice rule, the median of three Opus readings goes on.** R2 and R3 are read on the 40 sealed FIG clips, same sheets in a new order. The strategy is sealed before it is compared with any label.
+
+## Sealed on the 40 blind clips (2026-12-22, before any label)
+
+R2 and R3 are read on the 40 clips. The file that holds every reader, the panel and the median of three Opus readings has the sha256 `d55c4008cd2e6fe3a6e6042b0c1252038e788d497ee616a9d46e86634eabf925`. It replaces the first sealed file for scoring; the readings of the first file are in it unchanged.
+
+- The three readings give the same twist on 32 of the 40 clips.
+- The vote differs from Gemini on 7 clips, from the panel on 4 and from R1 on 2.
+- One R2 reader says it used one clip to fill in the missing end of a similar one, so those two readings are not independent.
+- Some sheets carry broadcast captions with athlete names. The readers say they did not use them.
+
+**Primary comparison, fixed now:** twists right for the median of three Opus readings against Gemini. Everything else is secondary.

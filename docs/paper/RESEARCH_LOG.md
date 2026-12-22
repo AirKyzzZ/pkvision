@@ -25,6 +25,7 @@ One entry per experiment, newest last, for the paper. Each line says what was as
 | 12-22 | Can the skeleton count twists with no flight marks? | Not reliably: 27 of 43 named moves, 22 of 35 on Construct. Close when the flight is found (2.85 for a triple), so the reader keeps marking take-off and landing. | `probes/2026-12-22-name-backtest-results.md` |
 | 12-22 | Can tricks be found in a whole run from the skeleton alone? | Yes for recall: 20 of 20 labelled tricks in 4 runs, among 43 windows. About half the windows on new runs are rolls, cartwheels, logos or lost tracking, so a look is still needed. 40 clips read and sealed for a blind test. | `questions/2026-12-22-blind-runs.md` |
 | 12-22 | How close is the skeleton from video to Parkour Theory's 3D scenes? | 18 degrees off in trunk orientation, median of 32 clips. Weak on bar moves, where the body sometimes faces the wrong way. | `probes/2026-12-22-body-model-vs-construct-results.md` |
+| 12-22 | Is Opus 5.6 better when it reads three times, or sees the flight larger? | The median of three readings gets 50 of 55 twists, the same as the panel, with no Gemini and no skeleton. Zooming does not help (49). | `questions/2026-12-22-opus-votes.md` |
 
 All pages are under `docs/science-superpowers/`. Each has its question and predictions committed before the run.
 
