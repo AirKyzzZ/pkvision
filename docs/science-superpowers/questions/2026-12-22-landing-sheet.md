@@ -69,3 +69,5 @@ Same 20 clips, three fresh readers each. The method was written from ten of them
 **Primary:** on the clips he calls a trick with a visible landing, the exact word for `B` against always "clean", two-sided sign test. **Also:** saves found and clean landings blamed, for `A` and `B`; mean error in points for `B` against always 0. `A` gives no price of its own: its events are priced by the French mode.
 
 **Predictions:** `B` 75% of words and always clean 70%; `B` finds a third of the saves, `A` two thirds with more false alarms.
+
+**On hold (2026-12-22, no label and no reading yet).** 40 clips are too many for the owner now. He can label them in any number of sittings, in the page's order, which is already shuffled. The test is read once, when he says he has stopped, on the clips done so far. Under 20 clips with a visible landing it is reported as a description, without a test.
