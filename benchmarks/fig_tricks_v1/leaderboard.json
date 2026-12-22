@@ -1,4 +1,131 @@
 {
+ "always-one-flip-no-twist": {
+  "all": {
+   "read": 20,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    16,
+    20
+   ],
+   "twist": [
+    9,
+    20
+   ],
+   "direction": [
+    14,
+    20
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 0,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0
+   ],
+   "direction": [
+    0,
+    0
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 16,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    16,
+    16
+   ],
+   "twist": [
+    7,
+    16
+   ],
+   "direction": [
+    11,
+    16
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 4,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    0,
+    4
+   ],
+   "twist": [
+    2,
+    4
+   ],
+   "direction": [
+    3,
+    4
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 11,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    9,
+    11
+   ],
+   "twist": [
+    0,
+    11
+   ],
+   "direction": [
+    8,
+    11
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  }
+ },
  "gemini-helium_video": {
   "all": {
    "read": 20,
@@ -504,6 +631,133 @@
    "entry": [
     11,
     11
+   ]
+  }
+ },
+ "opus-5.6_three-readings": {
+  "all": {
+   "read": 20,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    20,
+    20
+   ],
+   "twist": [
+    18,
+    20
+   ],
+   "direction": [
+    19,
+    20
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "no flip": {
+   "read": 0,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0
+   ],
+   "direction": [
+    0,
+    0
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "one flip": {
+   "read": 16,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    16,
+    16
+   ],
+   "twist": [
+    14,
+    16
+   ],
+   "direction": [
+    15,
+    16
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "two flips or more": {
+   "read": 4,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    4,
+    4
+   ],
+   "twist": [
+    4,
+    4
+   ],
+   "direction": [
+    4,
+    4
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
+   ]
+  },
+  "with a twist": {
+   "read": 11,
+   "exact": null,
+   "top3": null,
+   "flip": [
+    11,
+    11
+   ],
+   "twist": [
+    10,
+    11
+   ],
+   "direction": [
+    11,
+    11
+   ],
+   "travel": [
+    0,
+    0
+   ],
+   "entry": [
+    0,
+    0
    ]
   }
  },
