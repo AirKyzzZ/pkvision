@@ -41,3 +41,37 @@ Credit: FIG, World Gymnastics Channel.
 2. `strict`: for each judge, only landed tricks worth at least 1 in the table are hard. D = trick box + number of thirds of the run (from first step to end) that hold a hard trick + time points x min(1, hard tricks / 3) + 0.5 x hard tricks, at most 3 + technique. Then the middle of the three judges. Error on dev: 1.33, chosen among three thresholds (0.5, 1, 1.5), so flattering.
 
 **Predictions on test, revised after dev:** Spearman of `three` 0.75. Its raw error 2.8 will not clearly beat the constant. `strict` 1.8, `line` 1.9, constant 2.9.
+
+## Test results (2026-12-22, 22 runs, read once)
+
+| D on 22 test runs | Spearman (95%) | Mean error | Bias | Against the constant |
+|---|---|---|---|---|
+| `three`, raw (primary) | **0.86** (0.62 to 0.95) | **3.30** | +3.30 | closer on 7, further on 12, 3 ties, p = 0.36 |
+| `line`, fixed on dev | 0.86 | **1.37** (0.99 to 1.77) | +0.51 | closer on 18, further on 4, p = 0.004 |
+| `strict`, fixed on dev | 0.84 (0.59 to 0.95) | 2.02 | +1.62 | closer on 12, further on 8, 2 ties, p = 0.50 |
+| Constant answer | | 2.55 | | |
+
+E, secondary: Spearman 0.88 (0.71 to 0.96), error 1.34 against 1.89 for the constant, closer on 15 and further on 7 (p = 0.13).
+
+**Reading.**
+
+- **It ranks runs in nearly the panel's order.** This is above the prediction (0.75).
+- **Its raw points are wrong, and H0 is not rejected.** The raw score is 3.3 points too high, further from the panel than the constant answer. It adds 5.0 points on the seven runs the panel put at 5 or less, 2.1 on the eleven at 9 or more.
+- **A straight line learned on ten runs corrects most of it.** 1.37 points of error, about the same at every level. This was a secondary analysis, fixed before the test.
+- **The rule we wrote ourselves to explain the gap, `strict`, did not hold:** 1.33 on dev, 2.02 on test.
+- **It is not a human judge.** One human judge is 0.23 from the official D, so the corrected AI is about six times further.
+- Two AI judges are 0.30 apart on D and 0.62 on E. They agree with each other far more than with the panel, so asking more of them would not fix the bias.
+
+**Predictions against results:** Spearman 0.75, got 0.86. Raw error 2.8, got 3.30. `strict` 1.8, got 2.02. `line` 1.9, got 1.37. Constant 2.9, got 2.55. E Spearman 0.45, got 0.88.
+
+**Checks made after the scores were opened (exploratory).**
+
+- Simple measures do worse on D: run length 0.19, number of tricks 0.43, number of flips 0.44. The value of the hardest trick alone, as read by the AI, gives 0.73.
+- Each judge alone: 0.84, 0.85, 0.87. Three are barely better than one.
+- Men only (16): 0.90. Women only (6): 0.59 with an interval from -0.95 to 1.00 on D, -0.22 on E. Nothing can be said about women's runs.
+
+**What went wrong in the test conditions.**
+
+- **The venue screen was not covered.** On 18 of 22 runs a judge reported a readable board: names, a clock and other athletes' totals. They were told not to use it. In the six second runs where I looked at the screen area, one picture every four seconds, the athlete's own total did not appear, and no judge reported seeing one. The four other second runs were not checked. The names mean that memory of the published results cannot be excluded.
+- **Judges shared a folder and overwrote each other's pictures.** Twelve of the 66 reported opening pictures of another run, noticed it and set them aside. Without those twelve the Spearman is still 0.86 and the error of `line` is 1.30.
+- **Next time:** mask the venue screen, one folder per judge, and runs filmed after the model's training.

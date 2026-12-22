@@ -53,3 +53,36 @@ Credit: Parkour Theory.
 - **Primary:** exact names of 142 for `final`, and `final` against the first `batch` run, two-sided sign test.
 - **Counts:** flips and twists of the median of the three `batch` runs, of `solo` and of `final` on the 57 test clips with a usable truth, beside the constant answers.
 - **Predictions:** `batch` 38%, `solo` 45%, `final` 50%; `final` twists 45 of 57.
+
+## Test results (2026-12-22, 142 clips, read once)
+
+| 142 test clips | Exact | 95% | In its three |
+|---|---|---|---|
+| **`final` (chosen)** | **97 (68%)** | 60 to 75% | 107 |
+| `solo` | 86 (61%) | 52 to 68% | 92 |
+| most frequent name of three | 80 (56%) | 48 to 64% | 86 |
+| `batch`, first run (baseline) | 79 (56%) | 47 to 64% | 88 |
+| `batch`, second and third runs | 76, 79 | | 83, 88 |
+
+**Primary: H0 is rejected.** `final` is right alone on 21 clips, the first `batch` run on 3 (p < 0.001). Against `solo`, 15 to 4 (p = 0.019, not planned).
+
+| 57 clips with a usable truth | Flips | Twists | Twists, on the 28 with a twist | On the 6 with two or more |
+|---|---|---|---|---|
+| **`final`** | 55 | 51 | 24 | 5 |
+| `solo` | 54 | 49 | 22 | 4 |
+| median of three `batch` | 53 | 47 | 22 | 4 |
+| one flip, no twist | 27 | 29 | 0 | 0 |
+
+**Reading.**
+
+- **Where it is weak:** moves with a twist, 39 of 67, against 58 of 75 for the others. By family: no flip 30 of 33, vaults 19 of 23, bars 27 of 40, walls 38 of 60.
+- **Its confidence means something:** right on 72 of 86 clips when it says high, 25 of 53 on medium, 0 of 3 on low.
+- **Choosing is no longer the weak step.** Some reader proposed the right name on 114 clips, and `final` kept it on 96. On the other 28 it found it once.
+- **Many errors are one detail away** (Palm Spin Gainer for Palm Spin Gainer Pike, Flyaway Zero for Flyaway Cork Zero). They count as wrong.
+- **Cost:** about 255,000 tokens a clip for the whole chain, as reported by the runs.
+
+**Predictions against results:** `batch` 38%, got 56%. `solo` 45%, got 61%. `final` 50%, got 68%. `final` twists 45 of 57, got 51.
+
+**Why is the test better than dev?** `batch` got 23 of 60 on dev and 79 of 142 on test, with nothing changed (p = 0.025). The split was drawn at random, so chance is the likely reason, and the two together (102 of 202, 50%) may be the fairer figure for `batch`. Because the jump was suspicious, every command of the 329 agents was searched afterwards: none opened a sealed file, the project's folders or the web, and none read another agent's saved output.
+
+**Limits.** The clips are catalogue demonstrations, one move each, cut and often filmed close: a competition run is harder. The catalogue is given and holds the right name. The videos and names are public, so the model may have met them in training. Some catalogue entries share one definition under two names.
