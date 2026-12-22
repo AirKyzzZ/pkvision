@@ -20,4 +20,9 @@
 
 **Predictions:** these moves were added to the site recently, so they should be harder than Construct. `batch` 24 exact of 60, `solo` 27, `referee` 28. On test, `batch` 40% and the chosen strategy 46%. H0 for the test: the chosen strategy is not better than `batch`.
 
+**Second question, same readings: flips and twists.** Three agents who saw no frame turned the catalogue's text into counts, each alone. A clip has a usable truth when all three give the same counts and at least two say the text leaves no doubt: 85 clips (28 dev, 57 test), 39 with a twist, 11 of those with two twists or more. The file has the sha256 `ace9e27a737e44220d0486e577ef59f7edb9cb38001391c25055ae4fbf48d7ea`. A wider set, the 184 clips where all three agree whatever their doubt, is reported beside it with no weight.
+
+- Always reported next to the readers: the constant answers "one flip" and "no twist". On the 55 earlier clips, "no twist" alone is right 35 times.
+- Predictions on test: `batch` flips 50 of 57, twists 43 of 57. "No twist" gets 29 of 57 by construction.
+
 Credit: Parkour Theory.
