@@ -4,7 +4,7 @@
 
 ## Answer
 
-The median of three different readers counts twists better than Gemini alone on clips where the rule was not chosen: 32 of 35 on Construct against 28, and 8 of the 9 twisting moves against 5.
+The median of three different readers gets more twists right than Gemini alone on clips where the rule was not chosen: 32 of 35 on Construct against 28, and 8 of the 9 twisting moves against 5. The difference is 4 clips to 0 (p = 0.125), so it is not proven.
 
 | Twists right | FIG tricks (20) | With a twist (11) | Construct (35) | With a twist (9) |
 |---|---|---|---|---|
@@ -29,7 +29,9 @@ Predicted on Construct: Opus 27, skeleton 25, median 30; on the twisting moves 5
 - **The panel beats Opus 5.6 alone by one clip on each set.** That is within luck. Whether the two extra readers are worth their cost is open.
 - The Construct truth is Claude's reading of the names, not the owner's.
 - The prompt for Opus warns that multiple twists are easy to undercount. It was written knowing that Gemini had undercounted on the FIG tricks.
-- The skeleton uses flight marks from a model, so the readers are not fully independent. For Construct the prompt also added definitions for moves without a flip.
+- The skeleton uses flight marks from a model, so the readers are not fully independent. For Construct the prompt also added definitions for moves without a flip. **This departs from the frozen page, which said "same prompt",** and only Opus got them. Without the four no-flip 360 moves the result is 28 against 25.
+- Always answering "no twist" gets 26 of 35 on Construct and 9 of 20 on the FIG tricks. Construct barely tests twist counting. (Added 2026-12-22 after an audit.)
+- On c21 the crop follows a bystander during the flight, for Opus and for the skeleton. Gemini saw the full picture. (Added 2026-12-22.)
 
 ## Next
 

@@ -4,7 +4,7 @@
 
 **Where it stands (2026-12-22):** three readers and their median. Gemini Helium on the video, Opus 5.6 on one sheet of numbered frames per trick, and a twist count on a skeleton from the NLF body model (`scripts/probe_body_twist.py`). Twists right: 32 of 35 on `benchmarks/construct_v1` for the median, against 31 for Opus alone and 28 for Gemini. Flips: Opus 34 of 35. Page: `docs/science-superpowers/probes/2026-12-21-panel-of-three-results.md`.
 
-**Next step:** the blind test. 40 clips from 10 unlabelled FIG runs are read and the predictions are sealed (`docs/science-superpowers/questions/2026-12-22-blind-runs.md`). The owner labels them on `~/pkvision-label/blind/label.html`, then: `python scripts/score_blind_runs.py ~/pkvision-work/night/blind_predictions.json LABELS --sha256 HASH` with the hash of that page. Do not open the predictions before the labels exist. The log of every experiment is `docs/paper/RESEARCH_LOG.md`; every strategy is scored by `scripts/benchmark.py`.
+**Next step:** the blind test. 40 clips from 10 unlabelled FIG runs are read and the predictions are sealed (`docs/science-superpowers/questions/2026-12-22-blind-runs.md`). The owner labels them on `~/pkvision-label/blind/label.html`, then: `python scripts/score_blind_runs.py ~/pkvision-work/night/blind_predictions_votes.json LABELS --sha256 HASH` with the hash of `docs/science-superpowers/questions/2026-12-22-opus-votes.md`, which adds the median of three Opus readings (50 of 55 twists on the seen clips, the same as the panel). Do not open the predictions before the labels exist. The log of every experiment is `docs/paper/RESEARCH_LOG.md`; every strategy is scored by `scripts/benchmark.py`.
 
 Start here:
 
