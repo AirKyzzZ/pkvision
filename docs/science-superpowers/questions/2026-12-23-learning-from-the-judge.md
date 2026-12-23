@@ -100,3 +100,5 @@ It is compared with "always the table value" on the tricks of batch 2 that have 
 **FIG code.** No judge is needed there: the official panel scores exist. A first look at the 8 runs of batch 1, with the names corrected by the judge and no raise at all: the three best tricks are 1.31 points from the panel on average, against 2.44 for a constant. The widest gap (4.5) is a run with tricks missing from our table. This is exploratory, on 8 runs from 2022 scored with the 2026 table.
 
 **Composition.** Two readers give the three boxes on batch 2 and on the four blind runs, from the pictures and the text of the French code, each with three runs side by side. Their marks are averaged and rounded to a half point. Prediction: within half a point of the judge on 65% of the 36 boxes, against 60% for always answering 1.5. sha256 of the text they get: bbf990ef1554281d9442d55112956a60bcf2a8181d44df9f58223ad8161df603.
+
+**The composition marks are in and unread.** 8 readings, two for each of the 12 runs. sha256 of the file: 06d65fc4c239d99ff2090cca1866e9de5186a974627f805263b19791f873a851.
