@@ -45,3 +45,5 @@ The lists play over the video on a local page, with the starting points of eithe
 12 readings, none lost, 968 tool calls, none outside the readers' folder. **30 tricks kept in four runs (9, 9, 9 and 3).** All three readers saw 26 of them (87%, predicted 80%), and all who saw a trick gave the same flips and twists on 27. No trick was seen by one reader only. Agreement is not accuracy: nothing is known yet on how many are right.
 
 The kept list has the sha256 `03626043fe2ff3d79f9a421fa184a82ecf0cb3d80dfa3de348b38f451673b019`, written before the owner checks any run. On the page the list is hidden for these runs until the owner asks for it, and each mark records whether the list was visible.
+
+**Links of the fresh runs.** Of the 30 tricks, 22 are exactly a French row and 23 a FIG row; 6 and 6 have a closest simpler row, 2 and 1 have none the agents agree on. The best tricks of one run in the French list include a move read with low confidence, so the totals on the page are only as good as the list.
