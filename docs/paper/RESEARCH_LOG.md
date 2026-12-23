@@ -151,6 +151,7 @@ Pages are under `docs/science-superpowers/` unless the path starts with `docs/`,
 - **Agents sharing one scratch folder** (12-22): readers overwrote each other's enlarged pictures. They noticed and redid them. Each agent now uses its own file names.
 - **"Never seen" said too much** (found 12-23): the full runs of the listing tests were new to the readers that listed them, but other AI judges had read the same videos the day before to score their difficulty. The agents share no memory. The page and the paper now say "new to these readers".
 - **A closed report opened by an audit agent** (12-23): an agent reading the project's history printed the July summary of the blind set, against its instructions. It holds total scores only. None is used in the paper or for a choice of method.
+- **An example that may have become an answer** (12-23): the page of words given to the run readers used "touchdown raiz cork" as its example of a full name. On the owner's own run the list then said "touchdown raiz cork" for a speed step cork. No touchdown raiz was in the run. The example is removed from the page for the next readers.
 
 ## What is not known yet
 

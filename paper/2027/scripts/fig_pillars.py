@@ -16,7 +16,7 @@ ARMS = [
 ROW = 16.5
 PANEL = 55.0
 LEFTS = {"flips": 68.0, "twists": 128.0}
-COLUMNS = (("both", "both", 194.0), ("flips", "name_flips", 212.5), ("twists", "name_twists", 228.5))
+COLUMNS = (("both", "both", 194.0), ("flips", "name_flips", 211.0), ("twists", "name_twists", 227.0))
 LOW, HIGH = 15, 57
 TOP = 9.5
 BOTTOM = -(len(ARMS) - 1) * ROW - 9.5
@@ -96,7 +96,7 @@ def draw(rows):
                 f"\\node[anchor=south, inner sep=0.6pt, fill=white, font=\\scriptsize]"
                 f" at ({x(panel, k):.2f},{cy + 3.6}) {{{k}}};"
             )
-    out.append(f"\\node[anchor=south, inner sep=0pt, font=\\scriptsize] at (221,{TOP + 5}) {{From names}};")
+    out.append(f"\\node[anchor=south, inner sep=0pt, font=\\scriptsize] at (218,{TOP + 5}) {{From names}};")
     for title, key, cx in COLUMNS:
         weight = "\\bfseries" if key == "both" else ""
         out.append(f"\\node[anchor=south, inner sep=0pt, font=\\scriptsize{weight}] at ({cx},{TOP - 3}) {{{title}}};")
