@@ -107,3 +107,29 @@ The 57 test clips have been read from pictures and their flights are marked. Not
 **Exploratory, after opening.** Agreement between body and pictures does not tell when a count is right: the pictures' twist is right on 31 of 36 clips where the marked body agrees, 16 of 21 where it does not (p = 0.47). The reader's own confidence looks more useful: 25 of 27 at high, 20 of 28 at medium.
 
 **Limits.** The truth comes from names, read by AI agents, and some names count turns that the body does not make in the air. No person has checked these clips. With so few clips where two arms differ, only a large effect could have been seen.
+
+## Exploratory, after the test: is it the formula or the body?
+
+**Other counters on the same bodies and flights, 57 test clips.** None was fixed before the test.
+
+| Counter | Flips | Twists | Both |
+|---|---|---|---|
+| Ours, as tested | 33 | 34 | 19 |
+| Ours, corrected for tilt and tucked side flips | 34 | 32 | 19 |
+| Rule of GoldToken, rebuilt from its text, three filter settings | 27 to 34 | 25 to 31 | 14 |
+
+The corrected counter repairs the flips of the tucked triple side flip on the reference scene (0.98 to 2.99) and tucked side flips on drawn flights. It changes nothing on video.
+
+**One fault at a time, 24 drawn flights, 18 degrees of error already added.** Without a fault: all right.
+
+| Fault | Flips right | Twists right |
+|---|---|---|
+| Body faces backwards for one tenth of the flight | 100% | 35% |
+| Left and right swapped for one tenth of the flight | 100% | 29% |
+| 5% of single frames face backwards | 100% | 38% |
+| Flight cut by up to 4 frames on each side | 85% | 100% |
+| Flight cut by up to 8 frames on each side | 45% | 97% |
+
+So short stretches of wrong facing break twists, and wrong flight limits break flips. General noise breaks neither. The formula is not the limit: the facing of the body and the limits of the flight are.
+
+**Recount of the 35 Construct clips** (independent code). Both counts right: 28 with the reference body, 22 with the body from video, as reported. Two corrections: the reference body cut to the marked flight gives 25, not 27, and the best constant answer gives 12, not 7 ("no flip, no twist"). Whole-flip rounding was chosen afterwards; the planned rounding gives 24, 16 and 12.
