@@ -54,3 +54,21 @@ Drawn with a fixed seed from the 16 finished runs left. Same three readers and s
 **Predictions.** Names 80%, flips 98%, twists 94%, real 98%. A-twist right in at least half of its uses.
 
 **After this** 8 finished runs are left, and 14 runs that the panel scored as not finished, which are kept to test falls.
+
+### Result of the variations on batch 1 (23 December 2026, one judge, development)
+
+The judge went through all 58 tricks (57 listed and the missed one) on the French scale in 6.5 minutes. 51 have a row in the French grid and got points. The other 7 were left without a value: hip circle, bar 360 regrab, front hip circle, the back flip from the bar, 360 dive roll, swing side flip and the back flip with a hidden start.
+
+**Fields.** The judge changed one field in 58 tricks: a flyaway that the reader called an open tuck is a layout. Every other field was left as proposed, and 7 tricks kept a field marked "unclear". The page did not ask for a yes on each field, so a field left alone is not a field checked. We do not report an accuracy per field, and the predictions above stay open.
+
+**Points.** 41 tricks got the value of the table, 10 were raised (6 by 0.2, 3 by 0.3, 1 by 0.5) and none was lowered. The largest raise is a side flip over a rail.
+
+**What goes with a raise (exploratory).** A trick that lands on top of a block was raised on 7 of 11, any other on 3 of 40 (Fisher, p = 0.0003, best of seven splits tried). The six other splits, take-off from a block, landing lower, distance, shape, twist and table value, show nothing. This agrees with the French text: a landing on the ground is not raised.
+
+### Draft rule for raises, fixed before the judge marks batch 2
+
+French scale. Add 0.2 when the trick lands on top of a block, a narrow ledge or a rail. Add nothing otherwise. The landing is the one the reader gives.
+
+It is compared with "always the table value" on the tricks of batch 2 that have a row: how often each says rightly whether the judge raises, and the mean error in points. **Prediction:** the rule is right on raised or not for 80%, and "never raised" for 78%, so we do not expect to show a difference with one batch.
+
+**Change to the page.** On a random third of the tricks, drawn before the judge opens the page, shape and landing start empty and the judge fills them. Only those tricks give an accuracy for these two fields.
