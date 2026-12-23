@@ -102,3 +102,5 @@ It is compared with "always the table value" on the tricks of batch 2 that have 
 **Composition.** Two readers give the three boxes on batch 2 and on the four blind runs, from the pictures and the text of the French code, each with three runs side by side. Their marks are averaged and rounded to a half point. Prediction: within half a point of the judge on 65% of the 36 boxes, against 60% for always answering 1.5. sha256 of the text they get: bbf990ef1554281d9442d55112956a60bcf2a8181d44df9f58223ad8161df603.
 
 **The composition marks are in and unread.** 8 readings, two for each of the 12 runs. sha256 of the file: 06d65fc4c239d99ff2090cca1866e9de5186a974627f805263b19791f873a851.
+
+**The four blind runs are read.** sha256 of the reader's raw output: c4e6fac38f0451cbe1d38d81c917067b2254e97b5280732c80b360f31fd7ee13. The end-of-run message showed the assistant that runs the study the start of the output for s1; none of it was passed on to the judge.
