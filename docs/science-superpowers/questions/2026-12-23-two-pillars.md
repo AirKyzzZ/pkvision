@@ -133,3 +133,14 @@ The corrected counter repairs the flips of the tucked triple side flip on the re
 So short stretches of wrong facing break twists, and wrong flight limits break flips. General noise breaks neither. The formula is not the limit: the facing of the body and the limits of the flight are.
 
 **Recount of the 35 Construct clips** (independent code). Both counts right: 28 with the reference body, 22 with the body from video, as reported. Two corrections: the reference body cut to the marked flight gives 25, not 27, and the best constant answer gives 12, not 7 ("no flip, no twist"). Whole-flip rounding was chosen afterwards; the planned rounding gives 24, 16 and 12.
+
+## A human check of the 57 clips (rule written on 2026-12-23, before any answer)
+
+The truth of the 57 test clips was read from names by AI agents. The owner, a current national judge, and a second judge from their club now check it, each alone, on a page that plays the clips without their names.
+
+- 42 clips show one proposed count, because the name and the picture reader agree. 15 show two, in random order, without saying where each comes from. "Something else" and "cannot tell" are always possible.
+- The human truth is the owner's answer. Clips marked "cannot tell" leave the comparison and their number is printed.
+- The conditions already read are scored again on this truth, with the same counts, the same tolerance and the same two primary comparisons. No condition is run again. Both results are printed: the one from names and the one from the judge.
+- With answers from the second judge, we print how often the two agree on flips and on twists, and the scores on the clips where they agree.
+- Known weakness: a proposed answer pulls a person towards it. The 15 clips with two answers are the fairer part, and we print them apart.
+- Prediction: the judge changes the truth on 5 to 12 of the 57 clips, most of them among the 15. The order of the conditions does not change, and the body is still not shown to beat the constant.
