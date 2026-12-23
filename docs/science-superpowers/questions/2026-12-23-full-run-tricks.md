@@ -94,3 +94,23 @@ It is tuned on the 4 fresh runs and known run 3, which are now development. If i
 4 other finished runs of the 28 left, drawn by seed 20261224. On the page the list stays closed until the owner says that all tricks are marked. Primary: share of names right, by the owner. Predictions: 80% of names, 95% of flips, 90% of twists, and 90% of the tricks the owner marks before seeing the list.
 
 **The test runs are read and sealed (2026-12-23).** 17 agents, none lost, 1,153 tool calls, none outside their folder. The list has the sha256 `c963094445b27413bc1df0e5fabdfadac57c86525aba52e150dc17bc444c8ccd`, written before the owner sees these runs on the page. The word list given to the readers has the sha256 `9c5a4946c474b2094d3b7f34982983e6444f39e702ed487c5efc3f6e0ea9e19d`.
+
+## Test of the second method, read once (2026-12-23)
+
+The owner judged all 24 tricks of the four runs.
+
+| | Result | 95% interval | Predicted |
+|---|---|---|---|
+| **Names right (primary)** | **18 of 24 (75%)** | 55 to 88% | 80% |
+| Flips right | 24 of 24 | 86 to 100% | 95% |
+| Twists right | 23 of 24 (96%) | 80 to 99% | 90% |
+| Listed moves that are real tricks | 24 of 24 | 86 to 100% | none |
+| Tricks marked before the list that the AI also has | not measured | | 90% |
+
+- **Missed tricks are not measured.** On each run the owner put one empty mark to open the list, then removed it. No missed trick was reported, but with the list in view. The page must not be the only guard next time.
+- **The gain over the first method is not shown:** 75% here, 70% on the first four runs, on different runs and few tricks.
+- **The six wrong names.** Two miss the "scoot" entry of a triple and a double full, with the counts and the row right. One calls a scoot into a back full a side full. One lists a flyaway and a back flip apart where the judge sees one combination, a flyaway trapdoor. One is a double flyaway opened between the flips, a "coca cola" for the owner, a word in neither table. One is a side flip read as an A-twist, the only wrong count.
+- **Combinations carry points.** The French table has "Swing gainer trap door" at 10.6. The two moves apart are 3.1 and 3.0.
+- **Confidence:** 12 of 14 names right at high, 5 of 8 at medium, 1 of 2 at low. The wrong count was at medium. Over the 12 runs, no twist count given with high confidence was wrong: 43 of 43, first method on eight runs and second on four.
+- **A display fault of mine:** the page cut the name "cartwheel (round-off) triple full" to "cartwheel". The owner's correction names another entry, so it stays wrong.
+- As before, a wrong name with no word on the counts is taken as right on the counts, and the owner saw the counts.
