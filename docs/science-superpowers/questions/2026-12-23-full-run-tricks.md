@@ -116,3 +116,7 @@ The owner judged all 24 tricks of the four runs.
 - As before, a wrong name with no word on the counts is taken as right on the counts, and the owner saw the counts.
 
 **When the fourth reader is called (as run).** When the counts differ, when fewer than three readers saw the trick, or when the three readers give three different French rows.
+
+## Correction, 2026-12-23
+
+This page calls the test runs "never seen". They were new to the readers that listed the tricks. Other AI judges had read the same videos on 22 December to score run difficulty. The two groups share no memory and no notes, and the listing method was not tuned on these runs before they were read.

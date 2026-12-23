@@ -146,6 +146,8 @@ Pages are under `docs/science-superpowers/` unless the path starts with `docs/`,
 - **A crop on the wrong person that the check missed** (12-21, found 12-22): on c21 the sheets follow a man filming during the flight. All Opus 5.6 readings and the skeleton share that crop.
 - **A wrong score in the points table** (found 12-22): Aerial was 1.2, officially 1.4, and five official tricks were absent. Corrected against the 2025 table. The scorer also counted failed tricks; it no longer does when told a trick failed.
 - **Agents sharing one scratch folder** (12-22): readers overwrote each other's enlarged pictures. They noticed and redid them. Each agent now uses its own file names.
+- **"Never seen" said too much** (found 12-23): the full runs of the listing tests were new to the readers that listed them, but other AI judges had read the same videos the day before to score their difficulty. The agents share no memory. The page and the paper now say "new to these readers".
+- **A closed report opened by an audit agent** (12-23): an agent reading the project's history printed the July summary of the blind set, against its instructions. It holds total scores only. None is used in the paper or for a choice of method.
 
 ## What is not known yet
 
