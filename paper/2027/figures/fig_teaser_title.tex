@@ -1,0 +1,12 @@
+\makeatletter
+\patchcmd{\@maketitle}{\vskip .375in}{\kern -.27in}{}{\errmessage{title patch 1}}
+\patchcmd{\@maketitle}{\vspace*{24pt}}{\vspace*{8pt}}{}{\errmessage{title patch 2}}
+\patchcmd{\@maketitle}{\vskip .5em
+   }{}{}{}
+\patchcmd{\@maketitle}{\vspace*{12pt}}{\vspace*{-6pt}}{}{\errmessage{title patch 3}}
+\appto\@maketitle{%
+  \begingroup
+  \renewenvironment{figure*}[1][]{\captionsetup{type=figure}}{\par\vspace{4pt}}%
+  \input{figures/fig_teaser}%
+  \endgroup}
+\makeatother

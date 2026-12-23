@@ -1,0 +1,107 @@
+\begin{figure}[t]
+  \centering
+  \definecolor{pkvBlue}{HTML}{2F6DB5}
+  \definecolor{pkvOrange}{HTML}{D9822B}
+  \definecolor{pkvGrey}{HTML}{8A8A8A}
+  \definecolor{pkvInk}{HTML}{222222}
+  \begin{tikzpicture}[x=1pt, y=1pt, text=pkvInk]
+  \node[anchor=west, align=left, inner sep=0pt, font=\fontsize{7.5}{8.5}\selectfont] at (0,-2.5) {Constant:\\1 flip, 0 twists};
+  \node[anchor=west, align=left, inner sep=0pt, font=\fontsize{7.5}{8.5}\selectfont] at (0,-19.0) {Body alone};
+  \node[anchor=west, align=left, inner sep=0pt, font=\fontsize{7.5}{8.5}\selectfont] at (0,-35.5) {Marked body};
+  \node[anchor=west, align=left, inner sep=0pt, font=\fontsize{7.5}{8.5}\selectfont] at (0,-52.0) {Pictures};
+  \node[anchor=west, align=left, inner sep=0pt, font=\fontsize{7.5}{8.5}\selectfont] at (0,-68.5) {Pictures and body};
+  \node[anchor=west, align=left, inner sep=0pt, font=\fontsize{7.5}{8.5}\selectfont] at (0,-85.0) {Another clip's\\body (control)};
+  \node[anchor=south, inner sep=0pt, font=\footnotesize\bfseries] at (95.5,14.5) {Flips right};
+  \draw[black!10, line width=0.4pt] (74.55,-92.0) -- (74.55,9.5);
+  \draw[black!10, line width=0.4pt] (87.64,-92.0) -- (87.64,9.5);
+  \draw[black!10, line width=0.4pt] (100.74,-92.0) -- (100.74,9.5);
+  \draw[black!10, line width=0.4pt] (113.83,-92.0) -- (113.83,9.5);
+  \draw[pkvInk, line width=0.4pt] (74.55,-92.0) -- ++(0,-2.5);
+  \node[anchor=north, inner sep=0pt, font=\scriptsize] at (74.55,-96.0) {20};
+  \draw[pkvInk, line width=0.4pt] (87.64,-92.0) -- ++(0,-2.5);
+  \node[anchor=north, inner sep=0pt, font=\scriptsize] at (87.64,-96.0) {30};
+  \draw[pkvInk, line width=0.4pt] (100.74,-92.0) -- ++(0,-2.5);
+  \node[anchor=north, inner sep=0pt, font=\scriptsize] at (100.74,-96.0) {40};
+  \draw[pkvInk, line width=0.4pt] (113.83,-92.0) -- ++(0,-2.5);
+  \node[anchor=north, inner sep=0pt, font=\scriptsize] at (113.83,-96.0) {50};
+  \draw[pkvInk, line width=0.4pt] (68.0,-92.0) -- (123.0,-92.0);
+  \draw[pkvGrey, line width=0.8pt, dash pattern=on 2.5pt off 1.8pt] (83.71,-92.0) -- (83.71,-5);
+  \draw[pkvGrey, line width=1pt] (74.47,-2.5) -- (93.20,-2.5) (74.47,-4.3) -- ++(0,3.6) (93.20,-4.3) -- ++(0,3.6);
+  \draw[pkvGrey, line width=1.3pt] (81.41,-4.80) -- ++(4.6,4.6) (81.41,-0.20) -- ++(4.6,-4.6);
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (83.71,1.1) {27};
+  \draw[pkvOrange, line width=1pt] (79.40,-19.0) -- (98.09,-19.0) (79.40,-20.8) -- ++(0,3.6) (98.09,-20.8) -- ++(0,3.6);
+  \path[draw=pkvOrange, line width=0.9pt, fill=white] (88.95,-19.00) circle[radius=2.3];
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (88.95,-15.4) {31};
+  \draw[pkvOrange, line width=1pt] (81.93,-35.5) -- (100.47,-35.5) (81.93,-37.3) -- ++(0,3.6) (100.47,-37.3) -- ++(0,3.6);
+  \path[draw=pkvOrange, line width=0.9pt, fill=pkvOrange] (91.57,-35.50) circle[radius=2.3];
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (91.57,-31.9) {33};
+  \draw[pkvBlue, line width=1pt] (105.65,-52.0) -- (118.46,-52.0) (105.65,-53.8) -- ++(0,3.6) (118.46,-53.8) -- ++(0,3.6);
+  \path[draw=pkvBlue, line width=0.9pt, fill=pkvBlue] (111.73,-54.10) rectangle ++(4.2,4.2);
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (113.83,-48.4) {50};
+  \draw[pkvBlue, line width=1pt] (107.23,-68.5) -- (119.33,-68.5) (107.23,-70.3) -- ++(0,3.6) (119.33,-70.3) -- ++(0,3.6);
+  \path[draw=pkvBlue, line width=0.9pt, fill=pkvBlue] (115.14,-65.50) -- ++(3,-3) -- ++(-3,-3) -- ++(-3,3) -- cycle;
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (115.14,-64.9) {51};
+  \draw[pkvGrey, line width=1pt] (105.65,-85.0) -- (118.46,-85.0) (105.65,-86.8) -- ++(0,3.6) (118.46,-86.8) -- ++(0,3.6);
+  \path[draw=pkvGrey, line width=0.9pt, fill=white] (113.83,-82.00) -- ++(3,-3) -- ++(-3,-3) -- ++(-3,3) -- cycle;
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (113.83,-81.4) {50};
+  \node[anchor=south, inner sep=0pt, font=\footnotesize\bfseries] at (155.5,14.5) {Twists right};
+  \draw[black!10, line width=0.4pt] (134.55,-92.0) -- (134.55,9.5);
+  \draw[black!10, line width=0.4pt] (147.64,-92.0) -- (147.64,9.5);
+  \draw[black!10, line width=0.4pt] (160.74,-92.0) -- (160.74,9.5);
+  \draw[black!10, line width=0.4pt] (173.83,-92.0) -- (173.83,9.5);
+  \draw[pkvInk, line width=0.4pt] (134.55,-92.0) -- ++(0,-2.5);
+  \node[anchor=north, inner sep=0pt, font=\scriptsize] at (134.55,-96.0) {20};
+  \draw[pkvInk, line width=0.4pt] (147.64,-92.0) -- ++(0,-2.5);
+  \node[anchor=north, inner sep=0pt, font=\scriptsize] at (147.64,-96.0) {30};
+  \draw[pkvInk, line width=0.4pt] (160.74,-92.0) -- ++(0,-2.5);
+  \node[anchor=north, inner sep=0pt, font=\scriptsize] at (160.74,-96.0) {40};
+  \draw[pkvInk, line width=0.4pt] (173.83,-92.0) -- ++(0,-2.5);
+  \node[anchor=north, inner sep=0pt, font=\scriptsize] at (173.83,-96.0) {50};
+  \draw[pkvInk, line width=0.4pt] (128.0,-92.0) -- (183.0,-92.0);
+  \draw[pkvGrey, line width=0.8pt, dash pattern=on 2.5pt off 1.8pt] (146.33,-92.0) -- (146.33,-5);
+  \draw[pkvGrey, line width=1pt] (136.92,-2.5) -- (155.67,-2.5) (136.92,-4.3) -- ++(0,3.6) (155.67,-4.3) -- ++(0,3.6);
+  \draw[pkvGrey, line width=1.3pt] (144.03,-4.80) -- ++(4.6,4.6) (144.03,-0.20) -- ++(4.6,-4.6);
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (146.33,1.1) {29};
+  \draw[pkvOrange, line width=1pt] (144.51,-19.0) -- (162.80,-19.0) (144.51,-20.8) -- ++(0,3.6) (162.80,-20.8) -- ++(0,3.6);
+  \path[draw=pkvOrange, line width=0.9pt, fill=white] (154.19,-19.00) circle[radius=2.3];
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (154.19,-15.4) {35};
+  \draw[pkvOrange, line width=1pt] (143.21,-35.5) -- (161.64,-35.5) (143.21,-37.3) -- ++(0,3.6) (161.64,-37.3) -- ++(0,3.6);
+  \path[draw=pkvOrange, line width=0.9pt, fill=pkvOrange] (152.88,-35.50) circle[radius=2.3];
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (152.88,-31.9) {34};
+  \draw[pkvBlue, line width=1pt] (161.08,-52.0) -- (175.67,-52.0) (161.08,-53.8) -- ++(0,3.6) (175.67,-53.8) -- ++(0,3.6);
+  \path[draw=pkvBlue, line width=0.9pt, fill=pkvBlue] (167.80,-54.10) rectangle ++(4.2,4.2);
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (169.90,-48.4) {47};
+  \draw[pkvBlue, line width=1pt] (162.58,-68.5) -- (176.63,-68.5) (162.58,-70.3) -- ++(0,3.6) (176.63,-70.3) -- ++(0,3.6);
+  \path[draw=pkvBlue, line width=0.9pt, fill=pkvBlue] (171.21,-65.50) -- ++(3,-3) -- ++(-3,-3) -- ++(-3,3) -- cycle;
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (171.21,-64.9) {48};
+  \draw[pkvGrey, line width=1pt] (161.08,-85.0) -- (175.67,-85.0) (161.08,-86.8) -- ++(0,3.6) (175.67,-86.8) -- ++(0,3.6);
+  \path[draw=pkvGrey, line width=0.9pt, fill=white] (169.90,-82.00) -- ++(3,-3) -- ++(-3,-3) -- ++(-3,3) -- cycle;
+  \node[anchor=south, inner sep=0.6pt, fill=white, font=\scriptsize] at (169.90,-81.4) {47};
+  \node[anchor=south, inner sep=0pt, font=\scriptsize] at (203,14.5) {Twists};
+  \node[anchor=south, inner sep=0pt, font=\scriptsize] at (194.0,6.5) {of 28};
+  \node[inner sep=0pt, font=\footnotesize] at (194.0,-2.5) {0};
+  \node[inner sep=0pt, font=\footnotesize] at (194.0,-19.0) {14};
+  \node[inner sep=0pt, font=\footnotesize] at (194.0,-35.5) {12};
+  \node[inner sep=0pt, font=\footnotesize] at (194.0,-52.0) {22};
+  \node[inner sep=0pt, font=\footnotesize] at (194.0,-68.5) {22};
+  \node[inner sep=0pt, font=\footnotesize] at (194.0,-85.0) {21};
+  \node[anchor=south, inner sep=0pt, font=\scriptsize] at (212.5,6.5) {of 29};
+  \node[inner sep=0pt, font=\footnotesize] at (212.5,-2.5) {29};
+  \node[inner sep=0pt, font=\footnotesize] at (212.5,-19.0) {21};
+  \node[inner sep=0pt, font=\footnotesize] at (212.5,-35.5) {22};
+  \node[inner sep=0pt, font=\footnotesize] at (212.5,-52.0) {25};
+  \node[inner sep=0pt, font=\footnotesize] at (212.5,-68.5) {26};
+  \node[inner sep=0pt, font=\footnotesize] at (212.5,-85.0) {26};
+  \node[anchor=south, inner sep=0pt, font=\scriptsize\bfseries] at (229.5,6.5) {both};
+  \node[inner sep=0pt, font=\footnotesize] at (229.5,-2.5) {15};
+  \node[inner sep=0pt, font=\footnotesize] at (229.5,-19.0) {21};
+  \node[inner sep=0pt, font=\footnotesize] at (229.5,-35.5) {19};
+  \node[inner sep=0pt, font=\footnotesize] at (229.5,-52.0) {42};
+  \node[inner sep=0pt, font=\footnotesize] at (229.5,-68.5) {43};
+  \node[inner sep=0pt, font=\footnotesize] at (229.5,-85.0) {42};
+  \node[anchor=north, inner sep=0pt, font=\scriptsize] at (125.5,-106.0) {Clips with the right count, of 57};
+  \end{tikzpicture}
+  \caption{\textbf{Body, pictures and both on the same 57 clips (fixed in advance).}
+  Clips with the right count, bars: 95\% intervals, dashed: the constant. Right: twists on the 28 clips with a twist and the 29 without, and both counts. No name or catalogue was given. The truth is read from names by AI agents, unchecked. \Cref{app:testA} gives the predictions.}
+  \label{fig:pillars}
+\end{figure}

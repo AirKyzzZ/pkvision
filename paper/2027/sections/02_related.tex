@@ -1,41 +1,45 @@
 \section{Related work}
 \label{sec:related}
 
-\textbf{Judging systems in use.} The best-known system is Fujitsu's Judging Support System for artistic gymnastics~\cite{fujitsu2023jss}. Two peer-reviewed papers from 2026 test one angle on 27 leaps~\cite{ishikawa2026jssvicon} and one beam element on 46 borderline trials, where the five judges all agreed on only 18~\cite{ishikawa2026switchleap}.
-% related_judging.md
-We found no independent test of its element names or difficulty scores on full routines.
-% related_judging.md
+\begin{table*}[t]
+\centering
+\caption{The closest systems. ``Off-axis'': the body flips and twists about a tilted axis, as in a cork. ``Counts checked'': flip and twist counts were compared with a reference. ``None found'' refers to what we read (for AMOR, the abstract and the project page; for FALCONS, a chapter of its first author's thesis). For accuracies on dives see \cref{sec:results-body}.}
+\label{tab:related}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllllll@{}}
+\toprule
+System & Sport & Input & 3D body & Skill labels used & Off-axis tricks & Counts checked \\
+\midrule
+FALCONS~\cite{nekoui2020falcons} & diving & one dive & no & none for the rules & none found & yes, dives \\
+NS-AQA~\cite{okamoto2024nsaqa} & diving & one dive & no & none for the rules & none found & yes, dives \\
+SportsCap~\cite{chen2021sportscap} & several & one clip & yes & counts, for training & none found & yes, dives \\
+GoldToken~\cite{ahmedt2026goldtoken} & trampoline & whole routine & yes & none for the rules & not discussed & no, elements only \\
+AMOR~\cite{kim2026amor} & several, with parkour & one flight & yes & none mentioned & none found & none found \\
+Spot, Spell, Score~\cite{hu2026spotspellscore} & figure skating & whole program & no & names, for training & not relevant & no, names \\
+VideoNet~\cite{videonet2026} & 37 domains, with parkour & one clip & no & names, training and test & cork is a name & no, names \\
+\midrule
+PKVision, body & parkour & one clip & yes & none & tilt, corrected counter only & yes, \cref{fig:pillars} \\
+PKVision, reader & parkour & clip or whole run & no & none for training & read from pictures & \cref{fig:pillars}, \cref{tab:runs} \\
+\bottomrule
+\end{tabular}
+\end{table*}
 
-\textbf{Human agreement.} The spread between judges is the natural yardstick for a machine~\cite{heiniger2021judging}. In Olympic breaking, the mean reliability of a single judge within a battle was 0.174~\cite{braeunig2025breaking}. Three raters of a fixed parkour course reached a Krippendorff alpha of 0.910 to 0.916~\cite{dvorak2018parkour}.
-% related_judging.md
+\textbf{Counting rotation by rules.}
+In diving, FALCONS~\cite{nekoui2020falcons} and NS-AQA~\cite{okamoto2024nsaqa} count flips and twists with fixed rules on a 2D skeleton (\cref{tab:related}). The rules are not trained; the pose networks are. FALCONS had already shown that such rules collapse with a general skeleton: from 98.9\% to 24.6\% on somersaults. We meet the same dependence with a 3D body and look at which faults cause it.
+GoldToken~\cite{ahmedt2026goldtoken} is the closest to our counter. It rebuilds a 3D body from one broadcast view of trampoline routines and counts turns of the long axis and turns about it. It finds the official number of elements on 84 of 201 routines, and is within one on 171 (our count from their figure). It reports no accuracy for flip or twist counts, which we check trick by trick.
 
-\textbf{General models as judges.} With a basic prompt, rank correlation with judges lies between 0.06 and 0.26 on diving, depending on the model~\cite{monteefreitas2026aqa}.
-% related_judging.md
-On data sets seen in training, a wider comparison gives 0.607 for a small tuned model and 0.465 for the best general model. On unseen data sets the tuned model falls to 0.244, and the best general model gets 0.315~\cite{zheng2026xaqa}.
-% related_judging.md
-Open models alone stay below 0.32 on diving~\cite{velesaca2026diving}.
-% related_judging.md
+\textbf{The mechanics.}
+The angles of flip, tilt and twist are those of Yeadon~\cite{yeadon1990orientation,yeadon1993nutation}. A flight model gave a dive with five twists that nobody had performed in competition by the end of 2016~\cite{tong2016twisting}: a movement can be described before it exists.
 
-\textbf{Counting and rotation.} Questions about the direction of a rotation were near chance in 2024~\cite{shangguan2024tomato}. Counting body movements was still at 28 to 29\% for two large models in 2026, where chance is 25\%~\cite{gera2026humanmovevqa}.
-% related_vlm.md
-The best frontier model counts push-ups exactly on 42.1\% of clips~\cite{li2026pushupbench}.
-% related_vlm.md
-In diving, special-purpose systems reach 97.31\% on somersaults and 93.27\% on twists~\cite{okamoto2024nsaqa}, and almost the same with an earlier trained network~\cite{parmar2019mtlaqa}.
-% related_judging.md
-We found no paper that measures a frontier model on counting flips and twists. That is a search result, not proof.
-% related_vlm.md
+\textbf{3D bodies in fast motion.}
+Body models work from one image~\cite{sarandi2024nlf,yang2026sam3dbody} or from video~\cite{shen2024gvhmr}. Parkour in 3D is not new: simulated characters learned flips and a vault from single clips~\cite{peng2018sfv}. Contacts and forces were estimated and checked against sensors on vaults and bar moves~\cite{li2019motionforces,li2021motionforces,akizhanov2026pact}; PACT also shows a backflip, without a measured error. By its abstract, AMOR keeps the reliable segments of a flight, joins them while considering different rotation paths, and constrains angular momentum~\cite{kim2026amor}.
+Unusual poses remain hard, even without a flip~\cite{buchanan2026gymnastics}. On trampoline, swaps of left and right make a skeleton look twisted~\cite{drolet2026trampoline}, a fault that we simulate.
 
-\textbf{Naming, then looking up the value.} This idea is not new. A Fujitsu patent with a 2019 priority date describes it~\cite{fujitsupatent2019}.
-% related_judging.md
-The closest paper, ``Spot, Spell, Score''~\cite{hu2026spotspellscore}, names figure skating elements among 205 names, with 63.7\% exact on segments cut by hand.
-% related_judging.md, related_vlm.md
-Its correlation with the official technical score is 0.83 on free programs and 0.81 on short ones.
-% related_judging.md
-It is trained on labelled skating, and its score scale differs from ours. Other work scores from known elements~\cite{rai2025rubric}, tests fine element names with trained networks~\cite{shao2020finegym} or with multimodal models~\cite{gao2025fsbench}, or adds a sports knowledge graph to a general model~\cite{chen2025finequest}.
+\textbf{Vision-language models and judging.}
+These models are weak on turns of people~\cite{gera2026humanmovevqa} and on clips that differ only in motion~\cite{bhatia2026motionblind}. On many tasks of judging quality they stay near chance~\cite{monteefreitas2026aqa}, and open models rank Olympic dives poorly without training~\cite{velesaca2026diving}. VideoNet~\cite{videonet2026} has 40 parkour actions and asks for names, not counts.
+Adding measurements to such models gives mixed results. In basketball, a text code of the events helped a little after fine-tuning, and a code shuffled between clips did not~\cite{lu2026courtcode}; our wrong-body control follows that logic. For the value of football actions, 3D pose hurt in 12 comparisons of 50 and helped in 3~\cite{umemoto2026pose3dfootball}.
+Spot, Spell, Score~\cite{hu2026spotspellscore} names skating elements among 205 names, after training on labels, and takes their value from the rule table, with a learned correction for jumps.
 
-\textbf{Parkour and tricking.} VideoNet has a parkour domain with 40 actions and 200 clips; over all its domains, Gemini 3.1 Pro reaches 69.9\% on multiple choice~\cite{videonet2026}.
-% paper_plan.md
-We ask for one name among 2,103, and then for points. In tricking, one system finds highlights but does not name the tricks~\cite{rodrigo2023tricking}. We found no published system that turns parkour video into judging points, but our search was limited.
-% related_judging.md, related_vlm.md
-
-\textbf{Prompting.} Numbers written on frames help models locate moments~\cite{wu2025numberit,lee2026vikey}. Voting over repeated answers helps on text problems~\cite{wang2023selfconsistency}, but agreement is weak evidence of being right~\cite{ding2026agree}.
+\textbf{Unseen actions and open lists.}
+Describing an action by attributes is an old route to classes without examples~\cite{liu2011attributes,kim2021daszl}. Writing an unseen combination is not recognising it~\cite{li2026reachability}. Models also seldom notice that the right answer is missing from a list~\cite{wang2026absent}, as ours on six clips (\cref{sec:results-names}).

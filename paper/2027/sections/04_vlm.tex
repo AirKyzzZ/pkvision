@@ -1,0 +1,23 @@
+\section{Reading with a vision-language model}
+\label{sec:vlm}
+
+The second pillar uses a model that already knows pictures and words (lower lane of \cref{fig:system}). We trained and tuned no weights. We did change instructions and tools on development clips, which is also a form of fitting (\cref{app:prompts}).
+
+\textbf{The reader.}
+A reader is one agent that runs Claude Opus~5.6, a closed model made by Anthropic, on one task. It receives pictures, not video: a clip becomes one sheet of up to 48 numbered frames, cropped on the athlete. To count twists it follows the chest: towards the camera, away, and towards it again is one twist. A flip alone also moves the chest in and out of view, and this must not be counted. The reader ends with a confidence: high, medium or low.
+
+\textbf{Naming with a catalogue.}
+The reader searches the 2,103 names and their short definitions, collects up to six candidates, writes what each requires that the others do not, and goes back to the pictures to look for it.
+The full chain has five readings. Three readers each name the clip, in batches of about ten clips. A fourth has a single clip and may enlarge its frames. The fifth, the \emph{settling reader}, also has a single clip. It describes the trick and answers five fixed questions before it opens the names proposed by the others, and may choose another.
+
+\textbf{Whole runs.}
+Here nobody cuts the video. The run becomes sheets of time-stamped frames, five per second. Three readers, each alone, list the tricks with time, flips, twists, direction, name and confidence. To count twists, they extract and enlarge the frames of that moment at the full rate of the video.
+They list flips, twisting moves and turns around a bar or a wall as tricks. Vaults, kips, cartwheels, rolls and floor moves go to a second list, which we did not score.
+In the first method, a trick is kept when two of the three readers list it. The second method was made after the author corrected the first lists. Its readers also get the row names of two rule tables, without the points, and a page of the judge's words, for example that a swing is a movement on a bar only. Here a judge's knowledge enters as text, without training. A settling reader is called when the counts differ, when all three give another table row, or when fewer than three saw the trick. No skeleton is used in this route.
+
+\textbf{From a name to points.}
+Rule tables are data, not code. The FIG table of 2026 has 188 rows~\cite{fig2026tricks}. The French table for the federal and performance streams, season 2026--2027, has 207~\cite{ffgym2027grille}. In a run, the reader copies the row itself, or the closest simpler row with a note of what is added. One program then looks up the starting point: a cork has 2.3 under the FIG and 3.8 under the French table, on another scale. This is not a mark. The judge scales it by height, distance, landing, entry and exit, which we do not model.
+
+\textbf{Where the two pillars meet: the same-clip test.}
+Its readers get no name and no catalogue. It compares six conditions. The \emph{constant} is one fixed answer for every clip. \emph{Body alone} and \emph{marked body} are the two counters above. In \emph{pictures}, a reader counts from the numbered pictures. In \emph{pictures and body} it also gets up to 24 drawings of the video body with the turns measured so far. In \emph{another clip's body}, the control, drawings and turns come from another clip, and the reader is not told.
+A note asks the last two groups to count from the pictures first and then compare, and lists the errors that such bodies made on development clips.

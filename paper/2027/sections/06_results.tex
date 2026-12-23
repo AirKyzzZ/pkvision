@@ -1,0 +1,94 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{The body on good and on synthetic bodies}
+\label{sec:results-body}
+
+\begin{table}[t]
+\centering
+\caption{Clips with both counts right on reference scenes. ``Planned'': nearest half turn. ``Whole'': whole flips, a rounding chosen afterwards. The constant is ``no flip, no twist'' here, because many scenes are vaults.}
+\label{tab:scenes}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xccc@{}}
+\toprule
+ & 18 new & \multicolumn{2}{c}{35 scenes (exploratory)} \\
+Body & (planned) & Planned & Whole \\
+\midrule
+Reference body, whole scene & 14 & 24 & 28 \\
+Reference body, between marks & -- & 19 & 25 \\
+Video body, between marks & -- & 16 & 22 \\
+Constant & 10 & 12 & 12 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Reference scenes} (\cref{tab:scenes}). On 18 new scenes the counter has both counts right on 14 (55 to 91\%), which just meets the bar of 14 (fixed in advance). It is right on 9 of the 10 without flip or twist, on 3 of the 4 with one twist, and on 2 of the 4 with a flip. Against the constant this is 5 scenes to 1 ($p = 0.22$, computed afterwards), so this set alone does not show a gain. Its results page calls itself exploratory; we mark it as fixed because bar, truth and counter were committed first.
+
+On all 35 clips with a scene, between the same marks, the reference body has 25 and the video body 22. The video body beats the constant on both counts, 11 clips to 1 ($p = 0.006$), but not on twists alone, 23 against 26. This is exploratory: the rounding was chosen afterwards, eleven of the other 17 scenes are those on which we built and corrected the counter, six are bar moves that we had first set aside (supplement, Sec.~S3), and without the marking reader's word on ``no flip'' the video body has 23.
+
+\textbf{Dives.} A separate 2D counter carries the last measured speed of rotation across lost frames. On 200 fresh dives it got 175 somersault counts right (87.5\%, 82 to 91\%), against 22.5\% for the constant (fixed in advance). Its skeleton was trained on divers by others~\cite{okamoto2024nsaqa}, possibly on the same broadcasts. On that skeleton our older counter had 46.5\%; on a general skeleton the new one has 65.5\%. It does not count twists; an older rule had 69.5\% on them, against 73.5\% for ``no twist''. On the same data set, NS-AQA reports 97.3\% on somersaults and 93.3\% on twists~\cite{okamoto2024nsaqa}. Our sample is balanced by number of somersaults, so this is not directly comparable, but theirs are higher, above all on twists.
+
+\textbf{Synthetic flights.} We made 24 synthetic 3D bodies that turn by an exact, chosen number of flips and twists: 12 pairs with a name in our catalogue and tables, and 12 without, such as 3 flips and 3 twists. Given the exact take-off and landing, the counter reads all 24, which is close to a check of the code. The tilts are small, 8 to 20 degrees. On tucked side flips that lean by 35 to 60 degrees it is right on 17\%, and the corrected counter on all (development). A reader, on clean drawings that mark chest and back, also reads all 24; we had predicted 14. This says nothing about unnamed tricks in real video (simulated; 12 of 12 leaves an interval of 76 to 100\%).
+
+\subsection{Which faults break the count}
+\label{sec:results-faults}
+
+\input{figures/fig_faults}
+
+\textbf{In simulation} (\cref{fig:faults}). We add errors to the synthetic flights. With a random error of 18 degrees that lasts about 0.1 seconds, both counts stay right on 100\% of the flights; at 45 degrees on 82\%, where we had predicted under 50\% (supplement, Fig.~S2). For comparison, the median angle between our video bodies and the scenes is 18 degrees on the 32 clips whose scene and video have the same length within 0.1 seconds, and 20 degrees on all 48 (exploratory). This is agreement with reconstructions, not a measured error.
+
+So this error alone breaks neither count. Real video does much worse, so the video body must have other faults. We add one at a time. A body that faces backwards for a tenth of the flight leaves flips at 100\% and twists at 35\%. Wrong flight limits do the opposite: a cut of up to 8 frames on each side leaves flips at 45\% and twists at 97\%.
+
+\textbf{On video} (exploratory). We compared each video body with its scene, frame by frame, on the 13 of the 35 clips that it gets wrong (supplement, Sec.~S3). Eight of them also fail with the reference body between the same marks: there the marks, the counter or the name are at fault. Five fail with the video body only. Four of these are moves released from a bar, and in all four the video body faces more than 90 degrees away from the scene for a part of the flight. In three, the whole twist error, 0.6 to 0.8 turns, builds up in just those frames (\cref{fig:trace}). Wrong facing therefore explains some failures, mainly on the bar, but not most. We did not count the faults on the 57 clips of the next test.
+
+\subsection{Body, pictures and both on the same clips}
+\label{sec:results-testa}
+
+\input{figures/fig_pillars}
+
+\textbf{Body against constant: not shown} (\cref{fig:pillars}). On twists the marked body has 34 clips right and the constant 29. Where they differ it is 12 clips to 7 ($p = 0.36$, primary). The body alone, outside the planned comparison, has 35. The marked body has 33 flips, far below the 44 we predicted. On 21 of its 57 clips it measured less than 0.4 of a flip and changed to the rule for tricks without a flip, so a flip that is read too short also disturbs the twist.
+
+After opening the test we tried other counts on the same bodies (exploratory, supplement, Sec.~S4). Rounding to whole flips, a rule set earlier on other clips, gives 44 flips, the number we had predicted, by coincidence. Nothing raises the twists: the corrected counter gives 32, and the rule of GoldToken~\cite{ahmedt2026goldtoken}, rebuilt by us from its text, 25 to 31.
+
+\textbf{Pictures against constant.} From pictures alone the reader has 50 flips and 47 twists right. On twists this is 22 clips to 4 ($p < 0.001$, secondary).
+
+\textbf{Body added to pictures: not shown.} With the video body added, the reader has 48 twists instead of 47, 2 clips to 1 ($p = 1.0$, primary). With the body of another clip it has 47. The pictures leave ten twist errors. To reach $p < 0.05$ the body would have had to repair at least six and spoil none, so 57 clips could not reveal a small gain. The readers also noticed wrong bodies and set them aside, which limits the control.
+
+\subsection{Naming a clip}
+\label{sec:results-names}
+
+On 142 fresh catalogue clips the chain of five readings finds the exact name on 97 (68\%, 60 to 75\%), and one reading on 79 (56\%, 47 to 64\%): 21 clips to 3, $p < 0.001$ (fixed in advance; supplement, Sec.~S6). We had predicted 50\% and 38\%. The chain is right on 58 of 75 clips without a twist and on 39 of 67 with one (split not planned).
+
+Three facts flatter these numbers. The right name was always in the catalogue, and the readers were told so. The clips are public and may be in the model's training. One test name was printed in the settling reader's instructions. On six other clips the right name was missing from the reader's catalogue, and all six readings gave a wrong existing name (0 to 39\% right, exploratory). The supplement gives every reading.
+
+\subsection{Whole runs}
+\label{sec:results-runs}
+
+\begin{table}[t]
+\centering
+\caption{Flips and turns listed as tricks in whole runs, from pictures only. The judge saw the list, so misses are not measured. Vaults and small moves went to a second list, unchecked: 77 on the runs of the second method, 7 on the author's run. The rows are different runs, not a comparison. $^{+}$Second method, three words added. F*, E: see \cref{tab:data}.}
+\label{tab:runs}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xcccccc@{}}
+\toprule
+Method & Runs & Listed / real & Flips & Twists & Names & St. \\
+\midrule
+First & 4 & 30 / 30 & 30 & 28 & 21 (70\%, 52--83) & F* \\
+Second & 4 & 24 / 24 & 24 & 23 & 18 (75\%, 55--88) & F* \\
+Author's run$^{+}$ & 1 & 7 / 7 & 7 & 7 & 6 (86\%, 49--97) & E \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The first method listed 30 tricks on four competition runs, none invented (\cref{tab:runs}). The author marked one missed trick, a spin on a wall, and five small moves that the readers had been told to leave out: two cartwheels, a coffee grinder, a wall roll and a helicoptero. The second method listed 24 tricks on four other runs. All are real (86 to 100\%) with the right flips, 23 have the right twists (80 to 99\%), and 18 the right name (55 to 88\%; we had predicted 80\%).
+
+Over 12 runs, development runs included, 43 of the 78 listed tricks had high confidence, and none of these twist counts was marked wrong (exploratory). This leans on the judge's silence: in the tests above, high confidence was right on 25 of 27 twists and on 72 of 86 names.
+
+\subsection{Points and run difficulty}
+\label{sec:results-points}
+
+\textbf{From names to points.} On 40 of the 57 clips the name has a row in the FIG table. The true counts alone give its starting point on 3 (3 to 20\%), and the reader's name on 32 (65 to 90\%). For counts we took the middle value of all rows with the same counts in our 2025 table; with 2026 values it is 4 of 40. Entry and obstacle also carry points. Part of the gap is built in, since an exact name shares the row given to the true name; on the 13 clips with a wrong name the advantage is not shown, 9 to 4 ($p = 0.27$). Counts still carry something: they are 0.90 points off, against 1.57 for the middle of the table. All this is exploratory; AI agents linked names to rows, unchecked.
+
+\textbf{A failed test.} For 22 runs we asked readers for the difficulty given by the panel under the code of 2022, then a mark out of 15 (fixed in advance). The raw error was 3.30 points, against 2.55 for the constant; the readers were closer on 7 runs and further on 12 ($p = 0.36$). The order was close to the panel's, with a Spearman correlation of 0.86 (0.62 to 0.95). \Cref{app:runs} gives the rest.

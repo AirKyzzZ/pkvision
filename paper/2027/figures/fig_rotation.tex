@@ -1,0 +1,65 @@
+\begin{figure}[t]
+\centering
+\input{figures/fig_rotation_body}%
+\definecolor{rotorange}{HTML}{D9822B}%
+\definecolor{rotgrey}{HTML}{8A8A8A}%
+\definecolor{rottext}{HTML}{222222}%
+\def\rot#1{\csname pkrot#1\endcsname}%
+\begin{tikzpicture}[
+  x=1cm, y=1cm, text=rottext,
+  every node/.style={font=\fontsize{7.5}{8.5}\selectfont, inner sep=1pt},
+  head/.style={font=\fontsize{8}{9}\selectfont\bfseries, anchor=west},
+  rotleft/.style={draw=rotorange!75!black, line width=1.4pt, line cap=round},
+  rotright/.style={draw=rotorange!55, line width=1.4pt, line cap=round},
+  rotchest/.style={draw=rotorange!75!black, fill=rotorange, line width=1.2pt, line join=round},
+  rotback/.style={draw=rotorange!75!black, fill=white, line width=1.2pt, line join=round},
+  rotneck/.style={draw=rotorange!75!black, line width=1.2pt},
+  rothead/.style={draw=rotorange!75!black, fill=rotorange!35, line width=0.5pt},
+  rotnose/.style={draw=rotorange!75!black, line width=1pt, line cap=round},
+  axis/.style={draw=rottext, line width=0.8pt, -{Stealth[length=4.5pt]}},
+  turn/.style={draw=rottext, line width=0.7pt, -{Stealth[length=4pt]}},
+  thinline/.style={draw=rotgrey, line width=0.5pt}]
+
+\node[head] at (0,0.78) {(a) What is counted (our drawings)};
+\foreach \move/\movename/\movecount/\row in {flip/Flip/{1 flip, 0 twists}/0, twist/Twist/{0 flips, 1 twist}/-1.17, cork/Cork/{1 flip, 1 twist}/-2.34}{
+  \node[anchor=west, align=left] at (0,\row) {\textbf{\movename}\\\movecount};
+  \foreach \step in {0,...,6} {\begin{scope}[shift={(2.05+0.98*\step,\row)}]\rot{\move\step}\end{scope}}
+}
+\draw[thinline, -{Stealth[length=4pt]}] (1.85,-2.98) -- (8.15,-2.98) node[midway, fill=white, inner xsep=3pt] {time};
+
+\begin{scope}[shift={(0,-3.45)}]
+  \node[head] at (0,0) {(b) Axes and angles};
+  \begin{scope}[shift={(1.9,-1.85)}]
+    \path[fill=rotgrey!15, draw=rotgrey, line width=0.4pt] \rot{angledisc};
+    \rot{anglebody}
+    \draw[thinline, dashed] \rot{angleplane};
+    \draw[axis] \rot{angleaxis} node[below] {$h$};
+    \draw[axis] \rot{anglelong} node[above] {$\ell$};
+    \draw[axis] \rot{angleside} node[below left, inner sep=0.5pt] {$s$};
+    \draw[turn] \rot{angleflip};
+    \node at \rot{anglephi} {$\phi$};
+    \draw[turn] \rot{angletwist};
+    \node at \rot{anglepsi} {$\psi$};
+    \draw[turn, -] \rot{angletilt};
+    \node at \rot{angletheta} {$\theta$};
+  \end{scope}
+\end{scope}
+
+\begin{scope}[shift={(4.35,-3.45)}]
+  \node[head] at (0,0) {(c) Tucked side flip};
+  \begin{scope}[shift={(1.1,-1.75)}]
+    \draw[thinline, fill=rotgrey!15] \rot{tuckcone};
+    \draw[thinline] \rot{tuckedge};
+    \rot{tuckbody}
+    \draw[axis] \rot{tuckaxis} node[right] {$h$};
+    \draw[axis] \rot{tucklong} node[above] {$\ell$};
+    \draw[turn] \rot{tuckturn};
+    \draw[thinline, dashed] \rot{tuckplane};
+    \draw[turn, -] \rot{tucktilt};
+    \node at \rot{tucktheta} {$\theta$};
+  \end{scope}
+\end{scope}
+\end{tikzpicture}
+\caption{\textbf{Flips, twists and the axis of the flight.} (a)~Chest filled, back white, left limbs dark. (b)~Long axis $\ell$, side axis $s$, flight axis $h$ (the first counter uses $a$ in its place), flip angle $\phi$, twist angle $\psi$. The tilt $\theta$ is the angle between $\ell$ and the plane perpendicular to $h$ (grey disc). (c)~When the body tucks, $\ell$ leans towards $h$ and sweeps a narrow cone. Drawn at $\theta = 59^\circ$, the median in the flight of the triple side flip in the text.}
+\label{fig:rotation}
+\end{figure}

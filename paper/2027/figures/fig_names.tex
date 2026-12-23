@@ -1,26 +1,47 @@
 \begin{figure}[t]
 \centering
-\definecolor{pkblue}{HTML}{257DE0}
-\definecolor{pkorange}{HTML}{F47230}
-\definecolor{pkink}{HTML}{191919}
-\definecolor{pkmuted}{HTML}{666666}
-\definecolor{pkgrid}{HTML}{E3E3E3}
-\begin{tikzpicture}
-\begin{axis}[axis line style={draw=pkmuted!60}, tick style={draw=none}, axis lines*=left, grid style={pkgrid, line width=0.4pt}, label style={font=\footnotesize, text=pkink}, tick label style={font=\footnotesize, text=pkmuted}, width=0.74\columnwidth, height=3.7cm, xmin=0, xmax=100, ymin=-0.6, ymax=3.6, y dir=reverse, ytick={0,...,3}, yticklabels={{Final (chosen)},{Solo},{Vote of three batch runs},{Batch, first run}}, xmajorgrids, xlabel={Exact names, \% of 142 test clips}]
-\draw[pkblue, line width=1.1pt] (axis cs:60.3,0) -- (axis cs:75.4,0);
-\addplot[only marks, mark=*, mark size=2.6pt, mark options={fill=pkblue, draw=white, line width=0.5pt}] coordinates {(68.3,0)};
-\draw[pkblue, line width=1.1pt] (axis cs:52.3,1) -- (axis cs:68.2,1);
-\addplot[only marks, mark=*, mark size=2.6pt, mark options={fill=pkblue, draw=white, line width=0.5pt}] coordinates {(60.6,1)};
-\draw[pkblue, line width=1.1pt] (axis cs:48.1,2) -- (axis cs:64.2,2);
-\addplot[only marks, mark=*, mark size=2.6pt, mark options={fill=pkblue, draw=white, line width=0.5pt}] coordinates {(56.3,2)};
-\draw[pkblue, line width=1.1pt] (axis cs:47.4,3) -- (axis cs:63.6,3);
-\addplot[only marks, mark=*, mark size=2.6pt, mark options={fill=pkblue, draw=white, line width=0.5pt}] coordinates {(55.6,3)};
-\node[anchor=west, font=\footnotesize, text=pkink] at (axis cs:76.4,0) {68\%};
-\node[anchor=west, font=\footnotesize, text=pkink] at (axis cs:69.2,1) {61\%};
-\node[anchor=west, font=\footnotesize, text=pkink] at (axis cs:65.2,2) {56\%};
-\node[anchor=west, font=\footnotesize, text=pkink] at (axis cs:64.6,3) {56\%};
-\end{axis}
+\definecolor{pkpic}{HTML}{2F6DB5}
+\definecolor{pkgry}{HTML}{8A8A8A}
+\definecolor{pkink}{HTML}{222222}
+\begin{tikzpicture}[x=1cm, y=1cm, text=pkink,
+  row/.style={font=\footnotesize, inner sep=1pt, text height=1.5ex, text depth=0.3ex},
+  clip/.style={draw=pkpic, fill=pkpic!38, line width=0.6pt},
+  ci/.style={draw=pkink, line width=0.9pt, {Bar[width=4pt]}-{Bar[width=4pt]}}]
+\node[anchor=base west, inner sep=0pt, font=\footnotesize\bfseries] at (-2.42,0.00) {142 catalogue clips, exact name among 2,103};
+\draw[pkgry!35, line width=0.4pt] (0.863,-0.98) -- (0.863,-0.14);
+\draw[pkgry!35, line width=0.4pt] (1.725,-0.98) -- (1.725,-0.14);
+\draw[pkgry!35, line width=0.4pt] (2.588,-0.98) -- (2.588,-0.14);
+\draw[pkgry!35, line width=0.4pt] (3.450,-0.98) -- (3.450,-0.14);
+\filldraw[clip] (0,-0.475) rectangle (1.919,-0.205);
+\draw[ci] (1.636,-0.34) -- (2.192,-0.34);
+\node[row, anchor=east] at (-0.1,-0.34) {one reading};
+\node[row, anchor=west] at (3.550,-0.34) {79 of 142, 56\%};
+\filldraw[clip] (0,-0.895) rectangle (2.357,-0.625);
+\draw[ci] (2.079,-0.76) -- (2.601,-0.76);
+\node[row, anchor=east] at (-0.1,-0.76) {chain of five};
+\node[row, anchor=west] at (3.550,-0.76) {97 of 142, 68\%};
+\draw[pkink, line width=0.5pt] (0,-0.98) -- (0,-0.14);
+\node[anchor=base west, inner sep=0pt, font=\footnotesize\bfseries] at (-2.42,-1.34) {The chain, by kind of trick};
+\draw[pkgry!35, line width=0.4pt] (0.863,-2.32) -- (0.863,-1.48);
+\draw[pkgry!35, line width=0.4pt] (1.725,-2.32) -- (1.725,-1.48);
+\draw[pkgry!35, line width=0.4pt] (2.588,-2.32) -- (2.588,-1.48);
+\draw[pkgry!35, line width=0.4pt] (3.450,-2.32) -- (3.450,-1.48);
+\filldraw[clip] (0,-1.815) rectangle (2.668,-1.545);
+\draw[ci] (2.300,-1.68) -- (2.944,-1.68);
+\node[row, anchor=east] at (-0.1,-1.68) {without a twist};
+\node[row, anchor=west] at (3.550,-1.68) {58 of 75, 77\%};
+\filldraw[clip] (0,-2.235) rectangle (2.008,-1.965);
+\draw[ci] (1.596,-2.10) -- (2.389,-2.10);
+\node[row, anchor=east] at (-0.1,-2.10) {with a twist};
+\node[row, anchor=west] at (3.550,-2.10) {39 of 67, 58\%};
+\draw[pkink, line width=0.5pt] (0,-2.32) -- (0,-1.48);
+\node[row, anchor=north] at (0.000,-2.37) {0};
+\node[row, anchor=north] at (0.863,-2.37) {25};
+\node[row, anchor=north] at (1.725,-2.37) {50};
+\node[row, anchor=north] at (2.588,-2.37) {75};
+\node[row, anchor=north] at (3.450,-2.37) {100};
+\node[row, anchor=north] at (1.725,-2.68) {right names, \%};
 \end{tikzpicture}
-\caption{Exact names on the 142 test clips, read once. Lines are 95\% Wilson intervals. The four methods read the same clips, so the paired test in the text, not the overlap of the lines, says whether they differ.}
+\caption{\textbf{A chain of five readings finds more names than one reading.} Share of right names on 142 fresh clips, with 95\% intervals. Top: fixed in advance. Bottom: the 97 of the chain, a split that was not planned.}
 \label{fig:names}
 \end{figure}

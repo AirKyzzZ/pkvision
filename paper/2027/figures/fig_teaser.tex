@@ -1,0 +1,74 @@
+\begin{figure*}[t]
+\centering
+\definecolor{pkpic}{HTML}{2F6DB5}
+\definecolor{pkbod}{HTML}{D9822B}
+\definecolor{pkgry}{HTML}{8A8A8A}
+\definecolor{pkink}{HTML}{222222}
+\input{figures/fig_teaser_body}
+\input{figures/fig_rotation_body}
+\colorlet{rotorange}{pkbod}
+\begin{tikzpicture}[
+  x=1cm, y=1cm, text=pkink, font=\scriptsize,
+  pic/.style={inner sep=0pt, outer sep=0pt, anchor=north},
+  tag/.style={font=\scriptsize\bfseries, anchor=base west, inner sep=0pt},
+  card/.style={draw=pkpic, fill=pkpic!6, line width=0.8pt, rounded corners=2pt, anchor=north west, inner xsep=4pt, inner ysep=3.5pt, text width=6.48cm, align=left},
+  flow/.style={-{Stealth[length=4.5pt]}, draw=pkink, line width=0.8pt},
+  rotleft/.style={draw=rotorange!75!black, line width=1.4pt, line cap=round},
+  rotright/.style={draw=rotorange!55, line width=1.4pt, line cap=round},
+  rotchest/.style={draw=rotorange!75!black, fill=rotorange, line width=1.2pt, line join=round},
+  rotback/.style={draw=rotorange!75!black, fill=white, line width=1.2pt, line join=round},
+  rotneck/.style={draw=rotorange!75!black, line width=1.2pt},
+  rothead/.style={draw=rotorange!75!black, fill=rotorange!35, line width=0.5pt},
+  rotnose/.style={draw=rotorange!75!black, line width=1pt, line cap=round}]
+
+\node[tag] at (0,0.14) {(a) One run, 24 seconds: the flips and turns listed as tricks (seven vaults and small moves are not shown)};
+\foreach \k/\t/\name/\what in {
+  1/1/side flip/{1 flip, no twist},
+  2/2/castaway back flip/{1 flip, no twist},
+  3/3/swing 360 regrab/{no flip, 1 twist},
+  4/4/A-twist/{1 flip, half a twist},
+  5/6/front handspring/{1 flip, no twist},
+  6/7/wall flip/{1 flip, no twist}}{
+  \edef\px{\csname pkrunx\k\endcsname}
+  \edef\ta{\csname pktimea\t\endcsname}
+  \edef\tb{\csname pktimeb\t\endcsname}
+  \node[pic] (r\k) at (\px,0) {\includegraphics[height=\pkrunh cm]{figures/fig_teaser_run\k.jpg}};
+  \node[anchor=base, inner sep=0pt, font=\scriptsize\bfseries] at (\px,-\pkrunh-0.30) {\name};
+  \node[anchor=base, inner sep=0pt] at (\px,-\pkrunh-0.61) {\what};
+  \draw[pkpic, line width=0.5pt] (\px,-\pkrunh-0.70) -- ({(\ta+\tb)/2},-\pkrunh-0.98);
+}
+\begin{scope}[shift={(0,-\pkrunh-1.05)}]
+  \draw[pkgry, line width=0.8pt] (0,0) -- (17.4,0);
+  \foreach \t in {1,...,7}
+    \fill[pkpic] (\csname pktimea\t\endcsname,-0.07) rectangle (\csname pktimeb\t\endcsname,0.07);
+  \foreach \t/\s in {1/0.5,2/3.8,3/8.7,4/11.7,6/17.6,7/20.3}
+    \node[anchor=base, inner sep=0pt] at ({(\csname pktimea\t\endcsname+\csname pktimeb\t\endcsname)/2},-0.35) {\s\,s};
+  \node[anchor=base, inner sep=0pt] (cork) at ({(\csname pktimea5\endcsname+\csname pktimeb5\endcsname)/2},-0.35) {15.4\,s: \textbf{see (b)}};
+\end{scope}
+
+\begin{scope}[shift={(0,-\pkrunh-2.05)}]
+  \node[tag] at (0,0.14) {(b) One trick in detail, a cork: pictures};
+  \foreach \k in {1,...,6}{
+    \node[pic, anchor=north west] (c\k) at ({(\k-1)*1.64},0) {\includegraphics[width=1.55cm]{figures/fig_teaser_cork\k.jpg}};
+    \node[anchor=north west, inner sep=1.5pt, fill=white] at ({(\k-1)*1.64},0) {\k};
+  }
+  \begin{scope}[shift={(0,-2.10)}]
+    \draw[pkbod, dashed, line width=0.7pt, rounded corners=2pt] (0,0) rectangle (9.75,-1.55);
+    \foreach \step in {0,...,6}{
+      \begin{scope}[shift={({0.95+1.31*\step},-0.60)}]\csname pkrotcork\step\endcsname\end{scope}}
+    \node[anchor=base west, inner sep=0pt, text=pkbod!60!black] at (0.1,-1.45) {\textbf{What the body route counts}: 1 flip, 1 twist. Our drawing, not measured from the pictures};
+  \end{scope}
+  \node[card] (s1) at (10.62,0.32) {\textbf{1\enspace Description}\hfill from the pictures\\[1pt]
+    backward, 1 flip, 1 twist; entry with one hand on the block, take-off from one foot};
+  \node[card] (s2) at ([yshift=-0.27cm]s1.south west) {\textbf{2\enspace Name}\hfill from the pictures\\[1pt]
+    list: ``touchdown raiz cork''; the judge: \textbf{speed step cork}};
+  \node[card, draw=pkink, fill=white] (s3) at ([yshift=-0.27cm]s2.south west) {\textbf{3\enspace Starting point}\hfill from the rule tables\\[1pt]
+    row ``Cork'': \textbf{2.3} FIG 2026, \textbf{3.8} French 2027 (two scales),\\ before a judge adapts it};
+  \draw[flow] (9.83,-0.95) -- (10.22,-0.95) |- (s1.west);
+  \draw[flow] (s1) -- (s2);
+  \draw[flow] (s2) -- (s3);
+\end{scope}
+\end{tikzpicture}
+\caption{\textbf{Describe, then name, then look up.} (a)~The author's own run, filmed with one phone, with the flips and turns that a language model listed from numbered pictures; a \emph{flip} is a whole turn head over heels, with or without the hands, a \emph{twist} a whole turn about the long axis. (b)~The fifth trick: the counts are right and the entry is wrong. The author, a national judge, corrected it with the list in view. Of the seven tricks all counts and six names were right (exploratory); \cref{app:prompts,app:runs} explain the names.}
+\label{fig:teaser}
+\end{figure*}

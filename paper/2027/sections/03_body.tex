@@ -1,0 +1,41 @@
+\section{Body motion: counting without examples}
+\label{sec:body}
+
+We measure two counts, the flips $\hat F$ and the twists $\hat T$ of a trick. This uses no trick name, example or table, only a few fixed values set on development clips (\cref{app:counter}). \Cref{tab:models} gives the main models, with version, maker and role.
+
+\input{figures/fig_system}
+\input{figures/fig_rotation}
+
+\textbf{From video to a 3D body.} A detector, YOLO11m, gives person boxes in every frame, and dynamic programming over the whole clip picks the path of the athlete. The body model is NLF~\cite{sarandi2024nlf}. It reads one frame at a time and gives 3D joints with an uncertainty for each. We call the result the \emph{video body}. We place the pelvis at the origin, so the path through the scene is not recovered.
+
+Upside-down people are hard for such models. On photographs of inverted bodies, two recent models had under half of the body keypoints right, and a newer one 78\%~\cite{yang2026sam3dbody}. NLF was not compared there, and we did not test the newer model. We therefore give NLF each frame in four image rotations, 0, 90, 180 and 270 degrees, and turn the joints back. A second dynamic program keeps one rotation per frame, by the uncertainty of the model on the trunk and the jump of the trunk from the frame before.
+
+\textbf{The counter.} In frame $t$, the long axis $\ell_t$ is the unit vector from pelvis to neck. The side axis $s_t$ is the sum of the lines from left to right hip and from left to right shoulder, made perpendicular to $\ell_t$ and scaled to length one, and $f_t = \ell_t \times s_t$ is the front axis. A flip turns $\ell_t$ around an axis fixed in space, the flight axis (\cref{fig:rotation}b). A twist turns the body around $\ell_t$. The counter takes the flight axis from the motion of the trunk,
+\begin{equation}
+a = \operatorname{unit}\Big(\sum_{t=1}^{n-1} \omega_t\Big),
+\label{eq:axis}
+\end{equation}
+where $\omega_t$ is the rotation vector of the shortest turn from $\ell_t$ to $\ell_{t+1}$, and $\operatorname{unit}(\cdot)$ scales to length one. GoldToken takes its rotation axis in nearly the same way~\cite{ahmedt2026goldtoken}. We differ in the twist, which we measure as an angle from the flight axis instead of a summed roll, so tilt does not add to it. The flip angle $\phi_t$ is the angle of $\ell_t$ in the plane perpendicular to $a$. The twist angle $\psi_t$ is the angle of $s_t$ about $\ell_t$, measured from $a$. In both, jumps of a full turn between frames are removed. Then
+\begin{equation}
+\begin{gathered}
+\psi_t = \operatorname{atan2}\left(-a\cdot f_t,\; a\cdot s_t\right),\\
+F = |\Delta\phi|/2\pi, \qquad T = |\Delta\psi|/2\pi .
+\end{gathered}
+\label{eq:counts}
+\end{equation}
+$\Delta$ is the last value minus the first, so a wobble to one side and back cancels. $\hat F$ and $\hat T$ are $F$ and $T$ rounded to the nearest half turn. When $F$ is under 0.4 there is no useful flight axis, and another rule gives the twist (\cref{app:counter}).
+
+\textbf{The flight.} For the \emph{body alone}, the counter finds the flight itself. For the \emph{marked body}, a reader marks take-off and landing, and both angles are measured between the marks. On the 35 reference scenes of \cref{sec:results-body} this reader also said whether there was a flip; on the 57 clips of the main test it gave no count.
+
+\textbf{Reference scenes.} Some clips of Parkour Theory~\cite{parkourtheory2026} come with a 3D animation of the trick, a \emph{reference scene}. We call its body the \emph{reference body}. An AI agent built 34 of our 35 scenes from the videos, so they are not measurements.
+
+\textbf{Where the counter fails.} In a tucked side flip the trunk folds towards the flight axis. It then sweeps only a narrow cone and is a poor guide to that axis (\cref{fig:rotation}c). On the reference scene of a triple side flip, the counter reads 0.98 flips and 2.86 twists over the whole scene. It counts flips as twists. This body does not come from our video, so the fault lies in the counter.
+
+\textbf{The corrected counter.} We wrote a second version on 23 December 2026, after this fault was known (development). In the air and without drag, the axis of the total rotation, the angular momentum, does not change, also when the arms move and change the twist~\cite{yeadon1993nutation,dullin2016twisting}. It is a safer guide than the trunk. We estimate it from the joints:
+\begin{equation}
+h = \operatorname{unit}\Big(\sum_{t=1}^{n-1}\sum_{j} m_j\,(r_{j,t}-c_t)\times(r_{j,t+1}-c_{t+1})\Big).
+\label{eq:momentum}
+\end{equation}
+Here $r_{j,t}$ is the position of joint $j$, $c_t$ the centre of mass, and $m_j$ the share of joint $j$ in the body mass, set approximately by us. The angles are defined as before, with $h$ in place of $a$. The tilt $\theta$ is given by $\sin\theta = h\cdot\ell$. When it passes about 70 degrees, flip and twist become almost the same movement, and our split between them is a convention, not a measurement. This counter also repeats the count with its axes moved by 15 degrees and flags a count that changes.
+
+On the triple side flip it reads 2.99 flips and 0.90 twists. The flips are repaired; the twist is still not the 0 of the name, and no flag is raised. All results below use the first counter unless we say otherwise. We measure the geometry of rotation, and no force, joint angle or height.

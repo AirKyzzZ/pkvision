@@ -1,0 +1,47 @@
+\begin{figure}[t]
+\centering
+\definecolor{pkbod}{HTML}{D9822B}
+\definecolor{pkgry}{HTML}{8A8A8A}
+\definecolor{pkink}{HTML}{222222}
+\pgfplotsset{pkfaults/.style={
+  scale only axis, height=2.75cm, axis lines*=left, axis line style={draw=pkgry}, tick style={draw=none},
+  grid style={draw=pkgry!30, line width=0.4pt}, text=pkink, clip=false,
+  label style={font=\scriptsize, text=pkink}, tick label style={font=\scriptsize, text=pkink},
+  title style={font=\scriptsize\bfseries, text=pkink, at={(0,1)}, anchor=south west, inner sep=0pt, yshift=6pt}}}
+\begin{tikzpicture}
+\begin{axis}[pkfaults, width=3.4cm,
+  xmin=0, xmax=108, ymin=-0.55, ymax=6.05, y dir=reverse, xtick={0,25,50,75,100}, xticklabels={0,25,50,75,100}, xmajorgrids,
+  ytick={0,1.25,2.25,3.25,4.5,5.5}, yticklabels={{18$^\circ$ of error only},{backwards for a tenth of the flight},{left and right swapped for a tenth},{5\% of single frames backwards},{flight cut, up to 4 frames a side},{flight cut, up to 8 frames a side}}, xlabel={count right (\%)}, xlabel style={yshift=2pt}]
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod] (axis cs:0,-0.40) rectangle (axis cs:100,-0.04);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:100,-0.22) {100};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod!18] (axis cs:0,0.04) rectangle (axis cs:100,0.40);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:100,0.22) {100};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod] (axis cs:0,0.85) rectangle (axis cs:100,1.21);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:100,1.03) {100};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod!18] (axis cs:0,1.29) rectangle (axis cs:35,1.65);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:35,1.47) {35};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod] (axis cs:0,1.85) rectangle (axis cs:100,2.21);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:100,2.03) {100};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod!18] (axis cs:0,2.29) rectangle (axis cs:29,2.65);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:29,2.47) {29};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod] (axis cs:0,2.85) rectangle (axis cs:100,3.21);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:100,3.03) {100};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod!18] (axis cs:0,3.29) rectangle (axis cs:38,3.65);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:38,3.47) {38};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod] (axis cs:0,4.10) rectangle (axis cs:85,4.46);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:85,4.28) {85};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod!18] (axis cs:0,4.54) rectangle (axis cs:100,4.90);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:100,4.72) {100};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod] (axis cs:0,5.10) rectangle (axis cs:45,5.46);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:45,5.28) {45};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod!18] (axis cs:0,5.54) rectangle (axis cs:97,5.90);
+\node[anchor=west, inner sep=1.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:97,5.72) {97};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod] ([yshift=5pt]axis description cs:0,1) rectangle +(6pt,5pt);
+\node[anchor=base west, inner sep=2pt, font=\scriptsize] at ([xshift=0.21cm, yshift=5pt]axis description cs:0,1) {flips};
+\draw[draw=pkbod!80!black, line width=0.5pt, fill=pkbod!18] ([xshift=1.1cm, yshift=5pt]axis description cs:0,1) rectangle +(6pt,5pt);
+\node[anchor=base west, inner sep=2pt, font=\scriptsize] at ([xshift=1.31cm, yshift=5pt]axis description cs:0,1) {twists};
+\end{axis}
+\end{tikzpicture}
+\caption{\textbf{What breaks the count (simulated).} One fault at a time on top of a random error of 18$^\circ$, on 24 synthetic flights with exact take-off and landing, first counter. Each bar is 600 counts, 25 random draws per flight, so we give no interval.}
+\label{fig:faults}
+\end{figure}

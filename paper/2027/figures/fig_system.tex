@@ -1,0 +1,85 @@
+\begin{figure*}[t]
+\centering
+\definecolor{pkpic}{HTML}{2F6DB5}
+\definecolor{pkbod}{HTML}{D9822B}
+\definecolor{pkgry}{HTML}{8A8A8A}
+\definecolor{pkink}{HTML}{222222}
+\begin{tikzpicture}[
+  x=1cm, y=1cm, text=pkink, font=\fontsize{7.5}{8.8}\selectfont,
+  box/.style={draw=pkink!65, fill=white, line width=0.6pt, align=center, inner sep=1.5pt, minimum width=2.2cm, minimum height=0.98cm},
+  bodmodel/.style={box, draw=pkbod, fill=pkbod!20, rounded corners=3.5pt},
+  boddata/.style={box, draw=pkbod},
+  reader/.style={box, draw=pkpic, fill=pkpic!16, rounded corners=3.5pt},
+  picdata/.style={box, draw=pkpic},
+  known/.style={box, draw=pkgry, fill=pkgry!18},
+  strip/.style={known, minimum width=4.78cm, minimum height=0.44cm},
+  tested/.style={reader, dashed, minimum height=0.86cm},
+  title/.style={font=\footnotesize\bfseries, anchor=north west, inner sep=0pt, align=left},
+  note/.style={font=\scriptsize, align=left, inner sep=0pt},
+  flow/.style={-{Stealth[length=4.2pt]}, draw=pkink, line width=0.75pt},
+  tflow/.style={flow, dashed}]
+
+\fill[pkbod!7] (1.95,5.17) rectangle (14.92,6.72);
+\fill[pkpic!6] (1.95,-0.76) rectangle (17.46,3.42);
+
+\node[box, minimum width=1.5cm] (video) at (0.75,4.10) {Video from\\one camera};
+
+\node[title] at (2.07,6.61) {Body motion};
+\node[bodmodel] (person) at (3.17,5.76) {Person boxes,\\path of athlete};
+\node[bodmodel] (nlf)    at (5.75,5.76) {3D body, frame\\by frame (NLF)};
+\node[boddata]  (flight) at (8.33,5.76) {Flight: take-off\\to landing};
+\node[boddata]  (geo)    at (10.91,5.76) {Geometry of\\the body axes};
+\node[boddata, line width=1.2pt] (counts) at (13.49,5.76) {\textbf{Flips, twists}\\of one trick};
+
+\node[tested] (marks) at (8.33,4.22) {Reader marks\\the flight};
+\node[tested] (joint) at (13.49,4.22) {Reader counts,\\pictures and body};
+
+\node[title] at (2.07,3.31) {Vision-language\\model};
+\node[picdata] (pics) at (3.17,1.38) {Numbered\\pictures};
+
+\node[reader]  (four) at (5.75,2.75) {Four readers,\\each alone};
+\node[reader]  (setA) at (8.33,2.75) {Settling reader,\\on every clip};
+\node[picdata, line width=1.2pt] (name) at (10.91,2.75) {\textbf{Name}\\of one trick};
+\node[strip] (cat) at (7.04,1.76) {Catalogue: 2,103 names, definitions};
+
+\node[strip] (words) at (7.04,1.00) {Judge's words; table rows, no points};
+\node[reader, minimum height=1.16cm]  (three) at (5.75,-0.05) {Three readers,\\each alone};
+\node[reader, minimum height=1.16cm]  (setB) at (8.33,-0.05) {Settling reader,\\if they differ};
+\node[picdata, line width=1.2pt, minimum height=1.16cm] (list) at (10.91,-0.05) {\textbf{List of the run:}\\time, name,\\flips, twists};
+\node[known, minimum height=1.16cm]   (table) at (13.49,-0.05) {Rule table:\\starting points,\\FIG or French};
+\node[box, draw=pkink, line width=1.4pt, minimum height=1.16cm] (judge) at (16.07,-0.05) {\textbf{Judge}\\corrects, adds,\\decides};
+
+\draw[flow] (video.north) |- (person.west);
+\draw[flow] (video.south) |- (pics.west);
+\draw[flow] (person) -- (nlf);
+\draw[flow] (nlf) -- (flight);
+\draw[flow] (flight) -- (geo);
+\draw[flow] (geo) -- (counts);
+
+\draw[flow] (pics.east) -- ++(0.19,0) |- (four.west);
+\draw[flow] (pics.east) -- ++(0.19,0) |- (three.west);
+\draw[flow] (four) -- (setA);
+\draw[flow] (setA) -- (name);
+\draw[flow] (cat.north -| four) -- (four);
+\draw[flow] (cat.north -| setA) -- (setA);
+\draw[flow] (words.south -| three) -- (three);
+\draw[flow] (words.south -| setB) -- (setB);
+\draw[flow] (three) -- (setB);
+\draw[flow] (setB) -- (list);
+\draw[flow] (list) -- (table);
+\draw[flow] (table) -- (judge);
+
+\draw[tflow] (4.46,2.80) |- (marks.west);
+\draw[tflow] (4.46,3.60) -| (joint.south);
+\draw[tflow] (marks) -- node[note, right=2.5pt] {take-off, landing} (flight);
+\draw[tflow] (counts) -- node[note, right=2.5pt] {drawing, turns} (joint);
+
+\node[note, anchor=south west, font=\scriptsize\bfseries] at (4.56,4.29) {Joined in tests only};
+\draw[flow] (15.25,6.40) -- ++(0.62,0) node[note, right=2.5pt] {runs today};
+\draw[tflow] (15.25,6.00) -- ++(0.62,0) node[note, right=2.5pt] {tested only};
+\node[note, anchor=west] at (12.38,2.75) {Input: one clip with one trick.};
+\node[note, anchor=west] at (12.38,1.00) {Input: a whole run. No skeleton is used.};
+\end{tikzpicture}
+\caption{\textbf{Two routes from one video.} Orange: models made by others give a 3D body in each frame, and fixed geometry counts flips and twists. Blue: readers, agents running Claude Opus~5.6, look at numbered pictures; the settling reader decides last. Rounded boxes are models, square coloured boxes are data made on the way, grey boxes are texts and tables. The upper lane runs on single clips and is not connected to the lower lane. Solid: runs today, which does not mean that the counts are reliable (\cref{sec:results}). Dashed: tested only.}
+\label{fig:system}
+\end{figure*}

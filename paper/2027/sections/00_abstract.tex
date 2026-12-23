@@ -1,17 +1,5 @@
 \begin{abstract}
-Parkour judges name each trick, give it a value, and take points off for faults. We test how much of this a general vision-language model, Claude Opus 5.6, can do from numbered video frames, with no parkour training by us. Two confirmatory tests were fixed in advance. \textbf{Names: passed.} On 142 catalogue clips new to our project, a chain of five readings gives the exact name, out of 2,103, on 97 (68\%, 95\% interval 60 to 75\%); a single reading gives 79 (56\%).
-% names-on-fresh-clips.md
-The model may have met these clips in training. \textbf{Difficulty points on whole runs: failed.} On 22 finished runs from one 2022 event, the raw score is 3.30 points off on average, against 2.55 for a constant answer.
-% run-difficulty.md
-Its order is close to the panel's (Spearman 0.86, 0.62 to 0.95), but the results are public, and a venue screen with names and other athletes' totals was readable in 18 runs.
-% run-difficulty.md
-In exploratory work, with table links that no human has checked, a wrong name gets the right starting points about four times in ten,
-% name-to-points.md
-while the true flips and twists alone give them on 3 of 40 clips.
-% counts-to-points.md
-From four full videos, a frozen method listed 24 tricks. The judge accepted all as real and 18 names (75\%, 55 to 88\%), but saw the list first: missed tricks are not measured.
-% full-run-tricks.md
-On 20 development tricks, landing words were not shown to beat always saying ``clean'' (15 against 12, $p = 0.45$).
-% landing-sheet.md
-Naming and ranking are not yet scoring.
+In parkour, athletes link flips, twists, vaults and swings over walls and bars. The sport has thousands of named tricks, new ones appear, and few videos are labelled, so a classifier that needs examples of each name fits it badly. PKVision describes the movement first and names it second, by two routes. The first rebuilds the body in 3D from one camera and counts flips and twists by geometry, without an example of any trick. The second is a vision-language model that reads numbered pictures, a catalogue and the words of a judge.
+We test both on the same 57 fresh clips. Pictures alone give the right twists on 47, against 29 for one fixed answer. The body gives 34, with take-off and landing marked by the language model: it is not shown to beat the fixed answer ($p = 0.36$), and adding it to the pictures brings no measurable gain (48). In simulation, a body that briefly faces the wrong way breaks the twists, and a wrong take-off or landing breaks the flips. With a catalogue of 2,103 names that always held the answer, the model finds the exact name on 97 of 142 clips. In four whole runs it lists 24 flips and similar tricks. The author, a national judge who saw the list, accepted all 24 and 18 of the names; missed tricks were not measured. The truth of the 57 clips was read from trick names by AI agents, unchecked.
+The body is our central idea and the open problem; the language model is today's working system.
 \end{abstract}
