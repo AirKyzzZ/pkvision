@@ -72,3 +72,19 @@ French scale. Add 0.2 when the trick lands on top of a block, a narrow ledge or 
 It is compared with "always the table value" on the tricks of batch 2 that have a row: how often each says rightly whether the judge raises, and the mean error in points. **Prediction:** the rule is right on raised or not for 80%, and "never raised" for 78%, so we do not expect to show a difference with one batch.
 
 **Change to the page.** On a random third of the tricks, drawn before the judge opens the page, shape and landing start empty and the judge fills them. Only those tricks give an accuracy for these two fields.
+
+**Batch 2 was read (23 December, before the judge opened it).** 64 tricks in 8 runs, 48 agreed and 16 settled. sha256 of the list with variations: e5e071b017d1c92f82f20fae814bbdd1e02c0848621a5aa233a3bbdd117b656e. The notes of the readers mention no message of the owner. Shape and landing start empty on 21 tricks, drawn with a fixed seed.
+
+## Third question: what does the reader miss, and does the list on screen steer the judge?
+
+**Why.** In every check of whole runs so far the judge saw the AI list first. So missed tricks were never measured, and the names may lean towards the list. This is the weakest point of the results on whole runs.
+
+**Plan.** Four runs (s1 to s4), drawn with a fixed seed from the 8 finished runs left. The judge watches each run without any list, marks each trick, names it, gives flips, twists, a raise and the landing, and may score the whole run on the French sheet. The reader (same method and pages as batch 2) lists the same four runs apart, and nobody opens its list before the judge has finished all four.
+
+**Matching.** A trick of the judge and one of the reader match when their times are within 1.5 seconds, one to one, nearest first. Moves that the reader put among the small moves are counted apart: seen, but not listed as tricks.
+
+**Measures.** Recall: tricks of the judge that the reader lists. Precision: tricks of the reader that the judge marks. On matched tricks: same flips, same twists, same name. Two names are the same when they point to the same row of the French or the FIG table, or when the judge says so afterwards, printed apart.
+
+**Predictions.** Recall 88%, precision 90%, flips 95%, twists 90%, names 65%, lower than with the list on screen.
+
+**Use.** These four runs are not used to change the pages of words before they are scored.
