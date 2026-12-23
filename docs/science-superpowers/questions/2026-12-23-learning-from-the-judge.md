@@ -263,3 +263,9 @@ The four runs still count as a blind test of the list (marks finished 24 Decembe
 - **Run u4** is 6.6 points off. The reader counts a giant from handstand to handstand (5.2) that all three readers saw at 33 s and the judge did not list. "Swing 360" has no row. If the giant counts, the error is 1.4.
 - **Other names that differ.** Wall flip against back flip (half hidden), wall spin against palm side flip, palm spin against wall spin, wall spin against reverse wall spin, side flip against back flip.
 - **Raises.** The judge raised 3 of 20 tricks, by 0.5, 1.0 and 0.2. The two larger ones are for the landing place.
+
+**Answers of the judge on u1 to u4 (24 December, after the results).**
+
+- "Swing full in back out" is the row Swing double gainer 360, and "swing 360" is a rail flare. With these two names explained, the names are 15 of 20 and the French error 2.02 (mean of the judge's totals 3.12). On the twelve blind runs: names 62 of 78, error 1.37 against 3.87, closer on 11. This is the figure used in the paper, with 2.17 given beside it.
+- The giant at 33 s in u4 was seen and not written down. The reader was right. With it the error is 0.82 on the four runs (mean of the judge's totals 1.96) and 0.97 on the twelve (3.51). It is given apart, because the judge added it after hearing the reader's list.
+- For a real crash the judge names a run of the World Cup in Amsterdam, 2025.
