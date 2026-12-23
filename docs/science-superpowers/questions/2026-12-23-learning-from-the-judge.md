@@ -227,3 +227,17 @@ Taking the new links box with the earlier movement and diversity boxes, the mean
 - The judge now thinks the two marks of 2 for movement (t2 and t3) were too high. This was said after seeing the reader's marks, so the marks stay as they were given and the composition result does not change. It does show that one judge's marks move. How much the judge agrees with their own earlier marks is not measured, and no reader can be shown to do better than that.
 
 The word page now has the Nike cheat gainer, the inward side flip from a ladder and the failed double. The version used on t1 to t4 is kept.
+
+## Eighth question: does the reader see which trick crashed?
+
+**Why.** A trick that costs more than 5 safety points gives nothing, and until now the reader's total never drops a trick. All runs so far were finished runs.
+
+**Runs.** Fourteen runs of the same event are listed as not finished, and nobody has used them. Three of them last under 20 seconds and are left out. Four of the other eleven are drawn with seed 20261230 (u1 to u4, shown as Runs 25 to 28).
+
+**Judge.** The same page, without any list, plus one button on each trick: crashed, does not count.
+
+**Reader.** The method of t1 to t4 with the new word page (sha256 6dcb5fa7927ddd4345ba3813739aeb03bd94b2259dc03e83197985b1441eabd5) and one more field in the description of each trick: how the landing ended (script sha256 29615f50e6e287de8a45178a2d35f9688e2bb41bb4e054e16772c44d5169c31e). A trick marked "crashed without the feet first" gives no points. The output is sealed before the judge's marks are opened.
+
+**Measures.** Crashed tricks of the judge that the reader marks as crashed, and good tricks that it marks as crashed. Then recall, names and the French five best as before, with and without the crash rule.
+
+**Predictions.** Recall 85%, names 80%. The reader finds at least three quarters of the crashed tricks and wrongly voids at most one trick. The French total is 1.5 points off or less with the crash rule, and closer than without it. Four runs hold few crashes, so this can show a failure but not a firm rate.
