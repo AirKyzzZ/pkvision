@@ -44,3 +44,13 @@ Without the last trick of j1, which the leaked message could touch: names 41 of 
 **First pass, development, on batch 1.** One reader per run gets the judge's names and describes each trick with one list of fields from the two codes. The judge then corrects the fields that matter and says whether the trick is worth more than its row, and by how much. There is no bar yet: the aim is to find which fields can be read and which ones the judge uses.
 
 **Predictions.** Share of tricks where the judge keeps the reader's answer: shape 80%, take-off place 95%, landing place 90%, higher or lower 90%, twist timing 60%, link before or after 85%.
+
+## Batch 2, eight runs (q1 to q8), fixed before reading
+
+Drawn with a fixed seed from the 16 finished runs left. Same three readers and settling reader as batch 1. The only change for names is the page of words, now with the rules learned from batch 1 (sha256 eba62f8ebb7a). A further reader per run describes the variations (page sha256 9bfc373b4a30). The judge marks names, flips and twists as in batch 1, on the same kind of page, then the variations.
+
+**Main comparison.** Share of right names, batch 2 against batch 1 (41 of 56). The runs differ, so this is two groups and not a paired test; with about 55 tricks each, only a jump to about 90% could be shown. We look mostly at one planned detail: names of side flips, A-twists, back fulls and front flips together, where batch 1 went wrong.
+
+**Predictions.** Names 80%, flips 98%, twists 94%, real 98%. A-twist right in at least half of its uses.
+
+**After this** 8 finished runs are left, and 14 runs that the panel scored as not finished, which are kept to test falls.
