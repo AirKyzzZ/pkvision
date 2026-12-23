@@ -1,6 +1,6 @@
 # FIG tricks v1: tricks cut from competition runs, labelled by a judge
 
-Tricks the owner, a former national judge, marked in four FIG freestyle runs (2022 Worlds qualification and 2025 World Cup winners). Each clip runs from 1.5 seconds before the marked start to 0.75 second after the marked end. Broadcast footage at 25 or 50 frames per second, camera following the athlete. The videos belong to the FIG and FISE and are not in this repository: each clip is given as a link and a time range. Names are the owner's own words, not catalogue names, so the name columns only count a word-for-word match.
+Tricks the owner, a current national judge, marked in four FIG freestyle runs (2022 Worlds qualification and 2025 World Cup winners). Each clip runs from 1.5 seconds before the marked start to 0.75 second after the marked end. Broadcast footage at 25 or 50 frames per second, camera following the athlete. The videos belong to the FIG and FISE and are not in this repository: each clip is given as a link and a time range. Names are the owner's own words, not catalogue names, so the name columns only count a word-for-word match.
 
 20 clips. A strategy is scored on the clips it read; compare two strategies only where they read the same clips.
 
