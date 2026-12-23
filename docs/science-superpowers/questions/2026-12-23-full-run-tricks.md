@@ -68,3 +68,27 @@ The kept list has the sha256 `03626043fe2ff3d79f9a421fa184a82ecf0cb3d80dfa3de348
 Changes, all taken from these corrections: the names of both tables are given to the readers, without points; a short word list from the owner's corrections; floor moves in a list apart; the readers name the row themselves; and when the readers differ on the counts, or fewer than three saw the trick, a fourth agent looks again at every frame of the flight and settles it.
 
 It is tuned on the 4 fresh runs and known run 3, which are now development. If it gets more names and no fewer counts than the first method there, it is frozen and read on 4 other runs, never seen. Predictions on the five runs: 90% of names by table row, all counts but one right.
+
+**The word "swing" (same day).** Asked which row a one-foot backward flip belongs to, the owner said that if "swing" is only for the bar, "swing" was not the right name. In both tables it is only for the bar. So "gainer" and "double gainer" stand on two of the nine rejected names of the fresh runs, which makes 23 of 30 (77%). The first figure, 21 of 30, stays the main one: this change came after my question.
+
+## Second method on the five development runs (2026-12-23)
+
+39 listed moves of the first method, checked by the owner. Four "gainer" names were open when this was scored and are left out of the names.
+
+| | First method | Second method |
+|---|---|---|
+| Right row of the French table, of 33 | 22 | **27** |
+| Twists right, of 39 | 34 | 35, with two moves in the other list |
+| Moves the owner accepted and it does not list as tricks | 0 | 2, a hip circle and a shrimp, listed as small moves |
+| Wall spin missed before | no | found |
+
+- The small moves the owner marked are found: both cartwheels, the coffee grinder and the wall roll. The helicoptero is listed as a cartwheel.
+- It fixed two twist errors and made a new one, on a back handspring read as a cork. One old error stays.
+- **My predictions were too high:** 90% of names, and all counts but one.
+- It lists two spins on walls that the owner has not judged.
+
+**Decision.** More names, one more twist right. The two bar moves are a matter of definition, so one change is made: a body that turns over around a bar is a trick. The meaning of "swing" is added to the word list. The method is now frozen, without another reading of these runs.
+
+## Test of the second method, fixed before it is read
+
+4 other finished runs of the 28 left, drawn by seed 20261224. On the page the list stays closed until the owner says that all tricks are marked. Primary: share of names right, by the owner. Predictions: 80% of names, 95% of flips, 90% of twists, and 90% of the tricks the owner marks before seeing the list.
