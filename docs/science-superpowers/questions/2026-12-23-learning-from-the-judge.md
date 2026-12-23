@@ -9,3 +9,9 @@
 **Use.** Batch 1 is scored first, as a test of the method as it stands, with the list visible to the judge. Only then is it used to improve the page of words. The next batch comes from the 16 runs left and is scored before it is used. The 57 clips, the 142 naming clips, the 40 blind clips and the reserved clips stay out.
 
 **Predictions for batch 1.** Real tricks 97%, flips 97%, twists 94%, names 78% (75% on the four earlier test runs). Names right at high confidence: 88%.
+
+**Batch 1 was read (23 December, before the judge opened it).** 57 tricks in 8 runs, 43 agreed by the readers and 14 settled by a fourth. sha256 of the merged list: 79badbfc9ed6c492be6db612616b360f8f41160cf8d4374e62a8746c7c9de2cd.
+
+**A leak, found before scoring.** The tool that starts the readers also passed them the owner's last message, which said that there is no touchdown raiz in "the test run" (the owner's own run, not one of these eight), and gave the path of the file with the owner's 57 counts. No reader reported opening that file, and several wrote that they did not. The file is about other clips. The message can have moved one kind of name: all three readers of run j1 mention it for its last trick, which the list calls a raiz. That trick is scored with the others and the score is also printed without it.
+
+**How the judge marks.** One trick at a time, looped, with name, flips and twists shown. "Right" means all three are right. For "wrong" the judge gives the name and both counts, so a wrong name no longer hides a wrong count. "Not a trick" and "cannot tell" are also possible. The confidence of the reader is not shown. Tricks marked "cannot tell" leave the score and their number is printed. A missed trick is counted only on runs that the judge says were watched whole.
