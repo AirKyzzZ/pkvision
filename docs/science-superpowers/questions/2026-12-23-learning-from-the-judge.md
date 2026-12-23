@@ -159,3 +159,13 @@ So the list on screen did not raise the names: 80% without it, 73% with it, on d
 | diversity | 0.33 | 0.58 |
 
 Links are the weak box: the reader is worse than the mean there. The accounts list 3 to 6 links on runs where the judge gives 0. On s3 the judge gives 1.5 for links and the reader 0. What the judge counts as a link is the next thing to ask.
+
+## Sixth question: does the judge's own meaning of a link repair the links box?
+
+**What the judge said (24 December).** A link is like a combo: two tricks purely connected, with no extra step and no waiting. The 1.5 on s3 was for a run with few extra steps and a punchy, fast rhythm.
+
+**Plan.** One reader per run looks at the time between each pair of moves and writes down the extra steps, the waiting time and whether the two are purely connected. Then the test with nine marked examples is run again for the links box only, in the same four groups, two readers each, with these new accounts and the judge's meaning added to the rule. sha256 of the rule: ef49706de31af6185d83ebf2bcd3b6a0b049974ab76a62a4c18f8edb18744a95.
+
+**Reading.** The judge explained s3, so s3 is left out of the main figure: 11 runs. On these the reader with the old accounts and the judge's average are printed next to it. These are development runs.
+
+**Prediction.** Mean error 0.35 on the 11 runs, below both. As a check without any reader, a straight line from the number of pure links, fitted on the other runs, does no better than the average.
