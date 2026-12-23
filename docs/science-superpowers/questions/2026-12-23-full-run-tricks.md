@@ -92,3 +92,5 @@ It is tuned on the 4 fresh runs and known run 3, which are now development. If i
 ## Test of the second method, fixed before it is read
 
 4 other finished runs of the 28 left, drawn by seed 20261224. On the page the list stays closed until the owner says that all tricks are marked. Primary: share of names right, by the owner. Predictions: 80% of names, 95% of flips, 90% of twists, and 90% of the tricks the owner marks before seeing the list.
+
+**The test runs are read and sealed (2026-12-23).** 17 agents, none lost, 1,153 tool calls, none outside their folder. The list has the sha256 `c963094445b27413bc1df0e5fabdfadac57c86525aba52e150dc17bc444c8ccd`, written before the owner sees these runs on the page. The word list given to the readers has the sha256 `9c5a4946c474b2094d3b7f34982983e6444f39e702ed487c5efc3f6e0ea9e19d`.
