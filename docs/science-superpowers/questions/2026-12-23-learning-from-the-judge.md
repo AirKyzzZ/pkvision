@@ -198,3 +198,24 @@ Taking the new links box with the earlier movement and diversity boxes, the mean
 **The four new runs are read and sealed.** sha256 of the raw output: a644bd3030fb6e150848190f525b7541320b70869fb6acf45b7121025bf30833. This time the end message did not show the list. sha256 of the marked examples for composition: 3cf1841bd6d7f691a982e3248c170cade82b6932230abc7e600c85876d65e530.
 
 **The composition marks of the four new runs are sealed too.** sha256: 9622a60a6cdf6ff87a70452a43e11acdb57a2f24f1b86062714e55edfcf16f93. The judge had begun to mark by then; the marks were not opened.
+
+**Result on t1 to t4: tricks and names hold, the total is worse than predicted, composition shows no gain.** The judge marked all four before the sealed files were opened (24 December, 00:16).
+
+| | four new runs | predicted | all eight blind runs |
+|---|---|---|---|
+| tricks of the judge that the reader lists | 28 of 33 (85%, 69 to 93) | 86% | 58 of 68 (85%, 75 to 92) |
+| entries matched | 28 of 30 | none | 58 of 63 (92%) |
+| same name | 23 of 28 (82%, 64 to 92) | 78% | 47 of 58 (81%, 69 to 89) |
+| French five best, mean error | 1.42 | 1.0 or less | 1.04 |
+| mean of the judge's totals | 4.00 | | 3.97 |
+| with raises v1 / v2 | 1.42 / 1.35 | | 1.01 / 0.92 |
+| composition, mean error a box | 0.46 | 0.40 | |
+| the judge's average on the 12 earlier runs | 0.42 | 0.50 | |
+
+- **Misses.** Three coffee grinders, one palm spin and one lache. The reader has all five among its small moves.
+- **French total.** Errors of -0.6, +3.0, +1.6 and +0.5. On t2 the judge wrote a round-off double back that failed on the neck. All three list readers saw one flip. A later reader of the variations saw a second flip begun and the athlete end on the back, but the method does not use that note. Here the judge gets no points for the trick, because no row was matched. Our reading of the French code says a fallen trick keeps its value: then the double back flip is worth 8.6, the error on t2 is 5.6, the mean of the four is 2.08 and of the eight 1.36. This is a question for the judge.
+- **Names that differ.** Palm spin against wall spin, inward side against A-twist, inward side against Raiden, cheat gainer (2.8) against loser side flip (4.8), and the double back.
+- **Set after opening.** "Flyaway 360" was linked to the row Swing gainer 360, as "flyaway" already was. Without this link the names are 22 of 28 and the mean error 1.43.
+- **Composition.** The movement box is the weak one: 0.75 against 0.50 for the average. Links 0.38 against 0.25, diversity 0.25 against 0.50. The gain seen on the 12 development runs does not hold.
+- **FIG.** Table values only, against the 2022 panel: 2.38 for the reader and for the judge's names, constant 2.25. On all 16 runs 2.29, 2.33 and 2.37.
+- **Raises.** The judge raised 3 of 33 tricks, by 0.2, 0.3 and 0.2, all for body shape.
