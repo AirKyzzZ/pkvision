@@ -29,3 +29,12 @@ Majority of three: **15 of 28** (p = 0.85), 2 of 14 failed runs found, 1 finishe
 ## Second try, fixed before it runs
 
 Same 28 runs, same readers' instructions, fresh agents, clips shifted to stop 24.5 seconds before the end, with every last frame checked for a banner. It is a repair, not a fresh test: the answers of the first try are known to me, not to the readers. Predictions: 21 of 28, 9 of 14 failed runs found, 2 accused.
+
+## Results of the second try (2026-12-23): still chance
+
+Majority **16 of 28** (p = 0.57): 3 of 14 failed runs found, 1 finished run accused. Each reader: 16, 15, 15; all three agree on 26 clips. Predicted 21. So the early cut was not the main cause.
+
+- **The label does not mean a visible failure.** On at least four of the missed runs all readers describe clean landings, then crossed arms and a calm walk: the athlete ends the run on purpose. On five others the athlete is still moving at the last frame.
+- **What separates the runs is length.** The length of the video alone ranks the 46 runs with an area under the curve of 0.86. A single cut at 72 seconds, chosen after looking, sorts 24 of the 28. The clips were built to hide exactly that.
+- **When a fall shows, it is read:** all three readers put the breakdown within a frame of each other on the two failed runs with a fall or a missed last trick, and on the finished run that ends on the back.
+- **Conclusion:** this test says nothing on how well falls are seen, and "did not finish" must not be used as a fall label. A run judge needs the clock and the course, not only the last tricks. No third try. Falls need footage where each one is known.
