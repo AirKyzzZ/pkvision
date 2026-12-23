@@ -69,3 +69,18 @@ The reader sees flips and misses fine twists. The body measures twists better th
 One version was tried and it is kept. The readers were told what the practice clips showed: the measured flip runs short, the measured twist is the better number on fast twists. Fixed now, before any body of a test clip is drawn or counted: note to the readers `aa0afa8692ce8788`, drawing program `9b33ba25bc441225`, same reader prompts as above. The predictions at the top stay as they are.
 
 > The measuring tool. For each clip also open ~/pkvision-work/pillars/body/ID.jpg. A program rebuilt the athlete's body in 3D from the video and drew it from a fixed side view, looking along the axis of the flip, for the flight only. Face and white patch are on the front, the black line is on the back. Under each drawing are the frame number, and the turns measured since take-off: flip (head over heels) and twist (around the long axis of the body), in full turns. How to use it: look at the pictures first and write your own count. Then compare. The measured flip often comes out short, 0.3 to 0.9 for one full flip, because the trunk leans at take-off and landing and a swing on a bar is not counted: for flips trust the pictures. The measured twist is the better number on fast twisting moves: it is usually within a quarter to a half turn, and rather too low than too high (about 1.8 for two, 3.5 for four). It can be wrong when the drawn body does not match the pictures: left and right swapped, a tucked body, an athlete who is hidden or small. If the two counts of twist differ, go back to enlarged single frames, follow the chest from one frame to the next, decide which one is right, and say why in the evidence.
+
+## Written before the test is opened, 2026-12-23
+
+The 57 test clips have been read from pictures and their flights are marked. Nothing is scored yet. No body of a test clip has been counted.
+
+**What the paper will say.**
+1. Marked body beats the constant on twists, and pictures with body beat pictures alone: the paper may say that the body reads twists from video and helps the reader.
+2. Only one of the two holds: the paper claims that one only.
+3. Neither holds, which is what I predict: the paper says that the body did not measurably help at this size. That is "not shown", not "it does not help".
+
+"Beats" means a two-sided sign test under 0.05 on the clips where the two arms differ. In all three cases the abstract says that the full-run reader uses pictures only.
+
+**One arm added now, secondary.** Pictures with the body of another clip. Each clip gets the drawn body and the numbers of another test clip, drawn by seed 20261223, with frame numbers stretched to its own flight. Same note to the readers. If this arm gains as much as arm 5, the gain comes from looking twice and not from the measurement. Prediction: 52 flips and 43 twists, two twists under pictures alone.
+
+**One convention, from now on.** A cork is one flip and one twist, a double cork one flip and two twists. The FIG 2026 values, the French 2027 values and the owner's use agree. The old annotation of the FIG table (two flips and one twist) does not, and results that used it must be scored again before print.
