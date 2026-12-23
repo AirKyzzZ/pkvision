@@ -84,3 +84,26 @@ The 57 test clips have been read from pictures and their flights are marked. Not
 **One arm added now, secondary.** Pictures with the body of another clip. Each clip gets the drawn body and the numbers of another test clip, drawn by seed 20261223, with frame numbers stretched to its own flight. Same note to the readers. If this arm gains as much as arm 5, the gain comes from looking twice and not from the measurement. Prediction: 52 flips and 43 twists, two twists under pictures alone.
 
 **One convention, from now on.** A cork is one flip and one twist, a double cork one flip and two twists. The FIG 2026 values, the French 2027 values and the owner's use agree. The old annotation of the FIG table (two flips and one twist) does not, and results that used it must be scored again before print.
+
+## Result of test A, opened once, 2026-12-23
+
+57 fresh clips, no name and no catalogue given. 95% intervals in brackets.
+
+| Arm | Flips | Twists | Both | Twists on the 28 twisting clips | Predicted flips, twists |
+|---|---|---|---|---|---|
+| Constant | 27 (35 to 60%) | 29 (38 to 63%) | 15 | 0 | 27, 29 |
+| Body alone | 31 (42 to 67%) | 35 (48 to 73%) | 21 | 14 | 32, 28 |
+| Body, flight marked by a reader | 33 (45 to 70%) | 34 (47 to 71%) | 19 | 12 | 44, 35 |
+| Pictures alone | 50 (77 to 94%) | 47 (71 to 90%) | 42 | 22 | 52, 45 |
+| Pictures and body | 51 (79 to 95%) | 48 (73 to 91%) | 43 | 22 | 53, 46 |
+| Pictures and the body of another clip | 50 (77 to 94%) | 47 (71 to 90%) | 42 | 21 | 52, 43 |
+
+**Primary.** (a) Marked body against the constant on twists: 12 clips to 7, p = 0.36. Not shown. (b) Pictures and body against pictures: 2 clips to 1, p = 1.0. Not shown.
+
+**This is outcome 3 of the rule written before the test.** The paper says that the body did not measurably help at this size.
+
+**Secondary.** Pictures beat the constant on twists, 22 clips to 4 (p = 0.001). The right body does no better than the body of another clip, 2 to 1. The readers noticed wrong bodies and set them aside.
+
+**Exploratory, after opening.** Agreement between body and pictures does not tell when a count is right: the pictures' twist is right on 31 of 36 clips where the marked body agrees, 16 of 21 where it does not (p = 0.47). The reader's own confidence looks more useful: 25 of 27 at high, 20 of 28 at medium.
+
+**Limits.** The truth comes from names, read by AI agents, and some names count turns that the body does not make in the air. No person has checked these clips. With so few clips where two arms differ, only a large effect could have been seen.
