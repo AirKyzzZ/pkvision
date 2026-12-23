@@ -39,3 +39,9 @@ Predictions, for the day the owner checks: at least 90% of the real tricks on th
 Three agents linked the 24 kept tricks to rows, points hidden. **Every trick has a row in both tables, and it is the very same movement for 17 (French) and 16 (FIG).** On catalogue clips that was 2 of 91 and 1 of 86: competition tricks are much closer to the tables than catalogue moves are. No human has checked these links, and the 24 tricks come from four runs.
 
 The lists play over the video on a local page, with the starting points of either code and buttons to correct each trick. Starting points are not a score: no raise, no landing, no execution.
+
+## The fresh runs are read and sealed (2026-12-23)
+
+12 readings, none lost, 968 tool calls, none outside the readers' folder. **30 tricks kept in four runs (9, 9, 9 and 3).** All three readers saw 26 of them (87%, predicted 80%), and all who saw a trick gave the same flips and twists on 27. No trick was seen by one reader only. Agreement is not accuracy: nothing is known yet on how many are right.
+
+The kept list has the sha256 `03626043fe2ff3d79f9a421fa184a82ecf0cb3d80dfa3de348b38f451673b019`, written before the owner checks any run. On the page the list is hidden for these runs until the owner asks for it, and each mark records whether the list was visible.
