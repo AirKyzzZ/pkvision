@@ -33,3 +33,9 @@
 The same method, unchanged, on 4 of the 32 finished 2022 runs, drawn by seed 20261223 and never labelled trick by trick. The videos stop 24.5 seconds before the end, before the score. There is no truth yet: the owner will check the lists on a page, and may mark one run before seeing its list. The close-up reading of step 2 is dropped for now, since each reader already takes a close look.
 
 Predictions, for the day the owner checks: at least 90% of the real tricks on the kept list, flips right on 95%, twists on 80%. All three readers keep the same trick on 80% of the list.
+
+## The known runs linked to the two tables (2026-12-23)
+
+Three agents linked the 24 kept tricks to rows, points hidden. **Every trick has a row in both tables, and it is the very same movement for 17 (French) and 16 (FIG).** On catalogue clips that was 2 of 91 and 1 of 86: competition tricks are much closer to the tables than catalogue moves are. No human has checked these links, and the 24 tricks come from four runs.
+
+The lists play over the video on a local page, with the starting points of either code and buttons to correct each trick. Starting points are not a score: no raise, no landing, no execution.
