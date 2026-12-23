@@ -144,3 +144,20 @@ The truth of the 57 test clips was read from names by AI agents. The owner, a cu
 - With answers from the second judge, we print how often the two agree on flips and on twists, and the scores on the clips where they agree.
 - Known weakness: a proposed answer pulls a person towards it. The 15 clips with two answers are the fairer part, and we print them apart.
 - Prediction: the judge changes the truth on 5 to 12 of the 57 clips, most of them among the 15. The order of the conditions does not change, and the body is still not shown to beat the constant.
+
+### Result of the human check (23 December 2026, evening, one judge)
+
+The owner answered all 57 clips, none "cannot tell", in 23 minutes (median 4 seconds a clip). All 42 single proposals were confirmed. On the 15 clips with two counts: the name 8, the picture reader 5, neither 2. Seven counts changed (4 in flips, 4 in twists), all among the 15. Predicted: 5 to 12.
+
+| 57 clips | flips, judge | twists, judge | both, judge | flips, names | twists, names | both, names |
+|---|---|---|---|---|---|---|
+| Constant (1, 0) | 28 | 28 | 16 | 27 | 29 | 15 |
+| Body alone | 34 | 39 | 25 | 31 | 35 | 21 |
+| Marked body | 32 | 37 | 20 | 33 | 34 | 19 |
+| Pictures | 53 | 50 | 47 | 50 | 47 | 42 |
+| Pictures and body | 54 | 52 | 49 | 51 | 48 | 43 |
+| Pictures and another clip's body | 53 | 50 | 47 | 50 | 47 | 42 |
+
+Primary comparisons on twists: marked body against constant 14 to 5, p = 0.064, not shown. Pictures and body against pictures 3 to 1, p = 0.63, not shown. Pictures against constant 25 to 3, p < 0.001. Body alone against constant 17 to 6, p = 0.035, but it was not a primary comparison and is not corrected, so we claim nothing from it.
+
+On the 15 clips with two answers alone, twists right: constant 6, marked body 8, body alone 10, pictures 8, pictures and body 11, another clip's body 10. The high scores of the pictures come from the 42 clips where the judge was shown their answer and agreed.

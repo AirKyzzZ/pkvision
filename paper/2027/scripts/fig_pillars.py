@@ -1,8 +1,8 @@
-import re
+import json
 from math import sqrt
 from pathlib import Path
 
-SOURCE = Path.home() / "pkvision-work/bodyfresh/result_test.txt"
+SOURCE = Path.home() / "pkvision-work/countcheck/result.json"
 TARGET = Path(__file__).resolve().parent.parent / "figures/fig_pillars.tex"
 
 ARMS = [
@@ -13,14 +13,10 @@ ARMS = [
     ("pictures+body", "Pictures and body", "pkvBlue", "diamond"),
     ("pictures+other body", r"Another clip's\\body (control)", "pkvGrey", "open diamond"),
 ]
-LINE = re.compile(
-    r"^(.+?)\s+n (\d+) flips (\d+) \((\d+)-(\d+)%\) twists (\d+) \((\d+)-(\d+)%\) both (\d+) twisting (\d+)/28", re.M
-)
-
 ROW = 16.5
 PANEL = 55.0
 LEFTS = {"flips": 68.0, "twists": 128.0}
-COLUMNS = (("of 28", "twisting", 194.0), ("of 29", "still", 212.5), ("both", "both", 229.5))
+COLUMNS = (("both", "both", 194.0), ("flips", "name_flips", 212.5), ("twists", "name_twists", 228.5))
 LOW, HIGH = 15, 57
 TOP = 9.5
 BOTTOM = -(len(ARMS) - 1) * ROW - 9.5
@@ -35,16 +31,9 @@ def wilson(k, n, z=1.959964):
 
 def read():
     rows = {}
-    for name, *numbers in LINE.findall(SOURCE.read_text()):
-        n, f, f_low, f_high, t, t_low, t_high, both, twisting = map(int, numbers)
-        rows[name] = {"n": n, "flips": f, "twists": t, "both": both, "twisting": twisting, "still": t - twisting}
-        for k, printed in ((f, (f_low, f_high)), (t, (t_low, t_high))):
-            computed = tuple(round(100 * v) for v in wilson(k, n))
-            if computed != printed:
-                raise ValueError(f"{name}: interval {computed} differs from printed {printed}")
-    missing = [key for key, *_ in ARMS if key not in rows]
-    if missing:
-        raise ValueError(f"arms missing in {SOURCE}: {missing}")
+    for key, truth in json.loads(SOURCE.read_text()).items():
+        judge, names = truth["judge"], truth["names"]
+        rows[key] = {**judge, "name_flips": names["flips"], "name_twists": names["twists"]}
     if {row["n"] for row in rows.values()} != {HIGH}:
         raise ValueError("sample size is not 57 in every arm")
     return rows
@@ -107,7 +96,7 @@ def draw(rows):
                 f"\\node[anchor=south, inner sep=0.6pt, fill=white, font=\\scriptsize]"
                 f" at ({x(panel, k):.2f},{cy + 3.6}) {{{k}}};"
             )
-    out.append(f"\\node[anchor=south, inner sep=0pt, font=\\scriptsize] at (203,{TOP + 5}) {{Twists}};")
+    out.append(f"\\node[anchor=south, inner sep=0pt, font=\\scriptsize] at (221,{TOP + 5}) {{From names}};")
     for title, key, cx in COLUMNS:
         weight = "\\bfseries" if key == "both" else ""
         out.append(f"\\node[anchor=south, inner sep=0pt, font=\\scriptsize{weight}] at ({cx},{TOP - 3}) {{{title}}};")
@@ -121,8 +110,8 @@ def draw(rows):
     return "\n".join("  " + line for line in out)
 
 
-CAPTION = r"""\textbf{Body, pictures and both on the same 57 clips (fixed in advance).}
-  Clips with the right count, bars: 95\% intervals, dashed: the constant. Right: twists on the 28 clips with a twist and the 29 without, and both counts. No name or catalogue was given. The truth is read from names by AI agents, unchecked. \Cref{tab:testA} adds the predictions."""
+CAPTION = r"""\textbf{Body, pictures and both on the same 57 clips.}
+  Clips with the right count, against the counts checked by the judge. Bars: 95\% intervals. Dashed: the constant. ``Both'': flips and twists right. ``From names'': the same answers against the counts that AI agents read from the trick names, as planned. The readers got no name and no catalogue. \Cref{app:testA} gives the predictions."""
 
 
 def main():
