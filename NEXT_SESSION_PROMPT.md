@@ -2,7 +2,9 @@
 
 **Direction since 2026-12-16: an AI judge driven by a frontier model.** In the owner's words, PkVision is research on "a potential AI judge in Parkour": from a video of an athlete in competition, name each trick, turn the names into points, give the athlete a score. A frontier Claude model reads the video, small tools measure, the FIG table scores. Training our own recogniser is paused.
 
-**Next step (set 2026-12-21):** the body-model step. Gemini reads flips and the starting point on real footage (20 and 19 of 20 on `benchmarks/fig_tricks_v1`) but not twists, and a twist-only second pass made it worse (12 of 20 against 14, `docs/science-superpowers/probes/2026-12-21-fig-twist-pass-results.md`). So: run a body model on the Construct source videos on a rented GPU, feed its skeletons to `scripts/probe_construct_rotation.py`, and score them against Parkour Theory's own skeletons on `benchmarks/construct_v1`. The log of every experiment is `docs/paper/RESEARCH_LOG.md`; every strategy is scored by `scripts/benchmark.py`.
+**Where it stands (2026-12-22):** three readers and their median. Gemini Helium on the video, Opus 5.6 on one sheet of numbered frames per trick, and a twist count on a skeleton from the NLF body model (`scripts/probe_body_twist.py`). Twists right: 32 of 35 on `benchmarks/construct_v1` for the median, against 31 for Opus alone and 28 for Gemini. Flips: Opus 34 of 35. Page: `docs/science-superpowers/probes/2026-12-21-panel-of-three-results.md`.
+
+**Next step:** the blind test. 40 clips from 10 unlabelled FIG runs are read and the predictions are sealed (`docs/science-superpowers/questions/2026-12-22-blind-runs.md`). The owner labels them on `~/pkvision-label/blind/label.html`, then: `python scripts/score_blind_runs.py ~/pkvision-work/night/blind_predictions.json LABELS --sha256 HASH` with the hash of that page. Do not open the predictions before the labels exist. The log of every experiment is `docs/paper/RESEARCH_LOG.md`; every strategy is scored by `scripts/benchmark.py`.
 
 Start here:
 
