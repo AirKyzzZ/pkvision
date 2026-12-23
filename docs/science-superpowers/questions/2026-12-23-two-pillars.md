@@ -48,3 +48,18 @@ Counter with simulated orientation error, 30 pictures a second, error lasting 0.
 **Predictions missed.** I expected the reader to fail on more than half of the unnamed pairs: it failed on none. I expected under 50% at 45 degrees: it was 82%.
 
 **Limits.** One reading per clip, 24 clips, one drawn body with a face, a chest patch and a back line that make the twist easy to see, no blur, no background, 30 pictures a second. With 12 of 12, the 95% interval still starts at 76%. The simulated error is random and has no lasting bias or left-right swap, which real body models do have. The result shows that neither route needs a name to describe a movement. It does not show that new tricks are read from real video.
+
+## Test A, development round, 2026-12-23
+
+On the 28 development clips (27 with a rebuilt body; the last one is still running): 
+
+| Arm | Clips | Flips | Twists | Twists on twisting clips |
+|---|---|---|---|---|
+| Constant | 28 | 19 | 17 | 0 of 11 |
+| Body alone | 27 | 10 | 11 | 1 of 11 |
+| Body, flight marked by a reader | 27 | 12 | 18 | 4 of 11 |
+| Pictures alone | 28 | 26 | 17 | 2 of 11 |
+
+The reader sees flips and misses fine twists. The body measures twists better than it measures flips: it says 1.8 for two, 3.2 for three, 3.5 for four. Its flips come out short, because the trunk leans at take-off and landing and a swing on the bar is not counted. Reader or body has the twist right on 21 of 27 clips, so there is room for them to help each other.
+
+**Fixed now, before any reading or count on the 57 test clips.** Arms 2, 3 and 4 and the marking of the flight run as they did here, with no change. Fingerprints (SHA-256, first 16): counter `9d4650c984df7a2c`, body path `6cbcdada8a28513c`, geometry `d328460f0f39d0da`, reader prompts `f6c5b0734a05ea9b`. Arm 5 is still being tuned on the development clips and will be fixed by its own commit.
