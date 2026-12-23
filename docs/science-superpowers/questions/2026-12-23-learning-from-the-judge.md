@@ -196,3 +196,5 @@ Taking the new links box with the earlier movement and diversity boxes, the mean
 **Predictions.** Recall 86%, same name on 78%, French five best 1.0 point off or less and closer than the mean of the judge's four totals, composition 0.40 a box against 0.50 for the judge's average on the 12 earlier runs.
 
 **The four new runs are read and sealed.** sha256 of the raw output: a644bd3030fb6e150848190f525b7541320b70869fb6acf45b7121025bf30833. This time the end message did not show the list. sha256 of the marked examples for composition: 3cf1841bd6d7f691a982e3248c170cade82b6932230abc7e600c85876d65e530.
+
+**The composition marks of the four new runs are sealed too.** sha256: 9622a60a6cdf6ff87a70452a43e11acdb57a2f24f1b86062714e55edfcf16f93. The judge had begun to mark by then; the marks were not opened.
