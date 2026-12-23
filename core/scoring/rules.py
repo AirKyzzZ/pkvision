@@ -95,9 +95,23 @@ def difficulty(rules: dict, run: dict, level: str | None) -> dict:
     return max(sheets, key=lambda sheet: sheet["total"])
 
 
+def voided_tricks(rules: dict, run: dict) -> set[int]:
+    rule, voided, lost = rules["difficulty"], set(), {}
+    for event in run.get("events", []):
+        if "trick" not in event or event.get("chosen"):
+            continue
+        if event["kind"] in rule["voided_by"]:
+            voided.add(event["trick"])
+        entry = rules["events"].get(event["kind"])
+        if entry and entry["box"] == "safety":
+            lost[event["trick"]] = lost.get(event["trick"], 0) + cost(entry, event)
+    limit = rule.get("voided_above_safety")
+    return voided if limit is None else voided | {trick for trick, points in lost.items() if round(points, 2) > limit}
+
+
 def best_tricks(rules: dict, run: dict, level: str | None) -> dict:
     rule, limits = rules["difficulty"], rules["levels"][level] if level else {}
-    voided = {event["trick"] for event in run.get("events", []) if event["kind"] in rule["voided_by"] and "trick" in event and not event.get("chosen")}
+    voided = voided_tricks(rules, run)
     valued, dropped, warnings = [], [], []
     for index, trick in enumerate(run["tricks"]):
         if trick.get("part_of_combo"):

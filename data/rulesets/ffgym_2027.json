@@ -18,7 +18,8 @@
   "max_per_category": null,
   "combo": "one_trick_or_split",
   "repeat": "one_variation",
-  "voided_by": []
+  "voided_by": [],
+  "voided_above_safety": 5
  },
  "composition": {
   "max_each": 3,
@@ -231,7 +232,7 @@
   {"name": "Back handspring", "value": 2.6, "aliases": [ "Flip arrière" ], "direction": "backward"},
   {"name": "Coin drop", "value": 2.7},
   {"name": "Wall flip", "value": 2.7, "direction": "backward"},
-  {"name": "Cheat gainer", "value": 2.8, "direction": "backward"},
+  {"name": "Cheat gainer", "value": 2.8, "direction": "backward", "aliases": ["Nike cheat gainer"]},
   {"name": "Reverse wall spin", "value": 2.8},
   {"name": "Aerial", "value": 2.9, "direction": "side"},
   {"name": "Back flip", "value": 3.0, "direction": "backward"},

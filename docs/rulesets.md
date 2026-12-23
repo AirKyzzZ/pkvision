@@ -9,7 +9,8 @@ One description of a run goes in, and each mode turns it into its own score shee
 | Execution | 45: safety 30, landings 2.5, flow 10, flow quality 2.5 | 15: safety 6, landings 3, flow 5, flow quality 1 |
 | Repeated trick | counts once more with a clear variation, once per run | never counts |
 | Two linked tricks | one raised trick, or two, whichever is better for the athlete | two tricks, the second one raised by the judge |
-| Heavy fall | costs points, the trick still counts | costs points, the trick does not count |
+| Heavy fall | costs 5 points, the trick still counts | costs points, the trick does not count |
+| Crash without the feet first | the trick does not count | the trick does not count |
 | After 45 s | nothing is judged | only execution is judged |
 | Slow to start | -2 after 30 s, out after 120 s | out after 30 s |
 
@@ -27,7 +28,7 @@ Tricks missing from the table and events a code has no rule for are listed on th
 
 - Hands down and both knees have no line in the French code. Hands that save a landing are read as an imbalance of 0.1 to 0.5, from the amounts one trained judge gave on ten landings. Both knees are read as a fall after the feet (3). The file marks such readings with `reading`.
 - A roll, a macaco or hands used to turn are part of the movement when the athlete chose them. The event is sent with `chosen: true` and costs nothing.
-- The French code does not say that a fallen trick loses its difficulty, so it keeps it.
+- The French code does not print when a fallen trick loses its difficulty. A national judge we asked does not count a trick that costs more than 5 safety points. So a heavy fall after the feet (5) keeps the trick, and a landing without the feet first (30) loses it. The limit is `voided_above_safety` in the file.
 - A trick above the level's limit gives a warning, not a deduction: the French code forbids it without naming a cost.
 - Final score is taken as difficulty plus composition plus execution minus time penalties.
 - The French grid has yellow cells that its colour key does not explain. They carry no direction.

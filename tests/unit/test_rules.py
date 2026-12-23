@@ -67,6 +67,17 @@ def test_heavy_fall_voids_the_trick_at_fig_only():
     assert (fig["difficulty"]["total"], fig["execution"]["boxes"]["safety"]) == (0, 2)
 
 
+@pytest.mark.parametrize("events, total", [
+    ([{"kind": "no_feet_first"}], 0),
+    ([{"kind": "fall_lying"}], 6.3),
+    ([{"kind": "fall_lying"}, {"kind": "imbalance"}], 0),
+    ([{"kind": "no_feet_first", "chosen": True}], 6.3),
+])
+def test_french_trick_is_lost_above_five_safety_points(events, total):
+    done = run(tricks=tricks("Double Cork"), events=[event | {"trick": 0, "at_s": 3} for event in events])
+    assert score_run(done, FRENCH)["difficulty"]["total"] == total
+
+
 def test_landing_without_the_feet_empties_the_safety_box():
     done = run(events=[{"kind": "no_feet_first", "at_s": 3}, {"kind": "slip", "at_s": 5}])
     assert score_run(done, FRENCH)["execution"]["boxes"]["safety"] == 0

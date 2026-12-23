@@ -219,3 +219,11 @@ Taking the new links box with the earlier movement and diversity boxes, the mean
 - **Composition.** The movement box is the weak one: 0.75 against 0.50 for the average. Links 0.38 against 0.25, diversity 0.25 against 0.50. The gain seen on the 12 development runs does not hold.
 - **FIG.** Table values only, against the 2022 panel: 2.38 for the reader and for the judge's names, constant 2.25. On all 16 runs 2.29, 2.33 and 2.37.
 - **Raises.** The judge raised 3 of 33 tricks, by 0.2, 0.3 and 0.2, all for body shape.
+
+**Answers of the judge on t1 to t4 (24 December, after the results).**
+
+- A trick that loses more than 5 points in safety does not count. The double back of t2 ended on the neck without the feet first, which costs 30 points in the French code. So it gives nothing, as in the main figures above, and 1.42 and 1.04 stand. The French mode of the scorer now applies this limit. A heavy fall after the feet costs exactly 5 and keeps the trick.
+- The trick of t3 at 49 s is a Nike cheat gainer, a cheat gainer where the athlete grabs the heel. The reader's loser side flip is wrong. The reader of the variations had seen the hand on the foot.
+- The judge now thinks the two marks of 2 for movement (t2 and t3) were too high. This was said after seeing the reader's marks, so the marks stay as they were given and the composition result does not change. It does show that one judge's marks move. How much the judge agrees with their own earlier marks is not measured, and no reader can be shown to do better than that.
+
+The word page now has the Nike cheat gainer, the inward side flip from a ladder and the failed double. The version used on t1 to t4 is kept.
