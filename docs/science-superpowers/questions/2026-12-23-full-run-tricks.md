@@ -47,3 +47,24 @@ The lists play over the video on a local page, with the starting points of eithe
 The kept list has the sha256 `03626043fe2ff3d79f9a421fa184a82ecf0cb3d80dfa3de348b38f451673b019`, written before the owner checks any run. On the page the list is hidden for these runs until the owner asks for it, and each mark records whether the list was visible.
 
 **Links of the fresh runs.** Of the 30 tricks, 22 are exactly a French row and 23 a FIG row; 6 and 6 have a closest simpler row, 2 and 1 have none the agents agree on. The best tricks of one run in the French list include a move read with low confidence, so the totals on the page are only as good as the list.
+
+## The owner checked all eight runs (2026-12-23)
+
+| | Fresh runs (30 tricks) | Known runs (24) |
+|---|---|---|
+| Real tricks, none invented | 30 | 24 |
+| Flips right | 30 | 24 |
+| **Twists right** | **28 (93%, 79 to 98%)** | 22 |
+| **Name accepted as written** | **21 (70%, 52 to 83%)** | 16 |
+
+- **Missed:** one wall spin on the fresh runs. The owner also marked two cartwheels, a coffee grinder, a wall roll and a helicoptero, which the readers were told to leave out. A judge wants them listed too.
+- **The list was visible.** The owner opened it before marking anything on every run, so missed tricks may be undercounted and agreement flattered. Flips and twists were shown beside each name. A name marked wrong with no word on the counts is taken as right on the counts.
+- **Most wrong names are vocabulary, not vision.** "Webster half" is "A-twist" for the owner, and A-twist is a row of both tables. A flip from one foot is "swing" for the owner; in the tables "Swing" rows are bar moves. This changes the points and needs the owner's answer.
+- **The readers know when they may be wrong on twists.** With high confidence, 29 of 29 twist counts are right. The three readers differ on 5 of the 54 tricks, and 3 of the 4 twist errors are among those 5.
+- **Predictions:** 90% found, 95% flips, 80% twists. All were passed, with the limits above.
+
+## Second method, fixed before it runs
+
+Changes, all taken from these corrections: the names of both tables are given to the readers, without points; a short word list from the owner's corrections; floor moves in a list apart; the readers name the row themselves; and when the readers differ on the counts, or fewer than three saw the trick, a fourth agent looks again at every frame of the flight and settles it.
+
+It is tuned on the 4 fresh runs and known run 3, which are now development. If it gets more names and no fewer counts than the first method there, it is frozen and read on 4 other runs, never seen. Predictions on the five runs: 90% of names by table row, all counts but one right.
