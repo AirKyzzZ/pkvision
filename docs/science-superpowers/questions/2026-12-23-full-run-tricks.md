@@ -13,3 +13,23 @@
 **Measures.** A labelled trick is found when the middle of one window lies inside the other. Then flips and twists within 0.25, both right, out of all 20: a trick not found counts as wrong. Beside it, the same tricks read from hand-cut clips: 20 flips and 17 twists.
 
 **Predictions.** One agent finds 17 of 20, two of three find 18, any of three 19. On the kept list: 17 flips and 13 twists right of 20, 12 with both.
+
+## Results of step 1 (2026-12-23)
+
+| | Found, of 20 | Flips | Twists | Both | Tricks listed |
+|---|---|---|---|---|---|
+| Three readers, each alone | 20, 20, 20 | 20, 20, 20 | 19, 18, 18 | 19, 18, 18 | 24, 24, 28 |
+| **Two of three agree** | **20** (84 to 100%) | **20** | **18** (70 to 97%) | **18** | 24 |
+
+- **Nothing is lost by giving the whole video.** From hand-cut clips one reading got 20 flips and 17 twists. Predicted: 18 found, 17 flips, 13 twists.
+- **The two errors:** a triple full read as a double, with medium confidence, and a side flip over a rail read with one twist, with low confidence.
+- **Three kept tricks carry no label:** two flips and a wall spin, seen by all three readers.
+- **Names often use other words than the judge's.** "A twist" is read as "webster half" three times, "cartwheel flip" as "back handspring step-out". Which is right is for the judge.
+- **Limits.** 20 tricks from four runs, used many times before, and the counting rule in the prompt follows the owner's cork convention. This is development, not proof.
+- **Audit:** 915 tool calls by 12 agents, none outside their folder.
+
+## Fresh runs, fixed before they are read
+
+The same method, unchanged, on 4 of the 32 finished 2022 runs, drawn by seed 20261223 and never labelled trick by trick. The videos stop 24.5 seconds before the end, before the score. There is no truth yet: the owner will check the lists on a page, and may mark one run before seeing its list. The close-up reading of step 2 is dropped for now, since each reader already takes a close look.
+
+Predictions, for the day the owner checks: at least 90% of the real tricks on the kept list, flips right on 95%, twists on 80%. All three readers keep the same trick on 80% of the list.
