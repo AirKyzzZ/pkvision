@@ -241,3 +241,5 @@ The word page now has the Nike cheat gainer, the inward side flip from a ladder 
 **Measures.** Crashed tricks of the judge that the reader marks as crashed, and good tricks that it marks as crashed. Then recall, names and the French five best as before, with and without the crash rule.
 
 **Predictions.** Recall 85%, names 80%. The reader finds at least three quarters of the crashed tricks and wrongly voids at most one trick. The French total is 1.5 points off or less with the crash rule, and closer than without it. Four runs hold few crashes, so this can show a failure but not a firm rate.
+
+**The four crash runs are read and sealed.** sha256 of the raw output: 4dafbdc1b4e66eb393118554393e8b1c46c1c26ed2ee5c0521b921e5f4dadd73.
