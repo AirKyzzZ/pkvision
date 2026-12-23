@@ -15,3 +15,32 @@
 **A leak, found before scoring.** The tool that starts the readers also passed them the owner's last message, which said that there is no touchdown raiz in "the test run" (the owner's own run, not one of these eight), and gave the path of the file with the owner's 57 counts. No reader reported opening that file, and several wrote that they did not. The file is about other clips. The message can have moved one kind of name: all three readers of run j1 mention it for its last trick, which the list calls a raiz. That trick is scored with the others and the score is also printed without it.
 
 **How the judge marks.** One trick at a time, looped, with name, flips and twists shown. "Right" means all three are right. For "wrong" the judge gives the name and both counts, so a wrong name no longer hides a wrong count. "Not a trick" and "cannot tell" are also possible. The confidence of the reader is not shown. Tricks marked "cannot tell" leave the score and their number is printed. A missed trick is counted only on runs that the judge says were watched whole.
+
+### Result of batch 1 (23 December 2026, evening, one judge)
+
+57 tricks listed, 41 marked right, 15 wrong, none "not a trick", 1 "cannot tell" (left out).
+
+| | right | share | 95% interval | predicted |
+|---|---|---|---|---|
+| Real tricks | 56 of 56 | 100% | 94 to 100 | 97% |
+| Flips | 56 of 56 | 100% | 94 to 100 | 97% |
+| Twists | 52 of 56 | 93% | 83 to 97 | 94% |
+| Names | 41 of 56 | 73% | 60 to 83 | 78% |
+| Names at high confidence | 29 of 36 | 81% | 65 to 90 | 88% |
+| Names at medium confidence | 12 of 20 | 60% | 39 to 78 | |
+
+Without the last trick of j1, which the leaked message could touch: names 41 of 55 (75%). The judge calls it a butterfly, as one of the three readers did.
+
+**Where the names fail.** A-twist was right on 1 of 5: two were side flips and two were back fulls. Seven of the 15 wrong names were some kind of side flip, called front flip, A-twist, wall gainer or plain side flip. On 9 of the 15 the readers had agreed, so agreement does not protect against this.
+
+**Missed tricks.** The judge added one, a bar 360 regrab in j2. Every run was marked "watched whole", but the times of the saves leave too little time for a full second viewing of every run (25 seconds for the 60 seconds of j6), and the list was in view. We do not report a recall.
+
+**Used from now on.** The page of words now has rules for side flip against A-twist, back full and front flip, and for palm flips, gainers, kroc and butterfly. Batch 1 is development from here. The test of the new page is batch 2.
+
+## Second question: can the reader see the variations that change the value?
+
+**Why.** The table gives the value of the basic form. Both codes ask the judge to raise it for shape, take-off and landing place, height, distance, twist timing, extras and links, and to lower it for faults. No code gives the amount of a raise.
+
+**First pass, development, on batch 1.** One reader per run gets the judge's names and describes each trick with one list of fields from the two codes. The judge then corrects the fields that matter and says whether the trick is worth more than its row, and by how much. There is no bar yet: the aim is to find which fields can be read and which ones the judge uses.
+
+**Predictions.** Share of tricks where the judge keeps the reader's answer: shape 80%, take-off place 95%, landing place 90%, higher or lower 90%, twist timing 60%, link before or after 85%.

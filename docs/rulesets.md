@@ -17,7 +17,7 @@ The French mode is for the Fédérale and Performance levels. Elite uses an adap
 
 ## What the scorer needs to be told
 
-- **Tricks:** name, start time, and `adjust`, the points a judge adds or takes off for take-off, landing surface, distance, body shape and links. Neither code gives amounts for these.
+- **Tricks:** name, start time, and `adjust`, the points a judge adds or takes off for take-off, landing surface, distance, body shape and links. Both codes list what raises a trick, and neither gives amounts for the raises. FIG gives one amount for a cut: 0.3 to 0.5 for a flip that should stay on its axis and tilts without intent. The French code says to find the raised value by comparing with other tricks of the grid.
 - **Events:** what went wrong and when, in neutral words (`imbalance`, `one_knee`, `stop`...), with a size from 1.
 - **Overall ratings:** landings, flow and, in France, the three composition boxes.
 
