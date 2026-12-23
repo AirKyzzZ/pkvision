@@ -149,3 +149,13 @@ So the list on screen did not raise the names: 80% without it, 73% with it, on d
 **Bar.** For each box, the mean of the judge's marks on the 11 other runs: 29 of 36 within half a point, mean error 0.50. This is much harder to beat than always 1.5.
 
 **Prediction.** Mean error 0.45 and 30 of 36 within half a point. These runs are now for development: a gain here must be confirmed on runs not yet marked.
+
+**Result: the examples fix the scale, not yet the ranking of runs.** 29 of 36 boxes within half a point, the same as the bar (predicted 30). 13 boxes are exact against 7. Mean error 0.43 against 0.50 (predicted 0.45), down from 1.00 with the text alone. On the total out of 9 the error is 1.21 against 1.33, closer on 6 runs and further on 5: no gain is shown.
+
+| box | with examples | mean of the other runs |
+|---|---|---|
+| movement | 0.42 | 0.54 |
+| connections | 0.54 | 0.38 |
+| diversity | 0.33 | 0.58 |
+
+Links are the weak box: the reader is worse than the mean there. The accounts list 3 to 6 links on runs where the judge gives 0. On s3 the judge gives 1.5 for links and the reader 0. What the judge counts as a link is the next thing to ask.
