@@ -133,3 +133,19 @@ So the list on screen did not raise the names: 80% without it, 73% with it, on d
 **FIG difficulty against the 2022 panel, table values only.** On the 12 runs the reader is 2.26 points off and the judge's own names are 2.31 off, against 2.40 for a constant. Better reading would not close this gap: the 2026 table without raises does not give the scores of a 2022 panel. The 1.31 on batch 1 did not hold.
 
 **Composition fails.** The reader is within half a point on 12 of 36 boxes (predicted 65%), against 15 for always 1.5 and 26 for always 0.5, a value picked afterwards. It is 0.92 too generous on average, most of all on links and diversity. The two readers agree with each other and not with the judge, so more readers will not help. The words of the code are not enough: the reader needs runs already marked by a judge.
+
+**Answers of the judge after the results.**
+- "Wall tunnel" is the "Tunnel side flip" row (3.4). With it, the French total on the four blind runs is 0.65 points off instead of 0.58, constant 3.95. This is the number we now use. v1 gives 0.60 and v2 0.50.
+- "Inward side" means the trick without a wall entry, probably with the same points. The reader's "wall inward side flip" has the wrong entry, so names stay at 24 of 30.
+- The judge does not write down every small move and finds the reader's entries for them right. The three extra entries are thus real moves, not inventions; the judge said this of the small moves in general, after seeing the count. Precision against the judge's own list stays at 30 of 33.
+- A tucked back and a layout back are one trick, a back flip. The layout earns a small raise on the 3 points. The regulations print the opposite example, so `docs/rulesets.md` gives both. The reader never sends a body shape as a second trick, so no score changes.
+
+## Fifth question: do marked examples teach the reader the composition score?
+
+**Why.** From the text of the code alone the reader was 0.92 too generous a box.
+
+**Plan.** The 12 marked runs in four groups of three. Two readers per group get the written accounts of the nine other runs with the judge's marks, and the accounts of the three runs without marks. Text only, no pictures. The two marks are averaged and rounded to a half point. sha256 of the four texts: fb908593df74e64e4a05765bf3d78d8cb728bbd32d4e18c44b943ed637404ff8.
+
+**Bar.** For each box, the mean of the judge's marks on the 11 other runs: 29 of 36 within half a point, mean error 0.50. This is much harder to beat than always 1.5.
+
+**Prediction.** Mean error 0.45 and 30 of 36 within half a point. These runs are now for development: a gain here must be confirmed on runs not yet marked.
