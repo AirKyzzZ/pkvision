@@ -2,11 +2,19 @@
 
 **Direction since 2026-12-16: an AI judge driven by a frontier model.** In the owner's words, PkVision is research on "a potential AI judge in Parkour": from a video of an athlete in competition, name each trick, turn the names into points, give the athlete a score. A frontier Claude model reads the video, small tools measure, the FIG table scores. Training our own recogniser is paused.
 
-**Where it stands (2026-12-22):** three readers and their median. Gemini Helium on the video, Opus 5.6 on one sheet of numbered frames per trick, and a twist count on a skeleton from the NLF body model (`scripts/probe_body_twist.py`). Twists right: 32 of 35 on `benchmarks/construct_v1` for the median, against 31 for Opus alone and 28 for Gemini. Flips: Opus 34 of 35. Page: `docs/science-superpowers/probes/2026-12-21-panel-of-three-results.md`.
+**Where it stands (2026-12-23):** Opus 5.6 reads numbered frames, and nothing is trained. All pages are in `docs/science-superpowers/questions/`.
 
-**Next step:** the blind test. 40 clips from 10 unlabelled FIG runs are read and the predictions are sealed (`docs/science-superpowers/questions/2026-12-22-blind-runs.md`). The owner labels them on `~/pkvision-label/blind/label.html`, then: `python scripts/score_blind_runs.py ~/pkvision-work/night/blind_predictions_votes.json LABELS --sha256 HASH` with the hash of `docs/science-superpowers/questions/2026-12-22-opus-votes.md`, which adds the median of three Opus readings (50 of 55 twists on the seen clips, the same as the panel). Do not open the predictions before the labels exist. The log of every experiment is `docs/paper/RESEARCH_LOG.md`; every strategy is scored by `scripts/benchmark.py`.
+- Names on 142 fresh clips: 97 exact (68%), test passed (`2026-12-22-names-on-fresh-clips.md`).
+- Difficulty of 22 whole runs: order 0.86, raw points worse than a constant, test failed (`2026-12-22-run-difficulty.md`).
+- Points: the right name gives the starting points, right counts do not (`2026-12-23-name-to-points.md`, `2026-12-23-counts-to-points.md`).
+- Landings: not better than always "clean" (`2026-12-22-landing-sheet.md`). "Did not finish" is not a fall label (`2026-12-23-failed-runs.md`).
+- Two judging codes, FFGym 2027 and FIG 2026, scored by `core/scoring/rules.py` (`docs/rulesets.md`).
 
-Start here:
+**Paper:** third draft in `docs/paper/draft-2026-12-23.md`, open points at its end. `paper/` still holds the old text.
+
+**Next step:** the owner's blind labels, any number of the 40 clips, then `scripts/score_blind_runs.py` with the hashes in `2026-12-22-blind-runs.md` and `2026-12-22-opus-votes.md`. Never open the sealed readings before. After that: a second judge, footage with known falls, and a run test with the venue screen covered.
+
+Older pages:
 
 - `docs/science-superpowers/probes/2026-12-14-claude-names-the-trick-results.md`: first naming run, the exact name on 3 clips of 12.
 - `docs/science-superpowers/probes/2026-12-15-trick-namer-round-two-results.md`: three reading methods set against each other. None beats the control; flips are right on 9 clips of 10 against the owner's counts, twists on 6 or 7, the site's exact name on 2 or 3 of 12.
