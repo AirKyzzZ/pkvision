@@ -32,4 +32,7 @@ Tricks missing from the table and events a code has no rule for are listed on th
 - Final score is taken as difficulty plus composition plus execution minus time penalties.
 - The French grid has yellow cells that its colour key does not explain. They carry no direction.
 
+- **Grid of the season:** the 2026 grid took one point off for a flip off its axis. The 2027 grid no longer has that line, and the 2026-2027 regulations leave the amount to the judge, so the French mode has no fixed cut.
+- **What counts as a variation:** the regulations count a tucked back and a layout back as two tricks, once per run. Judges may read this more strictly.
+
 Sources: FFGym, Règlement technique Parkour 2026-2027 and Grille de difficulté 2027; FIG, Code of Points 2025-2028 and Table of Tricks 2026.

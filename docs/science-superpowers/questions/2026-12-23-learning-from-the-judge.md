@@ -88,3 +88,15 @@ It is compared with "always the table value" on the tricks of batch 2 that have 
 **Predictions.** Recall 88%, precision 90%, flips 95%, twists 90%, names 65%, lower than with the list on screen.
 
 **Use.** These four runs are not used to change the pages of words before they are scored.
+
+**Change before any answer (23 December, late).** The owner chose the order of work: difficulty in both codes and the French composition first, execution later. The answer files held nothing for batch 2 or for the four runs when this was written. So on the four runs the judge gives, for each trick, the name, flips, twists, points added or taken off and the reasons, then the composition. Landing quality and the rest of the execution sheet are gone. Batch 2 gets the three composition boxes at the end of each run.
+
+## Fourth question: how close is the difficulty score of a whole run?
+
+**French code, the four blind runs.** Five best tricks plus raises, from the reader's list and from the judge's marks, both through the same scorer. Prediction: mean error 1.5 points or less over the five tricks, and smaller than giving every run the mean of the judge's four scores.
+
+**Two rules for raises, fixed before batch 2 is marked.** v1 is the draft above. v2 uses the sizes given to judges in training: more for a rail or a narrow ledge, for a hard take-off, for a held body shape and for a hard link, less for tilt and missing twist. sha256 of the file with both rules: f69dba0c6d9f8ca869a4b205ac02943d03785bdb55cd3c1d6c4df87994f13620. On batch 1 (51 tricks, used to build v1) the mean error is 0.051 for never raising, 0.039 for v1 and 0.059 for v2. Neither rule was changed after that. Prediction on batch 2: v1 stays ahead of v2, and neither beats never raising by more than 0.03.
+
+**FIG code.** No judge is needed there: the official panel scores exist. A first look at the 8 runs of batch 1, with the names corrected by the judge and no raise at all: the three best tricks are 1.31 points from the panel on average, against 2.44 for a constant. The widest gap (4.5) is a run with tricks missing from our table. This is exploratory, on 8 runs from 2022 scored with the 2026 table.
+
+**Composition.** Two readers give the three boxes on batch 2 and on the four blind runs, from the pictures and the text of the French code, each with three runs side by side. Their marks are averaged and rounded to a half point. Prediction: within half a point of the judge on 65% of the 36 boxes, against 60% for always answering 1.5. sha256 of the text they get: bbf990ef1554281d9442d55112956a60bcf2a8181d44df9f58223ad8161df603.
