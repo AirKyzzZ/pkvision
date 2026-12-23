@@ -114,3 +114,5 @@ The owner judged all 24 tricks of the four runs.
 - **Confidence:** 12 of 14 names right at high, 5 of 8 at medium, 1 of 2 at low. The wrong count was at medium. Over the 12 runs, no twist count given with high confidence was wrong: 43 of 43, first method on eight runs and second on four.
 - **A display fault of mine:** the page cut the name "cartwheel (round-off) triple full" to "cartwheel". The owner's correction names another entry, so it stays wrong.
 - As before, a wrong name with no word on the counts is taken as right on the counts, and the owner saw the counts.
+
+**When the fourth reader is called (as run).** When the counts differ, when fewer than three readers saw the trick, or when the three readers give three different French rows.

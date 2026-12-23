@@ -1,0 +1,41 @@
+\section{Related work}
+\label{sec:related}
+
+\textbf{Judging systems in use.} The best-known system is Fujitsu's Judging Support System for artistic gymnastics~\cite{fujitsu2023jss}. Two peer-reviewed papers from 2026 test one angle on 27 leaps~\cite{ishikawa2026jssvicon} and one beam element on 46 borderline trials, where the five judges all agreed on only 18~\cite{ishikawa2026switchleap}.
+% related_judging.md
+We found no independent test of its element names or difficulty scores on full routines.
+% related_judging.md
+
+\textbf{Human agreement.} The spread between judges is the natural yardstick for a machine~\cite{heiniger2021judging}. In Olympic breaking, the mean reliability of a single judge within a battle was 0.174~\cite{braeunig2025breaking}. Three raters of a fixed parkour course reached a Krippendorff alpha of 0.910 to 0.916~\cite{dvorak2018parkour}.
+% related_judging.md
+
+\textbf{General models as judges.} With a basic prompt, rank correlation with judges lies between 0.06 and 0.26 on diving, depending on the model~\cite{monteefreitas2026aqa}.
+% related_judging.md
+On data sets seen in training, a wider comparison gives 0.607 for a small tuned model and 0.465 for the best general model. On unseen data sets the tuned model falls to 0.244, and the best general model gets 0.315~\cite{zheng2026xaqa}.
+% related_judging.md
+Open models alone stay below 0.32 on diving~\cite{velesaca2026diving}.
+% related_judging.md
+
+\textbf{Counting and rotation.} Questions about the direction of a rotation were near chance in 2024~\cite{shangguan2024tomato}. Counting body movements was still at 28 to 29\% for two large models in 2026, where chance is 25\%~\cite{gera2026humanmovevqa}.
+% related_vlm.md
+The best frontier model counts push-ups exactly on 42.1\% of clips~\cite{li2026pushupbench}.
+% related_vlm.md
+In diving, special-purpose systems reach 97.31\% on somersaults and 93.27\% on twists~\cite{okamoto2024nsaqa}, and almost the same with an earlier trained network~\cite{parmar2019mtlaqa}.
+% related_judging.md
+We found no paper that measures a frontier model on counting flips and twists. That is a search result, not proof.
+% related_vlm.md
+
+\textbf{Naming, then looking up the value.} This idea is not new. A Fujitsu patent with a 2019 priority date describes it~\cite{fujitsupatent2019}.
+% related_judging.md
+The closest paper, ``Spot, Spell, Score''~\cite{hu2026spotspellscore}, names figure skating elements among 205 names, with 63.7\% exact on segments cut by hand.
+% related_judging.md, related_vlm.md
+Its correlation with the official technical score is 0.83 on free programs and 0.81 on short ones.
+% related_judging.md
+It is trained on labelled skating, and its score scale differs from ours. Other work scores from known elements~\cite{rai2025rubric}, tests fine element names with trained networks~\cite{shao2020finegym} or with multimodal models~\cite{gao2025fsbench}, or adds a sports knowledge graph to a general model~\cite{chen2025finequest}.
+
+\textbf{Parkour and tricking.} VideoNet has a parkour domain with 40 actions and 200 clips; over all its domains, Gemini 3.1 Pro reaches 69.9\% on multiple choice~\cite{videonet2026}.
+% paper_plan.md
+We ask for one name among 2,103, and then for points. In tricking, one system finds highlights but does not name the tricks~\cite{rodrigo2023tricking}. We found no published system that turns parkour video into judging points, but our search was limited.
+% related_judging.md, related_vlm.md
+
+\textbf{Prompting.} Numbers written on frames help models locate moments~\cite{wu2025numberit,lee2026vikey}. Voting over repeated answers helps on text problems~\cite{wang2023selfconsistency}, but agreement is weak evidence of being right~\cite{ding2026agree}.

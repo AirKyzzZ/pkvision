@@ -1,0 +1,20 @@
+\begin{figure}[t]
+\centering
+\definecolor{pkblue}{HTML}{257DE0}
+\definecolor{pkorange}{HTML}{F47230}
+\definecolor{pkink}{HTML}{191919}
+\definecolor{pkmuted}{HTML}{666666}
+\definecolor{pkgrid}{HTML}{E3E3E3}
+\begin{tikzpicture}
+\begin{axis}[axis line style={draw=pkmuted!60}, tick style={draw=none}, axis lines*=left, grid style={pkgrid, line width=0.4pt}, label style={font=\footnotesize, text=pkink}, tick label style={font=\footnotesize, text=pkmuted}, width=0.92\columnwidth, height=0.80\columnwidth, xmin=0, xmax=15, ymin=0, ymax=15.6, xmajorgrids, ymajorgrids, xtick={0,5,10,15}, ytick={0,5,10,15}, xlabel={Difficulty given by the panel}, ylabel={Difficulty given by the model}, legend style={draw=none, fill=white, font=\footnotesize, text=pkink, at={(0.98,0.03)}, anchor=south east}, legend cell align=left]
+\addplot[only marks, mark=*, mark size=2.4pt, mark options={fill=pkblue, draw=white, line width=0.5pt}] coordinates {(4.0,8.0) (4.0,8.5) (4.0,10.0) (4.5,9.0) (4.5,10.0) (5.0,10.0) (5.0,10.5) (6.5,9.5) (7.0,10.5) (7.0,12.5) (8.5,11.0) (9.0,12.5) (9.5,13.5) (10.0,11.5) (10.0,11.5) (10.0,12.0) (10.5,12.0) (10.5,13.0) (11.0,11.5) (11.5,13.0) (11.5,13.5) (11.5,14.0)};
+\addlegendentry{Raw score}
+\addplot[only marks, mark=triangle*, mark size=2.9pt, mark options={fill=pkorange, draw=white, line width=0.5pt}] coordinates {(4.0,2.31) (4.0,3.26) (4.0,6.10) (4.5,4.21) (4.5,6.10) (5.0,6.10) (5.0,7.05) (6.5,5.15) (7.0,7.05) (7.0,10.83) (8.5,7.99) (9.0,10.83) (9.5,12.73) (10.0,8.94) (10.0,8.94) (10.0,9.89) (10.5,9.89) (10.5,11.78) (11.0,8.94) (11.5,11.78) (11.5,12.73) (11.5,13.68)};
+\addlegendentry{After the line fitted on dev runs}
+\draw[pkmuted, line width=0.7pt] (axis cs:0,0) -- (axis cs:15,15);
+\node[font=\scriptsize, text=pkmuted, anchor=south, rotate=41] at (axis cs:2.2,2.3) {same score};
+\end{axis}
+\end{tikzpicture}
+\caption{Difficulty of the 22 test runs, model against panel. The raw score keeps the order (Spearman 0.86) but is 3.30 points too high on average. The line was fitted on ten other runs of the same event, which a new competition would not have.}
+\label{fig:runs}
+\end{figure}

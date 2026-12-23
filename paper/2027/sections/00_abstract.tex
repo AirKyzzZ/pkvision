@@ -1,0 +1,17 @@
+\begin{abstract}
+Parkour judges name each trick, give it a value, and take points off for faults. We test how much of this a general vision-language model, Claude Opus 5.6, can do from numbered video frames, with no parkour training by us. Two confirmatory tests were fixed in advance. \textbf{Names: passed.} On 142 catalogue clips new to our project, a chain of five readings gives the exact name, out of 2,103, on 97 (68\%, 95\% interval 60 to 75\%); a single reading gives 79 (56\%).
+% names-on-fresh-clips.md
+The model may have met these clips in training. \textbf{Difficulty points on whole runs: failed.} On 22 finished runs from one 2022 event, the raw score is 3.30 points off on average, against 2.55 for a constant answer.
+% run-difficulty.md
+Its order is close to the panel's (Spearman 0.86, 0.62 to 0.95), but the results are public, and a venue screen with names and other athletes' totals was readable in 18 runs.
+% run-difficulty.md
+In exploratory work, with table links that no human has checked, a wrong name gets the right starting points about four times in ten,
+% name-to-points.md
+while the true flips and twists alone give them on 3 of 40 clips.
+% counts-to-points.md
+From four full videos, a frozen method listed 24 tricks. The judge accepted all as real and 18 names (75\%, 55 to 88\%), but saw the list first: missed tricks are not measured.
+% full-run-tricks.md
+On 20 development tricks, landing words were not shown to beat always saying ``clean'' (15 against 12, $p = 0.45$).
+% landing-sheet.md
+Naming and ranking are not yet scoring.
+\end{abstract}

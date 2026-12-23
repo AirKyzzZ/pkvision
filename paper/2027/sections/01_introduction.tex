@@ -1,0 +1,17 @@
+\section{Introduction}
+\label{sec:intro}
+
+Freestyle parkour is a judged sport. An athlete makes a short run on a course of walls, bars and boxes. Judges give a difficulty score (D) and an execution score (E), following a code of points. We use the code of the F\'ed\'eration Internationale de Gymnastique (FIG)~\cite{fig2025codepoints} and that of the F\'ed\'eration Fran\c{c}aise de Gymnastique (FFGym)~\cite{ffgym2026reglement}.
+
+Automatic help is hard. Tricks are fast, named moves are many, labelled video is rare, and the codes leave much to the judge. General vision-language models can look at frames, read a catalogue and fill in a score sheet. But earlier work shows that such models are weak at counting body movements and at grading execution~\cite{gera2026humanmovevqa,monteefreitas2026aqa}. We ask six questions.
+
+\begin{itemize}
+\item \textbf{Q1, names.} How often does the model give the exact catalogue name of a move, on clips new to the project?
+\item \textbf{Q2, counts.} On the same clips, how often are flips and twists right, compared with always answering ``one flip, no twist''?
+\item \textbf{Q3, points.} When a move has a row in a judging table, how often does the model's name lead to the same starting points as the true name?
+\item \textbf{Q4, runs.} On whole runs, does the model's D follow the panel's, in value and in order?
+\item \textbf{Q5, landings.} Can the model say how a trick was landed?
+\item \textbf{Q6, full videos.} From the whole video of a run, not cut by hand, does the model list real tricks, with the right names, flips and twists?
+\end{itemize}
+
+Q1 and Q4 are the two confirmatory tests. For Q6, a frozen method was read once on unseen runs, with no reference method to beat. The rest is secondary, exploratory or development work, and is labelled so.

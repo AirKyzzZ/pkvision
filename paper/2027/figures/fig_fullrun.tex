@@ -1,0 +1,34 @@
+\begin{figure}[t]
+\centering
+\definecolor{pkblue}{HTML}{257DE0}
+\definecolor{pkorange}{HTML}{F47230}
+\definecolor{pkink}{HTML}{191919}
+\definecolor{pkmuted}{HTML}{666666}
+\definecolor{pkgrid}{HTML}{E3E3E3}
+\begin{tikzpicture}
+\begin{axis}[axis line style={draw=pkmuted!60}, tick style={draw=none}, axis lines*=left, grid style={pkgrid, line width=0.4pt}, label style={font=\footnotesize, text=pkink}, tick label style={font=\footnotesize, text=pkmuted}, clip=false, width=0.82\columnwidth, height=4.3cm, xmin=40, xmax=100, ymin=-0.6, ymax=2.6, y dir=reverse, ytick={0,1,2}, yticklabels={Flips,Twists,Names}, xmajorgrids, xlabel={Right, \% of the tricks listed}, legend columns=1, legend style={draw=none, font=\footnotesize, text=pkink, at={(0.5,1.04)}, anchor=south}, legend cell align=left]
+\addlegendimage{only marks, mark=*, mark options={fill=pkblue, draw=white}}\addlegendentry{First method, 4 fresh runs}
+\addlegendimage{only marks, mark=triangle*, mark options={fill=pkorange, draw=white}}\addlegendentry{Second method, 4 other unseen runs}
+\draw[pkblue, line width=1.1pt] (axis cs:88.6,-0.17) -- (axis cs:100.0,-0.17);
+\addplot[only marks, mark=*, mark size=2.6pt, mark options={fill=pkblue, draw=white, line width=0.5pt}] coordinates {(100.0,-0.17)};
+\draw[pkblue, line width=1.1pt] (axis cs:78.7,0.83) -- (axis cs:98.2,0.83);
+\addplot[only marks, mark=*, mark size=2.6pt, mark options={fill=pkblue, draw=white, line width=0.5pt}] coordinates {(93.3,0.83)};
+\draw[pkblue, line width=1.1pt] (axis cs:52.1,1.83) -- (axis cs:83.3,1.83);
+\addplot[only marks, mark=*, mark size=2.6pt, mark options={fill=pkblue, draw=white, line width=0.5pt}] coordinates {(70.0,1.83)};
+\draw[pkorange, line width=1.1pt] (axis cs:86.2,0.17) -- (axis cs:100.0,0.17);
+\addplot[only marks, mark=triangle*, mark size=2.6pt, mark options={fill=pkorange, draw=white, line width=0.5pt}] coordinates {(100.0,0.17)};
+\draw[pkorange, line width=1.1pt] (axis cs:79.8,1.17) -- (axis cs:99.3,1.17);
+\addplot[only marks, mark=triangle*, mark size=2.6pt, mark options={fill=pkorange, draw=white, line width=0.5pt}] coordinates {(95.8,1.17)};
+\draw[pkorange, line width=1.1pt] (axis cs:55.1,2.17) -- (axis cs:88.0,2.17);
+\addplot[only marks, mark=triangle*, mark size=2.6pt, mark options={fill=pkorange, draw=white, line width=0.5pt}] coordinates {(75.0,2.17)};
+\node[anchor=west, font=\scriptsize, text=pkink] at (axis cs:101.5,-0.17) {30 of 30};
+\node[anchor=west, font=\scriptsize, text=pkink] at (axis cs:101.5,0.83) {28 of 30};
+\node[anchor=west, font=\scriptsize, text=pkink] at (axis cs:101.5,1.83) {21 of 30};
+\node[anchor=west, font=\scriptsize, text=pkink] at (axis cs:101.5,0.17) {24 of 24};
+\node[anchor=west, font=\scriptsize, text=pkink] at (axis cs:101.5,1.17) {23 of 24};
+\node[anchor=west, font=\scriptsize, text=pkink] at (axis cs:101.5,2.17) {18 of 24};
+\end{axis}
+\end{tikzpicture}
+\caption{Tricks listed from whole competition videos and checked by one judge, with 95\% Wilson intervals. The two methods read different runs, so the figure does not show that the second is better. The axis starts at 40\%. Missed tricks are not measured.}
+\label{fig:fullrun}
+\end{figure}
