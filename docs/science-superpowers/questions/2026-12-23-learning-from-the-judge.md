@@ -104,3 +104,32 @@ It is compared with "always the table value" on the tricks of batch 2 that have 
 **The composition marks are in and unread.** 8 readings, two for each of the 12 runs. sha256 of the file: 06d65fc4c239d99ff2090cca1866e9de5186a974627f805263b19791f873a851.
 
 **The four blind runs are read.** sha256 of the reader's raw output: c4e6fac38f0451cbe1d38d81c917067b2254e97b5280732c80b360f31fd7ee13. The end-of-run message showed the assistant that runs the study the start of the output for s1; none of it was passed on to the judge.
+
+## Results: batch 2 and the four blind runs (23 December, all marks given)
+
+sha256 of the judge's marks, with the address and time of each trick: f4db9a7dd6a5fdfb2c3577c35a5a535b62a256a5e13bcd08506d7ac80f3d97b0. The sealed files were opened after the last mark and matched their fingerprints.
+
+**Batch 2, list on screen: 63 judged tricks in 8 runs, one more "cannot tell".**
+
+| | right | predicted |
+|---|---|---|
+| real | 62 of 63 (98%) | 98% |
+| flips | 62 of 62 | 98% |
+| twists | 57 of 62 (92%, 82 to 97) | 94% |
+| names | 45 of 62 (73%, 60 to 82) | 80% |
+
+The names did not improve on batch 1 (73%), so the word page written from it brought no visible gain. The one false entry is a back full listed twice, a fault of our merging step. High confidence names are right on 33 of 36, medium on 12 of 23, low on 0 of 3.
+
+**Four runs judged without the list.** The judge marked 35 tricks, the reader listed 33, and 30 match. Recall is 30 of 35 (86%, 71 to 94; predicted 88%), precision 30 of 33 (91%, 76 to 97; predicted 90%). The five others (coffee grinder, two gumbis, a palm touch 180 roll, a macaco) all have a small move of the reader at the same time, some under another name. The three extra entries are a round-off back handspring that the judge counted as the entry of the next flip, a bar circle and a wall spin.
+
+On the 30 matched tricks the name is the same on 24 (80%, 63 to 90; predicted 65%). Two more may be the same: "inward side" against "wall inward side flip", and a layout against a tuck after the same entry. These need the judge. Where the judge gave both counts (23 tricks), flips agree on 21 and twists on 20. The two flips and two of the twists are a wall spin and an aerial, which the judge writes as 0 flips and a turn.
+
+So the list on screen did not raise the names: 80% without it, 73% with it, on different runs. It did steer two other things. The judge added no missed trick on the 8 runs with a list, but wrote down 5 small moves on the 4 runs without one. Fields filled in by the reader were kept on 41 of 42 landings and 42 of 42 shapes, while fields left empty agree on 17 of 21 and 13 of 21. **Prefilled fields are not evidence.**
+
+**French difficulty of a run (five best tricks).** On the four blind runs the reader is 0.58 points from the judge with table values only, against 3.88 for the mean of the judge's four scores, and closer on 4 of 4. Predicted: 1.5 or less. With the raise rules: 0.53 (v1) and 0.42 (v2). On the 8 runs of batch 2, where the judge had seen the list, it is 1.39 against 4.19. One run makes most of that error (5.6 points): a gaet pimp back flip read as a sitting dash gainer, 3.7 against 8.3, and a gainer 360 read as a 540 gyro. Rows for names outside the table were chosen by us, for example "gumbi" as "Sitting gumbi". Four runs are few.
+
+**Raises.** The judge raised 11 of 58 tricks and lowered none. From the reader's own fields the mean error is 0.071 for never raising, 0.074 for v1 and 0.079 for v2. Neither rule helps. v1 stays ahead of v2, as predicted. From the judge's fields v1 gets 0.060.
+
+**FIG difficulty against the 2022 panel, table values only.** On the 12 runs the reader is 2.26 points off and the judge's own names are 2.31 off, against 2.40 for a constant. Better reading would not close this gap: the 2026 table without raises does not give the scores of a 2022 panel. The 1.31 on batch 1 did not hold.
+
+**Composition fails.** The reader is within half a point on 12 of 36 boxes (predicted 65%), against 15 for always 1.5 and 26 for always 0.5, a value picked afterwards. It is 0.92 too generous on average, most of all on links and diversity. The two readers agree with each other and not with the judge, so more readers will not help. The words of the code are not enough: the reader needs runs already marked by a judge.
