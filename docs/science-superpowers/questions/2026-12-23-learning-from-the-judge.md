@@ -243,3 +243,23 @@ The word page now has the Nike cheat gainer, the inward side flip from a ladder 
 **Predictions.** Recall 85%, names 80%. The reader finds at least three quarters of the crashed tricks and wrongly voids at most one trick. The French total is 1.5 points off or less with the crash rule, and closer than without it. Four runs hold few crashes, so this can show a failure but not a firm rate.
 
 **The four crash runs are read and sealed.** sha256 of the raw output: 4dafbdc1b4e66eb393118554393e8b1c46c1c26ed2ee5c0521b921e5f4dadd73.
+
+**Result: the crash question stays open, because these runs hold no crash.** We took "not finished" to mean a crash. That was our mistake. The ends of the full videos show all four athletes stopping on their feet, and the judge marked no trick as crashed. The reader marked none either and called two hidden landings unclear. So it voided no good trick, and nothing is known about finding a crash.
+
+The four runs still count as a blind test of the list (marks finished 24 December, 00:47, before the sealed file was opened).
+
+| | u1 to u4 | predicted | all twelve blind runs |
+|---|---|---|---|
+| tricks of the judge that the reader lists | 20 of 20 (84 to 100%) | 85% | 78 of 88 (89%, 80 to 94) |
+| entries matched | 20 of 23 | | 78 of 86 (91%) |
+| same name, links fixed before | 13 of 20 (65%, 43 to 82) | 80% | 60 of 78 (77%) |
+| French five best, links fixed before | 4.45 | 1.5 or less | 2.17 |
+| mean of the judge's totals | 3.20 | | 4.01 |
+| names with "swing full in back out" linked | 14 of 20 | | 61 of 78 |
+| French five best with that link | 2.42 | | 1.50 |
+| mean of the judge's totals with that link | 3.52 | | 3.98 |
+
+- **The full-in.** The judge wrote "swing full in back out" and the reader a double flyaway with a full twist in the first flip, row Swing double gainer 360 (10.1). They look like the same trick, but the link was made after opening, so both figures are given until the judge confirms.
+- **Run u4** is 6.6 points off. The reader counts a giant from handstand to handstand (5.2) that all three readers saw at 33 s and the judge did not list. "Swing 360" has no row. If the giant counts, the error is 1.4.
+- **Other names that differ.** Wall flip against back flip (half hidden), wall spin against palm side flip, palm spin against wall spin, wall spin against reverse wall spin, side flip against back flip.
+- **Raises.** The judge raised 3 of 20 tricks, by 0.5, 1.0 and 0.2. The two larger ones are for the landing place.
