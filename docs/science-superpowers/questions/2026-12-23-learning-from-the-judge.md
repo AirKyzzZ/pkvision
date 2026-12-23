@@ -194,3 +194,5 @@ Taking the new links box with the earlier movement and diversity boxes, the mean
 **Matching and scores** as for s1 to s4. Raises: never raising stays the main figure, v1 and v2 are printed next to it.
 
 **Predictions.** Recall 86%, same name on 78%, French five best 1.0 point off or less and closer than the mean of the judge's four totals, composition 0.40 a box against 0.50 for the judge's average on the 12 earlier runs.
+
+**The four new runs are read and sealed.** sha256 of the raw output: a644bd3030fb6e150848190f525b7541320b70869fb6acf45b7121025bf30833. This time the end message did not show the list. sha256 of the marked examples for composition: 3cf1841bd6d7f691a982e3248c170cade82b6932230abc7e600c85876d65e530.
