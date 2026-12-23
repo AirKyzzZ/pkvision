@@ -15,3 +15,17 @@
 **Limits:** the readers may use the walk away and not the fall; some clips stop before the end of the run; the place on the course is a hint, since finished runs end at the far side; the venue screen with its clock is visible at times, and readers are told not to use it.
 
 Credit: FIG, World Gymnastics Channel.
+
+## Results (2026-12-23): no better than chance, on clips cut too early
+
+Majority of three: **15 of 28** (p = 0.85), 2 of 14 failed runs found, 1 finished run accused. Each reader: 14, 16, 15. Predicted 23.
+
+**Why it cannot be read as it is.** The score appears 24 seconds before the end of each video, and the clips stopped at 27. On most missed clips the readers wrote that the athlete was still moving at the last frame, and the pictures after the cut show many of them stopping in those three seconds. That is my error in the design, found only after scoring.
+
+**And the label is not what I took it for.** Several of the 14 did not fall: they stop, drop from a bar or shake their head and walk off. "Did not finish" is often a choice to give up the run, so this measures seeing a run abandoned, not seeing falls.
+
+**The one finished run accused** ends with a flip landed on the back. The readers describe a heavy fall, and the run was scored all the same (execution 5.0 of 15, the second lowest of the 14 finished runs).
+
+## Second try, fixed before it runs
+
+Same 28 runs, same readers' instructions, fresh agents, clips shifted to stop 24.5 seconds before the end, with every last frame checked for a banner. It is a repair, not a fresh test: the answers of the first try are known to me, not to the readers. Predictions: 21 of 28, 9 of 14 failed runs found, 2 accused.
