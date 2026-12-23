@@ -32,3 +32,19 @@ The paper rests on two ideas. A trick can be read from the physics of a rebuilt 
 **Measure.** Flips and twists both right. **Predictions.** Arm 1: 24 of 24. Arm 2: still 90% at 18 degrees of error, the distance measured between our video body and the 3D scenes, and under 50% at 45 degrees. Arm 3: 9 of 12 named, 5 of 12 unnamed, twists being the weak point.
 
 **What this cannot show.** Arm 1 is close to a check of the code, since the same geometry draws and reads the flight. The drawn body has no blur, no clothes and no background. A pass says that the description is open to new combinations, not that real new tricks are read from video.
+
+## Result of test B, 2026-12-23
+
+| Arm | 12 pairs with a name | 12 pairs without | Predicted |
+|---|---|---|---|
+| Counter, exact skeleton | 12 | 12 | 12 and 12 |
+| Vision-language reader, drawn pictures, no catalogue | 12 | 12 | 9 and 5 |
+| Lookup of known pairs, best possible | 12 | 0 | 12 and 0 |
+
+Flips and twists both right. The reader named one direction wrong (a side flip with five twists read as forward).
+
+Counter with simulated orientation error, 30 pictures a second, error lasting 0.1 s: 100% at 18 and 25 degrees, 97% at 35, 82% at 45, 51% at 60. At 18 degrees it falls to 85% at 15 pictures a second and 54% at 10, where even the exact skeleton gives 54%.
+
+**Predictions missed.** I expected the reader to fail on more than half of the unnamed pairs: it failed on none. I expected under 50% at 45 degrees: it was 82%.
+
+**Limits.** One reading per clip, 24 clips, one drawn body with a face, a chest patch and a back line that make the twist easy to see, no blur, no background, 30 pictures a second. With 12 of 12, the 95% interval still starts at 76%. The simulated error is random and has no lasting bias or left-right swap, which real body models do have. The result shows that neither route needs a name to describe a movement. It does not show that new tricks are read from real video.
