@@ -21,3 +21,23 @@
 **Predictions, before any of this was computed.** Same points: 15% for true counts, 20% with direction, 75% for the name. Mean error: 0.55, 0.50 and 0.20. The name wins, p < 0.05.
 
 **Limits.** Exploratory. The name has an advantage: an exact name shares the link of the truth, right or wrong. Links and counts come from Claude agents. The flips and twists of the table are our annotation, with the cork convention still open.
+
+## Results (2026-12-23)
+
+40 clips have both a usable count and a row.
+
+| Guess | Same points | Mean error in points |
+|---|---|---|
+| True counts | 3 of 40 (8%, 3 to 20%) | 0.90 |
+| True counts and direction | 2 | 0.92 |
+| Counts read by `final` | 2 | 0.96 |
+| **Name read by `final`** | **32 (80%, 65 to 90%)** | **0.28** |
+| Middle value of the table | 0 | 1.57 |
+
+- **A perfect counter would not give the points.** The name is closer than the true counts on 36 clips and further on 4 (p < 0.001).
+- **Counts do carry something:** 0.90 points off against 1.57 for a constant.
+- **Part of the gap is built in.** An exact name shares the link of the truth. On the 13 clips where the name is wrong, it is closer on 9 and further on 4 (p = 0.27): not shown.
+- **Why counts fail:** clips with one flip and one twist are worth from 1.9 to 5.5 points.
+- Predictions: 15, 20 and 75% for the same points; 0.55, 0.50 and 0.20 for the error. Counts did worse than I expected.
+
+**Two checks added after the result.** The guesses used the values of the 2025 table and the truth those of 2026. With 2026 values joined by name, true counts give 4 of 40 and an error of 0.86. If the best value for each pair of counts is picked from the answers themselves, which no real method could do, counts reach 19 of 40 and 0.55.

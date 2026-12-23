@@ -86,3 +86,20 @@ Credit: Parkour Theory.
 **Why is the test better than dev?** `batch` got 23 of 60 on dev and 79 of 142 on test, with nothing changed (p = 0.025). The split was drawn at random, so chance is the likely reason, and the two together (102 of 202, 50%) may be the fairer figure for `batch`. Because the jump was suspicious, every command of the 329 agents was searched afterwards: none opened a sealed file, the project's folders or the web, and none read another agent's saved output.
 
 **Limits.** The clips are catalogue demonstrations, one move each, cut and often filmed close: a competition run is harder. The catalogue is given and holds the right name. The videos and names are public, so the model may have met them in training. Some catalogue entries share one definition under two names.
+
+## Three checks added on 2026-12-23
+
+**The wider count set, promised above and forgotten until now.** On the 184 clips where the three agents agree, whatever their doubt, dev and test together:
+
+| | Flips | Twists |
+|---|---|---|
+| `final` | 155 (84%) | 146 (79%) |
+| `solo` | 151 | 146 |
+| `batch`, first run | 151 | 135 |
+| always "one flip, no twist" | 103 | 103 |
+
+On its 134 test clips `final` gets 116 and 107, the constant 73 and 74. That is well below the 55 and 51 of 57 on the clear clips. The truth is less sure here, so these errors mix the reader's and the truth's. The clear set still flatters the reader, and both must be shown together.
+
+**Twin definitions.** 3 of the 142 test names share their description with another entry. None of the wrong answers of `final` is such a twin, or an alias of the right name.
+
+**Names printed in the prompts.** One test answer, a basic move, is printed in the list of detail questions that only `final` reads. The two names printed in the main prompt are not test answers.

@@ -59,7 +59,7 @@ E, secondary: Spearman 0.88 (0.71 to 0.96), error 1.34 against 1.89 for the cons
 - **Its raw points are wrong, and H0 is not rejected.** The raw score is 3.3 points too high, further from the panel than the constant answer. It adds 5.0 points on the seven runs the panel put at 5 or less, 2.1 on the eleven at 9 or more.
 - **A straight line learned on ten runs corrects most of it.** 1.37 points of error, about the same at every level. This was a secondary analysis, fixed before the test.
 - **The rule we wrote ourselves to explain the gap, `strict`, did not hold:** 1.33 on dev, 2.02 on test.
-- **It is not a human judge.** One human judge is 0.23 from the official D, so the corrected AI is about six times further.
+- **It is not a human judge.** One human judge is 0.23 from the official D, so the corrected AI is about six times further. **Corrected on 2026-12-23:** the official score is the middle mark of the same three judges, so 0.23 is half the gap between two judges by construction. Against the mean of the two others, one judge is 0.42 away (0.34 to 0.50, 47 men), and the corrected AI is about three times further.
 - Two AI judges are 0.30 apart on D and 0.62 on E. They agree with each other far more than with the panel, so asking more of them would not fix the bias.
 
 **Predictions against results:** Spearman 0.75, got 0.86. Raw error 2.8, got 3.30. `strict` 1.8, got 2.02. `line` 1.9, got 1.37. Constant 2.9, got 2.55. E Spearman 0.45, got 0.88.
