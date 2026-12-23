@@ -169,3 +169,28 @@ Links are the weak box: the reader is worse than the mean there. The accounts li
 **Reading.** The judge explained s3, so s3 is left out of the main figure: 11 runs. On these the reader with the old accounts and the judge's average are printed next to it. These are development runs.
 
 **Prediction.** Mean error 0.35 on the 11 runs, below both. As a check without any reader, a straight line from the number of pure links, fitted on the other runs, does no better than the average.
+
+**Result: better, and still close to the average.** On the 11 runs without s3:
+
+| links box | mean error | exact | within half a point |
+|---|---|---|---|
+| new accounts | 0.27 | 6 | 10 of 11 |
+| old accounts | 0.45 | 3 | 9 of 11 |
+| the judge's average on the other runs | 0.32 | 4 | 11 of 11 |
+| line on the number of pure links | 0.32 | 4 | 11 of 11 |
+
+Predicted 0.35. Against the average it is closer on 4 runs and further on 3, so a gain is not shown. With s3 the errors are 0.33 and 0.38. s3 stays wrong: 0.5 against the judge's 1.5. The reader counted only 3 pure links and 42 extra steps there, but also the shortest waiting time of the 12 runs, which may be the rhythm the judge felt. One sentence of the rule given to the readers, that a usual pair or a set-up is not a link by itself, was our reading of the marks and not the judge's words.
+
+Taking the new links box with the earlier movement and diversity boxes, the mean error on all 36 boxes is 0.36, against 0.50 for the average. This mix was chosen after seeing the results.
+
+## Seventh question: does the whole difficulty score hold on four new runs?
+
+**Runs.** The last four finished runs (t1 to t4, shown as Runs 21 to 24). Nobody has read or judged them.
+
+**Judge.** The same page as for s1 to s4, without any list: name, points added or taken off with the reason, and the three composition boxes.
+
+**Reader.** The same method with the word page after batch 2 (sha256 63e2d2de7e1497963340afcb915f410613f0f675bb181c38413e5c3055efd393) and without double listing (script sha256 6e43a085bd71a85dd7fea00c22786675dc9aa16e71ae12a845c33f66c1cbed8d). Composition: accounts of the run and of what happens between the moves, then two readers with all 12 marked runs as examples. Everything is sealed before the judge's marks are opened.
+
+**Matching and scores** as for s1 to s4. Raises: never raising stays the main figure, v1 and v2 are printed next to it.
+
+**Predictions.** Recall 86%, same name on 78%, French five best 1.0 point off or less and closer than the mean of the judge's four totals, composition 0.40 a box against 0.50 for the judge's average on the 12 earlier runs.
