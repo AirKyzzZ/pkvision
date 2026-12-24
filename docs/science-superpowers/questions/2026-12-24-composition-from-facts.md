@@ -19,3 +19,5 @@ Each run is marked without any run of its own set.
 **To beat.** The line on the five best tricks alone: total 0.98 off, a box 0.40. The judge's average: 1.39 and 0.51.
 
 **Predictions.** S1: total 1.25, a box 0.46, too low by about 0.5 in total. S2: total 0.95, a box 0.39. S3: total 0.95. S2 beats the line, but the interval of the gain includes zero. Connections stay the hardest box.
+
+**Fixed after step 1, before any mark was given or any count was compared with a mark.** One agent marks all runs of one set, for S1 and for S2: ten agents, one pass (script sha256 6540a2c2d0957b48). S3 uses one count for each box, added to the five best tricks: technical moves, acrobatic moves and bar swings between the tricks for movement; links without an extra step that make a move harder and are more than a set-up for connections; rare things less repeated things for diversity. All lines, the baseline too, are fitted without the whole set of the run, as for S2 (script sha256 3b4bcad6907cf4a2). After the facts were written, the judge confirmed that rhythm belongs to execution, and the private rules now say so.
