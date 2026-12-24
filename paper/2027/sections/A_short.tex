@@ -77,16 +77,16 @@ HRNet-w32, diver weights~\cite{okamoto2024nsaqa} & Sun \etal, 2019; weights by t
 \end{align}
 So rolling about the long axis is not the same as twisting: at constant tilt, $F$ flips without a twist still roll $F\sin\theta$ turns. When $\cos\theta \le 0.35$, only $\phi+\psi$ or $\phi-\psi$ is defined. The counter then draws $\psi$ as a straight line and gives the rest to $\phi$. It repeats the count with $h$ or $\ell$ moved by 15 degrees and flags an answer that changes. On 30 reference scenes it has 23 right, against 22 for the first counter (development), which is not evidence of a better counter.
 
-\textbf{The synthetic flights.} Each is a body of 18 points with a face, moved by rule, without conserved angular momentum. A flight with a twist is tilted by 8 to 20 degrees. The 12 pairs without a name, as (flips, twists), are (1, 5), (1, 6), (2, 4), (2, 5), (3, 2), (3, 3), (3, 4), (4, 0.5), (4, 1), (4, 3), (5, 0) and (5, 1). The random error turns the whole body and is correlated over 0.1 seconds. A facing fault is half a turn about the long axis.
+\textbf{The synthetic flights.} Each is a body of 18 points with a face, moved by rule, without conserved angular momentum. A flight with a twist is tilted by 8 to 20 degrees. The supplement lists the 12 pairs without a name (Sec.~S3). The random error turns the whole body and is correlated over 0.1 seconds. A facing fault is half a turn about the long axis.
 
 \input{figures/fig_trace}
 
 \section{The same-clip test}
 \label{app:testA}
 
-\textbf{Order of events.} All steps are from 23 December 2026. The question, the conditions and the predictions were committed first, then the body, the marking and the picture reader, then pictures and body, then the control and the wording for each outcome. At that last step the clips had been read from pictures, but nothing was scored. The test was opened once. Commits and fingerprints are in the supplement (Sec.~S4).
+\textbf{Order of events.} All steps are from 23 December 2026. The question, the conditions and the predictions were committed first, then the body, the marking and the picture reader, then pictures and body, then the control and the wording for each outcome. At that last step the clips had been read from pictures, but nothing was scored. The test was opened once. The supplement gives commits, fingerprints and the seven changed counts (Sec.~S4).
 
-\textbf{Truth.} Three agents read the catalogue text of each clip, each alone, without a picture. A clip was kept when all three gave the same counts and at least two found the text clear. The author then checked every clip (\cref{sec:protocol}). The supplement prints the seven changed counts.
+\textbf{Truth.} Three agents read the catalogue text of each clip, each alone, without a picture. A clip was kept when all three gave the same counts and at least two found the text clear. The author then checked every clip (\cref{sec:protocol}). 
 
 \textbf{Outcome rule.} One condition beats another when a two-sided sign test on the clips where they differ gives $p < 0.05$. If neither primary comparison held, the paper would say that the body did not measurably help at this size. We had predicted this outcome.
 
@@ -97,22 +97,16 @@ So rolling about the long axis is not the same as twisting: at constant tilt, $F
 \section{Instructions to the readers, in short}
 \label{app:prompts}
 
-Readers work alone in their own folder. They are told not to open other files, not to search the web, and to write what they see before they answer.
+Readers work alone, without other files or the web, and write what they see before they answer.
 
-\textbf{Counting.} The reader writes the frames of take-off, of each time upside down, of each time the chest passes the camera and of landing, then gives flips and twists in half turns. It may enlarge single frames.
+\textbf{Naming.} The reader writes four lines on the start, the flips, the twists and the landing, then searches the catalogue. The settling reader answers five questions, on the take-off, the shape of each flip, the twists, what follows the flip and the landing, before it sees the proposed names in random order.
 
-\textbf{Naming.} The reader writes four lines on the start, the flips, the twists and the landing, then searches the catalogue. The settling reader answers five questions, on the take-off, the shape of each flip, the twists, what follows the flip and the landing, before it sees the proposed names in random order. The chain used about 255,000 tokens for each clip.
-
-\textbf{Whole runs.} Each sheet has twelve frames, 640 pixels wide. For each trick the reader extracts the frames of that moment at full rate before it counts. High confidence is allowed only if it followed the body through the whole flight. The readers of the second method also get a page of words from the author's corrections, for example: a swing is only for moves released from a bar; a castaway is a backward flip that starts from the hands pushing or pulling on an edge or a bar; an A-twist is a one-foot flip, forward or sideways, with a half twist. The supplement prints the whole page (Sec.~S5).
-
-\textbf{Words of \cref{fig:teaser}.} In the catalogue~\cite{parkourtheory2026}, speed step is another name of the safety vault: one hand and the opposite foot on the obstacle, the other leg through. Here it means that step used as an entry.
+\textbf{Whole runs.} High confidence is allowed only if the reader followed the body through the whole flight. The supplement prints the judge's words given to the second method and explains the words of \cref{fig:teaser} (Sec.~S5).
 
 \section{Whole runs}
 \label{app:runs}
 
-\textbf{What is listed.} Vaults, kips, cartwheels, rolls and floor moves go to a second list, which nobody checked. The six wrong names are in the supplement.
-
-\textbf{The author's run.} \Cref{tab:author-run} gives the list. Three readers gave the same counts on all seven tricks and three different entries for the cork; the list kept one of the wrong ones, ``touchdown raiz cork''. The readers' page of words had this very name as an example, which may have suggested it. This run was chosen for a demonstration. The author is its athlete and its judge, and built the system.
+\textbf{The author's run.} \Cref{tab:author-run} gives the list. Three readers gave the same counts on all seven tricks and three different entries for the cork; the list kept one of the wrong ones, ``touchdown raiz cork''. The readers' page of words had this very name as an example, which may have suggested it. The author is its athlete and its judge, and built the system.
 
 \begin{table}[t]
 \centering
@@ -137,7 +131,7 @@ Sum of the tricks that count & & & 6.7 & 17.9 \\
 \end{tabularx}
 \end{table}
 
-\textbf{Run difficulty.} Three agents filled a score sheet of the 2022 code for each of 22 runs, and we kept the middle. In 18 runs a venue screen was readable, so they may have seen results. They overpaid the weak runs most: 5.0 points too much on the seven runs that the panel put at 5 or less, and 2.1 on the eleven at 9 or more. A line fitted on ten other runs, fixed before the test, brings the error to 1.37 points (0.99 to 1.77), closer than the constant on 18 runs and further on 4 ($p = 0.004$, secondary). One judge of the panel is 0.42 points from the mean of the two others.
+\textbf{Run difficulty.} Three agents filled a score sheet of the 2022 code for each of 22 runs, and we kept the middle. In 18 runs a venue screen was readable, so they may have seen results. They overpaid the weak runs most. A line fitted on ten other runs, fixed before the test, brings the error to 1.37 points (0.99 to 1.77; $p = 0.004$, secondary). The supplement gives the details (Sec.~S7).
 
 \section{Other tests that showed nothing}
 \label{app:failed}
@@ -147,4 +141,4 @@ Sum of the tricks that count & & & 6.7 & 17.9 \\
 \section{Reproducibility}
 \label{app:repro}
 
-We can share the code, the rule files, the instructions, the questions with their predictions, and the counts per clip. The videos, the catalogue, the reference scenes and the model weights belong to their owners. The readers run on a closed service: the model can change, and two readings of the same pictures can differ. Commit times come from the author's own computer, and no outside registry was used. Forty competition clips still wait for labels and have no result here. One agent opened the summary of an older closed test by mistake; no number here comes from it.
+We can share the code, the rule files, the instructions, the questions with their predictions, and the counts per clip, but not the videos, the catalogue, the reference scenes and the model weights, which belong to others. The readers run on a closed service that can change. Commit times come from the author's own computer, without an outside registry. Forty competition clips still wait for labels. One agent opened the summary of an older closed test by mistake; no number here comes from it.
