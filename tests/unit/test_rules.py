@@ -1,6 +1,6 @@
 import pytest
 
-from core.scoring.rules import available_rulesets, find_trick, load_ruleset, score_run
+from core.scoring.rules import available_rulesets, find_trick, key, load_ruleset, score_run
 
 FRENCH, FIG = "ffgym_2027", "fig_2026"
 
@@ -110,10 +110,18 @@ def test_unknown_things_are_reported_not_hidden():
     assert sheet["execution"]["no_rule"] == ["low_amplitude"]
 
 
-def test_level_limits_warn():
+def test_a_trick_above_the_level_limit_counts_nothing():
     done = run(tricks=tricks("Cork", "Swing double gainer"))
+    assert score_run(done, FRENCH, "federal_12_14")["difficulty"]["total"] == 0
+    assert score_run(done, FRENCH, "performance")["difficulty"]["total"] == 3.8
     assert len(score_run(done, FRENCH, "federal_12_14")["difficulty"]["warnings"]) == 2
-    assert len(score_run(done, FRENCH, "performance")["difficulty"]["warnings"]) == 1
+
+
+def test_the_level_limit_looks_at_the_table_not_at_the_raise():
+    raised = run(tricks=[{"name": "Gainer", "adjust": 0.3}])
+    linked = run(tricks=tricks("Back flip", "Side flip"), combos=[{"tricks": [0, 1], "value": 3.8}])
+    assert score_run(raised, FRENCH, "federal_12_14")["difficulty"]["total"] == 3.9
+    assert score_run(linked, FRENCH, "federal_12_14")["difficulty"]["total"] == 6.0
 
 
 def test_bad_input_is_refused():
@@ -144,3 +152,61 @@ def test_2025_values_differ_from_2026():
     assert "Gainer Double Cork" not in values[2025]
     changed = [name for name, value in values[2025].items() if values[2026][name] != value]
     assert len(changed) == 32
+
+
+@pytest.mark.parametrize("ruleset", available_rulesets())
+def test_a_name_never_points_to_two_rows(ruleset):
+    rows = [(key(name), trick["name"]) for trick in load_ruleset(ruleset)["tricks"] for name in [trick["name"], *trick.get("aliases", [])]]
+    owners = {}
+    for name, row in rows:
+        assert owners.setdefault(name, row) == row
+
+
+@pytest.mark.parametrize("name, value", [("Kroc TD", 5.3), ("Caster double gainer", 8.8), ("Cast nineteen", 4.4), ("Wall gainer 360", 6.6), ("Wall gainer 360 (mur vertical)", 8.8), ("Back", 3.0), ("Swing gainer full", 4.2)])
+def test_short_names_find_their_row(name, value):
+    assert find_trick(load_ruleset(FRENCH), name)["value"] == value
+
+
+def test_nothing_counts_after_the_crossed_arms():
+    done = run(seconds=31, tricks=[{"name": "Back flip", "start_s": 33}])
+    assert dropped(score_run(done, FRENCH)) == {"Back flip": "after the end of the run"}
+
+
+LINKED = [{"tricks": [0, 1], "value": 3.4}]
+
+
+@pytest.mark.parametrize("changes", [
+    {"tricks": tricks("Back flip", "Side flip"), "events": [{"kind": "no_feet_first", "trick": 1, "at_s": 2}]},
+    {"tricks": [{"name": "Back flip", "start_s": 44}, {"name": "Side flip", "start_s": 46}], "seconds": 47},
+])
+def test_a_link_is_not_paid_when_one_half_is_lost(changes):
+    assert score_run(run(combos=LINKED, **changes), FRENCH)["difficulty"]["total"] == 3.0
+
+
+def test_a_trick_inside_a_link_is_not_counted_again_alone():
+    done = run(tricks=tricks("Cork", "Cork", "Cork"), combos=[{"tricks": [1, 2], "value": 4.2}])
+    assert score_run(done, FRENCH)["difficulty"]["total"] == 4.2
+
+
+def test_a_name_outside_the_table_can_repeat_a_row():
+    done = run(tricks=[{"name": "Side flip"}, {"name": "Stall side flip", "value": 3.2, "same_as": "Side flip"}])
+    assert score_run(done, FRENCH)["difficulty"]["total"] == 3.2
+
+
+def test_a_crash_after_the_maximum_time_does_not_take_the_trick():
+    done = run(seconds=47, tricks=[{"name": "Full", "start_s": 44}], events=[{"kind": "no_feet_first", "trick": 0, "at_s": 45.6}])
+    assert score_run(done, FRENCH)["difficulty"]["total"] == 3.9
+
+
+def test_fig_category_limit_also_covers_tricks_valued_by_a_judge():
+    acrobatic = find_trick(load_ruleset(FIG), "Triple Cork")["category"]
+    done = run(tricks=[{"name": "Triple Cork"}, {"name": "Double Backflip"}, {"name": "New trick", "value": 5.0, "category": acrobatic}])
+    assert len(score_run(done, FIG)["difficulty"]["counted"]) == 2
+    unknown = run(tricks=[{"name": "New trick", "value": 5.0}])
+    assert score_run(unknown, FIG)["difficulty"]["warnings"]
+
+
+def test_fig_raises_the_second_linked_trick():
+    done = run(tricks=tricks("Backflip", "Sideflip"), combos=[{"tricks": [0, 1], "value": 9, "split_bonus": 0.2}])
+    plain = run(tricks=tricks("Backflip", "Sideflip"))
+    assert score_run(done, FIG)["difficulty"]["total"] == pytest.approx(score_run(plain, FIG)["difficulty"]["total"] + 0.2)

@@ -45,14 +45,20 @@ def cost(rule: dict, event: dict) -> float:
     return rule["cost"][min(size, len(rule["cost"])) - 1]
 
 
+def end_of_run(rules: dict, run: dict) -> float:
+    return min(rules["time"]["max_s"], run.get("seconds", rules["time"]["max_s"]))
+
+
+def is_judged(rules: dict, run: dict, event: dict) -> bool:
+    end = run.get("seconds", float("inf")) if rules["time"]["execution_after_max"] else end_of_run(rules, run)
+    return event.get("at_s", 0) <= end
+
+
 def execution(rules: dict, run: dict) -> dict:
-    late = rules["time"]["max_s"]
     left = {"safety": float(rules["execution"]["safety"]), "flow": float(rules["execution"]["flow"])}
     faults, no_rule = [], []
     for event in run.get("events", []):
-        if event.get("chosen"):
-            continue
-        if event.get("at_s", 0) > late and not rules["time"]["execution_after_max"]:
+        if event.get("chosen") or not is_judged(rules, run, event):
             continue
         rule = rules["events"].get(event["kind"])
         if rule is None:
@@ -80,14 +86,27 @@ def quality(bands: dict, rating: dict) -> float:
 
 
 def difficulty(rules: dict, run: dict, level: str | None) -> dict:
-    combos = run.get("combos", []) if rules["difficulty"]["combo"] == "one_trick_or_split" else []
+    combos, voided, end = run.get("combos", []), voided_tricks(rules, run), end_of_run(rules, run)
+    can_join = rules["difficulty"]["combo"] == "one_trick_or_split"
+    choices = [
+        (True, False) if can_join and all(i not in voided and run["tricks"][i].get("start_s", 0) <= end for i in combo["tricks"]) else (False,)
+        for combo in combos
+    ]
     sheets = []
-    for joined in product((True, False), repeat=len(combos)):
+    for joined in product(*choices):
         tricks = [dict(trick) for trick in run["tricks"]]
         for combo, as_one in zip(combos, joined):
             first, second = combo["tricks"]
             if as_one:
-                tricks[first] |= {"name": f"{tricks[first]['name']} + {tricks[second]['name']}", "value": combo["value"], "adjust": 0}
+                harder = max((second, first), key=lambda i: base_value(rules, tricks[i]))
+                tricks[first] |= {
+                    "name": f"{tricks[first]['name']} + {tricks[second]['name']}",
+                    "value": combo["value"],
+                    "adjust": 0,
+                    "same_as": tricks[harder].get("same_as", tricks[harder]["name"]),
+                    "variation": tricks[harder].get("variation"),
+                    "above_limit": any(above_limit(rules, tricks[i], level) for i in (first, second)),
+                }
                 tricks[second]["part_of_combo"] = True
             else:
                 tricks[second]["adjust"] = tricks[second].get("adjust", 0) + combo.get("split_bonus", 0)
@@ -95,10 +114,30 @@ def difficulty(rules: dict, run: dict, level: str | None) -> dict:
     return max(sheets, key=lambda sheet: sheet["total"])
 
 
+def base_value(rules: dict, trick: dict) -> float:
+    entry = find_trick(rules, trick["name"])
+    return entry["value"] if entry else trick.get("value", 0)
+
+
+def above_limit(rules: dict, trick: dict, level: str | None) -> bool:
+    if "above_limit" in trick:
+        return trick["above_limit"]
+    if not level:
+        return False
+    limits, entry = rules["levels"][level], find_trick(rules, trick["name"])
+    return base_value(rules, trick) > limits["max_value"] or bool(entry) and entry["name"] in limits.get("not_allowed", [])
+
+
+def identity(rules: dict, trick: dict) -> str:
+    name = trick.get("same_as", trick["name"])
+    entry = find_trick(rules, name)
+    return key(entry["name"] if entry else name)
+
+
 def voided_tricks(rules: dict, run: dict) -> set[int]:
     rule, voided, lost = rules["difficulty"], set(), {}
     for event in run.get("events", []):
-        if "trick" not in event or event.get("chosen"):
+        if "trick" not in event or event.get("chosen") or not is_judged(rules, run, event):
             continue
         if event["kind"] in rule["voided_by"]:
             voided.add(event["trick"])
@@ -110,7 +149,7 @@ def voided_tricks(rules: dict, run: dict) -> set[int]:
 
 
 def best_tricks(rules: dict, run: dict, level: str | None) -> dict:
-    rule, limits = rules["difficulty"], rules["levels"][level] if level else {}
+    rule, end = rules["difficulty"], end_of_run(rules, run)
     voided = voided_tricks(rules, run)
     valued, dropped, warnings = [], [], []
     for index, trick in enumerate(run["tricks"]):
@@ -120,20 +159,25 @@ def best_tricks(rules: dict, run: dict, level: str | None) -> dict:
         if index in voided:
             dropped.append({"name": trick["name"], "why": "failed"})
             continue
-        if trick.get("start_s", 0) > rules["time"]["max_s"]:
-            dropped.append({"name": trick["name"], "why": "after the maximum time"})
+        if trick.get("start_s", 0) > end:
+            dropped.append({"name": trick["name"], "why": "after the maximum time" if end == rules["time"]["max_s"] else "after the end of the run"})
             continue
         if entry is None and "value" not in trick:
             dropped.append({"name": trick["name"], "why": "not in the table, a judge must give a value"})
             continue
-        base = entry["value"] if entry else trick["value"]
-        if limits and (base > limits["max_value"] or entry and entry["name"] in limits.get("not_allowed", [])):
+        if above_limit(rules, trick, level):
+            dropped.append({"name": trick["name"], "why": "above the limit of this level"})
             warnings.append(f"{trick['name']} is above the limit of this level")
+            continue
+        base = entry["value"] if entry else trick["value"]
+        category = entry.get("category") if entry else trick.get("category")
+        if rule["max_per_category"] and not category:
+            warnings.append(f"{trick['name']} has no category, the limit of {rule['max_per_category']} is not checked")
         name = entry["name"] if entry else trick["name"]
-        valued.append({"name": name, "base": base, "adjust": trick.get("adjust", 0), "value": round(max(0, base + trick.get("adjust", 0)), 2), "category": entry.get("category") if entry else None, "variation": trick.get("variation"), "start_s": trick.get("start_s")})
+        valued.append({"name": name, "base": base, "adjust": trick.get("adjust", 0), "value": round(max(0, base + trick.get("adjust", 0)), 2), "category": category, "same_as": identity(rules, trick), "variation": trick.get("variation"), "start_s": trick.get("start_s")})
     counted, varied = [], False
     for trick in sorted(valued, key=lambda item: -item["value"]):
-        same = [other for other in counted if key(other["name"]) == key(trick["name"])]
+        same = [other for other in counted if other["same_as"] == trick["same_as"]]
         if same:
             allowed = rule["repeat"] == "one_variation" and not varied and trick["variation"] not in [other["variation"] for other in same]
             if not allowed:

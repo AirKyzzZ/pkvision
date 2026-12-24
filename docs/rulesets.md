@@ -20,7 +20,10 @@ The French mode is for the Fédérale and Performance levels. Elite uses an adap
 
 ## What the scorer needs to be told
 
-- **Tricks:** name, start time, and `adjust`, the points a judge adds or takes off for take-off, landing surface, distance, body shape and links. Both codes list what raises a trick, and neither gives amounts for the raises. FIG gives one amount for a cut: 0.3 to 0.5 for a flip that should stay on its axis and tilts without intent. The French code says to find the raised value by comparing with other tricks of the grid.
+- **Run:** `seconds`, from the first clear movement to the crossed arms. Nothing counts after that, or after the maximum time.
+- **Tricks:** name, start time on the same clock, and `adjust`, the points a judge adds or takes off for take-off, landing surface, distance, body shape and links. Both codes list what raises a trick, and neither gives amounts for the raises. FIG gives one amount for a cut: 0.3 to 0.5 for a flip that should stay on its axis and tilts without intent. The French code says to find the raised value by comparing with other tricks of the grid.
+- **Same trick under another name:** `same_as` gives the row that a trick repeats, for a variant that has no row. A link repeats its harder trick.
+- **Links:** the two tricks, the value of the pair, and `split_bonus`, the raise when they count apart. A link is not paid as one trick when one half is lost.
 - **Events:** what went wrong and when, in neutral words (`imbalance`, `one_knee`, `stop`...), with a size from 1.
 - **Overall ratings:** landings, flow and, in France, the three composition boxes.
 
@@ -32,7 +35,7 @@ Tricks missing from the table and events a code has no rule for are listed on th
 - A roll, a macaco or hands used to turn are part of the movement when the athlete chose them. The event is sent with `chosen: true` and costs nothing.
 - The French code does not print when a fallen trick loses its difficulty. A national judge we asked does not count a trick that costs more than 5 safety points. So a heavy fall after the feet (5) keeps the trick, and a landing without the feet first (30) loses it. The limit is `voided_above_safety` in the file. What decides is the part of the body that takes the impact. If the feet carry it and the athlete then goes down on hands or knees, the trick counts. If the feet only brush the ground and the body slams, send `no_feet_first`.
 - The French grid has no gainer triple full and no double gainer. The judge sees them as harder variations of the triple full (9.7) and the double back flip (8.6), and is not sure of the points. Until then they are scored at those values, as a floor.
-- A trick above the level's limit gives a warning, not a deduction: the French code forbids it without naming a cost.
+- A trick above the level's limit counts nothing and gives a warning. The French code forbids it without naming a cost. The limit looks at the value of the table, not at the raise, and at each trick of a link apart.
 - Final score is taken as difficulty plus composition plus execution minus time penalties.
 - The French grid has yellow cells that its colour key does not explain. They carry no direction.
 
