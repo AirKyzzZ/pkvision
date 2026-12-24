@@ -21,3 +21,17 @@ Each run is marked without any run of its own set.
 **Predictions.** S1: total 1.25, a box 0.46, too low by about 0.5 in total. S2: total 0.95, a box 0.39. S3: total 0.95. S2 beats the line, but the interval of the gain includes zero. Connections stay the hardest box.
 
 **Fixed after step 1, before any mark was given or any count was compared with a mark.** One agent marks all runs of one set, for S1 and for S2: ten agents, one pass (script sha256 6540a2c2d0957b48). S3 uses one count for each box, added to the five best tricks: technical moves, acrobatic moves and bar swings between the tricks for movement; links without an extra step that make a move harder and are more than a set-up for connections; rare things less repeated things for diversity. All lines, the baseline too, are fitted without the whole set of the run, as for S2 (script sha256 3b4bcad6907cf4a2). After the facts were written, the judge confirmed that rhythm belongs to execution, and the private rules now say so.
+
+## Result
+
+| 28 runs, each marked without its own set | Total off by, out of 9 | A box off by | Gain over the line (95% interval) |
+|---|---|---|---|
+| The judge's average | 1.54 | 0.60 | -0.53 (-0.92 to -0.13) |
+| Line on the five best tricks | 1.02 | 0.38 | |
+| S1, rules | 1.43 | 0.52 | -0.41 (-0.81 to -0.01) |
+| S2, rules and marked examples | 1.32 | 0.48 | -0.31 (-0.68 to 0.06) |
+| S3, line with counts | 1.03 | 0.40 | -0.02 (-0.12 to 0.08) |
+
+**No gain.** S2 was predicted at 0.95 and S3 at 0.95. Marked examples may help a little (1.43 to 1.32), but nothing beats five numbers from the table. The line and the average are a little worse than before (0.98 and 1.39) because they are now fitted without the whole set.
+
+**Seen after the result.** On the eight runs of the 2025 final, S1 is 1.12 points too low and S2 1.44. On the eight runs of set q both are 1.19 too high. The largest gap is in movement: the judge gives 2 to 3 to six of the eight finalists, whose moves between the tricks are ordinary in the facts. So this judge's movement mark follows the difficulty of the tricks, while our text of the rules tells the reader to set the five best aside. This is a guess from the marks, to be checked with the judge. An average of S1 or S2 with the line gives 0.99 and 1.02, no better.
