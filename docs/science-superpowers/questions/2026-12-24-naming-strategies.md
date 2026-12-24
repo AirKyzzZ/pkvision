@@ -19,3 +19,5 @@ C and D start when the crops and bodies of the twelve older runs are ready.
 **Free check done first.** With the three list readers of each run that we already had: the mean of their totals is 2.16 points off, their median 1.96, the mean value for each trick 1.79, against 1.93 for the settled list. Averaging does not help.
 
 **Predictions.** A 92 of 125, B 98, C 101, D 98, E 102. The settled list of the earlier method has 96. A difference under eight tricks is not a result at this size. The impact question finds the triple cork of v4 and wrongly voids no more than one trick.
+
+**Correction before any answer was read (24 December).** With the judge's row for the double gainer, the gainer triple full and the gainer triple cork, the earlier settled list has 100 of 125 on this scorer, not 96, and its five best tricks are 1.86 points off. The arms are compared with 100. The predictions above stay as written.
