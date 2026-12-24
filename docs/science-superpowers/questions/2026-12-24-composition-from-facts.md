@@ -35,3 +35,11 @@ Each run is marked without any run of its own set.
 **No gain.** S2 was predicted at 0.95 and S3 at 0.95. Marked examples may help a little (1.43 to 1.32), but nothing beats five numbers from the table. The line and the average are a little worse than before (0.98 and 1.39) because they are now fitted without the whole set.
 
 **Seen after the result.** On the eight runs of the 2025 final, S1 is 1.12 points too low and S2 1.44. On the eight runs of set q both are 1.19 too high. The largest gap is in movement: the judge gives 2 to 3 to six of the eight finalists, whose moves between the tricks are ordinary in the facts. So this judge's movement mark follows the difficulty of the tricks, while our text of the rules tells the reader to set the five best aside. This is a guess from the marks, to be checked with the judge. An average of S1 or S2 with the line gives 0.99 and 1.02, no better.
+
+## Second round, written before it runs
+
+The judge was asked if the big tricks push the movement mark up. The answer, relayed on 24 December: they think so. It is a recollection, not a rule. Only the movement paragraph of the private rules changes (sha256 2e437b220d6e4e44): the big tricks now count there as a tendency. Facts, examples, prompts, scoring and the ten agents stay the same. The arms are called S1m and S2m.
+
+The question came from the marks of these same 28 runs, so this round cannot prove anything. It can only show if the new text is worth using on new runs.
+
+**Predictions.** S1m: total 1.25, movement 0.55 (S1 had 1.43 and 0.68). S2m: total 1.10, movement 0.48 (S2 had 1.32 and 0.62). Neither beats the line on the five best tricks (1.02). The finalists of 2025 are still marked too low, by less than one point.
