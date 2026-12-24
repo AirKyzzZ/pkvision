@@ -43,3 +43,17 @@ The judge was asked if the big tricks push the movement mark up. The answer, rel
 The question came from the marks of these same 28 runs, so this round cannot prove anything. It can only show if the new text is worth using on new runs.
 
 **Predictions.** S1m: total 1.25, movement 0.55 (S1 had 1.43 and 0.68). S2m: total 1.10, movement 0.48 (S2 had 1.32 and 0.62). Neither beats the line on the five best tricks (1.02). The finalists of 2025 are still marked too low, by less than one point.
+
+## Result of the second round
+
+The Mac crashed during the first start, before any agent had answered. The ten agents were started again with the same text, two at a time.
+
+| 28 runs | Total off by | Movement off by | Gain over the first round, total (95% interval) |
+|---|---|---|---|
+| S1, then S1m | 1.43, then 1.41 | 0.68, then 0.55 | 0.02 (-0.14 to 0.18) |
+| S2, then S2m | 1.32, then 1.14 | 0.62, then 0.50 | 0.18 (-0.02 to 0.38) |
+| Line on the five best tricks | 1.02 | 0.39 | |
+
+**Predictions.** S2m is close to its prediction (1.10 and 0.48). S1m has the predicted movement but not the total (1.25): it now marks the other 20 runs 0.98 points too high. Neither beats the line, as predicted. The eight finalists are still too low, by 0.88 for S1m and 0.81 for S2m (before: 1.12 and 1.44), as predicted.
+
+**What it means.** The sentence works only with marked examples. Then the movement mark follows the five best tricks as the judge's does (correlation 0.73, the judge 0.79, before 0.13). The new text stays for new runs, always with examples. For a score today, the line is still the best that we have. No more rounds on these 28 runs: each one fits them a little more.
