@@ -17,3 +17,16 @@ Written before any reader or judge has seen these runs.
 **It holds if** at least 85% of the agreed names are right and the share is higher than on the others with p < 0.05 (Fisher, one side).
 
 **Predictions.** About 40 tricks by the judge, 36 found. Agreement on 60% of them, 90% right there and 50% elsewhere. Five best tricks 1.6 off for the list and 0.9 with the judge's names on the doubtful ones. Composition: line 1.1, S2m 1.2, mean 1.0.
+
+## Free check, added while the readers work and before any answer is opened
+
+The definition above uses three readers with the same instructions. The 94% came from three readings with different instructions. So the scorer (sha256 b6410115dd5d1481) was run on the twenty older blind runs, with their own three readers.
+
+| 125 tricks, 98 names right on this scorer | Right |
+|---|---|
+| All three give the same row | 69 of 79 (87%, 95% interval 78 to 93) |
+| The others | 29 of 46 (63%, 49 to 75) |
+
+Agreement still separates the two (p = 0.002), but less than the 94% and 55% that started this. The points hardly move: with the judge's names on the doubtful tricks the five best are 2.15 off, against 2.31 for the list. The largest error, 16 points, is a trick on which all three agree and which the judge voids for a crash. So a judge who checks only the doubtful names would not see it.
+
+**New expectation, beside the predictions above, which stay.** Names 85% and 65%. With about 36 tricks the test will then probably miss p < 0.05, so it can support the idea or weaken it but not settle it. The gain in points is under 0.4.
