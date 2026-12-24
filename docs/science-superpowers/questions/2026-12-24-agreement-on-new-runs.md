@@ -34,3 +34,36 @@ Agreement still separates the two (p = 0.002), but less than the 94% and 55% tha
 ## Answers sealed
 
 24 December, 15:38. All seven runs were read by three readers each, with no failed agent. The files are closed and only their completeness was checked. Start of the sha256: readings 86bace1aae4b4325, facts for composition c5e13cd549347708, sum of the five best 5794cf39a2f3ba7e, line for composition 3776110a06b8fb14 (fitted on the 28 older runs). They are opened after the judge has marked all seven runs. The composition marks (S2m) followed at 15:39: 226add93ebce1572.
+
+## Result
+
+The judge marked the runs on 24 December, 23:34 to 23:46, without seeing any list. The sealed files had the same fingerprints when opened, and the scorer was the committed one.
+
+**One change to the plan.** Run w3 was closed without a trick or a composition mark. It looks like a run of vaults without flips. It is left out here and its answers stay closed, so that its composition can still be marked blind. The rest is six runs.
+
+| Six runs | Result | Predicted |
+|---|---|---|
+| Tricks found | 29 of 33 (88%, 95% interval 73 to 95), 36 entries | 36 of 40 |
+| Names right | 21 of 29 (72%, 54 to 85) | |
+| Where all three readers agree | 16 of 19 (84%, 62 to 94) | 90%, then 85% |
+| The others | 5 of 10 (50%, 24 to 76) | 50%, then 65% |
+| Five best tricks, list alone | 1.65 off (constant 3.14) | 1.6 |
+| With the judge's names on the doubtful tricks | 1.60 off | 0.9, then under 0.4 better |
+
+**The test does not pass.** The bar was 85% and p < 0.05; the result is 84% and p = 0.066. The direction is the expected one, and with the twenty older runs it is 85 of 98 (87%, 79 to 92) against 34 of 56 (61%, 48 to 72), p < 0.001. That sum is exploratory, because the older runs gave the idea. Agreement says where a judge should look first. It does not improve the points.
+
+| Composition, six runs | Total off by, out of 9 | A box off by | Predicted total |
+|---|---|---|---|
+| Line on the five best tricks | 0.67 | 0.28 | 1.1 |
+| Agents with the new movement rule and examples (S2m) | 0.75 | 0.31 | 1.2 |
+| Mean of the two | 0.71 | 0.29 | 1.0 |
+| The judge's average on the 28 older runs | 1.11 | 0.37 | |
+
+Both are closer than the average mark, on runs that neither had seen. Six runs are too few to rank the line and the agents. The agents are exact on three runs and 1.5 off on the three others.
+
+**Looked at afterwards, on all 26 blind runs.**
+
+- All four missed tricks (a gumbi, two kong vaults, a macaco) were seen by the three readers and filed as small moves, the gumbi under another name. Adding the small moves that two readers name to the list makes the points worse: 2.44 off against 2.16.
+- On the double cork of w2 two of three readers were right and the settling reader changed it to a triple. Over all runs, following the majority is no better: it wins 5 tricks and loses 7, and the points are 2.65 off.
+
+So neither change is made. No run of this event is left unread.
