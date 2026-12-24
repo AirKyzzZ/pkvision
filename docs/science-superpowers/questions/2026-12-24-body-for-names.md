@@ -21,3 +21,5 @@ Two things have changed. The errors that are left are not counts. They are about
 **Predictions.** Fewer than 35 of 47 bodies are usable, since the camera cuts and the athlete is small in the wide shots. Names: 34 alone, 36 with the body, 34 with the wrong body, so no clear gain on names. The time spent low separates the four falls.
 
 **What we do with it.** If arm 2 beats both others by at least four tricks, it goes to a blind test on new runs. Otherwise the body stays out of the reader, and it is kept for what the pictures do not give: heights, distances and the time on the floor.
+
+**Changed before any body was seen (24 December).** The judge explained what makes a fall void a trick: not the time on the floor, but the part of the body that takes the impact. If the feet carry it, the trick counts, even with hands and knees after. If the feet only brush the ground and the body slams, it does not. So the four falls are checked with the speed and height of the hips at the first contact of the feet, and the time spent low is only given beside it. After this answer one trick out of the four is void (the triple cork of v4), so this can only be an illustration.

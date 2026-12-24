@@ -314,3 +314,11 @@ Four predictions out of six missed.
 - **Our mistake on FIG.** The limit of two in a category came with the table of March 2026. In May 2025 the 2025 table was in force, without a limit. Our own notes said so since 22 December, and the question above still used the wrong rule. With the 2025 table and no limit: judge's names 1.69, reader 1.71, reader dropping every fall 1.32, constant 2.13. This was computed after opening. The judge's names come out 1.1 points under the panel on average, as expected from a table of basic forms that the panel raises.
 - **Names that differ.** Cork against full or B-twist (three times), side flip against back flip or kroc, raiz against cheat gainer, A-twist against kroc touchdown, castaway against Gaet pimp, cork against double cork. Most are about the axis of the body, not the count.
 - **Missed.** Two coffee grinders, both among the reader's small moves.
+
+**Answers of the judge on v1 to v8 (24 December, after the results).**
+
+- **What voids a trick.** The part of the body that takes the impact. If the feet carry it and the athlete then goes down on hands or knees, the trick counts (both falls of v1). If the feet only brush the ground and the stomach or back slams, it does not. The triple cork of v4 stays void. The swing double gainer 720 of v2, voided in the marks, may count after all. The judge said "maybe".
+- **The same fall under two codes.** The official difficulty of v2 is 6.3. The 2025 table gives 5.7 without the 720 and 10.4 with it, so the FIG panel most likely did not count it. This fits the written rules: FIG drops a trick that ends in a lying fall, the French code takes 5 points and keeps it.
+- **Two tricks without a row.** The double gainer is a harder double back flip and the gainer triple full a harder triple full. The judge is not sure of the points, so they are taken at 8.6 and 9.7, as a floor.
+- **With these answers** the French error of v1 to v8 is 2.78 (constant 3.52), and 2.16 if the reader had dropped the triple cork. On all twenty blind runs: 2.44 as marked (constant 6.87, closer on 18) and 1.93 with the answers (constant 6.95, closer on 16). The paper gives the first figure in the abstract.
+- **The next reader** (`read_runs_v6.js`, sha256 6ff376f210ccc7d6eeca7da5667cbafc1e5260902b4b086d2e8c6c481dd30acb) asks which part of the body took the impact. It has not run yet.

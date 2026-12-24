@@ -28,7 +28,8 @@ Tricks missing from the table and events a code has no rule for are listed on th
 
 - Hands down and both knees have no line in the French code. Hands that save a landing are read as an imbalance of 0.1 to 0.5, from the amounts one trained judge gave on ten landings. Both knees are read as a fall after the feet (3). The file marks such readings with `reading`.
 - A roll, a macaco or hands used to turn are part of the movement when the athlete chose them. The event is sent with `chosen: true` and costs nothing.
-- The French code does not print when a fallen trick loses its difficulty. A national judge we asked does not count a trick that costs more than 5 safety points. So a heavy fall after the feet (5) keeps the trick, and a landing without the feet first (30) loses it. The limit is `voided_above_safety` in the file.
+- The French code does not print when a fallen trick loses its difficulty. A national judge we asked does not count a trick that costs more than 5 safety points. So a heavy fall after the feet (5) keeps the trick, and a landing without the feet first (30) loses it. The limit is `voided_above_safety` in the file. What decides is the part of the body that takes the impact. If the feet carry it and the athlete then goes down on hands or knees, the trick counts. If the feet only brush the ground and the body slams, send `no_feet_first`.
+- The French grid has no gainer triple full and no double gainer. The judge sees them as harder variations of the triple full (9.7) and the double back flip (8.6), and is not sure of the points. Until then they are scored at those values, as a floor.
 - A trick above the level's limit gives a warning, not a deduction: the French code forbids it without naming a cost.
 - Final score is taken as difficulty plus composition plus execution minus time penalties.
 - The French grid has yellow cells that its colour key does not explain. They carry no direction.
