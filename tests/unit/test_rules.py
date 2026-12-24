@@ -123,10 +123,24 @@ def test_bad_input_is_refused():
         score_run(run(composition={"movement": 3.2, "connections": 0, "diversity": 0}), FRENCH)
 
 
-@pytest.mark.parametrize("ruleset", ["ffgym_2027", "fig_2026"])
+@pytest.mark.parametrize("ruleset", ["ffgym_2027", "fig_2025", "fig_2026"])
 def test_a_chosen_roll_costs_nothing_and_keeps_the_trick(ruleset):
     base = {"seconds": 30, "tricks": [{"name": "Double cork", "start_s": 5}], "quality": {"landings": {"points": 1}, "flow": {"points": 1}}, "composition": {"movement": 1, "connections": 1, "diversity": 1}}
     rolled = base | {"events": [{"kind": "fall_lying", "at_s": 6, "trick": 0, "chosen": True}]}
     fallen = base | {"events": [{"kind": "fall_lying", "at_s": 6, "trick": 0}]}
     assert score_run(rolled, ruleset)["total"] == score_run(base, ruleset)["total"]
     assert score_run(fallen, ruleset)["total"] < score_run(base, ruleset)["total"]
+
+
+def test_the_category_limit_starts_in_2026():
+    done = run(tricks=tricks("Triple Cork", "Double Cork", "Cork"))
+    assert score_run(done, "fig_2025")["difficulty"]["total"] == 11.0
+    assert score_run(done, FIG)["difficulty"]["total"] == 8.7
+
+
+def test_2025_values_differ_from_2026():
+    values = {year: {t["name"]: t["value"] for t in load_ruleset(f"fig_{year}")["tricks"]} for year in (2025, 2026)}
+    assert values[2025]["Wall Gainer"] == 3.0 and values[2026]["Wall Gainer"] == 2.7
+    assert "Gainer Double Cork" not in values[2025]
+    changed = [name for name, value in values[2025].items() if values[2026][name] != value]
+    assert len(changed) == 32

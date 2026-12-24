@@ -14,6 +14,8 @@ One description of a run goes in, and each mode turns it into its own score shee
 | After 45 s | nothing is judged | only execution is judged |
 | Slow to start | -2 after 30 s, out after 120 s | out after 30 s |
 
+`fig_2025` is `fig_2026` with the table of 2025: 32 other values, no gainer double cork, and no limit for each category. Use it for events from January 2025 to 29 March 2026. The table is dated April 2025, so the first events of 2025 are assumed to follow it.
+
 The French mode is for the Fédérale and Performance levels. Elite uses an adapted FIG grid that we do not have.
 
 ## What the scorer needs to be told
@@ -37,4 +39,4 @@ Tricks missing from the table and events a code has no rule for are listed on th
 - **Grid of the season:** the 2026 grid took one point off for a flip off its axis. The 2027 grid no longer has that line, and the 2026-2027 regulations leave the amount to the judge, so the French mode has no fixed cut.
 - **What counts as a variation:** the regulations count a tucked back and a layout back as two tricks, once per run. A national judge we asked counts them as one trick, a back flip, with a small raise for the layout. Until this is settled, send `variation` only for a change that a judge has accepted.
 
-Sources: FFGym, Règlement technique Parkour 2026-2027 and Grille de difficulté 2027; FIG, Code of Points 2025-2028 and Table of Tricks 2026.
+Sources: FFGym, Règlement technique Parkour 2026-2027 and Grille de difficulté 2027; FIG, Code of Points 2025-2028 and Tables of Tricks 2025 and 2026.
