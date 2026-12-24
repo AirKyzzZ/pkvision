@@ -269,3 +269,25 @@ The four runs still count as a blind test of the list (marks finished 24 Decembe
 - "Swing full in back out" is the row Swing double gainer 360, and "swing 360" is a rail flare. With these two names explained, the names are 15 of 20 and the French error 2.02 (mean of the judge's totals 3.12). On the twelve blind runs: names 62 of 78, error 1.37 against 3.87, closer on 11. This is the figure used in the paper, with 2.17 given beside it.
 - The giant at 33 s in u4 was seen and not written down. The reader was right. With it the error is 0.82 on the four runs (mean of the judge's totals 1.96) and 0.97 on the twelve (3.51). It is given apart, because the judge added it after hearing the reader's list.
 - For a real crash the judge names a run of the World Cup in Amsterdam, 2025.
+
+## Ninth question: a World Cup final of 2025, with crashes and official scores
+
+**Why.** Two things are still open. No blind run so far held a crash, so nobody knows if the reader drops a crashed trick. And our FIG figures compare a 2026 table with a panel of 2022, which gives no useful answer. The men's freestyle final in Amsterdam (17 May 2025) helps with both: the judge says one run holds a real crash, and the difficulty score of every run is public.
+
+**Runs.** All eight finalists, none left out, in a shuffled order (seed 20261231), shown as Runs 29 to 36 and coded v1 to v8. Each video stops before the athlete's own score appears. The screen on the wall shows the totals of athletes who went before. The readers are told to ignore screens. They get no name and are not told that a run holds a crash.
+
+**Judge.** The page of the eighth question, without any list, with the button "crashed, does not count".
+
+**Reader.** The script of the eighth question, unchanged (sha256 29615f50e6e287de8a45178a2d35f9688e2bb41bb4e054e16772c44d5169c31e), with the same word page (6dcb5fa7927ddd4345ba3813739aeb03bd94b2259dc03e83197985b1441eabd5). The output is sealed before the judge's marks are opened.
+
+**What we already know.** The official scores were read before this test was written, by the person and the assistant who run it, not by the readers. The judge knows that one athlete crashed and may remember the event.
+
+**Measures.**
+
+1. Crashed tricks of the judge that the reader marks "crashed without the feet first", and good tricks that it marks so.
+2. Recall, names and the French five best, as before, with and without the crash rule.
+3. FIG: the three best tricks from the 2026 table, two at most in a category, no bonus, against the official D. Given for the reader and for the judge's names, with and without the crash rule. The constant is the mean of the eight official scores, 2.13 points off.
+
+Composition is marked by the judge and kept for later. It is not tested here.
+
+**Predictions.** Recall 85%, names 75%. The reader finds at least three quarters of the crashed tricks and wrongly voids at most one good trick. The French total is 1.5 points off or less, and closer with the crash rule than without. FIG is 2.0 points off or less for the reader, better than the constant. Eight runs from one event are a small sample, and links found after opening will be reported apart.
