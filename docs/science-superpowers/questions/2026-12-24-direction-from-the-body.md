@@ -17,3 +17,17 @@ Written while the bodies of runs s1 to u4 are being computed. None of them has b
 **Predictions.** The sign agrees with the judge on at least 85% of the tricks that can be measured. The reader's own names give the right side on about 93%, so the body alone does not beat it. Where the two disagree, the body is right at least half of the time.
 
 **Fixed before any sign was printed** (24 December, 13:41). The list holds 45 tricks: 21 backward, 24 forward or sideways. The double side flips count as sideways and the wall inward front as forward. In runs s1 to t1 the crop has lost the athlete on s1n8, s2n4, s4n4 and t1n1 to t1n4, marked from pictures and drawn bodies, without the sign. The script asks for the same marks on the other runs before it prints anything. Its sha256 is 70bded74a93e629eda8e0f78d3bb7107ee4eef9293d039aa09c94e376266619c.
+
+## Result
+
+| 45 tricks, 8 lost by the crop, 37 measured | Right side |
+|---|---|
+| Sign from the body | 32 (86%, 95% interval 72 to 94%) |
+| The reader's name | 35 |
+| Always forward or sideways | 19 |
+
+**The first prediction holds, just (85%). The third fails.** The body and the reader disagree on five tricks, and the body is right on one of them (s4n7), not on half. On u2n7 both are wrong. With the Amsterdam runs, on which the measure was built, the sign is right on 56 of 62.
+
+At least two of the five errors look like the measure taking the entry for the flip: a round-off before a back flip (t4n4) and a handstand on the bar before the swing (u4n4, where the sign is zero and counts as wrong). This was seen after the result, and the measure was not changed.
+
+So the body alone reads the direction of a flip without any training, on about nine tricks in ten when the crop holds the athlete. It is not yet a reason to correct the reader's name. The crop lost 12 of the 78 tricks of these runs.
