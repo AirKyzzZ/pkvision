@@ -55,3 +55,17 @@ If a judge named only those 44 tricks, 119 of 125 names would be right and the f
 The mistakes keep the same form: wall spin against palm spin, side flip against back flip, full against B-twist, and one twist too few or too many. Seeing a picture of the right trick from another run does not settle these.
 
 **A flaw found after the result.** About 10 of the 125 example strips do not show the athlete, because the crop had lost them (t1n1 to t1n4, t2n1, u1n2, v4n1, v4n3, v5n1, v6n2), and a few more show them only in part. The readers were told that strips can hold small mistakes, but not this. So the test is a little unfair to C. It would need nine more right names to reach 30, and we do not run it again.
+
+## Result of arm D
+
+| On the 44 doubtful tricks | Right | The 37 with a body | All 125 tricks | Five best tricks off by |
+|---|---|---|---|---|
+| Earlier list | 24 | 22 | 100 | 1.61 |
+| C, examples | 21 | 19 | 97 | 2.00 |
+| D, the body in 3D | 25 | 23 | 101 | 1.93 |
+
+**No gain.** D was predicted at 27, and 30 was the least that counted. It gains 8 tricks and loses 7. Seven of the 44 had no body, because the crop had lost the athlete. Readers mostly write that the body agrees with what they already saw. When D gives a share of 0.8 or more, 15 of 18 are right, against 11 of 18 for C. This was not predicted and is a small sample.
+
+**After the result: votes.** The most common name of the five readings (list, A, B, C, D) is right on 30 of the 44 (12 changes, 9 better and 3 worse, p = 0.15). That makes 106 of 125 names. The five best tricks are then 1.72 off, against 1.61 for the list, so better names did not give better points. The vote was chosen after seeing the answers and costs five readings.
+
+**What no reading finds.** Nine of the 44 are missed by all five: s2n3, s4n4, s4n7, t1n2, t2n5, u2n6, v3n6, v3n8 and v4n5. More readings of the same kind will not find them. A second judge who names the 44 without seeing any list would tell how many of these are hard for people too.
