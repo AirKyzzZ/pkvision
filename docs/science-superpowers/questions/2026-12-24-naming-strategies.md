@@ -26,10 +26,12 @@ C and D start when the crops and bodies of the twelve older runs are ready.
 
 | | Names right, of 125 | Five best off by |
 |---|---|---|
-| Earlier settled list | **100** | **1.86** |
+| Earlier settled list | **100** | **1.61** |
 | A, plain | 92 | 2.28 |
-| B, facts first | 95 | 2.74 |
-| Vote of the three | 100 | 2.19 |
+| B, facts first | 95 | 2.67 |
+| Vote of the three | 100 | 1.93 |
+
+The points were corrected in the afternoon: the scorer had dropped a trick whose name has a bracket in the table (before: 1.86, 2.28, 2.74 and 2.19).
 
 No result by the rule above: no difference reaches eight tricks in favour of an arm. A is better than the earlier list on 10 tricks and worse on 18, B on 8 and 13. A was predicted exactly (92). B was predicted at 98.
 
