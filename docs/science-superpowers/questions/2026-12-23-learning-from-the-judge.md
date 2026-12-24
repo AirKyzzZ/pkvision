@@ -292,4 +292,25 @@ Composition is marked by the judge and kept for later. It is not tested here.
 
 **Predictions.** Recall 85%, names 75%. The reader finds at least three quarters of the crashed tricks and wrongly voids at most one good trick. The French total is 1.5 points off or less, and closer with the crash rule than without. FIG is 2.0 points off or less for the reader, better than the constant. Eight runs from one event are a small sample, and links found after opening will be reported apart.
 
-**The eight runs are read and sealed.** sha256 of the raw output: v1 to v4 9518bcd9b87c073d46ec30680b927adb780a1fc27a17f059479b8f7ec4517b51, v5 to v8 1362156a363fb79d7f0b2ac87321ece6a89a16de2fa418f8148fc6d5bf3fc847. The scoring scripts were written before any answer was opened: b166630c0d88117fd399f46ba9c23762d0d0589b4293eca7749bbd29c7554a4a  score_v.py f895e725b1bca68531c504f4ee37727d188f4089ff03327890f4a5559647f5bb  score_totals_v.py 
+**The eight runs are read and sealed.** sha256 of the raw output: v1 to v4 9518bcd9b87c073d46ec30680b927adb780a1fc27a17f059479b8f7ec4517b51, v5 to v8 1362156a363fb79d7f0b2ac87321ece6a89a16de2fa418f8148fc6d5bf3fc847. The scoring scripts were written before any answer was opened: b166630c0d88117fd399f46ba9c23762d0d0589b4293eca7749bbd29c7554a4a  score_v.py f895e725b1bca68531c504f4ee37727d188f4089ff03327890f4a5559647f5bb  score_totals_v.py
+
+**Result of the ninth question (marks finished 24 December, 12:14, before the sealed files were opened).**
+
+| | v1 to v8 | predicted |
+|---|---|---|
+| tricks of the judge that the reader lists | 47 of 49 (96%) | 85% |
+| entries matched | 47 of 49 | |
+| same name, links fixed before | 34 of 47 (72%) | 75% |
+| crashed tricks marked "crashed without the feet first" | 0 of 2 | three quarters |
+| good tricks wrongly voided | 0 | at most 1 |
+| French five best | 4.05 off, constant 6.88 | 1.5 or less |
+| FIG three best, 2026 table with its limit of two in a category | reader 2.46, judge's names 2.33, constant 2.13 | reader 2.0 or less |
+
+Four predictions out of six missed.
+
+- **The crashes.** The judge voided two tricks, a swing double gainer 720 (v2) and a gainer triple cork (v4). The reader found both and saw both falls, but wrote "fell after the feet touched", which keeps the trick under our rule. The rule was wrong, not the look. v2 alone is 16.1 points off. Without that run the French error is 2.33.
+- **A better sign, found after opening.** The reader marked four falls. In the two that the judge counts (v1) the athlete is up again within a second. In the two that the judge voids, the athlete sits or lies for more than a second. Four cases are not a test. Dropping every fall gives 3.58 on the French total.
+- **Three tricks have no row in the French table** and no value from the judge: gainer triple cork, gainer triple full, double gainer. The judge's totals of v7 and v8 are too low without them, so the French error will change once the judge gives the values. Both figures will be kept.
+- **Our mistake on FIG.** The limit of two in a category came with the table of March 2026. In May 2025 the 2025 table was in force, without a limit. Our own notes said so since 22 December, and the question above still used the wrong rule. With the 2025 table and no limit: judge's names 1.69, reader 1.71, reader dropping every fall 1.32, constant 2.13. This was computed after opening. The judge's names come out 1.1 points under the panel on average, as expected from a table of basic forms that the panel raises.
+- **Names that differ.** Cork against full or B-twist (three times), side flip against back flip or kroc, raiz against cheat gainer, A-twist against kroc touchdown, castaway against Gaet pimp, cork against double cork. Most are about the axis of the body, not the count.
+- **Missed.** Two coffee grinders, both among the reader's small moves.
