@@ -53,3 +53,5 @@ If a judge named only those 44 tricks, 119 of 125 names would be right and the f
 **No gain.** C was predicted at 28, and 30 was the least that counted. It gains 10 tricks and loses 13 (sign test p = 0.68). It finds none of the 14 tricks that the three earlier readings all missed. When it gives a name a share of 0.8 or more, 11 of 18 are right, so on doubtful tricks its confidence says little.
 
 The mistakes keep the same form: wall spin against palm spin, side flip against back flip, full against B-twist, and one twist too few or too many. Seeing a picture of the right trick from another run does not settle these.
+
+**A flaw found after the result.** About 10 of the 125 example strips do not show the athlete, because the crop had lost them (t1n1 to t1n4, t2n1, u1n2, v4n1, v4n3, v5n1, v6n2), and a few more show them only in part. The readers were told that strips can hold small mistakes, but not this. So the test is a little unfair to C. It would need nine more right names to reach 30, and we do not run it again.

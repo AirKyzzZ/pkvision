@@ -15,3 +15,5 @@ Written while the bodies of runs s1 to u4 are being computed. None of them has b
 - Out: names with one twist or more, wall spin, palm spin, raiz, cheat gainer, moves that are not flips, tricks where the trunk never passes 95 degrees, and tricks where the crop has lost the athlete. The last are marked from the pictures before the sign is printed.
 
 **Predictions.** The sign agrees with the judge on at least 85% of the tricks that can be measured. The reader's own names give the right side on about 93%, so the body alone does not beat it. Where the two disagree, the body is right at least half of the time.
+
+**Fixed before any sign was printed** (24 December, 13:41). The list holds 45 tricks: 21 backward, 24 forward or sideways. The double side flips count as sideways and the wall inward front as forward. In runs s1 to t1 the crop has lost the athlete on s1n8, s2n4, s4n4 and t1n1 to t1n4, marked from pictures and drawn bodies, without the sign. The script asks for the same marks on the other runs before it prints anything. Its sha256 is 70bded74a93e629eda8e0f78d3bb7107ee4eef9293d039aa09c94e376266619c.
