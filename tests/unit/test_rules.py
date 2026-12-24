@@ -1,6 +1,6 @@
 import pytest
 
-from core.scoring.rules import available_rulesets, find_trick, key, load_ruleset, score_run
+from core.scoring.rules import available_rulesets, difficulty, find_trick, key, load_ruleset, score_run
 
 FRENCH, FIG = "ffgym_2027", "fig_2026"
 
@@ -54,10 +54,17 @@ def test_fig_takes_two_tricks_from_one_category():
     assert score_run(done, FIG)["difficulty"]["total"] == pytest.approx(5.5 + 5.4 + 1.3)
 
 
-def test_repeat_with_a_variation_counts_once_in_france_and_never_at_fig():
+def test_only_the_best_variation_of_a_trick_counts():
+    done = run(tricks=[{"name": "Gainer"}, {"name": "Gainer", "variation": "layout", "adjust": 0.3}, {"name": "Gainer", "variation": "pike"}])
+    assert score_run(done, FRENCH)["difficulty"]["total"] == pytest.approx(3.9)
+    assert score_run(done, FIG)["difficulty"]["total"] == pytest.approx(2.3)
+
+
+def test_a_rule_set_can_count_one_variation_as_the_text_says():
+    rules = load_ruleset(FRENCH)
+    rules["difficulty"]["repeat"] = "one_variation"
     done = run(tricks=[{"name": "Gainer"}, {"name": "Gainer", "variation": "layout"}, {"name": "Gainer", "variation": "pike"}])
-    assert score_run(done, FRENCH)["difficulty"]["total"] == pytest.approx(7.2)
-    assert score_run(done, FIG)["difficulty"]["total"] == pytest.approx(2.0)
+    assert difficulty(rules, done, None)["total"] == pytest.approx(7.2)
 
 
 def test_heavy_fall_voids_the_trick_at_fig_only():

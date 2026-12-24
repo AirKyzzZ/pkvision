@@ -17,7 +17,7 @@
   "count": 5,
   "max_per_category": null,
   "combo": "one_trick_or_split",
-  "repeat": "one_variation",
+  "repeat": "never",
   "voided_by": [],
   "voided_above_safety": 5
  },

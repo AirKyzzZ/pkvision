@@ -7,7 +7,7 @@ One description of a run goes in, and each mode turns it into its own score shee
 | Difficulty | 5 best tricks, no cap | 3 best tricks, at most 2 from one category |
 | Composition | 9: movement, connections, diversity | none |
 | Execution | 45: safety 30, landings 2.5, flow 10, flow quality 2.5 | 15: safety 6, landings 3, flow 5, flow quality 1 |
-| Repeated trick | counts once more with a clear variation, once per run | never counts |
+| Repeated trick | only the best variation counts, as our judge applies it | never counts |
 | Two linked tricks | one raised trick, or two, whichever is better for the athlete | two tricks, the second one raised by the judge |
 | Heavy fall | costs 5 points, the trick still counts | costs points, the trick does not count |
 | Crash without the feet first | the trick does not count | the trick does not count |
@@ -40,6 +40,6 @@ Tricks missing from the table and events a code has no rule for are listed on th
 - The French grid has yellow cells that its colour key does not explain. They carry no direction.
 
 - **Grid of the season:** the 2026 grid took one point off for a flip off its axis. The 2027 grid no longer has that line, and the 2026-2027 regulations leave the amount to the judge, so the French mode has no fixed cut.
-- **What counts as a variation:** the regulations count a tucked back and a layout back as two tricks, once per run. A national judge we asked counts them as one trick, a back flip, with a small raise for the layout. Until this is settled, send `variation` only for a change that a judge has accepted.
+- **Variations of one trick:** page 25 of the regulations counts a tucked back and a layout back as two tricks, once per run. The national judge we work with counts only the best one, with a small raise for the layout, and we follow the judge. To score by the printed text, set `repeat` to `one_variation` in `ffgym_2027.json`.
 
 Sources: FFGym, Règlement technique Parkour 2026-2027 and Grille de difficulté 2027; FIG, Code of Points 2025-2028 and Tables of Tricks 2025 and 2026.

@@ -1,6 +1,6 @@
 import pytest
 
-from core.scoring.rules import score_run
+from core.scoring.rules import difficulty, load_ruleset, score_run
 
 
 def drill(seconds: int, tricks=(), events=(), composition=(0, 0, 0), landings=0, flow=0, **extra) -> dict:
@@ -22,7 +22,7 @@ COMBO = [{"tricks": [0, 1], "value": 3.7, "split_bonus": 0.2}]
 
 DIFFICULTY = {
     "D1": (19.7, drill(33, [t(3, "Kong vault"), t(8, "Gainer"), t(13, "Lazy vault"), t(17, "Webster", adjust=0.3), t(22, "Side flip"), t(26, "Cat leap"), t(30, "Cork")], composition=(1.5, 1.5, 1))),
-    "D2": (17.1, drill(41, [t(3, "Back flip"), t(8, "Dash vault"), t(12, "Side flip"), t(17, "Back flip", variation="layout"), t(22, "Arabian"), t(27, "Side flip", variation="layout"), t(32, "Back flip"), t(37, "Reverse vault")], composition=(1, 1, 0.5))),
+    "D2": (15.9, drill(41, [t(3, "Back flip"), t(8, "Dash vault"), t(12, "Side flip"), t(17, "Back flip", variation="layout"), t(22, "Arabian"), t(27, "Side flip", variation="layout"), t(32, "Back flip"), t(37, "Reverse vault")], composition=(1, 1, 0.5))),
     "D3": (18.8, drill(36, [t(4, "Back flip"), t(4, "Side flip"), t(11, "Kong vault"), t(17, "Palm flip"), t(24, "Lazy vault"), t(30, "Arabian")], composition=(1.5, 1.5, 0.5), combos=COMBO)),
     "D4": (31.7, drill(49, [t(3, "Back flip"), t(3, "Side flip"), t(10, "Wall gainer"), t(16, "Full", adjust=-0.3), t(23, "A-twist"), t(30, "Double cork"), t(37, "Kong gainer", adjust=-0.4), t(46, "Snapu")], composition=(2, 2, 1.5), combos=COMBO)),
 }
@@ -39,6 +39,12 @@ EXECUTION = {
 def test_difficulty_drill(points, run):
     sheet = score_run(run, "ffgym_2027")
     assert sheet["difficulty"]["total"] + sheet["composition"]["total"] == pytest.approx(points)
+
+
+def test_drill_with_two_variations_by_the_printed_rule():
+    rules = load_ruleset("ffgym_2027")
+    rules["difficulty"]["repeat"] = "one_variation"
+    assert difficulty(rules, DIFFICULTY["D2"][1], None)["total"] == pytest.approx(17.1 - 2.5)
 
 
 @pytest.mark.parametrize("points, penalty, run", EXECUTION.values(), ids=EXECUTION)
