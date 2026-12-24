@@ -291,3 +291,5 @@ The four runs still count as a blind test of the list (marks finished 24 Decembe
 Composition is marked by the judge and kept for later. It is not tested here.
 
 **Predictions.** Recall 85%, names 75%. The reader finds at least three quarters of the crashed tricks and wrongly voids at most one good trick. The French total is 1.5 points off or less, and closer with the crash rule than without. FIG is 2.0 points off or less for the reader, better than the constant. Eight runs from one event are a small sample, and links found after opening will be reported apart.
+
+**The eight runs are read and sealed.** sha256 of the raw output: v1 to v4 9518bcd9b87c073d46ec30680b927adb780a1fc27a17f059479b8f7ec4517b51, v5 to v8 1362156a363fb79d7f0b2ac87321ece6a89a16de2fa418f8148fc6d5bf3fc847. The scoring scripts were written before any answer was opened: b166630c0d88117fd399f46ba9c23762d0d0589b4293eca7749bbd29c7554a4a  score_v.py f895e725b1bca68531c504f4ee37727d188f4089ff03327890f4a5559647f5bb  score_totals_v.py 
