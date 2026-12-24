@@ -33,4 +33,4 @@ Agreement still separates the two (p = 0.002), but less than the 94% and 55% tha
 
 ## Answers sealed
 
-24 December, 15:40. All seven runs were read by three readers each, with no failed agent. The files are closed and only their completeness was checked. Start of the sha256: readings 86bace1aae4b4325, facts for composition c5e13cd549347708, sum of the five best 5794cf39a2f3ba7e, line for composition 3776110a06b8fb14 (fitted on the 28 older runs). They are opened after the judge has marked all seven runs. The composition marks (S2m) followed at 15:50: 226add93ebce1572.
+24 December, 15:38. All seven runs were read by three readers each, with no failed agent. The files are closed and only their completeness was checked. Start of the sha256: readings 86bace1aae4b4325, facts for composition c5e13cd549347708, sum of the five best 5794cf39a2f3ba7e, line for composition 3776110a06b8fb14 (fitted on the 28 older runs). They are opened after the judge has marked all seven runs. The composition marks (S2m) followed at 15:39: 226add93ebce1572.
