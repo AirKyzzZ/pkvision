@@ -21,3 +21,22 @@ C and D start when the crops and bodies of the twelve older runs are ready.
 **Predictions.** A 92 of 125, B 98, C 101, D 98, E 102. The settled list of the earlier method has 96. A difference under eight tricks is not a result at this size. The impact question finds the triple cork of v4 and wrongly voids no more than one trick.
 
 **Correction before any answer was read (24 December).** With the judge's row for the double gainer, the gainer triple full and the gainer triple cork, the earlier settled list has 100 of 125 on this scorer, not 96, and its five best tricks are 1.86 points off. The arms are compared with 100. The predictions above stay as written.
+
+## Result of arms A and B
+
+| | Names right, of 125 | Five best off by |
+|---|---|---|
+| Earlier settled list | **100** | **1.86** |
+| A, plain | 92 | 2.28 |
+| B, facts first | 95 | 2.74 |
+| Vote of the three | 100 | 2.19 |
+
+No result by the rule above: no difference reaches eight tricks in favour of an arm. A is better than the earlier list on 10 tricks and worse on 18, B on 8 and 13. A was predicted exactly (92). B was predicted at 98.
+
+The impact question failed its prediction. It says that the feet took the impact on the triple cork of v4, which the judge voids. B finds the crash of t2n5. No trick was wrongly voided.
+
+**Found afterwards, not predicted.** Agreement shows which names to trust. Where the earlier list, A and B give the same name (81 tricks), 76 are right (94%, 95% interval 86 to 97). On the other 44 the earlier list has 24 right. The share that a reader gives to its first name says less: at 0.8 or more, 76 of 88 for A and 75 of 85 for B.
+
+If a judge named only those 44 tricks, 119 of 125 names would be right and the five best tricks 1.23 off. This must be tested on new runs before it is claimed.
+
+**Change of plan, before arms C and D.** They now read only the 44 doubtful tricks, where the earlier list has 24 right. The new comparison is on these 44, and six tricks more (30) is the least that counts as a gain. Predictions: C 28, D 27. Arm E is dropped.
