@@ -42,3 +42,14 @@ The impact question failed its prediction. It says that the feet took the impact
 If a judge named only those 44 tricks, 119 of 125 names would be right and the five best tricks 1.23 off. This must be tested on new runs before it is claimed.
 
 **Change of plan, before arms C and D.** They now read only the 44 doubtful tricks, where the earlier list has 24 right. The new comparison is on these 44, and six tricks more (30) is the least that counts as a gain. Predictions: C 28, D 27. Arm E is dropped.
+
+## Result of arm C
+
+| On the 44 doubtful tricks | Right | All 125 tricks | Five best tricks off by |
+|---|---|---|---|
+| Earlier list | 24 | 100 | 1.61 |
+| C, with examples from other runs | 21 | 97 | 2.00 |
+
+**No gain.** C was predicted at 28, and 30 was the least that counted. It gains 10 tricks and loses 13 (sign test p = 0.68). It finds none of the 14 tricks that the three earlier readings all missed. When it gives a name a share of 0.8 or more, 11 of 18 are right, so on doubtful tricks its confidence says little.
+
+The mistakes keep the same form: wall spin against palm spin, side flip against back flip, full against B-twist, and one twist too few or too many. Seeing a picture of the right trick from another run does not settle these.
