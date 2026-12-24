@@ -30,3 +30,7 @@ The definition above uses three readers with the same instructions. The 94% came
 Agreement still separates the two (p = 0.002), but less than the 94% and 55% that started this. The points hardly move: with the judge's names on the doubtful tricks the five best are 2.15 off, against 2.31 for the list. The largest error, 16 points, is a trick on which all three agree and which the judge voids for a crash. So a judge who checks only the doubtful names would not see it.
 
 **New expectation, beside the predictions above, which stay.** Names 85% and 65%. With about 36 tricks the test will then probably miss p < 0.05, so it can support the idea or weaken it but not settle it. The gain in points is under 0.4.
+
+## Answers sealed
+
+24 December, 15:40. All seven runs were read by three readers each, with no failed agent. The files are closed and only their completeness was checked. Start of the sha256: readings 86bace1aae4b4325, facts for composition c5e13cd549347708, sum of the five best 5794cf39a2f3ba7e, line for composition 3776110a06b8fb14 (fitted on the 28 older runs). They are opened after the judge has marked all seven runs.
