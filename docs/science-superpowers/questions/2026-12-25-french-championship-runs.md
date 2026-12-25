@@ -15,3 +15,24 @@ Written before any reader has seen these runs. The official marks were known to 
 **It holds if** the list as it is comes closer than the average and the rank correlation has p < 0.05.
 
 **Predictions.** List 4.5 off, 3 points too low on average, closer than the average on 7 of 10. Rank correlation 0.75. With the fitted line 4.0 off. Composition 1.3 off.
+
+## Result
+
+Read and scored on 25 December 2026, with the scorer and marks named above. Readers were run two at a time to save memory, nothing else changed. 53 agents, 8.4 million tokens.
+
+**It holds.** The list is 4.97 off the official difficulty, against 6.78 for the average, and closer on 7 of 10 runs. Rank correlation 0.77, p = 0.005.
+
+| Measure | Predicted | Found |
+| --- | --- | --- |
+| List, points off | 4.5 | 4.97 |
+| List, signed | -3 | -4.97 |
+| Closer than the average | 7 of 10 | 7 of 10 |
+| Rank correlation | 0.75 | 0.77 |
+| Line fitted on the other runs, points off | 4.0 | 4.17 |
+| Composition, points off (average 1.64) | 1.3 | 1.65 |
+
+- The list is below the official mark on all ten runs, more than predicted. We add no raises, so this was expected, but the test cannot say how much of the gap is raises and how much is missed or misnamed tricks: only totals are published.
+- Composition is not shown. The line on difficulty does no better than the average mark.
+- One run, x3, is 19.1 off. Its list has three double corks, and we count one. Without this run the list is 3.40 off.
+
+**After opening (exploratory).** The rules of that season leave out a repeated trick only when it is done in the same way. If every repeat counted, the list would be 2.84 off and 2.44 too low, x3 3.5 off, and x10 would go above its official mark. That is an upper bound, not a fair score: on x3 two of the three double corks have the same entry, and all three were settled after the readers disagreed. The rule set of 2027 stays as it is, where the best variation of a trick counts.

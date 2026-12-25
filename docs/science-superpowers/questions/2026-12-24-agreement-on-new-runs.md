@@ -67,3 +67,5 @@ Both are closer than the average mark, on runs that neither had seen. Six runs a
 - On the double cork of w2 two of three readers were right and the settling reader changed it to a triple. Over all runs, following the majority is no better: it wins 5 tricks and loses 7, and the points are 2.65 off.
 
 So neither change is made. No run of this event is left unread.
+
+**Added on 25 December.** The judge confirmed that w3 was left empty on purpose: it has only vaults. Its answers were then opened, and the readers had listed no trick there either.
