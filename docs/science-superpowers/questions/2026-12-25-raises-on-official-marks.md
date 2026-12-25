@@ -17,3 +17,22 @@ Written before any raise was given, and before any list of the fifteen new runs 
 **Predictions.** Raises and one repeat add about 1.8 to a run. On the fifteen runs the distance goes from 5.3 to 4.0 and measure 1 holds. The control is as good (4.0), so not informative. The author's sizes are too small to close the gap.
 
 **Known limits.** The writer knows the official marks of all runs. The note on sizes comes from a training of October 2026, after all these events. The marks of 2025 follow an older table of raises, up to 3 points for a landing.
+
+## Result
+
+Run and scored on 25 December 2026 with the files named above. 25 agents described 144 tricks, 15 gave points. The three judges of a group are 0.09 points apart on a trick.
+
+**It does not hold, and the raises are not informative.**
+
+| Fifteen runs, points off the official difficulty | Predicted | Found |
+| --- | --- | --- |
+| List as it is | 5.3 | 4.21 |
+| Raises and one repeat | 4.0 | 3.86, p = 0.127, closer on 9, further on 3 |
+| Control: the same average for every run | 4.0 | 3.82, p = 0.569 for raises against it |
+| Average of the other runs | 3.66 | 3.66 |
+
+- Raises and one repeat add 0.69 to a run, not the 1.8 predicted. On the ten runs of 2025 they add 0.43 and give 4.54 against 4.97 for the list (p = 0.003), but again no more than the control (4.54).
+- The agents raise by 0.08 a trick on average, lowered tricks included. The author also raises by about 0.08. So raises of the size taught to judges cannot fill the gap to the official marks.
+- Three repeats were called a clear variation: a B-twist, a gaet pimp and a raiz.
+
+**What is left** as a cause of the gap: tricks that the readers miss or name too low, or panels that give more than the grid. Totals alone cannot tell these apart. A judge who marks some of these runs without our list can.
