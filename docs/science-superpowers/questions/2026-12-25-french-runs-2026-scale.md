@@ -6,7 +6,7 @@ Written before any reader has seen these runs. The official marks were known to 
 
 **Runs.** Fifteen men's runs, y1 to y15, by eleven athletes of 18 or older: six from the championships of June 2026, six from an event of March 2026 and three from December 2025. The names were given by the author, who watched the clips and knows the athletes, and matched to the official results. 29 clips were found. Left out: four under 18, three that the author did not recognise, three clips of one athlete with one mark, two clips that hold two athletes, one with a hidden cut, one of 17 seconds. The names stay out of this repository.
 
-**Known limits.** Some athletes appear at two events, and four also appear in the ten earlier runs. The author did not mark these runs. The video may be cut close to the first trick. We assume that the one published mark belongs to the run in the video. The clips are shorter than most earlier ones and the marks lie close together, so the average is a strong rival: 3.66 off for difficulty, 0.54 for composition.
+**Known limits.** Some athletes appear at two events, and four also appear in the ten earlier runs. The author did not mark these runs and was not on the panel of any of the three events (said on 25 December, before the scoring). The video may be cut close to the first trick. We assume that the one published mark belongs to the run in the video. The clips are shorter than most earlier ones and the marks lie close together, so the average is a strong rival: 3.66 off for difficulty, 0.54 for composition.
 
 **Readers.** Same as for x1 to x10.
 
