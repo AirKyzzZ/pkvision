@@ -36,3 +36,5 @@ Read and scored on 25 December 2026, with the scorer and marks named above. Read
 - One run, x3, is 19.1 off. Its list has three double corks, and we count one. Without this run the list is 3.40 off.
 
 **After opening (exploratory).** The rules of that season leave out a repeated trick only when it is done in the same way. If every repeat counted, the list would be 2.84 off and 2.44 too low, x3 3.5 off, and x10 would go above its official mark. That is an upper bound, not a fair score: on x3 two of the three double corks have the same entry, and all three were settled after the readers disagreed. The rule set of 2027 stays as it is, where the best variation of a trick counts.
+
+The author was not on the panel of this event, so the official marks come from other judges.
