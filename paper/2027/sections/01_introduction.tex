@@ -1,7 +1,7 @@
 \section{Introduction}
 \label{sec:intro}
 
-A parkour trick can be described before it is named. Count how often the body turns head over heels (flips) and about its long axis (twists). A backflip is (1 flip, 0 twists), a \emph{cork} is (1, 1) and a double cork is (1, 2). Any other pair can be written the same way, with or without a name, and no example of the trick is needed. Two counts do not say which trick it was: on 40 clips they alone gave the right points on 3 (\cref{sec:results-points}). We ask how far a machine can take this step from ordinary video, and how far a model that reads pictures can go on to the name.
+A parkour trick can be described before it is named. Count how often the body turns head over heels (flips) and about its long axis (twists). A backflip is (1 flip, 0 twists), a \emph{cork} is (1, 1) and a double cork is (1, 2). Any other pair can be written the same way, with or without a name, and no example of the trick is needed. Two counts do not say which trick it was: on 40 clips they alone gave the right points on 3 (\cref{sec:results-points}). We ask how well a machine can recognise tricks in ordinary video: find them in a run, count their turns, and name them.
 
 \subsection{What parkour is}
 \label{sec:parkour}
@@ -22,12 +22,12 @@ A parkour trick can be described before it is named. Count how often the body tu
 
 \textbf{The work since March 2026.} We first trained networks to name tricks, then to give the counts. The first score was invalid, and later networks stayed below a fixed answer. An early 2D counter failed on parkour; its successor worked on dives, where official counts exist. In December we tested 3D bodies and numbered pictures apart, then together. \Cref{sec:history} gives the main steps.
 
-\textbf{What we find.} Between the same marks, the geometry gets both counts right on 25 of 35 bodies from 3D scenes and on 22 bodies rebuilt from video (exploratory). On fresh video it is not shown to beat a fixed answer on twists; pictures alone do. We contribute:
+\textbf{What we find.} In whole runs marked by a judge who had not seen its list, the reader has every flip, counts flips and twists right on 92\% of them, and gives the judge's name to 78\%. What it misses is spins, vaults and floor moves, and what it gets wrong is mostly the direction or the entry, not the count (\cref{sec:results-runs}). For the body, between the same marks, the geometry gets both counts right on 25 of 35 bodies from 3D scenes and on 22 bodies rebuilt from video (exploratory). On fresh video it is not shown to beat a fixed answer on twists; pictures alone do. We contribute:
 \begin{itemize}
 \setlength{\itemsep}{0pt}
+\item a reader that finds, counts and names the tricks of clips and whole runs from pictures only, without training, tested against a judge who marked first (\cref{sec:vlm,sec:results-runs,fig:recognition});
 \item a variant of rule-based counting for tilted tricks, checked trick by trick, with one known fault and a partial correction (\cref{sec:body,fig:rotation});
 \item a study of the faults that break the count, in simulation and on video (\cref{fig:faults,fig:trace});
 \item a test of body, pictures and both on the same clips, with a control (fixed in advance, \cref{fig:pillars});
-\item a reader that names clips and lists runs with their starting points, from pictures only (\cref{sec:vlm,tab:runs});
-\item a record of the work from 22 March to 23 December 2026, with the dropped routes and failed tests that we traced (\cref{sec:history,app:failed}).
+\item a record of the work from 22 March to 26 December 2026, with the dropped routes and failed tests that we traced (\cref{sec:history,app:failed}).
 \end{itemize}

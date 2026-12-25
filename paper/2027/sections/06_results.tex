@@ -1,6 +1,66 @@
 \section{Results}
 \label{sec:results}
 
+\subsection{Recognising tricks in whole runs}
+\label{sec:results-runs}
+
+\input{figures/fig_recognition}
+
+\begin{table}[t]
+\centering
+\caption{Tricks listed in whole runs, from pictures only. In the first five rows the judge saw the list and corrected it. In the last, the judge marked first: 154 of the 171 listed tricks match one of the judge's 170, and the counts are those of the 126 flips whose counts are known (exploratory). The rows are different runs, not a comparison. $^{+}$Second method, three words added. F, F*, E: see \cref{tab:data}.}
+\label{tab:runs}
+\footnotesize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xcccccc@{}}
+\toprule
+Method & Runs & Listed / real & Flips & Twists & Names & St. \\
+\midrule
+First & 4 & 30 / 30 & 30 & 28 & 21 (70\%, 52--83) & F* \\
+Second & 4 & 24 / 24 & 24 & 23 & 18 (75\%, 55--88) & F* \\
+Author's run$^{+}$ & 1 & 7 / 7 & 7 & 7 & 6 (86\%, 49--97) & E \\
+Batch 1 & 8 & 56 / 56 & 56 & 52 & 41 (73\%, 60--83) & F* \\
+Batch 2 & 8 & 63 / 62 & 62 & 57 & 45 (73\%, 60--82) & F \\
+\midrule
+Blind & 26 & 171 / 154 & 122/126 & 118/126 & 119 (77\%, 70--83) & F \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{A judge who marks first} (\cref{fig:recognition,tab:runs}). On twenty-six runs, in five sets (the last with a revised guide), the author marked the tricks before seeing any list, and the reader's list was sealed. The reader has 154 of the 170 tricks (91\%, 85 to 94), and the same name on 119 of them (77\%, 70 to 83).
+
+\textbf{Found} (split chosen afterwards). The reader has an entry at the time of all 132 flips that the judge wrote (97 to 100\%). The 16 misses are all among the 38 other moves (spins, swings, handsprings, vaults and floor moves): coffee grinders, gumbis, macacos, kong vaults, a palm spin. A further 17 entries have no partner in the judge's marks; the author had told us that small moves are often not written down.
+
+\textbf{Counted} (exploratory). The counts of 126 of these flips follow from the judge's numbers or, where none were written, from the name. Flips and twists are both right on 116 (92\%, 86 to 96), against 67 for the fixed answer ``one flip, no twist'': 53 tricks to 4 where they differ. On the 48 with a twist, up to four twists in one flip, the twist count is right on 44 (92\%, 80 to 97).
+
+\textbf{Named.} The name is the judge's on 103 of the 132 flips (78\%, 70 to 84) and on 16 of the 22 other moves found. On the flips, 25 wrong names have known counts, and 16 of these have both counts right. There the reader took another direction (side flip for back flip), another contact (back flip for palm flip) or another entry (a gainer read as a plain back flip). On this footage, then, counting mostly works; direction, contact and entry are what remains.
+
+\textbf{Which names to trust} (development). We read the 125 tricks matched on the first twenty of these runs again twice, once with the facts asked before the name. Scored by table row, with three rows that the judge placed afterwards, the first list has 100 right and the new ones 92 and 95. Where all three agree, on 81 tricks, 76 are right (94\%, 86 to 97); on the other 44 the list has 24. This split was found afterwards. For the three readers inside our method, who share one instruction, it is weaker: 69 of 79 against 29 of 46. On six new blind runs, with the test fixed in advance, it is 16 of 19 against 5 of 10 ($p = 0.07$, not shown). On the 44, neither pictures of the same tricks from other runs (21) nor drawings of the body in 3D (25) help. So agreement says where to look first, but guarantees nothing.
+
+\textbf{With the list on screen.} The first method listed 30 tricks on four runs, none invented; the second listed 24 on four others, 18 with the right name (we had predicted 80\%). Two batches of eight runs, with a page of the judge's words, give 73\% of the names each time, so the list on screen does not explain the names above. It does steer the judge elsewhere: with a list, no missed trick was added in eight runs, and fields filled in by the reader were kept 83 times out of 84, while fields left empty agree on 30 of 42. We count no prefilled field as evidence.
+
+\subsection{Naming a clip}
+\label{sec:results-names}
+
+On 142 fresh catalogue clips the chain of five readings finds the exact name on 97 (68\%, 60 to 75\%), and one reading on 79 (56\%, 47 to 64\%): 21 clips to 3, $p < 0.001$ (fixed in advance; supplement, Sec.~S6). We had predicted 50\% and 38\%. The chain is right on 58 of 75 clips without a twist and on 39 of 67 with one (split not planned).
+
+Three facts flatter these numbers. The right name was always in the catalogue, and the readers were told so. The clips are public and may be in the model's training. One test name was printed in the settling reader's instructions. On six other clips the right name was missing from the reader's catalogue, and all six readings gave a wrong existing name (0 to 39\% right, exploratory). The supplement gives every reading.
+
+\subsection{Body, pictures and both on the same clips}
+\label{sec:results-testa}
+
+\input{figures/fig_pillars}
+
+\textbf{Body against constant: not shown} (\cref{fig:pillars}). On twists the marked body has 37 clips right and the constant 28. Where they differ it is 14 clips to 5 ($p = 0.06$, primary). With counts from names it is 34 against 29 ($p = 0.36$). The body alone has 39 (17 to 6, $p = 0.03$), but this comparison was not planned. The marked body has 32 flips, far below the 44 we predicted. On 21 of its 57 clips it measured less than 0.4 of a flip and changed to the rule for tricks without a flip, so a flip that is read too short also disturbs the twist.
+
+After opening the test we tried other counts on the same bodies (exploratory, supplement, Sec.~S4). Rounding to whole flips, a rule set earlier on other clips, gives 46 flips. Nothing raises the twists: the corrected counter gives 33, and the rule of GoldToken~\cite{ahmedt2026goldtoken}, rebuilt by us from its text, 26 to 33.
+
+\textbf{Pictures against constant.} From pictures alone the reader has 53 flips and 50 twists right. On twists this is 25 clips to 3 ($p < 0.001$, secondary).
+
+\textbf{Body added to pictures: not shown.} With the video body added, the reader has 52 twists instead of 50, 3 clips to 1 ($p = 0.63$, primary). With the body of another clip it has 50. The pictures leave seven twist errors. To reach $p < 0.05$ the body would have had to repair at least six and spoil none, so 57 clips could not reveal a small gain. The readers also noticed wrong bodies and set them aside, which limits the control.
+
+\textbf{Direction from the body} (fixed in advance). Without training, the sign of the first turn of the trunk tells a backward flip from a forward or sideways one on 32 of 37 tricks (86\%, 72 to 94), against 19 for the constant and 35 for the reader's name. Tracking had lost the athlete on eight more.
+
 \subsection{The body on good and on synthetic bodies}
 \label{sec:results-body}
 
@@ -42,71 +102,13 @@ So this error alone breaks neither count. Real video does much worse, so the vid
 
 \textbf{On video} (exploratory). We compared each video body with its scene, frame by frame, on the 13 of the 35 clips that it gets wrong (supplement, Sec.~S3). Eight of them also fail with the reference body between the same marks: there the marks, the counter or the name are at fault. Five fail with the video body only. Four of these are moves released from a bar, and in all four the video body faces more than 90 degrees away from the scene for a part of the flight. In three, the whole twist error, 0.6 to 0.8 turns, builds up in just those frames (\cref{fig:trace}). Wrong facing therefore explains some failures, mainly on the bar, but not most. We did not count the faults on the 57 clips of the next test.
 
-\subsection{Body, pictures and both on the same clips}
-\label{sec:results-testa}
-
-\input{figures/fig_pillars}
-
-\textbf{Body against constant: not shown} (\cref{fig:pillars}). On twists the marked body has 37 clips right and the constant 28. Where they differ it is 14 clips to 5 ($p = 0.06$, primary). With counts from names it is 34 against 29 ($p = 0.36$). The body alone has 39 (17 to 6, $p = 0.03$), but this comparison was not planned. The marked body has 32 flips, far below the 44 we predicted. On 21 of its 57 clips it measured less than 0.4 of a flip and changed to the rule for tricks without a flip, so a flip that is read too short also disturbs the twist.
-
-After opening the test we tried other counts on the same bodies (exploratory, supplement, Sec.~S4). Rounding to whole flips, a rule set earlier on other clips, gives 46 flips. Nothing raises the twists: the corrected counter gives 33, and the rule of GoldToken~\cite{ahmedt2026goldtoken}, rebuilt by us from its text, 26 to 33.
-
-\textbf{Pictures against constant.} From pictures alone the reader has 53 flips and 50 twists right. On twists this is 25 clips to 3 ($p < 0.001$, secondary).
-
-\textbf{Body added to pictures: not shown.} With the video body added, the reader has 52 twists instead of 50, 3 clips to 1 ($p = 0.63$, primary). With the body of another clip it has 50. The pictures leave seven twist errors. To reach $p < 0.05$ the body would have had to repair at least six and spoil none, so 57 clips could not reveal a small gain. The readers also noticed wrong bodies and set them aside, which limits the control.
-
-\subsection{Naming a clip}
-\label{sec:results-names}
-
-On 142 fresh catalogue clips the chain of five readings finds the exact name on 97 (68\%, 60 to 75\%), and one reading on 79 (56\%, 47 to 64\%): 21 clips to 3, $p < 0.001$ (fixed in advance; supplement, Sec.~S6). We had predicted 50\% and 38\%. The chain is right on 58 of 75 clips without a twist and on 39 of 67 with one (split not planned).
-
-Three facts flatter these numbers. The right name was always in the catalogue, and the readers were told so. The clips are public and may be in the model's training. One test name was printed in the settling reader's instructions. On six other clips the right name was missing from the reader's catalogue, and all six readings gave a wrong existing name (0 to 39\% right, exploratory). The supplement gives every reading.
-
-\subsection{Whole runs}
-\label{sec:results-runs}
-
-\begin{table}[t]
-\centering
-\caption{Flips and turns listed as tricks in whole runs, from pictures only. The judge saw the list, except in the last row, marked blind: there 125 of 135 listed tricks match one of the judge's 137, and counts are given where the judge wrote them. The rows are different runs, not a comparison. $^{+}$Second method, three words added. F, F*, E: see \cref{tab:data}.}
-\label{tab:runs}
-\footnotesize
-\setlength{\tabcolsep}{2.6pt}
-\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xcccccc@{}}
-\toprule
-Method & Runs & Listed / real & Flips & Twists & Names & St. \\
-\midrule
-First & 4 & 30 / 30 & 30 & 28 & 21 (70\%, 52--83) & F* \\
-Second & 4 & 24 / 24 & 24 & 23 & 18 (75\%, 55--88) & F* \\
-Author's run$^{+}$ & 1 & 7 / 7 & 7 & 7 & 6 (86\%, 49--97) & E \\
-Batch 1 & 8 & 56 / 56 & 56 & 52 & 41 (73\%, 60--83) & F* \\
-Batch 2 & 8 & 63 / 62 & 62 & 57 & 45 (73\%, 60--82) & F \\
-\midrule
-Blind & 20 & 135 / 125 & 27/29 & 26/29 & 96 (77\%, 69--83) & F \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
-The first method listed 30 tricks on four competition runs, none invented (\cref{tab:runs}). The second listed 24 on four others, all real with the right flips, 23 with the right twists and 18 with the right name (we had predicted 80\%).
-
-Two further batches of eight runs, with a page of the judge's words, give 73\% of the names each time. The words learned from batch 1 did not help on batch 2 (predicted 80\%).
-
-\textbf{A judge without the list.} On twenty more runs, in sets of four, four, four and eight, the author marked the tricks before seeing any list, and the reader's list was sealed. The reader has 125 of the 137 tricks (91\%, 85 to 95) in 135 entries. The misses are among its small moves. The name is the same on 96 of the 125 (77\%; 94 before the judge explained two names), so the list on screen does not explain the names above. Six more runs, read later with a revised guide, give 29 of 33 tricks, 21 names, and 1.65 points against 3.14 for the constant. It does steer the judge elsewhere: with a list, no missed trick was added in eight runs, and fields filled in by the reader were kept 83 times out of 84, while fields left empty agree on 30 of 42. We count no prefilled field as evidence.
-
-\textbf{Which names to trust} (development). We read these 125 tricks again twice, once with the facts asked before the name. Scored by table row, with three rows that the judge placed afterwards, the first list has 100 right and the new ones 92 and 95. Where all three agree, on 81 tricks, 76 are right (94\%, 86 to 97); on the other 44 the list has 24. This split was found afterwards. For the three readers inside our method, who share one instruction, it is weaker: 69 of 79 against 29 of 46. On six new blind runs, with the test fixed in advance, it is 16 of 19 against 5 of 10 ($p = 0.07$, not shown). On the 44, neither pictures of the same tricks from other runs (21) nor drawings of the body in 3D (25) help. So agreement says where to look first, but guarantees nothing.
-
-\textbf{Direction from the body} (fixed in advance). Without training, the sign of the first turn of the trunk tells a backward flip from a forward or sideways one on 32 of 37 tricks (86\%, 72 to 94), against 19 for the constant and 35 for the reader's name. Tracking had lost the athlete on eight more.
-
-\subsection{Points and run difficulty}
+\subsection{From tricks to difficulty points}
 \label{sec:results-points}
 
 \textbf{From names to points.} On 40 of the 57 clips the name has a row in the FIG table. The counts of the true name alone give its starting point on 3 (3 to 20\%), and the reader's name on 32 (65 to 90\%). For counts we took the middle value of all rows with the same counts in our 2025 table; with 2026 values it is 4 of 40. Entry and obstacle also carry points. Part of the gap is built in, since an exact name shares the row of the true name; on the 13 wrong names it is not shown, 9 to 4 ($p = 0.27$). Counts still carry something: they are 0.90 points off, against 1.57 for the middle of the table. All this is exploratory; AI agents linked names to rows, unchecked.
 
-\textbf{A failed test.} For 22 runs we asked readers for the panel's difficulty under the code of 2022, a mark out of 15 (fixed in advance). They were 3.30 points off, against 2.55 for the constant, closer on 7 runs and further on 12 ($p = 0.36$). The order was good, with a Spearman correlation of 0.86 (0.62 to 0.95). \Cref{app:runs} gives the rest.
+\textbf{Against the judge.} Under the French code the five best tricks count. With table values only, the list is 2.71 points from the judge's total on the first twenty blind runs, against 6.87 for the mean of the judge's totals, and closer on 18. On six more it is 1.65 off, against 3.14. The reader still counts a trick that ends in a crash: one run is 16.1 points off for this.
 
-\textbf{From the list to the French score.} Under the French code the five best tricks count. With table values only, the reader's list is 2.71 points from the judge's total on the twenty blind runs, against 6.87 for the mean of the judge's totals, and closer on 18. The four sets gave 0.65, 1.42, 2.02 and 4.71, the last three above our predictions. In the last, the 2025 final, the judge voided two crashed tricks. The reader saw both falls and its rule still counted them: one run is 16.1 points off. Our two rules for raises do no better than raising nothing. Sec.~S7 gives what was computed after opening.
+\textbf{Against official marks.} The federation publishes the difficulty of each run. We took 25 runs of four French events, judged by panels on which the author did not sit, and fixed two tests before reading. The order agrees in both (rank correlations 0.77 on ten runs and 0.46 on fifteen; $p = 0.005$ and 0.04). The totals are too low: 4.97 points off against 6.78 for the mean mark in the first test, but 3.88 against 3.66 in the second, which fails. Raises for landing, distance or shape, given by agents, do not close the gap (Sec.~S7).
 
-\textbf{Official French marks.} The federation publishes the difficulty of each run. We took 25 runs of four events from public videos, with names from the venue screen or given by the author, who sat on none of the panels, and fixed two tests before reading. On ten runs of 2025 the list is 4.97 points off, against 6.78 for the mean of the other runs, and its order agrees (rank correlation 0.77, $p = 0.005$). It is too low on all ten. The second test, on fifteen runs of three later events, fails. The order still agrees (0.46, $p = 0.04$), but with the middle gap of the first test added the list is 3.88 off, against 3.66 for the mean. As it is, it is 2.73 too low, and the gap goes from 0.8 to 5.4 with the event. Official marks include raises, so 25 agents described each trick and 15 others gave raises of the size taught to judges. On the fifteen runs this gives 3.86, no better than adding the same average to every run (3.82; fixed in advance): the raises are small, 0.08 a trick. So the list orders runs, and does not yet give an official mark.
-
-\textbf{Against official panels.} For the 32 scored runs of the 2022 Worlds that we listed, we add the FIG values of 2025 of the reader's three best tricks and fit one line, with an offset for women, without the run it predicts. It is 1.13 points off the official difficulty (95\% interval 0.80 to 1.49), against 2.60 for the mean of men and women apart, and closer on 26 runs. The rank correlation is 0.85 for men (23) and 0.67 for women (9). This is exploratory: choosing the formula again without each run gives 1.25. Dropping falls brings nothing (1.10).
-
-\textbf{Composition: learned from one judge, wrong for panels.} The French code gives up to 9 points for movement, links and diversity. On the 28 runs that the author marked, a line on the five best tricks is 1.02 points off, against 1.54 for the author's average mark, each without the run's own set (exploratory). Agents that mark from written facts about the run are 1.14 to 1.43 off. On six new blind runs the line is 0.67 off, the best agents 0.75 and the average mark 1.11 (fixed in advance). On the fifteen later runs with official marks the same line is 1.03 off, against 0.54 for the mean mark, 0.90 too high, and does not order the runs (0.04; fixed in advance). It had learned one judge's scale.
+\textbf{Why too low: the names.} The author then marked six of these runs without our list, chosen because most were far off. On the four that were far too low, 11.9 points separate the list from the panel on average. At least 9.1 of them lie between the list and the author's marks, and at most 2.7 between the author and the panel. In one run the reader called three different tricks ``double cork'', and a repeated trick counts once: 9.3 points instead of at least 24.3, for 28.4 by the panel. This explains these runs and gives no rate for all (exploratory). On runs of the 2022 Worlds, one line fitted on the reader's three best tricks is 1.13 points off the official difficulty, against 2.60 for the mean mark (32 runs, exploratory, Sec.~S7). A composition score, tried on the side, does not carry over from one judge to panels (Sec.~S8).

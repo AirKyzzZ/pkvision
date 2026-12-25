@@ -1,0 +1,62 @@
+\begin{figure}[t]
+\centering
+\definecolor{pkpic}{HTML}{2F6DB5}
+\definecolor{pkgry}{HTML}{8A8A8A}
+\definecolor{pkink}{HTML}{222222}
+\begin{tikzpicture}[x=1cm, y=1cm, text=pkink,
+  row/.style={font=\footnotesize, inner sep=1pt, text height=1.5ex, text depth=0.3ex},
+  reader/.style={draw=pkpic, fill=pkpic!38, line width=0.6pt},
+  fixed/.style={draw=pkgry, fill=pkgry!25, line width=0.6pt},
+  ci/.style={draw=pkink, line width=0.9pt, {Bar[width=4pt]}-{Bar[width=4pt]}}]
+\node[anchor=base west, inner sep=0pt, font=\footnotesize\bfseries] at (-2.42,0.00) {Found, of the tricks the judge wrote};
+\draw[pkgry!35, line width=0.4pt] (0.863,-0.98) -- (0.863,-0.14);
+\draw[pkgry!35, line width=0.4pt] (1.725,-0.98) -- (1.725,-0.14);
+\draw[pkgry!35, line width=0.4pt] (2.588,-0.98) -- (2.588,-0.14);
+\draw[pkgry!35, line width=0.4pt] (3.450,-0.98) -- (3.450,-0.14);
+\filldraw[reader] (0,-0.485) rectangle (3.450,-0.215);
+\draw[ci] (3.352,-0.350) -- (3.450,-0.350);
+\node[row, anchor=east] at (-0.1,-0.350) {flips};
+\node[row, anchor=west] at (3.550,-0.350) {132 of 132, 100\%};
+\filldraw[reader] (0,-0.905) rectangle (1.997,-0.635);
+\draw[ci] (1.456,-0.770) -- (2.489,-0.770);
+\node[row, anchor=east] at (-0.1,-0.770) {other moves};
+\node[row, anchor=west] at (3.550,-0.770) {22 of 38, 58\%};
+\draw[pkink, line width=0.5pt] (0,-0.98) -- (0,-0.14);
+\node[anchor=base west, inner sep=0pt, font=\footnotesize\bfseries] at (-2.42,-1.34) {Both counts right, on flips};
+\draw[pkgry!35, line width=0.4pt] (0.863,-2.32) -- (0.863,-1.48);
+\draw[pkgry!35, line width=0.4pt] (1.725,-2.32) -- (1.725,-1.48);
+\draw[pkgry!35, line width=0.4pt] (2.588,-2.32) -- (2.588,-1.48);
+\draw[pkgry!35, line width=0.4pt] (3.450,-2.32) -- (3.450,-1.48);
+\filldraw[fixed] (0,-1.825) rectangle (1.835,-1.555);
+\draw[ci] (1.535,-1.690) -- (2.127,-1.690);
+\node[row, anchor=east] at (-0.1,-1.690) {one fixed answer};
+\node[row, anchor=west] at (3.550,-1.690) {67 of 126, 53\%};
+\filldraw[reader] (0,-2.245) rectangle (3.176,-1.975);
+\draw[ci] (2.967,-2.110) -- (3.299,-2.110);
+\node[row, anchor=east] at (-0.1,-2.110) {reader};
+\node[row, anchor=west] at (3.550,-2.110) {116 of 126, 92\%};
+\draw[pkink, line width=0.5pt] (0,-2.32) -- (0,-1.48);
+\node[anchor=base west, inner sep=0pt, font=\footnotesize\bfseries] at (-2.42,-2.68) {Same name as the judge};
+\draw[pkgry!35, line width=0.4pt] (0.863,-3.66) -- (0.863,-2.82);
+\draw[pkgry!35, line width=0.4pt] (1.725,-3.66) -- (1.725,-2.82);
+\draw[pkgry!35, line width=0.4pt] (2.588,-3.66) -- (2.588,-2.82);
+\draw[pkgry!35, line width=0.4pt] (3.450,-3.66) -- (3.450,-2.82);
+\filldraw[reader] (0,-3.165) rectangle (2.692,-2.895);
+\draw[ci] (2.423,-3.030) -- (2.906,-3.030);
+\node[row, anchor=east] at (-0.1,-3.030) {flips};
+\node[row, anchor=west] at (3.550,-3.030) {103 of 132, 78\%};
+\filldraw[reader] (0,-3.585) rectangle (2.509,-3.315);
+\draw[ci] (1.789,-3.450) -- (2.996,-3.450);
+\node[row, anchor=east] at (-0.1,-3.450) {other, if found};
+\node[row, anchor=west] at (3.550,-3.450) {16 of 22, 73\%};
+\draw[pkink, line width=0.5pt] (0,-3.66) -- (0,-2.82);
+\node[row, anchor=north] at (0.000,-3.70) {0};
+\node[row, anchor=north] at (0.863,-3.70) {25};
+\node[row, anchor=north] at (1.725,-3.70) {50};
+\node[row, anchor=north] at (2.588,-3.70) {75};
+\node[row, anchor=north] at (3.450,-3.70) {100};
+\node[row, anchor=north] at (1.725,-3.99) {share of tricks, \%};
+\end{tikzpicture}
+\caption{\textbf{Tricks recognised in 26 whole runs that the judge marked first.} Bars with 95\% intervals. Finding and naming were fixed in advance; the split into flips and other moves (spins, swings, handsprings, vaults, floor moves), and the counts, were chosen afterwards. The fixed answer is ``one flip, no twist''.}
+\label{fig:recognition}
+\end{figure}

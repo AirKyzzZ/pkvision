@@ -2,7 +2,7 @@
 \label{sec:discussion}
 
 \textbf{What each pillar gives.}
-The body gives numbers that a person can check against the video: an axis and two counts. It needs no name, only a good 3D body, and on video it gave wrong counts without any warning. It describes a flight that is over and predicts nothing, so it is not a world model~\cite{ha2018worldmodels,ding2024understanding}. The reader gives names and entries and lists whole runs. When the right name is missing, it gives a wrong existing one. Names give the points better than counts do, but only for tricks that a table already holds.
+The body gives numbers that a person can check against the video: an axis and two counts. It needs no name, only a good 3D body, and on video it gave wrong counts without any warning. It describes a flight that is over and predicts nothing, so it is not a world model~\cite{ha2018worldmodels,ding2024understanding}. The reader finds the tricks of whole runs, counts them and names them. Its misses are small moves, and most of its wrong names have the right counts. When the right name is missing, it gives a wrong existing one. Names give the points better than counts do, but only for tricks that a table already holds.
 
 \textbf{Why the body may fail on video.}
 Our hypothesis comes from simulation and from 13 failed clips. Our body model works on one frame at a time, so it can turn the chest the wrong way for a few frames and then turn it back. In our simulation such a stretch made the twist count wrong in about two of three cases, and we see it on moves from the bar. On other clips the marks cut off a part of the turn, or the counter is at fault. For twists, no other counter that we tried did better; for flips, whole-flip rounding gives 46 instead of 32.
