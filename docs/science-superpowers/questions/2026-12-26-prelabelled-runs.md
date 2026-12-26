@@ -34,3 +34,22 @@ The author checked the 15 runs, 87 tricks, in 15 minutes on 26 December 2026.
 Thirty runs of the 2024 World Championships, one per athlete, drawn at random among 44 athletes with a public clip of 25 to 70 seconds. Two readers and a referee instead of three readers, and the page of checks. The clips end before the scores appear. Five runs, drawn before reading, will be marked by the author without a list. The other 25 are shown with it.
 
 **Predictions.** 85% of the names confirmed on the 25. On the five blind runs 80% of the names of tricks found, against 77% on the 26 earlier blind runs; five runs are too few to show a gain.
+
+## Result of the second batch
+
+The author marked the five blind runs first, in 9 minutes, then checked the 25 others, 125 tricks, in 25 minutes.
+
+| | Predicted | Found |
+| --- | --- | --- |
+| Name confirmed on the 25 runs | 85% | 106 of 125 (85%, 77 to 90) |
+| Where the readers agree | | 81 of 90 (90%, 82 to 95) |
+| Where they do not | | 25 of 35 (71%, 55 to 84) |
+| Blind: name right on tricks found | 80% | 19 of 24 (79%, 60 to 91) |
+| Blind: tricks found | | 24 of 25 (96%, 80 to 99) |
+
+- 102 names were kept as written and four more are the same row of the table. 17 were another trick. For two tricks the author wrote "can't see"; they count as not confirmed.
+- No trick was added and no small move was chosen in 25 runs. The page does not measure what the readers miss; only blind runs do.
+- With the 26 earlier runs: 31 blind runs, 195 tricks, 178 found (91%, 86 to 94), 138 with the right name (78%, 71 to 83). The five new runs had two readers instead of three.
+- The page of checks did what it was written for: "angel drop" does not appear once in the readings. It did not raise the blind score by an amount that five runs can show.
+- On the blind runs the table value of the five best tricks was 4.5 points away from the value of the author's own list. One missed or added twist on a high trick explains most of it.
+- Errors left: one twist more or less (cork for double cork, a single for a double full off the bar, a double flyaway for a full-in), the entry (wall spin or wall inward side, back flip or tsukahara), and kroc, A-twist and gyro taken for each other.
