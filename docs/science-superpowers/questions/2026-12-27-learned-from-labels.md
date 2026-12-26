@@ -17,3 +17,5 @@
 **Rule, fixed now.** At least 42 of 61, and a two-sided sign test under 0.05 against the lists, and it is tested on new runs. Otherwise the language model stays alone, and the result goes into the paper as the baseline. One final setting is scored; anything tried after that is called exploratory.
 
 **Known limits.** The author labelled 330 of the training tricks with the list in view. The time of a trick comes from the readers. We know the results of these runs for the language model, not for this one.
+
+**Set before any result.** Both versions receive 32 frames, from 0.25 s before the trick to 0.2 s after. They share one encoder, which we checked: only the last layer of the Diving48 version was trained on dives, so for that version we use the output of this layer, and for the general one the averages and maxima of the encoder. The chosen settings are the version, the crop, the use of the catalogue clips and the strength of the penalty.
