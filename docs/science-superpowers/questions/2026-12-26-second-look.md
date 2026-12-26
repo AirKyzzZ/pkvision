@@ -18,3 +18,16 @@ The author's name is on the list of 30 of the 33 tricks, and among the readers' 
 **Prediction.** 23 of 33: seven gained, three lost.
 
 **Rule, fixed now.** With at least five more right than the lists, the second look is tested on new runs. With less, it is dropped. One answer per trick, no second try. Tricks whose close-ups miss the athlete are kept in the count.
+
+## Result
+
+**It fails, and is dropped.** The second look names 18 of 33 right, the lists 19: two gained, three lost (p = 1). We had predicted 23, and the rule asked for 24. It took nine readers and about 1.06 million tokens.
+
+- **It mostly repeats the first answer.** Without seeing it, the new reader gives the same row on 23 of 33 tricks, 16 of them right. Where it differs, it is right on 2 of 10 and the list on 3.
+- **Its confidence says a little.** 8 of 11 right at 0.7 or more, 10 of 22 below (chosen afterwards).
+- **The name is often close.** It is the first or the second choice on 26 of 33, about as often as among the first readers' own rows (25).
+- **The pictures.** The close-ups follow the athlete on 30 of 33 tricks, checked by eye before reading. In two of the others the athlete is hidden for part of the flight, in one the program followed the crowd.
+- **Scoring slip.** The first run of the script gave 14, because it did not know a row copied with its other name in brackets. Only that was changed, after the answers were seen; four tricks were concerned.
+- **One wrong pair.** A palm spin of the author at 8.5 s was paired with the wall spin of the reader at 7.1 s, within the 1.5 s that we had fixed. It is the only pair more than half a second apart among the 178 of the 31 blind runs. We keep the rule and the published counts.
+
+Four attempts have now failed on doubtful tricks: facts first, pictures of other runs, the body in 3D, and this one. Independent readers make the same mistakes, so a further reading of the same pictures is unlikely to help. What we do not know is how often two judges, or one judge on two days, give the same name to these tricks. Without it we cannot say how far 78% is from the best possible.
