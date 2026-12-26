@@ -1,0 +1,389 @@
+{
+  "id": "fig_2025",
+  "name": "FIG / World Gymnastics, senior, 2025",
+  "source": [
+    "PK Code of Points 2025-2028, FIG, pages 7 to 9",
+    "Table of Tricks 2025, FIG, pages 1 to 4"
+  ],
+  "time": {
+    "min_s": 20,
+    "max_s": 45,
+    "short_penalty": 2,
+    "late_start": null,
+    "no_start_after_s": 30,
+    "execution_after_max": true
+  },
+  "difficulty": {
+    "count": 3,
+    "max_per_category": null,
+    "combo": "apart",
+    "repeat": "never",
+    "voided_by": [
+      "fall_lying",
+      "no_feet_first",
+      "crash"
+    ]
+  },
+  "composition": null,
+  "execution": {
+    "safety": 6,
+    "flow": 5,
+    "landing_quality": {
+      "step": 0.1,
+      "poor": [
+        0,
+        0.5
+      ],
+      "medium": [
+        0.6,
+        1.5
+      ],
+      "good": [
+        1.6,
+        3
+      ]
+    },
+    "flow_quality": {
+      "step": 0.1,
+      "poor": [
+        0,
+        0.2
+      ],
+      "medium": [
+        0.3,
+        0.7
+      ],
+      "good": [
+        0.8,
+        1
+      ]
+    }
+  },
+  "events": {
+    "slip": {
+      "box": "safety",
+      "rule": "Minor slip, then bigger slip",
+      "cost": [
+        0.1,
+        0.3
+      ]
+    },
+    "stumble": {
+      "box": "safety",
+      "rule": "Stumble",
+      "cost": [
+        0.1,
+        0.3
+      ]
+    },
+    "near_obstacle": {
+      "box": "safety",
+      "rule": "Close to obstacle",
+      "cost": [
+        0.3
+      ]
+    },
+    "imbalance": {
+      "box": "safety",
+      "rule": "Visible imbalance or partial loss of control",
+      "cost": [
+        0.5
+      ]
+    },
+    "unsafe_landing": {
+      "box": "safety",
+      "rule": "Deep or unstable landing",
+      "cost": [
+        0.5
+      ]
+    },
+    "hands_down": {
+      "box": "safety",
+      "rule": "Hands touching the floor to avoid a fall",
+      "cost": [
+        1
+      ]
+    },
+    "one_knee": {
+      "box": "safety",
+      "rule": "One knee touching the floor",
+      "cost": [
+        1
+      ]
+    },
+    "hit_obstacle": {
+      "box": "safety",
+      "rule": "Moderate collision with an obstacle",
+      "cost": [
+        1
+      ]
+    },
+    "both_knees": {
+      "box": "safety",
+      "rule": "Both knees touching the floor",
+      "cost": [
+        2
+      ]
+    },
+    "fall_seated": {
+      "box": "safety",
+      "rule": "Uncontrolled landing in a seated position",
+      "cost": [
+        3
+      ]
+    },
+    "fall_lying": {
+      "box": "safety",
+      "rule": "Uncontrolled landing in a lying position",
+      "cost": [
+        4
+      ]
+    },
+    "no_feet_first": {
+      "box": "safety",
+      "rule": "Major crash: feet do not clearly touch first",
+      "cost": [
+        6
+      ]
+    },
+    "crash": {
+      "box": "safety",
+      "rule": "Major crash or potential injury",
+      "cost": [
+        6
+      ]
+    },
+    "stutter_step": {
+      "box": "flow",
+      "rule": "Stutter steps",
+      "cost": [
+        0.1
+      ]
+    },
+    "back_or_side_step": {
+      "box": "flow",
+      "rule": "Stutter steps",
+      "cost": [
+        0.1
+      ],
+      "reading": "no line of its own; read as a stutter step"
+    },
+    "direction_change": {
+      "box": "flow",
+      "rule": "Big steps or sudden direction change",
+      "cost": [
+        0.3
+      ]
+    },
+    "hesitation": {
+      "box": "flow",
+      "rule": "Hesitations",
+      "cost": [
+        0.5
+      ]
+    },
+    "extra_swing": {
+      "box": "flow",
+      "rule": "Extra swings",
+      "cost": [
+        0.5
+      ]
+    },
+    "stop": {
+      "box": "flow",
+      "rule": "Full stop",
+      "per_second": 1,
+      "max": 5
+    }
+  },
+  "levels": {},
+  "tricks": [
+    {"name": "Pole Swing", "value": 0.4, "category": "swing"},
+    {"name": "Swing 180", "value": 0.8, "category": "swing"},
+    {"name": "Kip", "value": 0.8, "category": "swing"},
+    {"name": "Sole Circle", "value": 1.0, "category": "swing", "aliases": ["Straddle Sole Circle"]},
+    {"name": "Swing Gainer", "value": 1.3, "category": "swing"},
+    {"name": "Giant", "value": 1.7, "category": "swing"},
+    {"name": "Swing Frontflip", "value": 1.8, "category": "swing"},
+    {"name": "Swing Sideflip", "value": 1.9, "category": "swing"},
+    {"name": "Swing Frontflip 180", "value": 2.2, "category": "swing"},
+    {"name": "Swing Gainer 360", "value": 2.1, "category": "swing"},
+    {"name": "Swing Gainer 540", "value": 2.4, "category": "swing"},
+    {"name": "Swing Frontflip 360", "value": 2.5, "category": "swing"},
+    {"name": "Swing Castaway Backflip", "value": 2.7, "category": "swing"},
+    {"name": "Swing Counter Sideflip", "value": 2.8, "category": "swing"},
+    {"name": "Kip 180 Gainer", "value": 3.0, "category": "swing"},
+    {"name": "Swing Counter Frontflip", "value": 2.9, "category": "swing"},
+    {"name": "Swing Gainer 720", "value": 3.1, "category": "swing"},
+    {"name": "Geinger", "value": 3.0, "category": "swing"},
+    {"name": "Straddle Sole Circle Gainer", "value": 3.4, "category": "swing"},
+    {"name": "Swing Gainer 900", "value": 3.5, "category": "swing"},
+    {"name": "Swing Double Gainer", "value": 3.8, "category": "swing"},
+    {"name": "Swing Castaway Backflip 360", "value": 3.6, "category": "swing"},
+    {"name": "Swing Double Gainer 360", "value": 4.7, "category": "swing"},
+    {"name": "Swing Gainer 1080", "value": 5.0, "category": "swing"},
+    {"name": "Swing Double Frontflip", "value": 5.1, "category": "swing"},
+    {"name": "Swing Double Sideflip", "value": 5.2, "category": "swing"},
+    {"name": "Swing Castaway Backflip Regrab", "value": 5.5, "category": "swing"},
+    {"name": "Swing Gainer 1260", "value": 5.7, "category": "swing"},
+    {"name": "Swing Castaway Backflip 720", "value": 5.6, "category": "swing"},
+    {"name": "Swing Double Gainer 720", "value": 6.0, "category": "swing"},
+    {"name": "Swing Castaway Double Backflip", "value": 6.8, "category": "swing"},
+    {"name": "Swing Gainer 1440", "value": 7.1, "category": "swing"},
+    {"name": "Swing Triple Gainer", "value": 7.5, "category": "swing"},
+    {"name": "Swing Double Gainer 1080", "value": 7.7, "category": "swing", "aliases": ["Miller"]},
+    {"name": "Wallspin", "value": 1.1, "category": "wall"},
+    {"name": "Reverse Wallspin", "value": 1.1, "category": "wall"},
+    {"name": "Wall Backhandspring", "value": 1.2, "category": "wall"},
+    {"name": "Wall Flare", "value": 1.2, "category": "wall"},
+    {"name": "Wall Backflip", "value": 1.3, "category": "wall"},
+    {"name": "Angel Drop", "value": 1.9, "category": "wall"},
+    {"name": "Palm Backflip", "value": 2.0, "category": "wall"},
+    {"name": "Palm Sideflip", "value": 2.0, "category": "wall"},
+    {"name": "Ginger", "value": 2.0, "category": "wall"},
+    {"name": "Wall Inward Frontflip", "value": 2.1, "category": "wall"},
+    {"name": "Wall Inward Sideflip", "value": 2.1, "category": "wall"},
+    {"name": "Pimp Backflip", "value": 2.2, "category": "wall"},
+    {"name": "Raiden", "value": 2.2, "category": "wall"},
+    {"name": "Wall Cork", "value": 2.3, "category": "wall"},
+    {"name": "Gaet Pimp Backflip", "value": 2.3, "category": "wall"},
+    {"name": "Wall Backflip 360", "value": 2.4, "category": "wall"},
+    {"name": "Devil Drop", "value": 2.5, "category": "wall"},
+    {"name": "Castaway Backflip", "value": 2.6, "category": "wall"},
+    {"name": "Raiden 180", "value": 2.6, "category": "wall"},
+    {"name": "Hang Cast Backflip", "value": 2.7, "category": "wall"},
+    {"name": "Hang Gainer", "value": 2.7, "category": "wall"},
+    {"name": "Wall Gainer", "value": 3.0, "category": "wall"},
+    {"name": "Trapdoor Wall Flip", "value": 3.0, "category": "wall"},
+    {"name": "Pop Castaway Backflip", "value": 2.8, "category": "wall"},
+    {"name": "Gargoyle Gainer", "value": 2.8, "category": "wall"},
+    {"name": "Gaet Pimp Backflip 360", "value": 3.1, "category": "wall"},
+    {"name": "Handstand Castaway Backflip", "value": 3.1, "category": "wall"},
+    {"name": "Wall Double Cork", "value": 3.5, "category": "wall"},
+    {"name": "Wall Inward Sideflip 360", "value": 3.5, "category": "wall"},
+    {"name": "Palm Backflip 360", "value": 3.6, "category": "wall"},
+    {"name": "Wall Backflip 720", "value": 3.7, "category": "wall"},
+    {"name": "Wall Gainer 360", "value": 4.3, "category": "wall"},
+    {"name": "Castaway Backflip 360", "value": 3.6, "category": "wall"},
+    {"name": "Gaet Pimp Backflip 720", "value": 4.5, "category": "wall"},
+    {"name": "Palm Backflip 720", "value": 5.5, "category": "wall"},
+    {"name": "Wall Gainer 720", "value": 5.7, "category": "wall"},
+    {"name": "Gaet Pimp Double Backflip", "value": 5.9, "category": "wall"},
+    {"name": "Castaway Backflip 720", "value": 5.8, "category": "wall"},
+    {"name": "Wall Triple Cork", "value": 6.0, "category": "wall"},
+    {"name": "Wall Double Backflip", "value": 6.2, "category": "wall"},
+    {"name": "Wall Backflip 1080", "value": 6.3, "category": "wall"},
+    {"name": "Double Palm Flip", "value": 7.0, "category": "wall"},
+    {"name": "Wall Gainer 1080", "value": 7.5, "category": "wall"},
+    {"name": "Castaway Double Backflip", "value": 7.3, "category": "wall"},
+    {"name": "Cartwheel", "value": 0.8, "category": "acrobatics"},
+    {"name": "Macaco", "value": 0.9, "category": "acrobatics"},
+    {"name": "Gumbi", "value": 1.0, "category": "acrobatics"},
+    {"name": "Fronthandspring", "value": 1.0, "category": "acrobatics"},
+    {"name": "Backhandspring", "value": 1.1, "category": "acrobatics"},
+    {"name": "Frisbee", "value": 1.2, "category": "acrobatics"},
+    {"name": "Butterfly", "value": 1.2, "category": "acrobatics"},
+    {"name": "Cheat Gainer", "value": 1.4, "category": "acrobatics"},
+    {"name": "Aerial", "value": 1.4, "category": "acrobatics"},
+    {"name": "Backflip", "value": 1.5, "category": "acrobatics"},
+    {"name": "Frontflip", "value": 1.5, "category": "acrobatics"},
+    {"name": "Webster", "value": 1.5, "category": "acrobatics"},
+    {"name": "Sideflip", "value": 1.5, "category": "acrobatics"},
+    {"name": "Caster Gainer", "value": 1.7, "category": "acrobatics"},
+    {"name": "Caster Frontflip", "value": 1.7, "category": "acrobatics"},
+    {"name": "A-180", "value": 1.8, "category": "acrobatics"},
+    {"name": "B-360", "value": 1.8, "category": "acrobatics"},
+    {"name": "Front 180", "value": 1.9, "category": "acrobatics"},
+    {"name": "Gainer", "value": 2.0, "category": "acrobatics"},
+    {"name": "Arabian", "value": 2.0, "category": "acrobatics"},
+    {"name": "Tunnel Flip", "value": 2.0, "category": "acrobatics"},
+    {"name": "Running Gainer", "value": 2.1, "category": "acrobatics"},
+    {"name": "Raiz", "value": 2.1, "category": "acrobatics"},
+    {"name": "Backflip 360", "value": 2.2, "category": "acrobatics"},
+    {"name": "A-360", "value": 2.2, "category": "acrobatics"},
+    {"name": "Cork", "value": 2.3, "category": "acrobatics"},
+    {"name": "Dark Arabian", "value": 2.3, "category": "acrobatics"},
+    {"name": "Backflip 540", "value": 2.4, "category": "acrobatics"},
+    {"name": "Frontflip 360", "value": 2.4, "category": "acrobatics"},
+    {"name": "Sideflip 360", "value": 2.4, "category": "acrobatics"},
+    {"name": "Kroc", "value": 2.4, "category": "acrobatics"},
+    {"name": "Looser Frontflip", "value": 2.5, "category": "acrobatics"},
+    {"name": "A-540", "value": 2.5, "category": "acrobatics"},
+    {"name": "Looser Sideflip", "value": 2.5, "category": "acrobatics"},
+    {"name": "Gainer 360", "value": 2.8, "category": "acrobatics"},
+    {"name": "Frontflip 540", "value": 2.9, "category": "acrobatics"},
+    {"name": "Looser Frontflip 180", "value": 2.9, "category": "acrobatics"},
+    {"name": "B-720", "value": 2.9, "category": "acrobatics"},
+    {"name": "Backflip 720", "value": 3.1, "category": "acrobatics"},
+    {"name": "A-720", "value": 3.2, "category": "acrobatics"},
+    {"name": "Roll Bomb", "value": 3.2, "category": "acrobatics"},
+    {"name": "Double Cork", "value": 3.3, "category": "acrobatics"},
+    {"name": "Backflip 900", "value": 3.5, "category": "acrobatics"},
+    {"name": "Kong Gainer", "value": 3.5, "category": "acrobatics"},
+    {"name": "Double Kroc", "value": 3.7, "category": "acrobatics"},
+    {"name": "Frontflip 720", "value": 3.7, "category": "acrobatics"},
+    {"name": "Sideflip 720", "value": 3.7, "category": "acrobatics"},
+    {"name": "Sitting Dash Gainer", "value": 4.1, "category": "acrobatics"},
+    {"name": "Frontflip 900", "value": 4.3, "category": "acrobatics"},
+    {"name": "Cast Gainer", "value": 4.3, "category": "acrobatics"},
+    {"name": "Macaco-In", "value": 4.4, "category": "acrobatics"},
+    {"name": "Tsukahara", "value": 4.4, "category": "acrobatics"},
+    {"name": "Cartahara", "value": 4.4, "category": "acrobatics"},
+    {"name": "Gainer 720", "value": 4.5, "category": "acrobatics"},
+    {"name": "Handstand Gainer", "value": 4.5, "category": "acrobatics"},
+    {"name": "Double Sideflip", "value": 4.5, "category": "acrobatics"},
+    {"name": "Double Frisbee", "value": 4.8, "category": "acrobatics"},
+    {"name": "Double Pistol Frisbee", "value": 4.8, "category": "acrobatics"},
+    {"name": "Caster Double Gainer", "value": 5.0, "category": "acrobatics"},
+    {"name": "360 Kong Gainer", "value": 5.0, "category": "acrobatics"},
+    {"name": "Backflip 1080", "value": 5.1, "category": "acrobatics"},
+    {"name": "Kong Gainer 360", "value": 5.1, "category": "acrobatics"},
+    {"name": "Double Backflip", "value": 5.3, "category": "acrobatics"},
+    {"name": "Triple Cork", "value": 5.4, "category": "acrobatics"},
+    {"name": "Tsukahara 360", "value": 5.4, "category": "acrobatics"},
+    {"name": "Double Frontflip", "value": 5.4, "category": "acrobatics"},
+    {"name": "Double Gainer", "value": 5.5, "category": "acrobatics"},
+    {"name": "Front Half-In Back-Out", "value": 5.5, "category": "acrobatics"},
+    {"name": "Backflip 1260", "value": 5.7, "category": "acrobatics"},
+    {"name": "Double Backflip 360", "value": 5.9, "category": "acrobatics"},
+    {"name": "Cork-In Backflip", "value": 5.9, "category": "acrobatics"},
+    {"name": "Triple Kroc", "value": 6.0, "category": "acrobatics"},
+    {"name": "Frontflip 1080", "value": 6.2, "category": "acrobatics"},
+    {"name": "Inward Tsukahara", "value": 6.3, "category": "acrobatics"},
+    {"name": "Gainer 1080", "value": 6.5, "category": "acrobatics"},
+    {"name": "Backflip 1440", "value": 7.1, "category": "acrobatics"},
+    {"name": "Double Backflip 720", "value": 7.3, "category": "acrobatics"},
+    {"name": "Quad Cork", "value": 7.5, "category": "acrobatics"},
+    {"name": "Stride", "value": 0.1, "category": "pk_basics"},
+    {"name": "Drop", "value": 0.1, "category": "pk_basics"},
+    {"name": "Roll", "value": 0.1, "category": "pk_basics"},
+    {"name": "Precision Jump", "value": 0.1, "category": "pk_basics"},
+    {"name": "Safety Vault", "value": 0.1, "category": "pk_basics"},
+    {"name": "Plyo", "value": 0.2, "category": "pk_basics"},
+    {"name": "Speed Vault", "value": 0.2, "category": "pk_basics"},
+    {"name": "Tic Tac", "value": 0.3, "category": "pk_basics"},
+    {"name": "Lazy Vault", "value": 0.3, "category": "pk_basics"},
+    {"name": "Thief Vault", "value": 0.3, "category": "pk_basics"},
+    {"name": "Side Vault", "value": 0.4, "category": "pk_basics"},
+    {"name": "Pop Vault", "value": 0.5, "category": "pk_basics"},
+    {"name": "Splat", "value": 0.5, "category": "pk_basics"},
+    {"name": "Gate Vault", "value": 0.5, "category": "pk_basics"},
+    {"name": "Wallrun", "value": 0.6, "category": "pk_basics"},
+    {"name": "Arm Jump", "value": 0.6, "category": "pk_basics"},
+    {"name": "Underbar", "value": 0.6, "category": "pk_basics"},
+    {"name": "Tap Swing", "value": 0.6, "category": "pk_basics"},
+    {"name": "Kong Vault", "value": 0.7, "category": "pk_basics"},
+    {"name": "Turn Vault", "value": 0.7, "category": "pk_basics"},
+    {"name": "Rail Flare", "value": 0.7, "category": "pk_basics", "aliases": ["Italian Job"]},
+    {"name": "Reverse Vault", "value": 0.8, "category": "pk_basics"},
+    {"name": "Dash Vault", "value": 0.8, "category": "pk_basics"},
+    {"name": "Pistol Spin", "value": 0.9, "category": "pk_basics"},
+    {"name": "Palmspin", "value": 0.9, "category": "pk_basics"},
+    {"name": "Kash Vault", "value": 1.0, "category": "pk_basics"},
+    {"name": "Climb Up", "value": 1.1, "category": "pk_basics"},
+    {"name": "Dyno", "value": 1.2, "category": "pk_basics"},
+    {"name": "360 Precision", "value": 1.5, "category": "pk_basics"},
+    {"name": "Dong Vault", "value": 1.6, "category": "pk_basics"},
+    {"name": "Double Kong Vault", "value": 1.8, "category": "pk_basics"}
+  ]
+}

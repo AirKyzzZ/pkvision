@@ -1,0 +1,134 @@
+\begin{figure}[t]
+\centering
+\definecolor{pkbod}{HTML}{D9822B}
+\definecolor{pkgry}{HTML}{8A8A8A}
+\definecolor{pkink}{HTML}{222222}
+\colorlet{rotorange}{pkbod}
+\pgfplotsset{pktrace/.style={
+  scale only axis, height=1.75cm, width=3.3cm, xmin=0, ymin=-0.75, ymax=1.25, axis lines*=left, axis line style={draw=pkgry}, tick style={draw=none},
+  ytick={-0.5,0,0.5,1}, yticklabels={$-$0.5,0,0.5,1}, ymajorgrids, grid style={draw=pkgry!30, line width=0.4pt}, axis on top=false,
+  xlabel={seconds}, text=pkink, tick label style={font=\scriptsize, text=pkink}, label style={font=\scriptsize, text=pkink}, xlabel style={yshift=0pt}, ylabel style={yshift=-1pt},
+  title style={font=\scriptsize\bfseries, text=pkink, at={(0,1)}, anchor=south west, inner sep=0pt, yshift=3pt, align=left}}}
+\begin{tikzpicture}[
+  x=1cm, y=1cm, text=pkink, every node/.style={font=\scriptsize, inner sep=1pt},
+  rotleft/.style={draw=rotorange!75!black, line width=1.3pt, line cap=round},
+  rotright/.style={draw=rotorange!55, line width=1.3pt, line cap=round},
+  rotchest/.style={draw=rotorange!75!black, fill=rotorange, line width=1.1pt, line join=round},
+  rotback/.style={draw=rotorange!75!black, fill=white, line width=1.1pt, line join=round},
+  rotneck/.style={draw=rotorange!75!black, line width=1.1pt},
+  rothead/.style={draw=rotorange!75!black, fill=rotorange!35, line width=0.5pt},
+  rotnose/.style={draw=rotorange!75!black, line width=1pt, line cap=round}]
+\begin{axis}[pktrace, name=good, ylabel={turns of twist}, xmax=0.967, title={(a) 2 flips, 1 twist: read right}]
+
+\addplot[pkink, densely dashed, line width=0.9pt] coordinates {(0.000,0.000) (0.033,0.001) (0.067,0.004) (0.100,0.014) (0.133,0.026) (0.167,0.053) (0.200,0.095) (0.233,0.153) (0.267,0.219) (0.300,0.324) (0.333,0.426) (0.367,0.531) (0.400,0.638) (0.433,0.727) (0.467,0.816) (0.500,0.862) (0.533,0.878) (0.567,0.906) (0.600,0.939) (0.633,0.958) (0.667,0.953) (0.700,0.952) (0.733,0.956) (0.767,0.950) (0.800,0.935) (0.833,0.955) (0.867,0.998) (0.900,1.031) (0.933,1.054) (0.967,1.065)};
+\addplot[pkbod, line width=1.2pt] coordinates {(0.000,0.000) (0.033,-0.013) (0.067,-0.016) (0.100,0.079) (0.133,0.086) (0.167,0.102) (0.200,0.123) (0.233,0.210) (0.267,0.281) (0.300,0.395) (0.333,0.497) (0.367,0.695) (0.400,0.748) (0.433,0.743) (0.467,0.803) (0.500,0.891) (0.533,0.959) (0.567,0.943) (0.600,0.987) (0.633,1.013) (0.667,0.958) (0.700,1.048) (0.733,1.041) (0.767,1.036) (0.800,1.033) (0.833,1.023) (0.867,1.073) (0.900,1.068) (0.933,1.076) (0.967,1.072)};
+\end{axis}
+\begin{axis}[pktrace, at={(good.south east)}, xshift=0.75cm, anchor=south west, xmax=1.267, title={(b) 3 flips, no twist: read wrong}]
+\fill[pkgry!35] (axis cs:0.000,-0.75) rectangle (axis cs:0.083,1.25);
+\fill[pkgry!35] (axis cs:1.017,-0.75) rectangle (axis cs:1.117,1.25);
+\addplot[pkink, densely dashed, line width=0.9pt] coordinates {(0.000,0.000) (0.033,-0.001) (0.067,-0.002) (0.100,-0.002) (0.133,-0.002) (0.167,-0.001) (0.200,-0.000) (0.233,0.001) (0.267,0.002) (0.300,0.002) (0.333,0.002) (0.367,0.002) (0.400,0.001) (0.433,0.000) (0.467,0.000) (0.500,0.001) (0.533,0.001) (0.567,0.003) (0.600,0.004) (0.633,0.004) (0.667,0.004) (0.700,0.003) (0.733,0.002) (0.767,0.001) (0.800,0.000) (0.833,0.001) (0.867,0.002) (0.900,0.003) (0.933,0.003) (0.967,0.004) (1.000,0.003) (1.033,0.002) (1.067,0.001) (1.100,0.001) (1.133,0.003) (1.167,0.004) (1.200,0.005) (1.233,0.005) (1.267,0.004)};
+\addplot[pkbod, line width=1.2pt] coordinates {(0.000,0.000) (0.033,0.160) (0.067,-0.055) (0.100,-0.446) (0.133,-0.442) (0.167,-0.429) (0.200,-0.410) (0.233,-0.449) (0.267,-0.460) (0.300,-0.455) (0.333,-0.454) (0.367,-0.461) (0.400,-0.469) (0.433,-0.492) (0.467,-0.487) (0.500,-0.469) (0.533,-0.501) (0.567,-0.459) (0.600,-0.519) (0.633,-0.455) (0.667,-0.452) (0.700,-0.411) (0.733,-0.427) (0.767,-0.460) (0.800,-0.467) (0.833,-0.450) (0.867,-0.437) (0.900,-0.444) (0.933,-0.458) (0.967,-0.576) (1.000,-0.508) (1.033,-0.050) (1.067,0.043) (1.100,0.308) (1.133,0.597) (1.167,0.627) (1.200,0.621) (1.233,0.636) (1.267,0.635)};
+\end{axis}
+\begin{scope}[shift={(-0.75,-1.72)}]
+\node[anchor=west, font=\scriptsize\bfseries] at (0,0.86) {(c) The body rebuilt from the video of (a), at eight moments (seconds)};
+\begin{scope}[shift={(0.55,0)}]\draw[rotneck] (-0.074,0.122) -- (-0.040,0.180);%
+\draw[rotnose] (-0.040,0.180) -- (0.027,0.265); \filldraw[rothead] (-0.040,0.180) circle (0.082);%
+\draw[rotleft] (0.064,0.081) -- (0.230,0.014);%
+\draw[rotleft] (0.230,0.014) -- (0.328,0.107);%
+\filldraw[rotchest] (0.064,0.081) -- (-0.121,0.147) -- (0.059,-0.135) -- (0.154,-0.163) -- cycle;%
+\draw[rotright] (-0.121,0.147) -- (-0.033,0.098);%
+\draw[rotright] (-0.033,0.098) -- (0.140,0.138);%
+\draw[rotleft] (0.154,-0.163) -- (0.300,0.054);%
+\draw[rotright] (0.059,-0.135) -- (0.172,0.066);%
+\draw[rotleft] (0.300,0.054) -- (0.354,-0.152);%
+\draw[rotright] (0.172,0.066) -- (0.281,-0.115);\end{scope}
+\node[anchor=north] at (0.55,-0.64) {0.03};
+\begin{scope}[shift={(1.60,0)}]\draw[rotleft] (0.039,-0.245) -- (-0.027,-0.127);%
+\draw[rotright] (0.306,0.257) -- (0.540,0.482);%
+\draw[rotright] (0.202,0.180) -- (0.306,0.257);%
+\draw[rotright] (-0.287,0.257) -- (-0.411,0.250);%
+\draw[rotleft] (-0.105,-0.220) -- (0.039,-0.245);%
+\draw[rotneck] (-0.187,-0.095) -- (-0.194,-0.117);%
+\draw[rotleft] (0.504,0.266) -- (0.636,0.575);%
+\draw[rotnose] (-0.194,-0.117) -- (-0.177,-0.110); \filldraw[rothead] (-0.194,-0.117) circle (0.082);%
+\draw[rotleft] (0.287,0.109) -- (0.504,0.266);%
+\draw[rotright] (-0.205,0.056) -- (-0.287,0.257);%
+\filldraw[rotback] (-0.105,-0.220) -- (-0.205,0.056) -- (0.202,0.180) -- (0.287,0.109) -- cycle;\end{scope}
+\node[anchor=north] at (1.60,-0.64) {0.17};
+\begin{scope}[shift={(2.65,0)}]\draw[rotright] (0.426,0.145) -- (0.324,0.331);%
+\draw[rotleft] (0.411,0.323) -- (0.311,0.327);%
+\draw[rotright] (0.189,0.026) -- (0.426,0.145);%
+\draw[rotleft] (0.157,0.133) -- (0.411,0.323);%
+\filldraw[rotchest] (-0.074,0.087) -- (-0.101,-0.181) -- (0.189,0.026) -- (0.157,0.133) -- cycle;%
+\draw[rotright] (-0.101,-0.181) -- (0.037,-0.345);%
+\draw[rotright] (0.037,-0.345) -- (0.174,-0.281);%
+\draw[rotleft] (-0.074,0.087) -- (0.138,0.071);%
+\draw[rotneck] (-0.126,-0.051) -- (-0.112,-0.039);%
+\draw[rotnose] (-0.112,-0.039) -- (-0.019,-0.061); \filldraw[rothead] (-0.112,-0.039) circle (0.082);%
+\draw[rotleft] (0.138,0.071) -- (0.078,-0.097);\end{scope}
+\node[anchor=north] at (2.65,-0.64) {0.30};
+\begin{scope}[shift={(3.70,0)}]\draw[rotright] (0.032,-0.102) -- (0.149,-0.266);%
+\draw[rotleft] (-0.004,-0.287) -- (0.145,-0.373);%
+\draw[rotright] (0.037,-0.048) -- (0.032,-0.102);%
+\draw[rotleft] (0.005,-0.164) -- (-0.004,-0.287);%
+\draw[rotright] (0.089,0.238) -- (-0.056,0.314);%
+\draw[rotleft] (-0.135,-0.147) -- (-0.181,-0.014);%
+\filldraw[rotback] (-0.097,-0.064) -- (0.048,0.192) -- (0.037,-0.048) -- (0.005,-0.164) -- cycle;%
+\draw[rotright] (0.048,0.192) -- (0.089,0.238);%
+\draw[rotleft] (-0.097,-0.064) -- (-0.135,-0.147);%
+\draw[rotneck] (-0.018,0.082) -- (-0.076,0.092);%
+\draw[rotnose] (-0.076,0.092) -- (-0.177,0.140); \filldraw[rothead] (-0.076,0.092) circle (0.082);\end{scope}
+\node[anchor=north] at (3.70,-0.64) {0.43};
+\begin{scope}[shift={(4.75,0)}]\filldraw[rotchest] (0.126,0.083) -- (-0.141,0.116) -- (-0.054,-0.224) -- (0.047,-0.241) -- cycle;%
+\draw[rotright] (-0.266,-0.048) -- (-0.327,-0.250);%
+\draw[rotright] (-0.141,0.116) -- (-0.266,-0.048);%
+\draw[rotright] (-0.054,-0.224) -- (-0.294,-0.207);%
+\draw[rotright] (-0.294,-0.207) -- (-0.173,-0.505);%
+\draw[rotleft] (0.047,-0.241) -- (0.006,-0.290);%
+\draw[rotleft] (0.126,0.083) -- (0.166,-0.141);%
+\draw[rotleft] (0.006,-0.290) -- (-0.006,-0.561);%
+\draw[rotneck] (-0.008,0.158) -- (-0.008,0.159);%
+\draw[rotnose] (-0.008,0.159) -- (-0.043,0.096); \filldraw[rothead] (-0.008,0.159) circle (0.082);%
+\draw[rotleft] (0.166,-0.141) -- (0.026,-0.059);\end{scope}
+\node[anchor=north] at (4.75,-0.64) {0.57};
+\begin{scope}[shift={(5.80,0)}]\draw[rotleft] (0.008,-0.232) -- (0.118,-0.068);%
+\draw[rotleft] (-0.048,-0.027) -- (0.008,-0.232);%
+\draw[rotneck] (-0.117,0.090) -- (-0.103,0.148);%
+\draw[rotnose] (-0.103,0.148) -- (-0.021,0.227); \filldraw[rothead] (-0.103,0.148) circle (0.082);%
+\draw[rotleft] (0.204,-0.123) -- (0.332,0.078);%
+\filldraw[rotback] (-0.048,-0.027) -- (-0.151,0.128) -- (0.153,-0.064) -- (0.204,-0.123) -- cycle;%
+\draw[rotleft] (0.332,0.078) -- (0.501,0.023);%
+\draw[rotright] (-0.151,0.128) -- (-0.091,0.086);%
+\draw[rotright] (0.153,-0.064) -- (0.114,0.250);%
+\draw[rotright] (-0.091,0.086) -- (0.078,0.199);%
+\draw[rotright] (0.114,0.250) -- (0.364,0.121);\end{scope}
+\node[anchor=north] at (5.80,-0.64) {0.70};
+\begin{scope}[shift={(6.85,0)}]\draw[rotleft] (0.008,-0.048) -- (0.104,0.202);%
+\draw[rotright] (-0.217,0.146) -- (-0.032,0.272);%
+\draw[rotleft] (0.153,0.134) -- (0.008,-0.048);%
+\draw[rotright] (0.064,0.203) -- (-0.217,0.146);%
+\draw[rotleft] (0.220,-0.129) -- (0.130,-0.126);%
+\draw[rotright] (-0.204,0.196) -- (-0.248,0.188);%
+\filldraw[rotback] (0.045,-0.173) -- (-0.171,0.005) -- (0.064,0.203) -- (0.153,0.134) -- cycle;%
+\draw[rotleft] (0.045,-0.173) -- (0.220,-0.129);%
+\draw[rotneck] (-0.100,-0.133) -- (-0.122,-0.173);%
+\draw[rotright] (-0.171,0.005) -- (-0.204,0.196);%
+\draw[rotnose] (-0.122,-0.173) -- (-0.166,-0.204); \filldraw[rothead] (-0.122,-0.173) circle (0.082);\end{scope}
+\node[anchor=north] at (6.85,-0.64) {0.83};
+\begin{scope}[shift={(7.90,0)}]\draw[rotleft] (-0.027,-0.134) -- (0.127,-0.335);%
+\draw[rotleft] (0.127,-0.335) -- (0.073,-0.620);%
+\draw[rotright] (-0.227,-0.371) -- (-0.293,-0.637);%
+\draw[rotright] (-0.129,-0.126) -- (-0.227,-0.371);%
+\filldraw[rotchest] (0.181,0.055) -- (-0.082,0.046) -- (-0.129,-0.126) -- (-0.027,-0.134) -- cycle;%
+\draw[rotleft] (0.181,0.055) -- (0.311,-0.093);%
+\draw[rotleft] (0.311,-0.093) -- (0.283,-0.100);%
+\draw[rotright] (-0.082,0.046) -- (-0.201,-0.128);%
+\draw[rotright] (-0.201,-0.128) -- (-0.081,-0.135);%
+\draw[rotneck] (0.062,0.068) -- (0.097,0.026);%
+\draw[rotnose] (0.097,0.026) -- (0.114,-0.082); \filldraw[rothead] (0.097,0.026) circle (0.082);\end{scope}
+\node[anchor=north] at (7.90,-0.64) {0.97};
+\end{scope}
+\end{tikzpicture}
+\caption{\textbf{Wrong facing on real video (exploratory).} Twist turned between take-off and landing: video body (orange) and reference body (dashed) for two moves. Source of the clips and scenes: Parkour Theory~\cite{parkourtheory2026}, used with permission. Grey: the video body faces more than 90$^\circ$ away from the scene. (b)~In two short grey stretches the twist jumps, and it does not come back. (c)~Chest filled, back white, left limbs dark.}
+\label{fig:trace}
+\end{figure}

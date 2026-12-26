@@ -5,7 +5,8 @@ import hashlib
 import json
 from pathlib import Path
 
-READERS = ("gemini", "opus", "panel")
+READERS = ("gemini", "opus", "panel", "opus_votes")
+PAIRS = (("panel", "gemini"), ("panel", "opus"), ("opus_votes", "gemini"), ("opus_votes", "opus"), ("opus_votes", "panel"))
 
 
 def right(reading: dict, label: dict, field: str) -> bool:
@@ -18,14 +19,14 @@ def score(predictions: dict, labels: dict) -> dict:
     twisting = [name for name, label in tricks.items() if float(label["twist"]) > 0]
     out = {"tricks": len(tricks), "twisting": len(twisting), "not_a_trick": sum(not label.get("trick") for label in labels.values()), "readers": {}, "paired_twist": {}}
     for reader in READERS:
-        hits = {field: [name for name in tricks if right(predictions[name][reader], tricks[name], field)] for field in ("flip", "twist")}
+        hits = {field: [name for name in tricks if right(predictions[name].get(reader, {}), tricks[name], field)] for field in ("flip", "twist")}
         out["readers"][reader] = {"flip": len(hits["flip"]), "twist": len(hits["twist"]), "both": len(set(hits["flip"]) & set(hits["twist"])), "twist_on_twisting": len(set(hits["twist"]) & set(twisting))}
     skeleton = [name for name in tricks if predictions[name].get("skeleton")]
     out["readers"]["skeleton"] = {"twist": sum(right(predictions[name]["skeleton"], tricks[name], "twist") for name in skeleton), "read": len(skeleton)}
-    for other in ("gemini", "opus"):
-        panel_only = [name for name in tricks if right(predictions[name]["panel"], tricks[name], "twist") and not right(predictions[name][other], tricks[name], "twist")]
-        other_only = [name for name in tricks if right(predictions[name][other], tricks[name], "twist") and not right(predictions[name]["panel"], tricks[name], "twist")]
-        out["paired_twist"][f"panel_vs_{other}"] = {"panel_only": sorted(panel_only), f"{other}_only": sorted(other_only)}
+    for one, other in PAIRS:
+        won = [name for name in tricks if right(predictions[name].get(one, {}), tricks[name], "twist")]
+        lost = [name for name in tricks if right(predictions[name].get(other, {}), tricks[name], "twist")]
+        out["paired_twist"][f"{one}_vs_{other}"] = {f"{one}_only": sorted(set(won) - set(lost)), f"{other}_only": sorted(set(lost) - set(won))}
     return out
 
 

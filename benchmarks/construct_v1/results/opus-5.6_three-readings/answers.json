@@ -1,0 +1,597 @@
+{
+ "c01": {
+  "flip": 0.0,
+  "twist": 1.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "c02": {
+  "flip": 0.0,
+  "twist": 1.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "c03": {
+  "flip": 2.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    2,
+    2,
+    2
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c04": {
+  "flip": 2.0,
+  "twist": 1.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    2,
+    2,
+    2
+   ],
+   "twist": [
+    2,
+    1,
+    1
+   ]
+  }
+ },
+ "c05": {
+  "flip": 0.0,
+  "twist": 1.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "c06": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c07": {
+  "flip": 1.0,
+  "twist": 1.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    1,
+    0,
+    1
+   ]
+  }
+ },
+ "c08": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c09": {
+  "flip": 3.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    3,
+    3,
+    3
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c10": {
+  "flip": 3.0,
+  "twist": 0.0,
+  "direction": "side",
+  "votes": {
+   "flip": [
+    3,
+    3,
+    3
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c11": {
+  "flip": 3.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    3,
+    3,
+    3
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c12": {
+  "flip": 2.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    2,
+    2,
+    2
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c13": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c14": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c18": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c21": {
+  "flip": 3.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    3,
+    3,
+    3
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c24": {
+  "flip": 0.0,
+  "twist": 1.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "c26": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c27": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c31": {
+  "flip": 1.0,
+  "twist": 0.5,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0.5,
+    0.5,
+    0
+   ]
+  }
+ },
+ "c32": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c33": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c34": {
+  "flip": 3.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    3,
+    3,
+    3
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c35": {
+  "flip": 1.0,
+  "twist": 1.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "c36": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c37": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c40": {
+  "flip": 4.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    4,
+    4,
+    4
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c41": {
+  "flip": 0.0,
+  "twist": 1.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "c42": {
+  "flip": 1.0,
+  "twist": 0.5,
+  "direction": "side",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "c44": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c45": {
+  "flip": 2.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    2,
+    2
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c46": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c47": {
+  "flip": 0.0,
+  "twist": 0.0,
+  "direction": "none",
+  "votes": {
+   "flip": [
+    0,
+    0,
+    0
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c48": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "c49": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

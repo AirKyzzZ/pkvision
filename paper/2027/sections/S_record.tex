@@ -1,0 +1,607 @@
+\section{History since March}
+\label{sec:history}
+
+\renewcommand{\dbltopfraction}{0.95}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\dblfloatpagefraction}{0.75}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{dbltopnumber}{2}
+
+The work started on 22 March 2026 and this section covers the main steps up to 23 December 2026; the later blind runs and official marks are in \cref{app:runs}. The shared repository holds 281 commits, the last of them from 22 December. Later work is on a local branch. \Cref{tab:history,tab:history-autumn,tab:history-december} give the dropped routes that we could trace, with date, result, reason and what we kept. We went through seven questions.
+
+\begin{enumerate}
+\setlength{\itemsep}{2pt}
+\item \textbf{March.} Can a network learn tricks from clips? We had 89 named clips for 23 tricks, and nine of these tricks had one clip. So on 23 March we wrote tricks as axis, direction, flips, twists, shape and entry (commit \texttt{6624089}). This idea stayed.
+\item \textbf{April.} Can a vision-language model name the trick? It could not. We decided to ask for a description before a name.
+\item \textbf{May to July.} Are the rule table and the labels good enough? Perfect cues did not always lead to the right name, and many labels looked wrong.
+\item \textbf{October.} Can rules count from one phone? They could on few clips, and only by refusing to answer on the others.
+\item \textbf{November.} What survives a rule written before the test? Almost nothing did. We moved to diving, where official counts exist.
+\item \textbf{December, up to the 22nd.} Can a general model read, with geometry beside it? We tested seeing, naming and counting apart, then together.
+\item \textbf{22 to 23 December.} Do the results hold on fresh clips, on whole runs, and with both pillars on the same clips? These are the main tests of this paper.
+\end{enumerate}
+
+In the tables, F means fixed in advance; F*, fixed in advance, list visible; D, development; E, exploratory; S, simulated; X, invalid. A dash means that no score exists. ``The constant'' is one fixed answer for every clip. A \emph{cue} is one property of a trick, such as its number of flips or its direction. The \emph{decoder} is a rule that turns cues into the best name of a table. ST-GCN is a network on skeletons, VideoMAE and CLIP are general networks on video and on pictures with text, and time warping aligns two movements of different speed. Macro-F1 is the mean, over the possible answers, of a score between 0 and 1 that joins precision and recall.
+
+\begin{table*}[tp]
+\centering
+\caption{Dropped routes, March to July 2026. St.: status, see the text. All numbers here are from development or worse; none is a test on fresh clips.}
+\label{tab:history}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.55cm}>{\hsize=1.2\hsize\raggedright\arraybackslash}X>{\hsize=1.08\hsize\raggedright\arraybackslash}Xl>{\hsize=.97\hsize\raggedright\arraybackslash}X>{\hsize=.75\hsize\raggedright\arraybackslash}X@{}}
+\toprule
+Date & Route & Result & St. & Why dropped & What we kept \\
+\midrule
+22 Mar. & Joint-angle rules on a 2D skeleton, written by hand for 10 tricks & No test kept & -- & Rules had to be written for each trick & Nothing \\
+22--23 Mar. & A network on 2D skeletons (ST-GCN), 23 tricks, trained on 89 clips and altered copies of them & 89 of 89, but on clips that were also in its training & X & The score is invalid, and one clip per trick is too few & A rule: no score on training clips \\
+25 Mar. & Small networks that predict properties (axis, direction, counts), and matching by time warping & No score kept & -- & Replaced in the same week by measuring a 3D body & Predict properties, not names \\
+25--29 Mar. & 3D body from GVHMR~\cite{shen2024gvhmr}, flips and twists split by geometry, then a search among written definitions & Five example clips; our two printed sets of figures for them disagree & D & No held-out test; our notes report failure on wide competition video & The definition of a trick by its movement, and the search in a table \\
+27 Mar. & Track the body against gravity, with a phase correction of the twist & Right on three ideal flips; no raw file for video & -- & Our later check: the correction drops a sign and can lose a whole turn & Measure the flip against a fixed axis, not the camera \\
+27--29 Mar. & Cut a run into tricks where the 3D body turns fast & No score kept & -- & Limits set by hand, never tested on fresh runs & Nothing \\
+28--29 Mar. & 2D movement compared with 80 reference clips, joined to the physics answer & No score kept & -- & Needs an example of each trick; the nearest reference always looks like a full match & A judge must be able to doubt \\
+\midrule
+9--10 Apr. & Name the trick with a vision-language model and the FIG table in the prompt, 13 clips & Claude Sonnet 0 of 13, Gemini 2.5 Flash 1 of 5, Qwen2.5-VL 0 of 7 with three real answers & D & All 48 scored answers, over three rounds of calls, said ``no twist''; 31 were on clips with one & Ask for a description before a name \\
+9 Apr. & Cut a run where the body is upside down & Looked at on one run, no score & -- & Never tested on other runs & Nothing; readers now see the whole run \\
+11--14 Apr. & Cues from 2D pose rules, then a decoder that ranks the FIG tricks; later with learned cues & 2 of 13 names, then 1 of 13 & D & The cues read from video were too poor & The order: cues, then name \\
+April & VideoMAE heads, learned distances between tricks, CLIP with sentences & No raw file found, so we print no number & -- & Almost every name had a single clip & Nothing \\
+April to Sept. & 3D from two phones, and 2D joints lifted to 3D with MotionBERT & Code written, no result found & -- & Never scored & Nothing \\
+\midrule
+15--16 May & The decoder with perfect cues taken from the table, no video & Right name first on 73.1\% of 67 tricks; the bar was 80\% & D & Under its bar; many rows of the table share the same cues & Unknown cues are skipped, not guessed \\
+16 May & Are the decoder's wrong names harmless for the points? & Points right on 74.6\%, name on 73.1\% & D & Wrong names do change the points & Names matter \\
+31 May & Train first on masked skeletons, or predict the points directly from a skeleton & Error on points 0.937, against 1.032 for the mean; no raw file for the first & D & Hardly better than the mean & Nothing \\
+31 May to 12 July & A small network from 2D skeletons to cues, 1,618 clips with a skeleton & Macro-F1 about 0.39 on labels we now doubt & D & Labels came from names and tables, not from watching & A yardstick for November \\
+1--9 June & A page where the author corrects proposed labels & Nine clips checked, none right as proposed & D & Half built & Save every correction, never overwrite \\
+7 June & A program that reads counts from the words of a name & 51 labels changed, no gain reported & D & A ``360 dive roll'' is still read as one flip & A side tool \\
+12 July & Claude as a reader of labels, 99 clips & Agreed with our old labels on 82 flips and 64 twists of 99 & D & Not blind: some answers cite the file name & The suspicion that the labels were wrong \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[tp]
+\centering
+\caption{Dropped routes, September to November 2026. St.: status, see the text. ``Used before'' means that the rule was fixed in advance but the clips were not fresh.}
+\label{tab:history-autumn}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.55cm}>{\hsize=1.2\hsize\raggedright\arraybackslash}X>{\hsize=1.08\hsize\raggedright\arraybackslash}Xl>{\hsize=.97\hsize\raggedright\arraybackslash}X>{\hsize=.75\hsize\raggedright\arraybackslash}X@{}}
+\toprule
+Date & Route & Result & St. & Why dropped & What we kept \\
+\midrule
+28 Sept. to 3 Oct. & A draft notation that writes any movement as contacts, flight and exit & Written, read by no code & -- & Never used & Its fields: counts, direction, entry, landing \\
+25 Oct. & Lean of a cork from one camera, on made-up skeletons & 46 confident errors in 360 runs, 0 after two guards & S & The guards work by refusing to answer, and were tuned on the same runs & A count may be flagged as unsure \\
+25--28 Oct. & A counter with rules on 2D skeletons that may refuse, 143 clips & Answered 28; 25 agree with the name & D & Too few answers; tuned on these clips & The same \\
+25 Oct. & Claude on one picture of 24 frames, 20 clips & Twist right on 1 of 6; direction turned round on 13 of 17 clips played backwards & E & Twists & The model does see motion \\
+28 Oct. to 1 Nov. & A small learned model beside the rules & Better on direction, not on one flip against more & D & Did not solve the count & Nothing \\
+31 Oct. & Choose the performer among all people in the picture, 155 clips & Agreeing answers fell from 25 to 17 & D & It lost the athlete in the fast part & Follow one path over the whole clip \\
+27 Oct. to 1 Nov. & A public page where athletes label moves & Built, not announced; no label found & -- & No label collected & Physical questions before the name \\
+\midrule
+4 Nov. & A 2D counter of twists & 3 of 12, the same as ``always zero'' & F & Under the bar fixed before & A constant beside every score \\
+4--5 Nov. & Choose the athlete by movement, not size & Still 3 of 12; clips with an answer fell from 42 to 34 of 47 & E & No gain & A check that the skeleton is on the right person \\
+8 Nov. & Remove skeletons drawn where nobody was detected & Macro-F1 0.373 to 0.370; the bar was a gain of 0.03. Used before & F & No effect was seen & The detector runs before the skeleton \\
+4--26 Nov. & A blind test of four vision-language set-ups, 36 clips & Frozen; 12 clips labelled, never scored & -- & Labels were not finished & Its habits: neutral names, a fixed prompt \\
+26 Nov. & The same four set-ups on 99 older clips & Best on flips 80.5\% of 82, constant 68.3\%; none beat ``no twist'' & E & Twists & A hint that these models can read flips \\
+26 Nov. & Add the missing answer ``not a flip'' to the labels of the small network & Macro-F1 0.374 to 0.456, five training seeds of five. Used before & F & Accuracy stayed under a constant on flips, twists and direction & The categories of the catalogue as a check on labels \\
+26--27 Nov. & Remove labels that Gemini contradicts & Stopped at 549 of 1,474 clips by the spending limit & -- & Never finished & Nothing \\
+26--28 Nov. & The 2D counter on 200 dives with official counts & Somersaults 24.0\%, constant 51.0\% & F & The skeleton is lost in the fast tucked part & Diving as a place to test a counter \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[tp]
+\centering
+\caption{Dropped routes, December 2026. St.: status, see the text. ``Names'' are exact catalogue names.}
+\label{tab:history-december}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.55cm}>{\hsize=1.2\hsize\raggedright\arraybackslash}X>{\hsize=1.08\hsize\raggedright\arraybackslash}Xl>{\hsize=.97\hsize\raggedright\arraybackslash}X>{\hsize=.75\hsize\raggedright\arraybackslash}X@{}}
+\toprule
+Date & Route & Result & St. & Why dropped & What we kept \\
+\midrule
+30 Nov. to 6 Dec. & A 2D counter that bridges lost frames, with a skeleton trained on divers~\cite{okamoto2024nsaqa} & 175 of 200 fresh dives (87.5\%, 82 to 91\%), constant 22.5\% & F & It worked on dives; the next row says why it stopped there & Evidence on dives that a count by rule can work \\
+7--8 Dec. & The same skeleton on 47 parkour clips & 20 flips right, the worst of five skeletons; constant 28 & E & Training on divers does not carry over & Test the skeleton on the sport itself \\
+8--9 Dec. & How many marked pictures does a skeleton need to read dives? & Somersaults right 49.0\% with none, 86.0\% with 100, 87.0\% with 3,000 & D & Parkour has no such marked pictures & About a hundred may be enough \\
+9 Dec. & A page to mark shoulders and hips on parkour pictures & Built; no mark found & -- & Never used & Nothing \\
+\midrule
+14 Dec. & The reader describes the trunk in each frame and code counts, five clips & Twists 4 and 3 of 5; asked directly, 4 and 5 of 5 & E & No gain & Follow the chest from frame to frame \\
+14 Dec. & Two readers and a third who decides, 12 clips & 3 names of 12 & E & On the 6 clips where both readers agreed, the name was never exact & Look first, then settle \\
+15--17 Dec. & More frames, or a glossary, 12 clips & 3 and 2 names, against 3 for the plain method & E & No gain; one search tool was also faulty & The glossary, now in the instructions \\
+18--19 Dec. & Name from a written description, without pictures, 12 clips & 2 names, against 3 with pictures & D & The name needs the pictures & Pictures and catalogue together \\
+18 Dec. & Compare two readers that work from written fields & Stopped after 11 of 32 readings & -- & Unfinished & Nothing \\
+20--21 Dec. & Gemini watches the video, Claude Opus 5.5 names, 49 clips & 15 names & E & Opus 5.6 with pictures and catalogue found 25 (D) & Fixed pages of clips and scores \\
+20--21 Dec. & Two Qwen4 models as readers, up to 49 clips & Twists right on 0 and 2 of 9 twisting clips & E & Weak on twists, and answers were lost & Nothing \\
+21 Dec. & Gemini again, on twists only, 20 competition tricks & 12 twists, against 14 for its first reading & E & No gain & The athlete's path and the crops \\
+21--22 Dec. & Middle of three counts: Gemini, Opus 5.6 and the video body, 55 clips & 50 twists; three readings by Opus 5.6 alone also give 50 & D & Two more tools for no gain that we could see & Several readings; take-off and landing marked by a reader \\
+21--22 Dec. & The video body finds its own flight & Twists 27 of 43 and 22 of 35, best of 16 settings & D & The flight found covers only part of the movement & ``Body alone'' stays as a condition of the same-clip test \\
+22 Dec. & Find the tricks of a run where the skeleton is upside down & 20 of 20 among 43 windows, on the runs used to set the rule; on 10 new runs 119 windows, 52 kept by eye & D & More than half of the windows were not tricks & Nothing; readers see the whole run \\
+\midrule
+22 Dec. & Say how a trick was landed, 20 tricks & 15 right, 12 for ``always clean'', $p = 0.45$ & D & Readers cannot tell a chosen roll from a save & Faults marked ``chosen'' cost nothing in the scorer \\
+22 Dec. & Difficulty points of a whole run, 22 runs & Error 3.30 points, constant 2.55, $p = 0.36$ & F & The points were too high & Give a list and starting points, not a mark \\
+23 Dec. & See from the last seconds that a run was not finished, 28 runs & 15 right, then 16 after a repair; chance 14 & E & Many athletes end the run on purpose, without a fall & Nothing \\
+23 Dec. & First method for whole runs, four runs & 30 tricks listed, all real, 21 names; one wall spin and five small moves were marked as missing & F* & Many wrong names were a matter of vocabulary & Three readers; two must agree \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\section{Models}
+\label{app:models}
+
+\Cref{tab:models} lists the models, who made them and what they did here. We trained only small networks on skeletons, and none of them is in the system of today. We did not train or tune the weights of any other model. Claude agents also helped to write code, truth, analyses and text. The author directed this work and checks it.
+
+\begin{table*}[tp]
+\centering
+\caption{Models used since March. ``Today'' means used for a main result of this paper. Models without a numbered reference are credited here by authors, year and arXiv number, or by maker and version.}
+\label{tab:models}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\textwidth}{@{}>{\hsize=1.05\hsize\raggedright\arraybackslash}X>{\hsize=.75\hsize\raggedright\arraybackslash}X>{\hsize=1.2\hsize\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{1.6cm}@{}}
+\toprule
+Model & Maker & Role here & Used \\
+\midrule
+NLF, \texttt{nlf\_l\_multi\_0.3.2}~\cite{sarandi2024nlf} & Its authors; weights for non-commercial research & 3D joints of the video body & Today \\
+YOLO11m & Ultralytics & Boxes around persons, for the video body and to crop the clips for the readers & Today \\
+Claude Opus 5.6 & Anthropic & All readers of the same-clip test, the synthetic flights, the naming test, the whole runs and run difficulty & Today \\
+HRNet-w32 with diver weights~\cite{okamoto2024nsaqa} & Network by Sun \etal, 2019, arXiv 1902.09212; weights by the NS-AQA authors, non-commercial & 2D skeleton on dives & Today, dives \\
+RTMPose-x & Jiang \etal, 2023, arXiv 2303.07399 & General 2D skeleton. Comparison on the 200 fresh dives (65.5\% of somersaults, F), and the skeleton drawn in our demonstration video & Dives, display \\
+\midrule
+YOLO11n-pose, YOLO26n-pose & Ultralytics & First 2D skeletons & March, April \\
+ST-GCN and small networks on skeletons & ST-GCN by Yan \etal, 2018, arXiv 1801.07455; code and training by us & Names or cues from 2D skeletons & March to Nov. \\
+GVHMR~\cite{shen2024gvhmr} & Its authors & 3D body before NLF & March \\
+VideoMAE; CLIP; MotionBERT & Tong \etal, 2022, arXiv 2203.12602; Radford \etal, 2021, arXiv 2103.00020; Zhu \etal, 2022, arXiv 2210.06551 & Rough labels, trials & March to Sept. \\
+Claude Sonnet, version not recorded in our raw files & Anthropic & Naming test, 13 clips & April \\
+Gemini 2.5 Flash & Google & The same test & April \\
+Qwen2.5-VL 72B & Alibaba & The same test & April \\
+Claude Fable 5 and Claude Opus & Anthropic & Reading of old labels & July \\
+Gemini 3.1 Pro (preview), Gemini 3.8 Flash & Google & Four set-ups on 99 older clips & November \\
+Claude Opus 5.5 & Anthropic & The same test, then naming & Nov., Dec. \\
+Claude Fable 5.2 & Anthropic & Trial readings from numbered pictures & December \\
+Gemini Helium & Google & Reader on 55 clips: 42 twists, against 48 for one reading by Opus 5.6 and 35 for the constant (E) & December \\
+Qwen4 35B and Qwen4 Max & Alibaba & Comparison & December \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\section{Details of the counters}
+\label{app:counter}
+
+\textbf{From video to joints.}
+The path of the athlete prefers short jumps, places near the picture centre, tall boxes, and boxes that still move once the camera motion is removed. The crop is a square of 1.6 times the person's size, resized to 384 pixels, and we assume a field of view of 25 degrees. Among the four image rotations, the cost of a frame is the uncertainty of NLF on the trunk, divided by its median over the clip, plus 6 times the mean jump of the trunk joints from the frame before, in trunk lengths. Of the 57 clips, 55 have 30 frames per second and 2 have 25.
+
+\textbf{Joints.}
+We take ten joints from the body: pelvis, neck, and on each side the shoulder, hip, knee and ankle. The corrected counter uses all ten. The counter uses six, the pelvis, the neck, the shoulders and the hips. The path of the video body is averaged over three frames before the count.
+
+\textbf{The counter.} The rotation vector $\omega_t$ takes $\ell_t$ to $\ell_{t+1}$ by the shortest way. A frame is used for an angle only when the needed vector, seen in the plane of that angle, is longer than 0.2. For $\phi$ this is the part of $\ell_t$ perpendicular to $a$. For $\psi$ it is the part of $a$ perpendicular to $\ell_t$. Other frames are bridged by a straight line. When $F$ is under 0.4, there is no useful flight axis. The side axis is then carried along the path of $\ell$ without turning about it, and $T$ is what remains.
+
+\textbf{Limits of the flight.} On whole clips and scenes, the flip is measured over the whole clip. The twist is measured between 5\% and 95\% of the flip, with 0.1 seconds added on each side. When a reader marks take-off and landing, both are measured between the marks, with 0.04 seconds added on each side. In the same-clip test this is one frame. On the 35 scenes, the marking reader also said whether there was a flip. If not, the rule for tricks without a flip gave the twist. In the same-clip test the marking reader gave no word on flips. The counter applied this rule by itself when it measured $F$ under 0.4, on 21 of the 57 marked clips. The twist was right on 10 of them (counted after opening). For the body alone this happened on 18 clips.
+
+\textbf{Rounding.} The planned rule is the nearest half turn. The rule for whole flips gives 0 when $F < 0.4$ and otherwise the nearest whole number to $F + 0.15$. It was chosen on 21 December, after the counts of the reference bodies were known. All results that use it are exploratory.
+
+\textbf{The corrected counter.} The frame $R_t$ is fitted by least squares to pelvis, neck, shoulders and hips. In our checks this fit alone brought no measurable gain. The axis $h$ uses all ten joints with these shares of body mass: neck 32.8\%, pelvis 14.2\%, each shoulder 3.9\%, each hip 5.7\%, each knee 7.0\%, each ankle 3.5\%. They are approximate, they are set by us, and they are divided by their sum. They do not come from a published table.
+
+The tilt is defined as in the work of Yeadon~\cite{yeadon1990orientation,yeadon1993nutation}. Let $\omega$ be the angular velocity of the body, and let a dot mark the change per unit of time. Then
+\begin{align}
+\omega\cdot\ell &= \dot\psi + \dot\phi\,\sin\theta, \label{eq:roll}\\
+\omega\cdot h &= \dot\phi + \dot\psi\,\sin\theta. \label{eq:about-h}
+\end{align}
+This form is our own derivation from the three angles. \Cref{eq:roll} says that rolling about the long axis is not the same as twisting. With a constant tilt, a flight with $F$ flips and no twist still rolls $F\sin\theta$ turns about the long axis.
+In the tucked triple side flip of Fig.~3 of the paper, the median tilt in flight is 59 degrees. Three flips should then give about 2.6 turns of roll, and we measure 2.79 (development, one scene).
+
+When $\cos\theta \le 0.35$, a tilt above about 70 degrees, only $\phi+\psi$ or $\phi-\psi$ is defined. The counter then draws $\psi$ as a straight line across these frames and gives the rest to $\phi$. This split is a convention. When $\ell$ points above the horizontal in every frame, flips are 0 and the twist is the turn about the vertical.
+
+The count is repeated eight times: four times with $h$ moved by 15 degrees, and four times with the long axis of the body moved by 15 degrees. If one rounded count differs, the answer is flagged as ambiguous. No flag does not mean right.
+
+On the 30 reference scenes whose name gives a count, the corrected counter has both counts right on 23, against 22 for the first counter (development, flight with 0.1 seconds on each side). On the whole scene it is 23 against 23, and with 0.3 seconds on each side 21 against 22. This is not evidence of a better counter. The triple side flip also depends on the window: with 0.1 seconds on each side the corrected counter reads 2.78 flips and 0.49 twists, and raises the flag.
+
+\textbf{The 35 reference scenes.}
+Of the 17 scenes that are not among the 18 new ones, eleven are those on which we built the counter. The other six are bar moves. On 18 December we had written down the counts of their names but set them aside, because the swing adds turns that the name does not count; the later comparison on 35 scenes includes them. Without them, on 29 scenes and with whole-flip rounding, both counts are right on 24 for the reference body on the whole scene, 21 between the marks, 21 for the video body and 11 for the constant. On 16 December its flip formula was changed after a scene made by hand read 1.77 turns instead of 2.00. As first registered it had 8 of 10 agent-built scenes right, and 9 after the change. On the 18 new scenes it also read the direction right on 15. The scene left out is a double back flip with two or three twists. Its name was first read as two, the counter reads three, and the reading was then judged wrong. Kept as first read, the reference body would have 28 of 36.
+
+\textbf{The 2D counter on dives.}
+It follows the angle of the trunk line of a 2D skeleton, drops frames with an unreliable trunk, and uses the recent speed of rotation to cross the gaps. It shares no equation with the 3D counter.
+
+\textbf{The 13 clips that the video body gets wrong.} We turn the video body once per clip to fit the scene, then compare the facing of the trunk in each frame (\cref{tab:failures}). Over the whole clip, 21 to 31\% of the frames face more than 90 degrees away on three flyaways and one flyaway catch, and 12\% on one precision jump that was counted right. The scenes are reconstructions, so a disagreement does not say which side is wrong.
+
+\begin{table}[t]
+\centering
+\caption{Video body, 35 reference scenes: the 13 wrong clips. ``Name'': flips and twists of the name. ``Read'': turns before rounding. ``Ref.'': is the reference body right between the same marks? ``Away'': frames between the marks that face more than 90$^\circ$ away from the scene. Exploratory.}
+\label{tab:failures}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xcccr@{}}
+\toprule
+Move & Name & Read & Ref. & Away \\
+\midrule
+Flyaway full-in double back-out & 3, 1 & 0.35, 0.07 & yes & 25 of 36 \\
+Double flyaway catch & 2, 0 & 1.93, 0.81 & yes & 11 of 29 \\
+Kovac & 1, 0 & 1.23, 0.81 & yes & 5 of 23 \\
+Triple flyaway & 3, 0 & 1.77, 0.64 & yes & 6 of 39 \\
+Slant kong gainer & 1, 0 & 0.87, 0.30 & yes & 0 of 19 \\
+\midrule
+Reverse vault & 0, 1 & 0.78, 1.26 & no & 4 of 26 \\
+Quadruple flyaway & 4, 0 & 3.43, 0.42 & no & 4 of 43 \\
+Giant regrab & 0, 0 & 0.75, 0.08 & no & 1 of 46 \\
+Triple side flip & 3, 0 & 0.53, 2.51 & no & 0 of 37 \\
+Wall gainer & 1, 0 & 0.57, 0.39 & no & 0 of 16 \\
+One-step 360 wall run & 0, 1 & 0.10, 0.72 & no & 0 of 26 \\
+Two-step 360 wall run & 0, 1 & 0.17, 0.42 & no & 0 of 13 \\
+One-hand reverse & 0, 1 & 0.13, 0.74 & no & 0 of 20 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\input{figures/fig_trace}
+
+In the lower part of the table the same marks also defeat the reference body. The triple side flip meets the fault described in Sec.~3 of the paper. In the two wall runs and the one-hand reverse, a part of the turn lies outside the marks. In the giant regrab, the name does not count the swing around the bar, and the counter does.
+
+\input{figures/fig_noise}
+
+\textbf{The synthetic flights.} Each is a body of 18 points with a face, moved by rule. It is tucked for flights with one flip and no twist, with two or three flips and at most one twist, and with four flips or more; otherwise it is straight. The direction is backward, forward or sideways. A flight with a twist is tilted by 8 to 20 degrees; a flight without a twist is not tilted, so that fault cannot appear. The flight lasts at least 0.72 seconds, and longer when there are more than 2.3 flips or 3.1 twists per second, with 0.35 seconds added before and after. The motion follows this rule and does not conserve angular momentum. The 12 pairs without a name in our sources, as (flips, twists), are (1, 5), (1, 6), (2, 4), (2, 5), (3, 2), (3, 3), (3, 4), (4, 0.5), (4, 1), (4, 3), (5, 0) and (5, 1). The reader named the direction of one flight wrongly.
+
+The random error turns the whole body about its centre. It is correlated from frame to frame with a time constant of 0.1 seconds and scaled to the stated median angle. A facing fault is half a turn about the long axis, for one stretch or for scattered frames. A swap exchanges the left and right joints. A cut removes a random number of frames, up to the limit, on each side. A count is right within a quarter turn before rounding.
+
+On 12 other flights, tucked side flips that lean by 35 to 60 degrees, the first counter is right on 17\% and the corrected one on all; at 65 to 80 degrees it is 0 and 67\% (development).
+
+\section{The same-clip test in full}
+\label{app:testA}
+
+\textbf{Order of events.} Our files call this test ``Test A''. All steps are from 23 December 2026. The question, the conditions and the predictions were written first (commit \texttt{4e303fc}). The body, the marking of the flight and the picture reader were then fixed (\texttt{08760ed}), and after more development pictures and body (\texttt{b96fed8}). The control and the wording for each outcome came next (\texttt{73dfea5}). At that time the clips had been read from pictures and the flights were marked, but nothing was scored and no body of a test clip had been counted. The test was opened once (\texttt{a0a47b1}).
+
+\textbf{Fingerprints.} These are the first 16 characters of the SHA-256 of each file.
+
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}ll@{}}
+Counter & \texttt{9d4650c984df7a2c} \\
+Body path & \texttt{6cbcdada8a28513c} \\
+Geometry & \texttt{d328460f0f39d0da} \\
+Reader instructions & \texttt{f6c5b0734a05ea9b} \\
+Note on the body & \texttt{aa0afa8692ce8788} \\
+Drawing & \texttt{9b33ba25bc441225} \\
+\end{tabular}
+\end{center}
+
+\textbf{Truth.} Three agents read the catalogue text of each clip, each alone, without a picture. A clip was kept when all three gave the same counts and at least two found the text clear. Some names count turns that the body does not make in the air.
+
+\textbf{The human check.} After the test, the author checked the 57 clips on a page without names, under a rule committed before the first answer. It took 23 minutes in all, with a median of 4 seconds a clip. Seven counts changed, all among the 15 clips where the name and the picture reader disagreed (\cref{tab:human}). The numbers in the rest of this section use the counts from names, as planned. The paper prints both.
+
+\begin{table}[t]
+\centering
+\caption{The seven counts that the author changed, as flips, twists.}
+\label{tab:human}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xccc@{}}
+\toprule
+Move & Name & Pictures & Judge \\
+\midrule
+Cast Twist & 0, 1 & 1, 1 & 0.5, 1 \\
+Sitting Safety Tunnel & 1, 0 & 0, 1 & 0, 1 \\
+One-Step Front 1 1/3 Dive Kong & 1.5, 0 & 1, 0 & 1, 0 \\
+Swipe Vault & 0, 0 & 0, 0.5 & 0, 0.5 \\
+Rail A\'u De Frente & 0, 0 & 1, 0 & 1, 0 \\
+Gainer Full Double Leg & 1, 1 & 1, 2 & 1, 2 \\
+Corkscrew Pistol-In Pistol Back-Out & 2, 1 & 2, 2 & 2, 0 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Outcome rule.} One condition beats another when a two-sided sign test on the clips where they differ gives $p < 0.05$. If both primary comparisons held, the paper could say that the body reads twists and helps the reader. If one held, the paper would claim that one only. If none held, the paper would say that the body did not measurably help at this size. We had predicted the third outcome, and it is the one we got.
+
+\textbf{Development.} \Cref{tab:testA-dev} gives the 28 development clips. Pictures and body gained four clips on twists over the pictures and lost two. We tried one version of its instructions and kept it.
+
+\begin{table}[t]
+\centering
+\caption{Same-clip test, the 28 development clips: number of right counts. Development, not a test.}
+\label{tab:testA-dev}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Condition & Flips & Twists \\
+\midrule
+Constant: one flip, no twist & 19 & 17 \\
+Body alone & 11 & 11 \\
+Marked body & 13 & 19 \\
+Pictures & 26 & 17 \\
+Pictures and body & 27 & 19 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Results and predictions.} \Cref{tab:testA} adds intervals and predictions to Fig.~5 of the paper. The plan also named a wider set of 134 clips as a secondary result. The six conditions were never run on it, and we found no written reason. Only the naming chain has a score there (\cref{app:naming}).
+
+\begin{table*}[tp]
+\centering
+\caption{The same-clip test, fixed in advance: 57 fresh clips, 28 with a twist. Clips right, with 95\% intervals in per cent. No name or catalogue was given. The truth here is read from names by AI agents.}
+\label{tab:testA}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xllcccc@{}}
+\toprule
+Condition & Flips & Twists & Both & Twists, 28 with a twist & Twists, 29 without & Predicted flips, twists \\
+\midrule
+Constant: one flip, no twist & 27 (35 to 60) & 29 (38 to 63) & 15 & 0 & 29 & 27, 29 \\
+Body alone & 31 (42 to 67) & 35 (48 to 73) & 21 & 14 & 21 & 32, 28 \\
+Marked body & 33 (45 to 70) & 34 (47 to 71) & 19 & 12 & 22 & 44, 35 \\
+Pictures & 50 (77 to 94) & 47 (71 to 90) & 42 & 22 & 25 & 52, 45 \\
+Pictures and body & 51 (79 to 95) & 48 (73 to 91) & 43 & 22 & 26 & 53, 46 \\
+Pictures and another clip's body & 50 (77 to 94) & 47 (71 to 90) & 42 & 21 & 26 & 52, 43 \\
+\midrule
+\multicolumn{7}{@{}p{\dimexpr\textwidth-2pt\relax}@{}}{Secondary, not corrected: right body against another clip's body on twists, 2 clips to 1, $p = 1.0$; marked body against constant on flips, 20 to 14, $p = 0.39$.} \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\textbf{Control.} Each clip received the drawing and the measured turns of another test clip, drawn by a fixed seed. The frame numbers were stretched to fit its own flight. The readers got the same note.
+
+\textbf{After opening.} All of this is exploratory. \Cref{tab:testA-after} compares other ways to count on the same bodies and the same marked flights. Rounding to whole flips lifts every counter on flips, so that gain comes from the rounding and not from our counter. Agreement between body and pictures did not tell when a count is right: the pictures have the twist right on 31 of 36 clips where the marked body agrees and on 16 of 21 where it does not ($p = 0.47$). The reader's own confidence went with being right on twists: 25 of 27 at high confidence and 20 of 28 at medium.
+
+\begin{table}[t]
+\centering
+\caption{After opening: marked body, 57 clips, other ways to count. Exploratory. The rule of GoldToken~\cite{ahmedt2026goldtoken} was rebuilt by us from its text and run with three filter settings. This is not a test of that system, which was made for trampoline.}
+\label{tab:testA-after}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}
+\toprule
+Counter & Flips & Twists & Both \\
+\midrule
+As tested (fixed in advance) & 33 & 34 & 19 \\
+As tested, whole-flip rounding & 44 & 34 & 27 \\
+Corrected counter & 34 & 32 & 19 \\
+Rule of GoldToken, three settings & 27--34 & 25--31 & 14 each \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Instructions to the readers, in short}
+\label{app:prompts}
+
+\Cref{tab:readers} gives the settings. All readers work alone in their own folder. They are told not to open other files, not to search the web and not to use names or scores seen in the picture. They write what they see before they answer.
+
+\begin{table}[t]
+\centering
+\caption{Settings of the readers, all Claude Opus 5.6, December 2026. ``Effort'' is a setting of the service; ``default'' means that our script set none.}
+\label{tab:readers}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}>{\hsize=.75\hsize\raggedright\arraybackslash}X>{\hsize=1.45\hsize\raggedright\arraybackslash}X>{\hsize=.8\hsize\raggedright\arraybackslash}Xl@{}}
+\toprule
+Test (day) & Pictures & Clips for one agent & Effort \\
+\midrule
+Same-clip (23rd) & up to 48 frames a clip & about 7 to mark, 5 to count & default \\
+Synthetic (23rd) & 30 a second, whole flight & 3 & default \\
+Naming (22nd) & up to 48 frames a clip & about 10, then 1 & high \\
+Whole runs (23rd) & 5 a second, 640 pixels wide, 12 to a sheet, plus any moment at full rate & 1 run & high \\
+Run difficulty (22nd) & 25 a second & 1 run & high \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The naming chain used about 255,000 tokens for each clip, as reported by the service. The test of the second method for whole runs used 17 agents. Readers may open their own files and cut or enlarge pictures. On 8 of the naming test clips the athlete was found in fewer than a fifth of the frames, and the readers got the whole picture instead of a crop.
+
+\textbf{Marking the flight.} The reader gets the numbered pictures of about seven clips. For each clip it gives the last frame in contact before the main movement and the first frame of contact after it. It is told not to count flips or twists and not to write how many there are.
+
+\textbf{Counting from pictures.} The reader gets about five clips, each as one sheet of up to 48 numbered crops. It may also open and enlarge the single frames. This holds for every reading condition of the same-clip test. It writes the frames of take-off, of each time upside down, of each time the chest passes the camera and of landing. Then it gives flips and twists in half turns. It is told that a flip alone also brings the chest in and out of view, which is not a twist. It is told that a cork is one flip and one twist. No name and no catalogue is given.
+
+\textbf{Pictures and body.} The instructions are the same, with a drawing of the video body seen along the flip axis, the measured turns under each drawing, and this note. We print it as given, without the file path.
+
+\par\medskip\noindent\fbox{\begin{minipage}{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}\small
+The measuring tool. [\ldots] A program rebuilt the athlete's body in 3D from the video and drew it from a fixed side view, looking along the axis of the flip, for the flight only. Face and white patch are on the front, the black line is on the back. Under each drawing are the frame number, and the turns measured since take-off: flip (head over heels) and twist (around the long axis of the body), in full turns. How to use it: look at the pictures first and write your own count. Then compare. The measured flip often comes out short, 0.3 to 0.9 for one full flip, because the trunk leans at take-off and landing and a swing on a bar is not counted: for flips trust the pictures. The measured twist is the better number on fast twisting moves: it is usually within a quarter to a half turn, and rather too low than too high (about 1.8 for two, 3.5 for four). It can be wrong when the drawn body does not match the pictures: left and right swapped, a tucked body, an athlete who is hidden or small. If the two counts of twist differ, go back to enlarged single frames, follow the chest from one frame to the next, decide which one is right, and say why in the evidence.
+\end{minipage}}\par\medskip
+
+\textbf{Naming.} The reader first learns the 80 most common words of the catalogue. It then writes four lines about the clip: the start, the flips, the twists and the landing. It searches the catalogue, collects up to six candidates and writes for each the one thing its definition requires that the others do not. It goes back to the pictures to check that thing. If the pictures cannot separate two names, it keeps the simpler one. It is told that the catalogue holds the right name.
+
+\textbf{Settling a name.} The settling reader writes its own four lines and answers five questions before it opens the proposals. The questions are about the take-off, the shape in each flip, the number of twists, what follows the flip, and the landing. It then sees the proposed names in random order, without knowing who proposed them, and may add its own.
+
+\textbf{Whole runs.} The reader opens every sheet of the run in order, twelve frames to a sheet, each 640 pixels wide. For each trick it extracts the frames of that moment from the video at full frame rate, cropped and enlarged, before it counts. It gives the time, what it saw, the name, the rows of both rule tables, flips, twists, direction and confidence. High confidence is allowed only if it followed the body through the whole flight. Small floor moves go to a separate list. The settling reader sees what the others wrote and is told not to follow the majority. It writes its own frame-by-frame account, counts, names, and may answer that there is no trick.
+
+\textbf{The words of the judge.} This list was written from the author's corrections of the earlier runs. The knowledge in it is the author's. We print it as the readers of the second method received it on the four test runs (fingerprint \texttt{9c5a4946c474}).
+
+\begin{small}
+\begin{itemize}
+\setlength{\itemsep}{1pt}
+\item A-twist: a one-foot flip, forward or sideways, chest dipping, with a half twist. Never call it a webster half. In the tables: ``A-twist'' (French), ``A-180'' (FIG). From a wall push it is a wall A-twist.
+\item Webster: a one-foot front flip with no twist.
+\item Side flip: the body wheels sideways, no twist. A side flip that lands a little turned, or that passes over a rail, is still a side flip with 0 twist. Count a half twist only when the chest clearly turns by half during the flight.
+\item Aerial: a side flip done like a cartwheel, legs apart, no hands.
+\item Wall spin: the hands are planted on a wall or a block and the body wheels around them.
+\item Cork: a one-foot backward flip, off-axis, with a full twist. Double cork: two full twists. Wall cork: the same from a wall push. An athlete who wraps the arms and turns fast often does a double or a triple: count every pass of the chest.
+\item Castaway: a backward flip that starts from the hands pushing or pulling on an edge or a bar, the body going back over it. A flip out of a climb-up or a squat on an edge with the hands on it is usually this, not a back tuck.
+\item Flyaway: a backward flip released from the front of a bar swing. In the tables this is the ``Swing gainer'' row.
+\item Swing: only for moves released from a bar. A flip from the ground, a block or a wall is never a ``swing'' anything, even when the leg swings.
+\item Gainer: a one-foot backward flip that travels forward, from the ground, a block or a wall. Always write ``one-foot take-off'' in what you saw.
+\item Hip circle, shrimp (skin the cat): the body turns over around or under a bar with the hands on it. List them as tricks.
+\item When a floor move leads into the trick without a stop, put it in the name: ``touchdown raiz cork''.
+\item Floor and small moves: cartwheel, helicoptero, coffee grinder, wall roll, macaco, roll, shrimp, kip.
+\end{itemize}
+\end{small}
+
+The shrimp stands in two groups of this list by mistake. In the French table it is worth 4.6, more than a cork, so it belongs with the tricks. Three words were added after that test and before the author's own run: scoot, trapdoor and coca cola. ``Speed step'' was added after the author had checked the run, and no result uses it.
+
+\textbf{Other words of Fig.~1 of the paper.} In the catalogue~\cite{parkourtheory2026}, speed step is another name of the safety vault: one hand and the opposite foot on the obstacle, the other leg through. Here it means that step used as an entry. A raiz leans backward from one leg into a tilted turn; in a touchdown raiz one hand pushes off the floor. A scoot leaves from a ledge; the catalogue does not define it further. A lach\'e swings off a high bar. To regrab is to catch the bar again.
+
+\textbf{Double cork.} The FIG table gives no definition. Its values fit our count of one flip and two twists: 3.3 for a double cork against 5.3 for a double backflip. In snowboarding the same words mean two inversions.
+
+\section{Naming in full}
+\label{app:naming}
+
+\Cref{tab:naming} gives every reading of the naming test. The method was chosen on 60 development clips, where the chain found 33 names, the single-clip reading 29 and the first batch reading 23. The same batch reading found 79 of 142 in the test, a higher share than on the development clips (Fisher exact test, $p = 0.03$, computed afterwards). The split was drawn at random, so this may be chance; on both sets together it finds 102 of 202. On 49 earlier clips, pictures and catalogue read together had taken the names from 15 to 25, with a newer model (development). We compared the chain with the first batch reading, as planned: 21 clips to 3, $p < 0.001$. Against the single-clip reading it is 15 clips to 4, $p = 0.019$, a comparison that was not planned.
+
+The chain knows something about its own errors. At high confidence it was right on 72 of 86 clips, at medium on 25 of 53 and at low on 0 of 3. Some reader had proposed the right name on 114 clips, and the settling reader kept it on 96 of them. On the other 28 clips it found the name once.
+
+\begin{table}[t]
+\centering
+\caption{Exact names on the 142 test clips, among 2,103. 95\% Wilson intervals. All readings were fixed in advance and are reported. ``Batch'' readers get about ten clips each, ``single'' readers get one.}
+\label{tab:naming}
+\footnotesize
+\begin{tabular}{@{}lrl@{}}
+\toprule
+Reading & Exact names & Interval \\
+\midrule
+Batch, first (comparison) & 79 (56\%) & 47 to 64\% \\
+Batch, second & 76 (54\%) & 45 to 62\% \\
+Batch, third & 79 (56\%) & 47 to 64\% \\
+Majority of the three & 80 (56\%) & 48 to 64\% \\
+Single clip & 86 (61\%) & 52 to 68\% \\
+Chain with settling reader & 97 (68\%) & 60 to 75\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\input{figures/fig_names}
+
+The counts of the chain on the 57 clips of the same-clip test are high, 55 flips and 51 twists, because the catalogue was open and its text also made the truth. On all 134 test clips where the three agents gave the same counts, sure or not, the chain has 116 flips and 107 twists right. The constant has 73 and 74.
+
+From names to points, on the clips whose name has a row, the chain's name gives the right FIG starting point on 69 of 86 clips (71 to 87\%) and the right French one on 72 of 91 (70 to 86\%). Few names are the very same movement as a row, 1 for the FIG and 2 for the French table; the others are linked to the closest simpler row. This is exploratory, since no person checked the links. In Sec.~6.6 of the paper, a wrong count costs more than a wrong name: the mean error is 0.90 points from true counts and 0.28 from the reader's name.
+
+\section{Whole runs in full}
+\label{app:runs}
+
+\textbf{Fingerprints of the lists.}
+First method, four fresh runs: \texttt{03626043fe2f}. Second method, four test runs: \texttt{c963094445b2}. Author's run: \texttt{a7598d0e1846}. Each was written down before the author saw the list. The author checked the 78 tricks of 12 runs on a page that plays each run beside its list and saves every correction.
+
+\textbf{What is listed.} The readers count flips, twisting moves and turns around a bar or a wall as tricks. The second list, which nobody checked, has 20, 19, 18 and 20 moves on the four runs of the second method: among them a kash vault, a dive kong, a palm spin, a dyno, kips, cartwheels and rolls. On the author's run it has seven: two kongs, a lach\'e, a reverse vault, a squat up, a turn on a step up and a roll. Several of these have a row in both tables, such as the kash vault (1.0 FIG, 2.0 French).
+
+The readers used the tables of 2026 and 2027 on runs from 2022. On four development runs, the first method found all 20 tricks labelled beforehand (84 to 100\%). These runs had been used many times, so this does not measure misses.
+
+\textbf{Choice of the second method.} On five development runs, the second method gave the right row of the French table on 27 of 33 tricks, against 22 for the first. Twists were right on 35 of 39, against 34. We then froze it.
+
+The settling reader was called for 5 of the 24 tricks of the test. Other AI readers had read the same videos the day before, for run difficulty: the eight runs that we list and the 22 of that test come from one pool of 32.
+
+\begin{table*}[tp]
+\centering
+\caption{Tests that failed or showed no gain. Above the line, planned tests; below it, side results. St.: F, fixed in advance; D, development; E, exploratory. ``Used before'': the rule was fixed in advance, but the clips were not fresh.}
+\label{tab:failed}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\textwidth}{@{}>{\hsize=1.0\hsize\raggedright\arraybackslash}X>{\hsize=.95\hsize\raggedright\arraybackslash}X>{\hsize=1.05\hsize\raggedright\arraybackslash}Xl@{}}
+\toprule
+Test & What it had to beat & Result & St. \\
+\midrule
+2D counter, twists, 12 parkour clips & More than 6 of 12 & 3 of 12; ``always zero'' also has 3 & F \\
+Removing invented skeletons, small network & A gain of 0.03 in macro-F1 & 0.373 to 0.370. Used before & F \\
+Old 2D counter, 200 dives & 80\% on both counts & Somersaults 24.0\%, constant 51.0\%; twists 35.5\%, constant 39.5\% & F \\
+Marked body, twists, 57 clips (primary) & The constant, 29 & 34; 12 clips to 7, $p = 0.36$, not shown & F \\
+Body added to pictures, twists, 57 clips (primary) & Pictures, 47 & 48; 2 clips to 1, $p = 1.0$, not shown & F \\
+Raw run difficulty, 22 runs & The constant, 2.55 points off & 3.30 points off; closer on 7 runs, further on 12, $p = 0.36$ & F \\
+Our stricter rule for run difficulty, 22 runs & The constant, 2.55 points off & 2.02 points off; closer on 12, further on 8, $p = 0.50$, not shown & F \\
+Raw sum of three FIG values from the judge's names, 16 runs of 2022 & The constant, 2.37 points off & 2.33 points off: the table is on another scale than the 2022 marks & E \\
+Same sum from the reader's list, one line fitted, 32 runs of 2022 & Mean of men and women apart, 2.60 points off & 1.13 points off; closer on 26; 1.25 when the formula is chosen again & E \\
+Dropping tricks that end in a fall, 32 runs of 2022 & Keeping them, 1.13 points off & 1.10; gain 0.03 ($-0.26$ to 0.37), not shown & D \\
+Facts asked before the name, 125 tricks & The earlier list, 100 names & 95; a plain second reading 92 & D \\
+Pictures of the same tricks from other runs, 44 doubtful tricks & The earlier list, 24; bar 30 & 21; about 10 of 125 example strips had lost the athlete & D \\
+Drawings of the 3D body, 44 doubtful tricks & The earlier list, 24; bar 30 & 25; 7 tricks had no body. Most common of five readings: 30 names, but points no better & D \\
+Composition from written facts, 28 runs & Line on the five best tricks, 1.02 points off & Rules 1.43, with marked examples 1.32, line with counts 1.03; with the judge's remark on hard tricks 1.41 and 1.14 & D \\
+Official French difficulty, 15 runs of three events & Mean of the other runs, 3.66 points off & List with the middle gap of 2025 added 3.88, list alone 4.21; order agrees, 0.46 & F \\
+Raises on the same 15 runs & Same average added to every run, 3.82 & 3.86; list alone 4.21, $p = 0.13$ & F \\
+Composition line on the same 15 runs & Mean of the other runs, 0.54 & 1.03 & F \\
+\midrule
+Twists on 200 fresh dives, older rule & ``No twist'', 73.5\%; no bar was set & 69.5\%, reported beside the main result & F \\
+New scenes, 18, both counts & The constant, 10 & 14, the bar of 14 was met; 5 scenes to 1, $p = 0.22$, not shown (sign test computed afterwards) & F \\
+Decoder with perfect cues, 67 tricks & 80\% & 73.1\% & D \\
+Landings, 20 tricks & ``Always clean'', 12 & 15; $p = 0.45$, not shown & D \\
+Middle of Gemini, Opus 5.6 and the video body, twists, 35 clips & Gemini alone, 28 & 32; 4 clips to 0, $p = 0.125$, not shown & E \\
+Video body with marked flight, twists, 55 clips & ``No twist'', 35 & 38, against 48 for one reading of pictures & E \\
+Unfinished runs, 28 runs & Chance, 14 & 16 & E \\
+Small network after label repair, accuracy & The constant: flips 0.683, twists 0.797, direction 0.659 & 0.612, 0.566 and 0.534 & E \\
+Corrected counter on video, 57 clips & The counter: both counts on 19 & 19 & E \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[tp]
+\centering
+\caption{The two rule sets as our files hold them. The French one covers the federal and performance streams, season 2026--2027. The two point scales differ, so values cannot be compared.}
+\label{tab:rulesets-appendix}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\hsize=.8\hsize\raggedright\arraybackslash}X>{\hsize=1.1\hsize\raggedright\arraybackslash}X>{\hsize=1.1\hsize\raggedright\arraybackslash}X@{}}
+\toprule
+ & FIG 2026 & French 2027 \\
+\midrule
+Rows in the table & 188, in four categories & 207, no category \\
+Tricks that count & Best three, at most two of one category & Best five \\
+Repeated trick & Never counts & Only the best variation counts, a ruling of our judge; the printed text allows one repeat \\
+Two linked tricks & Counted apart & As one trick or as two, the better sum \\
+Trick that ends in a lying fall or crash & No difficulty & No difficulty when the trick loses more than 5 safety points, as in a landing without the feet first \\
+Composition & None & 9 points, three boxes of 3 \\
+Execution & 15 points: 6 safety, 5 flow, 3 landing quality, 1 flow quality & 45 points: 30 safety, 10 flow, 2.5 landing quality, 2.5 flow quality \\
+Length of the run & 20 to 45 s; under 20 s costs 2 & 20 to 45 s; under 20 s costs 2 \\
+After 45 s & No difficulty is credited; execution is still judged & Nothing is judged \\
+Highest value of a trick & No limit for seniors & 3.7 (federal, 12 to 14 years), 6.1 (federal, 15 and over), 7.9 (performance) \\
+Late start & No start after 30 s & After 30 s costs 2; none after 120 s \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\textbf{The six wrong names of the test.} Two miss a ``scoot'' as the entry of a twisting flip. One calls a scoot into a back flip with a full twist a side flip with a full twist. One lists two linked flips apart where the author sees one combination. One is a double flip from the bar for which the author uses a word that is in neither table. One is a side flip read as an A-twist, and this is the only wrong count. The errors do not cost the same. The missed scoots leave counts and row right. The combination has one row in the French table, ``Swing gainer trap door'', at 10.6, against 3.1 and 3.0 for its two flips apart; 10.6 is above the highest value allowed at any level that this table covers (\cref{tab:rulesets-appendix}).
+
+\textbf{The author's run.} \Cref{tab:author-run} gives the list. The run lasts 24 seconds and was filmed with a phone in a gym. Three readers gave the same counts on all seven tricks, so no settling reader was called. One name was wrong. The three readers gave three entries for the cork, touchdown raiz cork, scoot cork and cork, with medium confidence, the same counts and the same row. The list kept the first; the entry is a speed step. The author also noted that the castaway back flip could count as a precision, and that the A-twist is close to a side flip. This is one run chosen for a demonstration, not a test. The author is its athlete and its judge, and built the system.
+
+\begin{table}[t]
+\centering
+\caption{The author's run, as corrected by the author, with starting points under two rule sets~\cite{fig2026tricks,ffgym2027grille}. Bold: tricks that count. The FIG code takes three tricks and at most two of one category, the French code takes five. The sums are starting points, not marks, and the two scales cannot be compared. Rows used: ``Swing 180'' for the swing 360 (half the turn, no regrab), ``A-180'' (FIG) for the A-twist, ``Wall Backflip'' (FIG) for the wall flip. Exploratory.}
+\label{tab:author-run}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xrrrr@{}}
+\toprule
+Trick & Flips & Twists & FIG & French \\
+\midrule
+Side flip & 1 & 0 & 1.5 & \textbf{3.0} \\
+Castaway back flip & 1 & 0 & \textbf{2.6} & \textbf{5.0} \\
+Swing 360, regrab & 0 & 1 & 0.8 & 1.6 \\
+A-twist & 1 & 0.5 & \textbf{1.8} & \textbf{3.4} \\
+Speed step cork & 1 & 1 & \textbf{2.3} & \textbf{3.8} \\
+Front handspring & 1 & 0 & 1.0 & 2.1 \\
+Wall flip & 1 & 0 & 1.3 & \textbf{2.7} \\
+\midrule
+Sum of the tricks that count & & & 6.7 & 17.9 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Run difficulty.}
+Under the 2022 code, difficulty was a mark out of 15: 5 for the best trick, 5 for the run, 5 for variety. The time and connection lists of that year were not found, so lists from April 2023 stood in. Three agents filled this score sheet for each of 22 qualification runs of the 2022 world championships, and we kept the middle of the three. In 18 of the 22 runs a venue screen was readable, so the readers may have seen results. Their difficulty was 3.30 points too high on average, against an error of 2.55 for the constant, the mean of ten development runs. They were closer on 7 runs, further on 12, and equal on 3. They overpaid the weak runs most: 5.0 points too much on the seven runs that the panel put at 5 or less, and 2.1 on the eleven at 9 or more. The line fitted on the ten runs is $D = -12.84 + 1.894\,x$, where $x$ is the difficulty given by the agents. It is a secondary analysis, fixed before the test. It brings the error to 1.37 points (95\% interval 0.99 to 1.77), closer than the constant on 18 runs and further on 4, $p = 0.004$. For comparison, one judge of the panel is 0.42 points from the mean of the two others (0.34 to 0.50, 47 men, exploratory), so the corrected readers are about three times further. On the six women's runs alone the rank correlation is 0.59, with an interval from $-0.95$ to 1.00, which says nothing. A second rule that we wrote ourselves had an error of 1.33 in development and 2.02 on the test. It is not shown to beat the constant ($p = 0.50$). Twelve of the 66 agents opened pictures of another run by accident and reported it.
+
+\textbf{Blind runs, computed after opening.} The four sets of the first twenty runs gave errors of 0.65, 1.42, 2.02 and 4.71 points, the last three above our predictions. On the 2025 final the judge restored one of two crashed tricks after the results and placed two tricks that the French table lacks: the error of the French difficulty over the twenty runs is then 1.67 points (constant 6.95). On the same final the FIG table of 2025 is 1.71 points off for the reader and 1.69 for the judge's names, against 2.13 for the constant. Of the 44 tricks on which readings differ, pictures of the same tricks from other runs were predicted to give 28 and gave 21, drawings of the body were predicted to give 27 and gave 25, against 24 for the list. Nine are missed by all five readings.
+
+
+\textbf{Official marks in full.} The federation publishes the difficulty of each run. We took 25 runs of four events from public videos, with names from the venue screen or given by the author, who sat on none of the panels, and fixed two tests before reading. On ten runs of 2025 the list is 4.97 points off, against 6.78 for the mean of the other runs, and its order agrees (rank correlation 0.77, $p = 0.005$). It is too low on all ten. The second test, on fifteen runs of three later events, fails. The order still agrees (0.46, $p = 0.04$), but with the middle gap of the first test added the list is 3.88 off, against 3.66 for the mean. As it is, it is 2.73 too low, and the gap goes from 0.8 to 5.4 with the event. Official marks include raises, so 25 agents described each trick and 15 others gave raises of the size taught to judges. On the fifteen runs this gives 3.86, no better than adding the same average to every run (3.82; fixed in advance): the raises are small, 0.08 a trick. So the list orders runs, and does not yet give an official mark.
+
+\textbf{Against official panels.} For the 32 scored runs of the 2022 Worlds that we listed, we add the FIG values of 2025 of the reader's three best tricks and fit one line, with an offset for women, without the run it predicts. It is 1.13 points off the official difficulty (95\% interval 0.80 to 1.49), against 2.60 for the mean of men and women apart, and closer on 26 runs. The rank correlation is 0.85 for men (23) and 0.67 for women (9). This is exploratory: choosing the formula again without each run gives 1.25. Dropping falls brings nothing (1.10).
+
+\textbf{Composition: learned from one judge, wrong for panels.} The French code gives up to 9 points for movement, links and diversity. On the 28 runs that the author marked, a line on the five best tricks is 1.02 points off, against 1.54 for the author's average mark, each without the run's own set (exploratory). Agents that mark from written facts about the run are 1.14 to 1.43 off. On six new blind runs the line is 0.67 off, the best agents 0.75 and the average mark 1.11 (fixed in advance). On the fifteen later runs with official marks the same line is 1.03 off, against 0.54 for the mean mark, 0.90 too high, and does not order the runs (0.04; fixed in advance). It had learned one judge's scale.
+
+\textbf{Six French runs marked by the author.} The author marked 36 tricks on six of the 25 runs, without our list or the official marks. The reader has 33 of them, among these all 31 flips; three small moves are missing. The name is the same on 22 (67\%). Both counts are right on 23 of the 28 flips whose counts are known. The runs were chosen for their large gaps, so these rates are not a sample. Four names had no row in the French table. Three got the value of the closest simpler row (6.9 for a triple B-twist, 6.5 for a back flip with 2.5 twists, 4.8 for a swing into a trap door) and a castaway into a roll got none, which makes the author's totals lower bounds. We had predicted that reader and panel would share the gap in halves. With this floor the author is 3.4 points from the panel on the six runs, and the list 9.8.
+
+\section{Tests that failed or showed nothing}
+\label{app:failed}
+
+\Cref{tab:failed} puts the planned tests that failed or showed nothing above weaker results that point the same way. ``Not shown'' means that the test could not separate the two. It does not mean that they are equal.
+
+\textbf{A mistake that we corrected.} For the twenty blind runs we first computed French totals 2.44 points from the judge, or 1.93 after the judge's answers. Our scorer dropped one trick whose name has a bracket in the table. The main paper gives the corrected 2.71 and 1.67.
+
+
+\section{Rule sets}
+\label{app:rules}
+
+\Cref{tab:rulesets-appendix} gives the rules that our scorer reads from data files. We entered them from the published documents~\cite{fig2025codepoints,fig2026tricks,ffgym2026reglement,ffgym2027grille}. We copy no page of these documents. An older file holds the FIG table of 2025, entered on 27 March. On 22 December we added five missing tricks and corrected one value, which gives 154 rows. Its flips and twists are our own notes, not part of the FIG table. The scorer is one program without a model. It was not used to give a full mark to any real run.
+
+
+\section{Reproducibility}
+\label{app:repro}
+
+\textbf{What can be shared.} The code of the counters, the rule files, the instructions to the readers, the pages with questions and predictions, and the counts per clip without footage. Some of this is not yet in the repository: the instructions, the program that makes the sheets and the generator of the synthetic flights. They must be added before a release.
+
+\textbf{What cannot be shared by us.} The videos, the text of the catalogue, the reference scenes and the weights of models made by others. They belong to their owners.
+
+\textbf{What cannot be repeated exactly.} The readers run on a closed service. The model can change or disappear, and two readings of the same pictures can differ. \Cref{tab:naming} shows the size of this for three equal readings.
+
+\textbf{Dates.} The commit times come from the author's own computer, and no outside registry was used. The question, the method and the predictions of a test marked fixed in advance were committed before it was scored.
+
+\textbf{Tests that stay closed.} Forty competition clips wait for labels by the author. They have no result here. During the review of the project, one agent opened the summary of an older closed test by mistake. No number in this paper comes from it.

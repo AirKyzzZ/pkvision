@@ -1,0 +1,40 @@
+\section{Data and protocol}
+\label{sec:protocol}
+
+\textbf{Status words.} \emph{Fixed in advance}: method and bar were committed before scoring. \emph{Development}: clips used to build the method. \emph{Exploratory}: an analysis chosen after seeing results. \emph{Simulated}: synthetic bodies. \emph{Fresh}: never used to build the method.
+
+\begin{table}[t]
+\centering
+\caption{Test sets. Fixed answer: one answer given for every item, as (flips, twists), and what it gets right (on the 57 clips, 28 flips and 28 twists). St., status: F, fixed in advance; F*, the same, but the judge saw the AI list; E, exploratory; S, simulated; $\dagger$, test failed. The 18 are among the 35, the 57 among the 142.}
+\label{tab:data}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}>{\hsize=.86\hsize\raggedright\arraybackslash}Xr>{\hsize=1.14\hsize\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.35cm}l@{}}
+\toprule
+Set & Size & Truth & Fixed answer & St. \\
+\midrule
+Dives & 200 & data set labels & flips 22.5\% & F \\
+Ref.\ scenes & 35 & names, read by AI & (0, 0): 12 & E \\
+New scenes & 18 & names, read by AI & (0, 0): 10 & F \\
+Synthetic flights & 24 & set by rule & any pair: 1 & S \\
+Same-clip test & 57 & names, then judge & (1, 0): 28 and 28 & F \\
+Catalogue clips & 142 & catalogue name & none & F \\
+Runs & 4 + 4 & author, list visible & none & F* \\
+Author's run & 1 & author, list visible & none & E \\
+Blind runs & 31 & author, no list & (1, 0): 67 of 126 & F \\
+Run difficulty & 22 & panel, out of 15 & 2.55 points off & F$^\dagger$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Data.} \Cref{tab:data} lists the test sets. Parkour clips, names and reference scenes come from Parkour Theory~\cite{parkourtheory2026}, dives from MTL-AQA~\cite{parmar2019mtlaqa}. The competition runs come from public broadcasts of the qualifications of the 2022 world championships, and eight from the men's final of a 2025 World Cup. Of 2022 we fetched 46 and left out the 14 marked as not finished. The 22 test runs for difficulty are 16 by men and 6 by women.
+
+\textbf{Truth.} Only the dives, the catalogue names and the panel's points have a truth made outside this project. For the scenes and the same-clip test, Claude agents read the counts from names and catalogue text, and a clip of the test was kept only when three agents agreed. No person checked the scenes. The author then checked the 57 clips of the test, without their names, under a rule committed before the first answer. Where name and picture reader agreed, the page proposed that count, and the author confirmed all 42. On the other 15 it showed both in random order: the author chose the name on 8, the reader on 5 and neither on 2. A proposed answer pulls a person towards it, which favours the pictures. Some names count turns that the body does not make in the air; in snowboarding, corks turn less than their names say~\cite{merz2025cork}. One more scene, on which the counter had failed, was left out because its name was judged misread after the count.
+
+The author, a current national parkour judge, is the only person who judged. The author also built the system and checked the runs with the AI list in view, except for thirty-one runs marked first without it. When a name was rejected without a word on the counts, we took the counts as right. People who are shown suggestions may find fewer of the items not suggested, as a small study on clinical text suggests~\cite{levy2021suggestions}, so we count missed tricks only on those runs.
+
+\textbf{Fixing in advance.} For the tests marked F, question, method, bar and prediction were committed to the author's own repository before scoring. The same-clip test was planned, tuned, opened and explored on one day. Its control and the wording for each outcome were added after the pictures had been read, but before any answer was scored. Its 57 clips were fresh for the body and for the readers who count, but not new to the project: other agents had named them one day earlier with the catalogue, and we knew that result and the score of the constant.
+
+\textbf{Statistics.} A count is right when it is within a quarter turn of the truth. Ranges in brackets are 95\% Wilson intervals; those of a rank correlation or a mean error in points are bootstrap intervals over runs. Paired comparisons are two-sided exact sign tests on the clips where two methods differ. The same-clip test has two primary comparisons, both on twists. All other $p$ values are secondary and not corrected for multiple comparisons.
+
+\textbf{Help by AI.} Claude agents helped write code, truth from names, analyses and text; the author directed the work and checks it. In the same-clip test, the reader and the agents that made the truth belong to one family of models, and shared errors would flatter the reader.

@@ -1,0 +1,40 @@
+\begin{figure}[t]
+\centering
+\definecolor{pkbod}{HTML}{D9822B}
+\definecolor{pkgry}{HTML}{8A8A8A}
+\definecolor{pkink}{HTML}{222222}
+\pgfplotsset{pkfaults/.style={
+  scale only axis, height=2.75cm, axis lines*=left, axis line style={draw=pkgry}, tick style={draw=none},
+  grid style={draw=pkgry!30, line width=0.4pt}, text=pkink, clip=false,
+  label style={font=\scriptsize, text=pkink}, tick label style={font=\scriptsize, text=pkink},
+  title style={font=\scriptsize\bfseries, text=pkink, at={(0,1)}, anchor=south west, inner sep=0pt, yshift=6pt}}}
+\begin{tikzpicture}
+\begin{axis}[pkfaults, name=angle, width=3.2cm, xmin=0, xmax=62, ymin=0, ymax=108,
+  xtick={0,20,40,60}, xticklabels={0,20,40,60}, ytick={0,25,50,75,100}, yticklabels={0,25,50,75,100}, ymajorgrids,
+  title={(a) Error size}, xlabel={median error (degrees)}, ylabel={both counts right (\%)}]
+\draw[pkink, densely dotted, line width=0.7pt] (axis cs:18,0) -- (axis cs:18,100);
+\node[anchor=south west, inner sep=2.5pt, align=left, font=\fontsize{7}{8}\selectfont] at (axis cs:18,3) {18$^\circ$: video body\\against scene};
+\addplot[pkbod, line width=1.1pt, mark=*, mark size=1.9pt] coordinates {(0,100) (10,100) (18,100) (25,100) (35,96.8) (45,82) (60,50.7)};
+\node[anchor=south west, inner sep=3.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:35,96.8) {97};
+\node[anchor=south west, inner sep=3.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:45,82) {82};
+\node[anchor=north east, inner sep=3.5pt, font=\fontsize{7}{8}\selectfont] at (axis cs:60,50.7) {51};
+\end{axis}
+\begin{axis}[pkfaults, name=rate, at={(angle.south east)}, xshift=0.75cm, anchor=south west, width=2.95cm,
+  xmode=log, xmin=8.8, xmax=68, ymin=0, ymax=108, xtick={10,15,30,60}, xticklabels={10,15,30,60}, minor tick style={draw=none},
+  ytick={0,25,50,75,100}, yticklabels={0,25,50,75,100}, ymajorgrids,
+  title={(b) Frame rate}, xlabel={frames per second}]
+\addplot[pkgry, densely dashed, line width=0.9pt, mark=square, mark size=2.9pt, mark options={solid, line width=0.8pt}] coordinates {(10,54.2) (15,100) (30,100) (60,100)};
+\addplot[pkbod, line width=1.1pt, mark=*, mark size=1.9pt] coordinates {(10,54.3) (15,84.8) (30,100) (60,100)};
+\node[anchor=north west, inner sep=3pt, font=\fontsize{7}{8}\selectfont] at (axis cs:15,84.8) {85};
+\node[anchor=north west, inner sep=4pt, font=\fontsize{7}{8}\selectfont] at (axis cs:10,54.3) {54};
+\draw[pkbod, line width=1.1pt] (axis cs:17,19) -- (axis cs:22,19);
+\addplot[only marks, mark=*, mark size=1.9pt, pkbod] coordinates {(19.3,19)};
+\node[anchor=west, inner sep=2pt, font=\fontsize{7}{8}\selectfont] at (axis cs:22.5,19) {18$^\circ$ of error};
+\draw[pkgry, densely dashed, line width=0.9pt] (axis cs:17,6.5) -- (axis cs:22,6.5);
+\addplot[only marks, mark=square, mark size=2.4pt, pkgry, mark options={line width=0.8pt}] coordinates {(19.3,6.5)};
+\node[anchor=west, inner sep=2pt, font=\fontsize{7}{8}\selectfont] at (axis cs:22.5,6.5) {exact body};
+\end{axis}
+\end{tikzpicture}
+\caption{\textbf{Random error and frame rate (simulated).} First counter, 24 synthetic flights with exact take-off and landing. Each point with added error is 600 counts, 25 random draws per flight; each point without error is 24 counts. (a)~Error of the body's orientation at 30 frames per second. Dotted: median angle between our video bodies and the scenes (exploratory, 32 clips of equal length; agreement, not error). (b)~At 10 frames per second fast twists turn too far between two frames, even on the exact body.}
+\label{fig:noise}
+\end{figure}

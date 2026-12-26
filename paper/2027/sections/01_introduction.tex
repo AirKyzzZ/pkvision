@@ -1,0 +1,33 @@
+\section{Introduction}
+\label{sec:intro}
+
+A parkour trick can be described before it is named. Count how often the body turns head over heels (flips) and about its long axis (twists). A backflip is (1 flip, 0 twists), a \emph{cork} is (1, 1) and a double cork is (1, 2). Any other pair can be written the same way, with or without a name, and no example of the trick is needed. Two counts do not say which trick it was: on 40 clips they alone gave the right points on 3 (\cref{sec:results-points}). We ask how well a machine can recognise tricks in ordinary video: find them in a run, count their turns, and name them.
+
+\subsection{What parkour is}
+\label{sec:parkour}
+
+\textbf{Origin.} Parkour is the practice of crossing obstacles by running, jumping, climbing and swinging. It grew in the suburbs of Paris between the 1980s and 2000, among about ten people and later a few dozen~\cite[pp.~60, 152]{gateau2024parkour}; accounts of its origin disagree~\cite[pp.~152--165]{gateau2024parkour}. The F\'ed\'eration Internationale de Gymnastique (FIG, now also World Gymnastics) made it a gymnastics discipline in December 2018. By one involved account, much of the community opposed this; it also has a body of its own, Parkour Earth~\cite{puddle2023grobalization}.
+
+\textbf{Run and trick.} In freestyle, one of the competition formats and the only one treated here, an athlete crosses a course of walls, bars and boxes for 20 to 45 seconds~\cite{fig2025codepoints}. This is a \emph{run}. The athlete links \emph{tricks}, movements that have a name or could have one (\cref{fig:teaser}). A \emph{vault} passes over an obstacle on the hands. We count as one \emph{flip} each whole turn of the body head over heels, forwards, backwards or sideways, with or without the hands on a support. A front handspring therefore counts one, although a judge would not call it a flip. A \emph{side flip} wheels sideways; a \emph{tucked} body has the knees pulled to the chest. A \emph{twist} is one whole turn of the body about its own long axis, from head to feet. A \emph{cork} is a backward flip off one foot, tilted off its axis, with one full twist. The \emph{flight} is the time from take-off to landing.
+
+\textbf{Names.} A name stacks parts. In \emph{speed step cork}, ``cork'' gives the flight and ``speed step'' the \emph{entry}, the contact that leads into it: here one hand and one foot on the obstacle.
+
+\textbf{Points.} Under the FIG code, three judges score \emph{execution}, how well it was done, and three score \emph{difficulty}, what was done~\cite{fig2025codepoints}. Difficulty is the sum of the three best different tricks, at most two from one of four categories: bar swings, wall, acrobatics, basics. A trick that ends in a lying fall gets none. A table gives each trick a \emph{starting point}: 1.5 for a backflip, 2.2 with one twist, 2.3 for a cork, 3.3 for a double cork~\cite{fig2026tricks}. The judge then adapts it to how the trick was placed, entered and left. The French federation has its own table, on another scale, and counts five tricks~\cite{ffgym2026reglement,ffgym2027grille}. One missed twist changes the points.
+
+\subsection{Describing a trick before naming it}
+
+\textbf{The problem.} A classifier needs examples of each name. Our copy of the Parkour Theory catalogue~\cite{parkourtheory2026} holds 2,103 names, and the FIG publishes a new table for each season~\cite{fig2025codepoints}. Labels are few: in our own training set, 1,622 clips carried 1,622 different names. The video is hard: the camera moves, obstacles hide feet and hands, fast turns blur, and the body is often upside down. Vision-language models, which read pictures and text, are weak at the direction of a rotation~\cite{shangguan2024tomato} and at counting repeated movements~\cite{li2026pushupbench}.
+
+\textbf{Two pillars.} We follow two routes from the same video (\cref{fig:system}). One is \emph{body motion}. We rebuild the body in 3D from one camera, with a body model made by others~\cite{sarandi2024nlf}, and measure flips and twists by geometry. Counting rotations without skill labels is not ours: it exists for diving~\cite{nekoui2020falcons,okamoto2024nsaqa} and trampoline~\cite{ahmedt2026goldtoken}. The other route is a \emph{vision-language model} that reads numbered pictures, the words of a judge, a catalogue and rule tables. We train no weights for it. One agent that runs this model on one task is called a \emph{reader} from here on. In this paper the body gives the two counts only. The entry is read by the language model, and we report no main test on direction or landing.
+
+\textbf{The work since March 2026.} We first trained networks to name tricks, then to give the counts. The first score was invalid, and later networks stayed below a fixed answer. An early 2D counter failed on parkour; its successor worked on dives, where official counts exist. In December we tested 3D bodies and numbered pictures apart, then together. \Cref{sec:history} gives the main steps.
+
+\textbf{What we find.} In whole runs marked by a judge who had not seen its list, the reader has every flip, counts flips and twists right on 92\% of them, and gives the judge's name to 78\%. What it misses is spins, vaults and floor moves, and what it gets wrong is mostly the direction or the entry, not the count (\cref{sec:results-runs}). For the body, between the same marks, the geometry gets both counts right on 25 of 35 bodies from 3D scenes and on 22 bodies rebuilt from video (exploratory). On fresh video it is not shown to beat a fixed answer on twists; pictures alone do. We contribute:
+\begin{itemize}
+\setlength{\itemsep}{0pt}
+\item a reader that finds, counts and names the tricks of clips and whole runs from pictures only, without training, tested against a judge who marked first (\cref{sec:vlm,sec:results-runs,fig:recognition});
+\item a variant of rule-based counting for tilted tricks, checked trick by trick, with one known fault and a partial correction (\cref{sec:body,fig:rotation});
+\item a study of the faults that break the count, in simulation and on video (\cref{fig:faults,fig:trace});
+\item a test of body, pictures and both on the same clips, with a control (fixed in advance, \cref{fig:pillars});
+\item a record of the work from 22 March to 26 December 2026, with the dropped routes and failed tests that we traced (\cref{sec:history,app:failed}).
+\end{itemize}

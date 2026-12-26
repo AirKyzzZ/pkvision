@@ -1,0 +1,111 @@
+\renewcommand{\dbltopfraction}{0.95}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\dblfloatpagefraction}{0.75}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{dbltopnumber}{2}
+
+\section{The work since March}
+\label{sec:history}
+
+The work started on 22 March 2026. \Cref{tab:history} gives the main steps; the supplement lists the 50 or so routes that we could trace. It also holds all models, the instructions to the readers, every reading of the naming test and the two rule sets.
+
+\begin{table*}[tp]
+\centering
+\caption{The main steps from 22 March to 23 December 2026. St.: F, fixed in advance; F*, the same, but the judge saw the list; D, development; E, exploratory; X, invalid. The constant is one fixed answer for every item.}
+\label{tab:history}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.75cm}>{\hsize=1.05\hsize\raggedright\arraybackslash}X>{\hsize=1.1\hsize\raggedright\arraybackslash}Xl>{\hsize=.85\hsize\raggedright\arraybackslash}X@{}}
+\toprule
+Date & Question & Result & St. & What we kept \\
+\midrule
+March & Can a network on 2D skeletons learn 23 tricks from 89 clips? & 89 of 89, but on clips that were also in its training & X & No score on training clips; describe a trick by its movement \\
+March & Can a 3D body give flips and twists by geometry? & Five example clips, no held-out test & D & The central idea \\
+April & Can a vision-language model name the trick? & Best of three models: 1 of 5 & D & Ask for a description before a name \\
+May & Do perfect cues (flips, twists, direction) give the name? & 73.1\% of 67 tricks; the bar was 80\% & D & Cues alone are not enough \\
+May to July & Can a small network read the cues from a skeleton? & Macro-F1 about 0.39, on labels that we now doubt & D & Check the labels first \\
+November & Does a 2D counter read twists in parkour? & 3 of 12, the same as ``no twist'' & F & A constant beside every score \\
+November & And on 200 dives with official counts? & Somersaults 24.0\%, constant 51.0\% & F & Diving as a place to test a counter \\
+December & Does a 2D counter that bridges lost frames do better? & 175 of 200 fresh dives (87.5\%), constant 22.5\% & F & A count by rule can work on a good skeleton \\
+December & Can readers with pictures and a catalogue name a clip? & 97 of 142 fresh clips (68\%) & F & The naming chain \\
+December & Can readers give the difficulty points of a whole run? & 3.30 points off, constant 2.55 & F & Give a list and starting points, not a mark \\
+December & Can they list the tricks of a whole run? & 24 of 24 real, 18 names right & F* & The working system of today \\
+December & And when the judge marks the run without the list? & 125 of 137 tricks found; French difficulty 2.71 points off, constant 6.87 & F & Totals from the table; raises and composition are open \\
+December & Does the 3D body read twists, or help the reader? & Not shown: 37 against 28, 52 against 50, of 57 & F & The open problem \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\section{Models}
+\label{app:models}
+
+\Cref{tab:models} gives the models behind the main results. Earlier trials used YOLO11n-pose, YOLO26n-pose, ST-GCN, GVHMR~\cite{shen2024gvhmr}, VideoMAE, CLIP, MotionBERT, RTMPose-x, and versions of Claude, Gemini and Qwen (supplement, Sec.~S2). We trained only small networks on skeletons, and none of them is in the system of today.
+
+\begin{table}[t]
+\centering
+\caption{Models used for the main results.}
+\label{tab:models}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}>{\hsize=1.05\hsize\raggedright\arraybackslash}X>{\hsize=.95\hsize\raggedright\arraybackslash}X>{\hsize=1\hsize\raggedright\arraybackslash}X@{}}
+\toprule
+Model & Maker & Role \\
+\midrule
+NLF, \texttt{nlf\_l\_multi\_ 0.3.2}~\cite{sarandi2024nlf} & Its authors; weights for non-commercial research & 3D joints of the video body \\
+YOLO11m & Ultralytics & Person boxes, crops for the readers \\
+Claude Opus 5.6 & Anthropic & Every reader \\
+HRNet-w32, diver weights~\cite{okamoto2024nsaqa} & Sun \etal, 2019; weights by the NS-AQA authors, non-commercial & 2D skeleton on dives \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Details of the counters}
+\label{app:counter}
+
+\textbf{From video to joints.} The path of the athlete prefers short jumps, places near the picture centre, tall boxes, and boxes that still move once the camera motion is removed. The crop is 1.6 times the person's size, resized to 384 pixels, with an assumed field of view of 25 degrees. Among the four image rotations, the cost of a frame is the uncertainty of NLF on the trunk, divided by its median over the clip, plus 6 times the mean jump of the trunk joints, in trunk lengths. The path is averaged over three frames.
+
+\textbf{The counter.} It uses six joints: pelvis, neck, shoulders and hips. A frame is used for an angle only when the needed vector, seen in the plane of that angle, is longer than 0.2; other frames are bridged by a straight line. When $F$ is under 0.4, the side axis is carried along the path of $\ell$ without turning about it, and $T$ is what remains. On whole clips, the twist is measured between 5\% and 95\% of the flip, with 0.1 seconds added on each side. Between marks, 0.04 seconds are added on each side.
+
+\textbf{Rounding.} The planned rule is the nearest half turn. The rule for whole flips gives 0 when $F < 0.4$ and otherwise the nearest whole number to $F + 0.15$. It was chosen after the counts of the reference bodies were known, so results that use it are exploratory.
+
+\textbf{The corrected counter.} The axis $h$ uses ten joints with these shares of body mass, set by us and divided by their sum: neck 32.8\%, pelvis 14.2\%, each shoulder 3.9\%, each hip 5.7\%, each knee 7.0\%, each ankle 3.5\%. With tilt $\theta$ and angular velocity $\omega$ of the body, and with a dot for the change per unit of time,
+\begin{align}
+\omega\cdot\ell &= \dot\psi + \dot\phi\,\sin\theta, \label{eq:roll}\\
+\omega\cdot h &= \dot\phi + \dot\psi\,\sin\theta. \label{eq:about-h}
+\end{align}
+So rolling about the long axis is not the same as twisting: at constant tilt, $F$ flips without a twist still roll $F\sin\theta$ turns. When $\cos\theta \le 0.35$, only $\phi+\psi$ or $\phi-\psi$ is defined. The counter then draws $\psi$ as a straight line and gives the rest to $\phi$. It repeats the count with $h$ or $\ell$ moved by 15 degrees and flags an answer that changes. On 30 reference scenes it has 23 right, against 22 for the first counter (development), which is not evidence of a better counter.
+
+\textbf{The synthetic flights.} Each is a body of 18 points with a face, moved by rule, without conserved angular momentum. A flight with a twist is tilted by 8 to 20 degrees. The supplement lists the 12 pairs without a name (Sec.~S3). The random error turns the whole body and is correlated over 0.1 seconds. A facing fault is half a turn about the long axis.
+
+\input{figures/fig_trace}
+
+\section{The same-clip test}
+\label{app:testA}
+
+\textbf{Order of events.} All steps are from 23 December 2026. The question, the conditions and the predictions were committed first. The control and the wording for each outcome came last, when the clips had been read from pictures but nothing was scored. The test was opened once (steps in Sec.~S4).
+
+\textbf{Truth.} Three agents read the catalogue text of each clip, each alone, without a picture. A clip was kept when all three gave the same counts and at least two found the text clear. The author then checked every clip (\cref{sec:protocol}). 
+
+\textbf{Outcome rule.} One condition beats another when a two-sided sign test on the clips where they differ gives $p < 0.05$. If neither primary comparison held, the paper would say that the body did not measurably help at this size. We had predicted this outcome.
+
+\textbf{Predictions,} as flips and twists right of 57: body alone 32 and 28, marked body 44 and 35, pictures 52 and 45, pictures and body 53 and 46, another clip's body 52 and 43. \Cref{fig:pillars} gives the results.
+
+\textbf{After opening} (exploratory). Agreement between body and pictures did not tell when a count is right: the pictures have the twist right on 33 of 36 clips where the marked body agrees and on 17 of 21 where it does not ($p = 0.40$). With the reader's own confidence, it was right on 26 of 27 twists at high and 22 of 28 at medium.
+
+\section{Instructions to the readers, in short}
+\label{app:prompts}
+
+Readers work alone, without other files or the web, and write what they see before they answer. \textbf{Naming.} The reader writes four lines on the start, the flips, the twists and the landing, then searches the catalogue. The settling reader answers five questions, on the take-off, the shape of each flip, the twists, what follows the flip and the landing, before it sees the proposed names in random order.
+
+\textbf{Whole runs.} High confidence needs a body followed through the whole flight. Sec.~S5 prints the judge's words given to the second method and explains the words of \cref{fig:teaser}.
+
+\section{Whole runs, failed tests and record}
+\label{app:runs}
+
+\textbf{The author's run.} The list is in Sec.~S7. Three readers gave the same counts on all seven tricks and three different entries for the cork; the list kept one of the wrong ones, ``touchdown raiz cork''. Their page of words had this very name as an example. The author is its athlete and its judge.
+
+\label{app:failed}
+\label{app:repro}
+\textbf{The rest.} Sec.~S7 has an early test on 22 runs of 2022, Sec.~S8 the tests that failed and Sec.~S10 the limits of our record. We can share code, rules, instructions, questions and counts per clip, not the material of others.
