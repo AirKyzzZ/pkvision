@@ -19,3 +19,20 @@
 **Known limits.** The author labelled 330 of the training tricks with the list in view. The time of a trick comes from the readers. We know the results of these runs for the language model, not for this one.
 
 **Set before any result.** Both versions receive 32 frames, from 0.25 s before the trick to 0.2 s after. They share one encoder, which we checked: only the last layer of the Diving48 version was trained on dives, so for that version we use the output of this layer, and for the general one the averages and maxima of the encoder. The chosen settings are the version, the crop, the use of the catalogue clips and the strength of the penalty.
+
+## Result
+
+**Alone it names 31% right (58 of 190 tricks, 24 to 37), together 33 of 61 against 37 for the lists. The rule asked for 42, so it is dropped as a helper and kept as a baseline.** We had predicted 40% and 39.
+
+- **Beside it.** The commonest name gives 12% (23 of 190). The right name is among its first three on 47%. On the 174 tricks that the language model also found, that model has 138 right (79%) and the classifier 56 (32%).
+- **Together.** Choosing among the rows proposed by the readers, it corrects 11 names and breaks 15 (p = 0.56).
+- **Settings.** In 27 of 28 groups of athletes the inner choice was the general encoder, the tight crop, no catalogue clips and the smallest penalty of our list.
+- **Pictures.** Of the first 40 crops of runs, 37 follow the athlete through the trick; two lose them and one follows a bystander. All were kept.
+
+**Exploratory, after the result.**
+- Smaller penalties change little: 58 to 61 of 190 for the general encoder, 52 to 63 for the layer trained on dives.
+- More labels help and the gain has not stopped: 12% with an eighth of the athletes, 17% with a quarter, 25% with half, 28% with three quarters, 32% with all. The share is an average over five draws, with one fixed setting.
+- It has 0 of 31 names with fewer than 5 examples, 17 of 77 with 5 to 14, and 44 of 82 with 15 or more.
+- Where it gives the same name as the list, the list is right on 52 of 58; elsewhere on 86 of 116. This may help to choose what to check first. It was found afterwards and needs new runs.
+
+**Mistakes on the way.** The first version of the script threw away the only layer that was trained on dives, so the two versions gave identical numbers. We saw this on the catalogue clips, before any score. An undefined motion value in the tracker was corrected before the runs were cropped, and the catalogue clips were cropped again.

@@ -587,6 +587,8 @@ Under the 2022 code, difficulty was a mark out of 15: 5 for the best trick, 5 fo
 \textbf{A mistake that we corrected.} For the twenty blind runs we first computed French totals 2.44 points from the judge, or 1.93 after the judge's answers. Our scorer dropped one trick whose name has a bracket in the table. The main paper gives the corrected 2.71 and 1.67.
 
 
+\textbf{A classifier trained on our labels} (27 December, fixed in advance). The training tricks are 505 of the 561 labelled in 93 runs, those with a row of the French table (84 rows), and optionally 78 catalogue clips. Each trick is cropped around the athlete, and a frozen V-JEPA~2 ViT-L turns 32 frames into numbers; a linear classifier learns from them. The settings are chosen without the athletes under test. We predicted 40\% alone and 39 of the 61 doubtful tricks, and asked for 42. It has 58 of 190 (31\%) and 33 of 61, the lists 37: 11 names corrected, 15 broken ($p = 0.56$). The right name is among its first three on 89 of 190. Exploratory: with an eighth, a quarter, a half, three quarters and all of the other athletes it names 12, 17, 25, 28 and 32\% right. It has 0 of 31 names with fewer than five examples, 17 of 77 with five to 14 and 44 of 82 with 15 or more. Where it gives the name of the list, the list is right on 52 of 58, elsewhere on 86 of 116.
+
 \section{Rule sets}
 \label{app:rules}
 
