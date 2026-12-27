@@ -17,3 +17,19 @@ Both arms get nine whole pictures of the trick, the flips and twists measured by
 **Rule.** An arm replaces the name of the list on flagged tricks if it has 32 or more of 42. Upright pictures are kept as a way of showing if they have at least 4 more than normal ones. Below both, they are dropped. The better arm, if it passes, is then tried once on new blind runs.
 
 **Limits.** Known runs, and the list of similar names was written after seeing earlier errors: development. Some close-ups follow the wrong person, in both arms. Four earlier second looks did not beat the lists.
+
+## Result
+
+| 42 flagged tricks | Names right | Gained | Lost | Flips right (38) | Twists right (38) |
+|---|---|---|---|---|---|
+| Names of the list | 26 | | | 36 | 32 |
+| Second look, normal | 28 | 5 | 3 | 36 | 30 |
+| Second look, upright | 22 | 3 | 7 | 38 | 26 |
+
+Predicted 26 and 29; the bar was 32. **Both are dropped.** Upright pictures are not shown to help: 3 tricks right only there, 9 only with normal pictures (p = 0.15), and we had predicted the opposite.
+
+**A likely reason.** Turning the picture removes the flip only when the camera looks along the axis of the flip. Seen from the front or the back, a plain flip shows the chest, then the back; turned upright, this looks like half a twist. Readers were told that a twist looks like a person turning on the spot. We did not test this explanation.
+
+**The close-ups.** Six of the 42 follow a spectator (seen before the readers started). On the 36 others: list 23, normal 26, upright 19. Without the six bad crops the alarm of the body still holds, 23 of 36 (64%) against 86%.
+
+The two second looks agree on 28 tricks and are right on 19 of them, the list on 18: new readers mostly repeat the same errors. Counting earlier tests, six ways of looking again have now failed to beat the lists.
