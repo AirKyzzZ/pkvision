@@ -49,3 +49,5 @@ The rule chosen on the 28 clips for SAM 3D Body: one thirtieth of a second more 
 **Body beside pictures (exploratory).** On twists both agree on 38 clips and are right on 37. On the 19 others the pictures are right on 13 and the body on 5, and these 5 are among the 7 twist errors of the pictures. On flips they agree on 53, right on 50; on the 4 others the body is never right.
 
 So the body is not a better counter than the pictures. It is an alarm: where it agrees the twist count can be trusted, where it does not a second look has something to find.
+
+**Four orientations (step 2).** The same procedure gives the same rule and 50 flips, 43 twists, 39 both of 57, against 50, 42 and 38 with one orientation, for four times the work. We keep one.
