@@ -18,3 +18,17 @@ We also report the error of facing against the reference scenes, on the clips th
 **Then: the reader.** Ways to give the body to the reader, and other ways to ask, are compared on runs that are already marked, one plan per comparison. The best one is run once on new runs that the author marks without a list.
 
 **Licence.** SAM 3D Body is used under Meta's SAM License, accepted by the author on 27 December, and must be acknowledged in the paper. No clip leaves the author's machines for this step.
+
+## Result, one orientation
+
+**38 twists and 35 flips of 57, against 37 and 32 for NLF. We had predicted 43 and 45.** By the rule it can only be a second opinion.
+
+**Why so close (seen after the result).** The two bodies give the same measure: the median gap is 0.02 of a flip and 0.03 of a twist, and 88% of the clips are within a quarter turn on each. Two models made in different ways would not share the same errors on most clips. So on these clips the body is mostly not what fails. The measure is smaller than the count of the judge: a castaway backflip turns 0.64 between the marks, a webster 0.81, a back toss 0.46, all "one flip" for a judge. The athlete turns before the feet leave the ground and after they touch it, and our counter rounds what is left to the nearest half.
+
+This corrects our earlier guess, in this project and in the paper, that wrong facing of the video body is the main cause.
+
+## Next step, written before it is run: from measured turns to a judge's count
+
+On the 28 development clips only, we choose: how many hundredths of a second to add before the take-off and after the landing (0 to 0.30), an amount to add to each measure (0 to 0.35 of a turn), and whether flips and twists round to a whole or a half. The best on the 28 (flips and twists right together, ties to the smallest change) is then applied once to the 57, for both bodies.
+
+**Prediction for the 57, with SAM 3D Body:** flips 46, twists 43. The 57 have been opened, so this stays development.
