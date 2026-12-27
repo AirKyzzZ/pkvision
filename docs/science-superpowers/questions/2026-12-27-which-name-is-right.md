@@ -11,3 +11,11 @@
 **Use.** The score of 138 of 178 does not change: only errors are checked again here, which can only help the reader. The result is reported beside it. Tricks where the author picks the name of the reader leave the list of errors that we try to correct.
 
 **Limits.** One judge, who may remember some runs. With two names on the screen a pick is easier than a free name.
+
+## Result
+
+**On the 27 errors the author picks their own first name 19 times (70%), the name of the reader 6 times (22%), another name once, and cannot see one.** Predicted 17, 8 and 2. **On the 13 controls they pick the shared name 13 times**, predicted 12.
+
+So most errors of the reader are real. Of the 6 where the author now sides with the reader, 3 are a wall spin first written as a palm spin, 2 a back flip first written as a side flip, 1 a back handspring first written as a wall flip.
+
+The score stays 138 of 178 (78%).
