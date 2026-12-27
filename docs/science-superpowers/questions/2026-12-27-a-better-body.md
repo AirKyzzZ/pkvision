@@ -32,3 +32,20 @@ This corrects our earlier guess, in this project and in the paper, that wrong fa
 On the 28 development clips only, we choose: how many hundredths of a second to add before the take-off and after the landing (0 to 0.30), an amount to add to each measure (0 to 0.35 of a turn), and whether flips and twists round to a whole or a half. The best on the 28 (flips and twists right together, ties to the smallest change) is then applied once to the 57, for both bodies.
 
 **Prediction for the 57, with SAM 3D Body:** flips 46, twists 43. The 57 have been opened, so this stays development.
+
+## Result of the new rule
+
+| 57 clips | Flips right | Twists right | Both |
+|---|---|---|---|
+| One flip, no twist | 28 | 28 | 16 |
+| NLF, old rule | 32 | 37 | 20 |
+| NLF, new rule | 48 | 39 | 34 |
+| SAM 3D Body, old rule | 35 | 38 | 23 |
+| SAM 3D Body, new rule | 50 | 42 | 38 |
+| Pictures alone (23 December) | 53 | 50 | 47 |
+
+The rule chosen on the 28 clips for SAM 3D Body: one thirtieth of a second more on each side, 0.2 of a flip added, both counts rounded to whole turns. Predicted 46 and 43. On the 28 it goes from 9 to 21 with both right. For SAM 3D Body on the 57, flips gain 16 and lose 1, twists gain 9 and lose 5: on twists the gain is not shown. Of the 29 clips with a twist it has 17. Rounding to whole turns gives up the half twists.
+
+**Body beside pictures (exploratory).** On twists both agree on 38 clips and are right on 37. On the 19 others the pictures are right on 13 and the body on 5, and these 5 are among the 7 twist errors of the pictures. On flips they agree on 53, right on 50; on the 4 others the body is never right.
+
+So the body is not a better counter than the pictures. It is an alarm: where it agrees the twist count can be trusted, where it does not a second look has something to find.
