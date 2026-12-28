@@ -27,3 +27,7 @@ Readings finished: 5 runs, 29 tricks. SHA-256:
 - `key_batch_d.json`: `2b8c988d457e2413811b468c966c8a795752bc2685d9df0710ceaadf7f1a44bb`
 
 The alarms are computed next, with the frozen scripts of the last batch, and sealed before the author gets the page.
+
+**Alarms sealed (20:16), before the page is given.** `alarm_d.json`: `53f3657321488c492d552286d1b61dcd63a2099a93da5eaac130a10e3f2a813d`.
+
+**These alarms are not usable, seen before the author marked.** They ring on 18 of 27 flips, against 14 of 66 in the last batch. We looked at the crops of twelve tricks: in at least four, the step that finds the athlete follows a spectator, and in others a fast camera move leaves the athlete outside the crop. The names are not affected, since the readers never use the body. The sealed file stays as the planned result. We will repair the tracking without opening the author's answers, and seal the new alarms before reading them.
