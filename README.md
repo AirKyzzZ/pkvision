@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="PkVision" width="500">
+  <img src="assets/readme-banner.png" alt="PKVision, teaching machines to read parkour" width="900">
 </p>
 
 <p align="center">
