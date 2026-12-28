@@ -7,3 +7,16 @@
 **Use.** The result of the plan of 27 December does not change. A corrected score is reported next to it, with the note that only disagreements were checked. If both palm flip clips are marked "both fine" or "gaet pimp", the two names count as one on all 5; otherwise only the answered clips change.
 
 **Prediction.** Own name on 10 of the 17, name of the reader on 4, both fine on 3.
+
+## Result (28 December)
+
+The author keeps their own name on 15 of the 17 clips and takes the name of the reader on 2 (swing counter side flip, back flip); never "both fine". Predicted 10, 4 and 3. The remaining disagreements are mostly real errors of the reader. The author keeps palm flip on both clips, so palm flip and gaet pimp stay two different tricks.
+
+**A second pairing error of our script.** The front bar regrab of the author is a separate move just before the swing side flip that we compared it with: the athlete leaves the top of the bars, catches the next bar and rolls over it. Our list had it, as a baby giant. The name stays wrong, so no count changes. The side flip that follows is in our list and not in the list of the author.
+
+| Scoring | Body agrees | Body disagrees | Gap | p | Blind names | Pre-labelled names |
+|---|---|---|---|---|---|---|
+| Plan, unchanged | 89 of 99 | 34 of 49 | 21 | 0.004 | 18 of 31 (58%) | 118 of 131 |
+| After the full check | 91 of 99 | 38 of 50 | 16 | 0.01 | 24 of 32 (75%) | 119 of 131 |
+
+After the full check, the alarm holds 12 of the 20 wrong flips, and 18 of 20 together with the doubt of the readers. Both rows go in the paper: the first is the planned test, the second forgives words, corrects the pairing and uses the second look of the author. Only disagreements were checked, so the second row can only be higher.
