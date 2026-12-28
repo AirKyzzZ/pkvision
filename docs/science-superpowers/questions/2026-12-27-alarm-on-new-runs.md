@@ -21,3 +21,25 @@ The readers list 172 tricks on the 25 runs, 158 of them flips. All have a body. 
 - Lists of the readers, sha256 `16a0e4ded6ded5f003f35dcffb499229f9f259684786181ae0c16573da6a8ca4`
 - Tricks used for the bodies, sha256 `25e8e8a65b14c228223aa0ba3a2d090855ed7adbedd44c4ac516bf356e84a71e`
 - Alarms, sha256 `601acc884b83844a066800012b098ba1e0820e96c10c8291f0816ef4a6e4a3a3`
+
+## Result (28 December): the alarm is confirmed
+
+All 25 runs are judged, and the saved files are unchanged. 148 of the 158 flips could be compared with a name of the author; the others are entries of our list with no trick of the author at that moment, on the blind runs.
+
+| Flips | Body agrees | Body disagrees | Gap | p |
+|---|---|---|---|---|
+| 25 runs (the rule) | 89 of 99, 90% (82 to 94) | 34 of 49, 69% (55 to 80) | 21 points | 0.004 |
+| 20 pre-labelled runs | 78 of 84, 93% | 28 of 35, 80% | 13 points | 0.05 |
+| 5 blind runs | 11 of 15, 73% | 6 of 14, 43% | 30 points | 0.14 |
+
+- Predicted 85% and 67%. Drawing whole runs again instead of single flips, the gap stays between 6 and 37 points.
+- The alarm flags 33% of the flips and holds 15 of the 25 wrong names. Together with the doubt of the readers, it flags 72 of 148 flips and holds 21 of 25.
+- It adds to the doubt of the readers: where the readers agree with each other, names are right on 72 of 76 when the body agrees too and on 24 of 32 when it does not (p = 0.006, not planned in advance).
+
+**Blind runs: below the prediction.** Names right on 18 of 31 (58%, 41 to 74), predicted 78%. The author lists 38 tricks and we found 31 (82%). Our list has 10 entries that the author did not note.
+
+**Pre-labelled runs look better than they are.** The author kept our name on 118 of 131 tricks (90%), against 58% when listing alone (p < 0.001). The runs are drawn at random from the same pool, so seeing our name first probably hides errors. Only blind runs measure how good the names are.
+
+**One word explains 5 errors.** Where the author writes palm flip, the list says gaet pimp back flip five times. With both names accepted, blind names are 20 of 31. This is not applied to the scores.
+
+**Limits.** Five blind runs are few. Many corrected names have the same flips and twists as ours, for example webster and side flip, and the body cannot see those errors.
