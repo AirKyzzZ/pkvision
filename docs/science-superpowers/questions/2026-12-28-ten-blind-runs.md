@@ -32,3 +32,7 @@ The graphics card is busy with another job, so the 3D bodies are not computed ye
 The owner's answers stay unread until the alarms are computed and their hash is added here.
 
 **Alarms sealed (19:15).** The bodies were computed after the owner had marked, with the frozen files above, and before anyone opened the answers. `alarm_c.json`: `b9a6f51852a48689da7a2333d5753e655194e6caa9de52d2cb81dfa57db03088`. The saved answers: `6e30798863f1840731e7b82642ed9dcd29e00720b5f7ec61e807a78603529ca2`.
+
+## First row (19:20, before any mismatch was looked at)
+
+Found 65 of the author's 71 tricks (92%, 83 to 96). Same name on 50 of these 65 (77%, 65 to 85). All 65 are flips: names right on 42 of 52 (81%) where the body agrees and on 8 of 13 (62%) where it does not, a gap of 19 points, p = 0.16. Six tricks of the author are not paired, two of the list are not in the author's.
