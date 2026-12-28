@@ -20,3 +20,9 @@ The author keeps their own name on 15 of the 17 clips and takes the name of the 
 | After the full check | 91 of 99 | 38 of 50 | 16 | 0.01 | 24 of 32 (75%) | 119 of 131 |
 
 After the full check, the alarm holds 12 of the 20 wrong flips, and 18 of 20 together with the doubt of the readers. Both rows go in the paper: the first is the planned test, the second forgives words, corrects the pairing and uses the second look of the author. Only disagreements were checked, so the second row can only be higher.
+
+## What the author explained afterwards
+
+- **Palm flip:** a jump facing a vertical wall, both palms on it at the same time at about shoulder height, then a push straight back. **Pimp:** the hands push on a corner beside the hips, and the sideways push turns the body. The visible clips fit this rule. The guide of our readers said that both hands on the top of a block make a gaet pimp, so it was wrong and probably caused the five errors. It is corrected for the next runs; no score changes.
+- **Pimp flip or gaet pimp:** the FIG table (2.2 and 2.3) and the French table (3.5 and 3.7) list both without explaining them. Parkour Theory does: one hand for a pimp flip, both hands for a gaet pimp.
+- **Hanging inward side flip** (hands on a bar, feet pushing off a lower bar) has no row in either table. The author would give it the 4.0 points of the wall inward side flip, the row we had used.
