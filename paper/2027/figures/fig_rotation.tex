@@ -1,6 +1,8 @@
 \begin{figure}[t]
 \centering
 \input{figures/fig_rotation_body}%
+\input{figures/fig_counts_curves}%
+\definecolor{rotdark}{HTML}{044B67}%
 \definecolor{rotorange}{HTML}{FF4A1C}%
 \definecolor{rotgrey}{HTML}{8A8A8A}%
 \definecolor{rottext}{HTML}{222222}%
@@ -20,12 +22,23 @@
   turn/.style={draw=rottext, line width=0.7pt, -{Stealth[length=4pt]}},
   thinline/.style={draw=rotgrey, line width=0.5pt}]
 
-\node[head] at (0,0.78) {(a) What is counted (our drawings)};
-\foreach \move/\movename/\movecount/\row in {flip/Flip/{1 flip, 0 twists}/0, twist/Twist/{0 flips, 1 twist}/-1.17, cork/Cork/{1 flip, 1 twist}/-2.34}{
+\node[head] at (0,0.78) {(a) What is counted: the rebuilt body on three tricks of \cref{fig:teaser}};
+\foreach \move/\movename/\movecount/\row in {flip/Wall flip/{1 flip}/0, twist/Swing 360/{1 twist}/-1.12, cork/Cork/{1 flip, 1 twist}/-2.24}{
   \node[anchor=west, align=left] at (0,\row) {\textbf{\movename}\\\movecount};
-  \foreach \step in {0,...,6} {\begin{scope}[shift={(2.05+0.98*\step,\row)}]\rot{\move\step}\end{scope}}
+  \node[inner sep=0pt, anchor=west] at (1.42,\row) {\includegraphics[width=4.74cm]{figures/fig_counts_\move.jpg}};
+  \begin{scope}[shift={(6.42,\row-0.40)}, x=1.15cm, y=0.68cm]
+    \draw[thinline] (0,1) -- (1,1);
+    \draw[thinline] (0,1.15) -- (0,0) -- (1,0);
+    \draw[rotorange, line width=1.1pt] plot coordinates {\csname pkcurve\move flip\endcsname};
+    \draw[rotdark, line width=1.1pt] plot coordinates {\csname pkcurve\move twist\endcsname};
+    \node[anchor=east, font=\tiny] at (0,1) {1};
+    \node[anchor=east, font=\tiny] at (0,0) {0};
+    \node[anchor=west, text=rotorange!85!black, font=\tiny] at (1,{\csname pkvalue\move flip\endcsname}) {\csname pkvalue\move flip\endcsname};
+    \node[anchor=west, text=rotdark, font=\tiny] at (1,{\csname pkvalue\move twist\endcsname}) {\csname pkvalue\move twist\endcsname};
+  \end{scope}
 }
-\draw[thinline, -{Stealth[length=4pt]}] (1.85,-2.98) -- (8.15,-2.98) node[midway, fill=white, inner xsep=3pt] {time};
+\node[anchor=east, font=\fontsize{7}{8}\selectfont] at (8.2,-2.92) {turns so far: \textcolor{rotorange!85!black}{\textbf{flip}}, \textcolor{rotdark}{\textbf{twist}}};
+\draw[thinline, -{Stealth[length=4pt]}] (1.55,-2.92) -- (5.2,-2.92) node[midway, fill=white, inner xsep=3pt] {time};
 
 \begin{scope}[shift={(0,-3.45)}]
   \node[head] at (0,0) {(b) Axes and angles};
@@ -60,6 +73,6 @@
   \end{scope}
 \end{scope}
 \end{tikzpicture}
-\caption{\textbf{Flips, twists and the axis of the flight.} (a)~Chest filled, back white, left limbs dark. (b)~Long axis $\ell$, side axis $s$, flight axis $h$ (the first counter uses $a$ in its place), flip angle $\phi$, twist angle $\psi$. The tilt $\theta$ is the angle between $\ell$ and the plane perpendicular to $h$ (grey disc). (c)~When the body tucks, $\ell$ leans towards $h$ and sweeps a narrow cone. Drawn at $\theta = 59^\circ$, the median in the flight of the triple side flip in the text.}
+\caption{\textbf{Flips, twists and the axis of the flight.} (a)~Drawn from the measured 3D body, not from a model of the trick. The last value is the count before rounding. It stays below one flip because the body also turns before the feet leave and after they land. (b)~Long axis $\ell$, side axis $s$, flight axis $h$ (the first counter uses $a$ in its place), flip angle $\phi$, twist angle $\psi$. The tilt $\theta$ is the angle between $\ell$ and the plane perpendicular to $h$ (grey disc). (c)~When the body tucks, $\ell$ leans towards $h$ and sweeps a narrow cone. Drawn at $\theta = 59^\circ$, the median in the flight of the triple side flip in the text.}
 \label{fig:rotation}
 \end{figure}

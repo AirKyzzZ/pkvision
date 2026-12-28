@@ -9,7 +9,7 @@ DEMO = HOME / "pkvision-work/demo"
 OUT = Path(__file__).resolve().parents[1] / "figures"
 CORK = [450, 460, 464, 468, 472, 478]
 CROP, HEIGHT, SS = 1360, 620, 2
-ORANGE = np.float32([43, 130, 217])
+ORANGE = np.float32([28, 74, 255])
 LIGHT = np.float32([-0.35, -0.6, -0.72])
 
 body = np.load(sys.argv[1])
@@ -26,9 +26,9 @@ def project(k):
     return (np.c_[p, np.ones(len(p))] @ back.T)[:, :2], v
 
 
-def draw(img, k, top):
+def draw(img, k, top, view=lambda p: p, wires=lines):
     p, v = project(k)
-    p = (p - [0, top]) * SS
+    p = view(p - [0, top]) * SS
     n = np.cross(v[faces[:, 1]] - v[faces[:, 0]], v[faces[:, 2]] - v[faces[:, 0]])
     vn = np.zeros_like(v)
     for c in range(3):
@@ -45,7 +45,7 @@ def draw(img, k, top):
         cv2.fillConvexPoly(layer, q[f], np.clip(ORANGE * lit[f], 0, 255).tolist(), 8, 4)
         cv2.fillConvexPoly(mask, q[f], 255, 8, 4)
         cv2.fillConvexPoly(depth, q[f], float(v[faces[f], 2].mean()), 8, 4)
-    for a, b in lines:
+    for a, b in wires:
         hits = 0
         for u in (0.15, 0.5, 0.85):
             x, y = np.clip(p[a] * (1 - u) + p[b] * u, 0, [w - 1, h - 1]).astype(int)
@@ -62,14 +62,15 @@ def draw(img, k, top):
     return np.clip(base * (1 - 0.88 * a) + layer * 0.88 * a, 0, 255).astype(np.uint8)
 
 
-frames, cap = {}, cv2.VideoCapture(str(DEMO / "run_sdr.mov"))
-for i in range(max(CORK) + 1):
-    ok, frame = cap.read()
-    if i in CORK:
-        frames[i] = frame
+if __name__ == "__main__":
+    frames, cap = {}, cv2.VideoCapture(str(DEMO / "run_sdr.mov"))
+    for i in range(max(CORK) + 1):
+        ok, frame = cap.read()
+        if i in CORK:
+            frames[i] = frame
 
-for k, i in enumerate(CORK, 1):
-    top = int(np.clip((boxes[i][1] + boxes[i][3]) / 2 - CROP / 2, 0, 1920 - CROP))
-    out = draw(frames[i][top : top + CROP], index[i], top)
-    out = cv2.resize(out, (round(out.shape[1] * HEIGHT / CROP), HEIGHT), interpolation=cv2.INTER_AREA)
-    cv2.imwrite(str(OUT / f"fig_teaser_mesh{k}.jpg"), out, [cv2.IMWRITE_JPEG_QUALITY, 90])
+    for k, i in enumerate(CORK, 1):
+        top = int(np.clip((boxes[i][1] + boxes[i][3]) / 2 - CROP / 2, 0, 1920 - CROP))
+        out = draw(frames[i][top : top + CROP], index[i], top)
+        out = cv2.resize(out, (round(out.shape[1] * HEIGHT / CROP), HEIGHT), interpolation=cv2.INTER_AREA)
+        cv2.imwrite(str(OUT / f"fig_teaser_mesh{k}.jpg"), out, [cv2.IMWRITE_JPEG_QUALITY, 90])
