@@ -43,3 +43,21 @@ All 25 runs are judged, and the saved files are unchanged. 148 of the 158 flips 
 **One word explains 5 errors.** Where the author writes palm flip, the list says gaet pimp back flip five times. With both names accepted, blind names are 20 of 31. This is not applied to the scores.
 
 **Limits.** Five blind runs are few. Many corrected names have the same flips and twists as ours, for example webster and side flip, and the body cannot see those errors.
+
+## Second check of the disagreements (28 December, after the result)
+
+The author asked to check the answers again, because some differences are only conventions of naming. All 25 disagreements were compared with the video or with the notes of the readers. This was not planned, and it only looks at disagreements, so it can only raise the scores. The table above stays the result of the plan.
+
+- **One error of our script.** At the end of one blind run it paired the webster of the author with the wrong trick. Our list had the webster. The next trick, a full for the author and an A-twist for us, stays wrong.
+- **Four are the same trick in other words:** hanging inward side flip and inward side flip from the ladder; giant 360 and giant with a full turn; castaway back flip from a bar, where only our table row was wrong; ginger and flyaway side regrab, where the author accepts both.
+- **Five are palm flip against gaet pimp back flip.** Both hands push on the top of a wall. The French table gives 3.5 and 3.7 points.
+- **Five of the 7 moves counted as missed were in our list of small moves:** palm spin, lache, two coffee grinders, macaco. One was the pairing error. The last, a swing 180, was listed only as a bar swing.
+
+| Scoring | Body agrees | Body disagrees | Gap | p | Blind names |
+|---|---|---|---|---|---|
+| Plan | 89 of 99 | 34 of 49 | 21 | 0.004 | 18 of 31 |
+| Pairing corrected | 89 of 99 | 35 of 50 | 20 | 0.004 | 19 of 32 |
+| Same trick in other words counts | 89 of 99 | 38 of 50 | 14 | 0.03 | 22 of 32 |
+| Palm flip equals gaet pimp | 92 of 99 | 40 of 50 | 13 | 0.03 | 24 of 32 |
+
+The alarm passes its rule in every row, but the gap shrinks to just above the bar of 12 points. The paper must give the range, not only the first row.
