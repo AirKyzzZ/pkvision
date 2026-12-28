@@ -13,3 +13,20 @@
 **Prediction.** Tricks found 86%. Names right 68% in the first row and 76% in the second. Names on flips right 82% where the body agrees and 58% where it does not. About 65 tricks.
 
 **No bar.** This is a measure, not a test. About 55 flips are too few to confirm the alarm alone: it is reported with the 5 blind runs of the last batch. The change of the guide is not tested either, since no other run was read with both guides. The totals of the paper get the first row.
+
+## Sealed before the owner starts (2026-12-28, 17:10)
+
+Readings finished: 13 runs, 67 tricks. SHA-256 of the sealed files:
+
+- `reads_c_raw.json`: `f6bcb8536c4b63accdcb4459ddafafd3154b81f089195a3e3a30b6d01b6b527f`
+- `manifest_c.json`: `f031cfa6b3d6abd931a7c4d8974f99a8732e2a6ec032512266acbe65cb517522`
+- `key_judge9.json`: `70faccf8afdc9ab8bd16efcf68ff09b840d4cca33e826dfa66d3db9d5c3b5d12`
+
+The graphics card is busy with another job, so the 3D bodies are not computed yet. This departs from the plan, which wanted the alarms sealed before the page is opened. The rule cannot move in the meantime, since these files are frozen:
+
+- `alarm_c.py`: `40e70ac5de71e47307d5bc5e8f3d075806d0d42e83e07626c7303f6205d9909b`
+- `score_sam.py`: `c6e7ae7d81c7984a7efe5bde7c3a5c6ac9c57c58106cd18bd721167299274de3`
+- `count_nlf_registered.py`: `6cbcdada8a28513c9844e3b035f7e433bdf678df4f5980eef7711b8bd1e3e36b`
+- `probe_construct_rotation.py`: `d328460f0f39d0da2e3d59fea4073bfde8652d63cafcc248ec1152d31d60dccd`
+
+The owner's answers stay unread until the alarms are computed and their hash is added here.
