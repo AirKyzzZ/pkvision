@@ -30,3 +30,5 @@ The graphics card is busy with another job, so the 3D bodies are not computed ye
 - `probe_construct_rotation.py`: `d328460f0f39d0da2e3d59fea4073bfde8652d63cafcc248ec1152d31d60dccd`
 
 The owner's answers stay unread until the alarms are computed and their hash is added here.
+
+**Alarms sealed (19:15).** The bodies were computed after the owner had marked, with the frozen files above, and before anyone opened the answers. `alarm_c.json`: `b9a6f51852a48689da7a2333d5753e655194e6caa9de52d2cb81dfa57db03088`. The saved answers: `6e30798863f1840731e7b82642ed9dcd29e00720b5f7ec61e807a78603529ca2`.
