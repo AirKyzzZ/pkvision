@@ -15,3 +15,15 @@
 **Prediction.** About 28 tricks. Listed 90%, seen 97%. Names right 72% in the first row and 78% in the second.
 
 **No bar.** Five runs are few. The result is reported with the six French runs marked on 26 December, 33 of 36 tricks listed. The totals of the paper get the first row.
+
+## Sealed before the page is opened (2026-12-28, 21:00)
+
+Readings finished: 5 runs, 29 tricks. SHA-256:
+
+- `alarm_d.py`: `0005345dbe09e95781f0dc5ace1fd6d03f3188ff186502b3927b2a9dded44671`
+- `reads_d_raw.json`: `4a55b58efed9b057fa64638861adfe08243d5c92262e71eaf02096ec9c85a7bb`
+- `manifest_d.json`: `dd2036297de4ef8b79723004bcea47f3c300f34c876640399584417abda4f6e4`
+- `key_judge10.json`: `aed06d718351fcf35d283d7d7bb2649cdbfb566ef937f5bb5cc9bf3016f04d26`
+- `key_batch_d.json`: `2b8c988d457e2413811b468c966c8a795752bc2685d9df0710ceaadf7f1a44bb`
+
+The alarms are computed next, with the frozen scripts of the last batch, and sealed before the author gets the page.
