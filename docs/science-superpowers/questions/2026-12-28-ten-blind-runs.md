@@ -36,3 +36,9 @@ The owner's answers stay unread until the alarms are computed and their hash is 
 ## First row (19:20, before any mismatch was looked at)
 
 Found 65 of the author's 71 tricks (92%, 83 to 96). Same name on 50 of these 65 (77%, 65 to 85). All 65 are flips: names right on 42 of 52 (81%) where the body agrees and on 8 of 13 (62%) where it does not, a gap of 19 points, p = 0.16. Six tricks of the author are not paired, two of the list are not in the author's.
+
+## Sorting the disagreements (19:40, before the page is answered)
+
+Seen on the video, one by one. The six tricks we "missed" are all in our list of small moves, at the same time: three coffee grinders, a macaco, a butterfly and a swing 180. The two extra ones, an aerial and a swing 180, are real moves the author did not note.
+
+Of the 15 names, two are the same trick in other words: a round-off, back handspring, back flip, and a wall flip with the hands on the wall. For one the author wrote that they do not know its name, so it leaves the second row. The other 12 go on the page, with 12 agreements drawn at random (seed 28122027) and a wrong second name. The page does not say who gave which name. SHA-256 of its key: `a9c4bb370395f80cdd5c77b6049c9b08f2312de9cde91bea68818f80c144a44d`.
