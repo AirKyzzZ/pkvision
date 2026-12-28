@@ -26,7 +26,7 @@ NOISE_CAPTION = (
     "(exploratory, 32 clips of equal length; agreement, not error). "
     "(b)~At 10 frames per second fast twists turn too far between two frames, even on the exact body."
 )
-STYLE = r"""\definecolor{pkbod}{HTML}{D9822B}
+STYLE = r"""\definecolor{pkbod}{HTML}{FF4A1C}
 \definecolor{pkgry}{HTML}{8A8A8A}
 \definecolor{pkink}{HTML}{222222}
 \pgfplotsset{pkfaults/.style={

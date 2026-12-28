@@ -136,7 +136,7 @@ def main():
     good, bad = trace(GOOD, answers[GOOD]), trace(BAD, answers[BAD])
     text = rf"""\begin{{figure}}[t]
 \centering
-\definecolor{{pkbod}}{{HTML}}{{D9822B}}
+\definecolor{{pkbod}}{{HTML}}{{FF4A1C}}
 \definecolor{{pkgry}}{{HTML}}{{8A8A8A}}
 \definecolor{{pkink}}{{HTML}}{{222222}}
 \colorlet{{rotorange}}{{pkbod}}

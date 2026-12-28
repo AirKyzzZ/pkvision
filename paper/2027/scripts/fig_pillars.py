@@ -117,8 +117,8 @@ CAPTION = r"""\textbf{Body, pictures and both on the same 57 clips.}
 def main():
     TARGET.write_text(
         "\\begin{figure}[t]\n  \\centering\n"
-        "  \\definecolor{pkvBlue}{HTML}{2F6DB5}\n"
-        "  \\definecolor{pkvOrange}{HTML}{D9822B}\n"
+        "  \\definecolor{pkvBlue}{HTML}{044B67}\n"
+        "  \\definecolor{pkvOrange}{HTML}{FF4A1C}\n"
         "  \\definecolor{pkvGrey}{HTML}{8A8A8A}\n"
         "  \\definecolor{pkvInk}{HTML}{222222}\n"
         "  \\begin{tikzpicture}[x=1pt, y=1pt, text=pkvInk]\n"

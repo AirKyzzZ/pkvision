@@ -1,7 +1,7 @@
 \section{Reading with a vision-language model}
 \label{sec:vlm}
 
-The second pillar uses a model that already knows pictures and words (lower lane of \cref{fig:system}). We trained and tuned no weights. We did change instructions and tools on development clips, which is also a form of fitting (\cref{app:prompts}).
+The second pillar uses a model that already knows pictures and words (blue in \cref{fig:system}). We trained and tuned no weights. We did change instructions and tools on development clips, which is also a form of fitting (\cref{app:prompts}).
 
 \textbf{The reader.}
 A reader is one agent that runs Claude Opus~5.6, a closed model made by Anthropic, on one task. It receives pictures, not video: a clip becomes one sheet of up to 48 numbered frames, cropped on the athlete. To count twists it follows the chest: towards the camera, away, and towards it again is one twist. A flip alone also moves the chest in and out of view, and this must not be counted. The reader ends with a confidence: high, medium or low.

@@ -63,7 +63,7 @@ axis += [
 
 HEAD = r"""\begin{figure}[t]
 \centering
-\definecolor{pkpic}{HTML}{2F6DB5}
+\definecolor{pkpic}{HTML}{044B67}
 \definecolor{pkgry}{HTML}{8A8A8A}
 \definecolor{pkink}{HTML}{222222}
 \begin{tikzpicture}[x=1cm, y=1cm, text=pkink,
