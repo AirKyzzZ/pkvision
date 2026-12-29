@@ -46,3 +46,15 @@ The author has marked all five runs. Their file is saved and only the number of 
 - `crop4.py`: `70d255edbe71f6bb3d64dd73f742f5d557cbd77d96fe029261afcc07db99b2ed`
 - `run_d2.py`: `6cb4701c2920fc3f486c7a95da9e340776d2df0946784975eea14e77a2e3bceb`
 - `score_d.py`: `970441402bf3b23ab49041e097bc4b06ce1670076a0db28202c109db3ef5559b`
+
+## First row (2026-12-29)
+
+- Tricks: the author marked 28, the list has all 28 (100%, 88 to 100; predicted 90%) and one more, the first half of a move the author wrote as one. With the six French runs of 26 December: 61 of 64.
+- Names: 16 of 28 (57%, 39 to 73; predicted 72%). **Prediction missed.**
+- Alarm with the old tracking: names right on 4 of 8 without an alarm and on 12 of 18 with one. It points the wrong way, as feared when it was declared not usable.
+
+**Double check, before any corrected score.** Close-ups of the 12 mismatches: one is the same trick under a word the author had used before (raiz shuriken for raiz full), one is a clear error of the reader (a side push from a corner, which the author has defined as a pimp), ten are not clear to us. In one of the ten the flip happens entirely behind a block.
+
+The agreements were checked too, and one is false: "cast side" against "loser side flip". The rule accepts the same row of the French or of the FIG table, and the FIG row is shared. The video shows a push of the hands from a seat, so the author is right and the reader is wrong. On the 49 earlier blind runs no name was counted right by that route alone (0 of 228 pairs in the audit). From now on only the French row counts.
+
+So the count before the second look is 16 of 28 again: one lost, one gained. The ten unclear tricks and ten agreements are on a page with two names each, without saying who wrote which. Its key is sealed: `key_which3.json` `162020d4427e2d406fccb4473a946c9cf798f546344147fc31383e2da3f3cb10`. **Prediction:** the author keeps their own name on 8 of the 10 and calls one the same trick or not visible.
