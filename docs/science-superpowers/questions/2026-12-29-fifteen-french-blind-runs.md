@@ -1,5 +1,7 @@
 # Fifteen French championship runs, old notes against new
 
+**Withdrawn the same evening, before any reading and any marking.** The claim below that the author never marked these runs is wrong. On 26 December the author corrected our list on exactly these fifteen runs (`2026-12-26-prelabelled-runs.md`). They have seen the old list, so the runs are not blind and the old arm would be favoured. The mistake was found while the page was being prepared. A new plan with other runs replaces this one.
+
 Written on 2026-12-29, before any reader has seen these runs with the new notes and before the author marks them.
 
 **Question.** On the five French runs of 28 December the reader listed every trick but gave the right name to 57%. Do the corrected notes and the glossary of 207 tricks give more right names on runs that the author marks blind?
