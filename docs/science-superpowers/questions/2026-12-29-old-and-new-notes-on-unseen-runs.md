@@ -9,6 +9,8 @@ Written on 2026-12-29, before any reader has opened these runs. It replaces the 
 - *French:* nine runs in seven clips of public videos, from Rennes (March 2026, four), Bourges (June 2026, one) and Thouars (December 2025, four). They were left out of the score study because their official mark was not usable: several clips of one athlete, two athletes in one clip, a hidden cut, a short clip. For the names of tricks this does not matter. No list was ever made for them and the author never marked them. No other unseen French clip with a known adult is left in our videos. The two Thouars clips hold two athletes each, of whom the author named one. These four runs count only if the author says, before the scoring, that both athletes are 18 or older.
 - *Montpellier:* the men's freestyle final of 31 May 2025, a public stream. Every full run of the live picture is taken at its first showing, in the order of the stream, at most ten. The list of these runs is added below before their first reading.
 
+  Added on 29 December, before their first reading: the final has eight athletes and one run each, so all eight are taken, i1 to i8. Each is cut from 5 seconds before the run clock appears to 1 second after it leaves (seconds of the stream at which the clock is on screen: 595 to 622, 858 to 883.5, 1116.5 to 1130, 1358.5 to 1382, 1662 to 1687, 1990.5 to 2020.5, 2283 to 2308.5, 2543 to 2564). The third run stops after 12 seconds and is kept.
+
 The videos stay out of the repository.
 
 **Two arms, both read from scratch.** Two readers and a settling one where they differ, same model, same pictures, same instructions, and the order of the arms alternates between runs.
