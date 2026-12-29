@@ -40,3 +40,9 @@ The author has marked all five runs. Their file is saved and only the number of 
 - `tracks_d.json`: `237191de62c180657b28e2de6d6bb3cff07369f3d5fe612a3e727b113c472a55`
 - `alarm_d2.py`: `3e6fbaf96f741127218e09ecc1f28e9c323326a3e4e81f256ec322a9832e681b`
 - `judge10_2026-12-29.jsonl`: `988b15f99f50e4bc935eb7fd5aa6183efa2e3407c258d21e6ae8dfab75db00af`
+
+**Departure (09:45).** The graphics card is shared with another job and the bodies will take hours, so the author's names are read before the repaired alarms exist. The tracks, the rule, the three tricks left out and every script are already frozen, here or above, so the alarms cannot be adjusted to the names:
+
+- `crop4.py`: `70d255edbe71f6bb3d64dd73f742f5d557cbd77d96fe029261afcc07db99b2ed`
+- `run_d2.py`: `6cb4701c2920fc3f486c7a95da9e340776d2df0946784975eea14e77a2e3bceb`
+- `score_d.py`: `970441402bf3b23ab49041e097bc4b06ce1670076a0db28202c109db3ef5559b`
