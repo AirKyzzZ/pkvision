@@ -58,3 +58,15 @@ The author has marked all five runs. Their file is saved and only the number of 
 The agreements were checked too, and one is false: "cast side" against "loser side flip". The rule accepts the same row of the French or of the FIG table, and the FIG row is shared. The video shows a push of the hands from a seat, so the author is right and the reader is wrong. On the 49 earlier blind runs and the six French ones no name was counted right by that route alone (0 of 228 matching names in the audit). From now on only the French row counts.
 
 So the count before the second look is 16 of 28 again: one lost, one gained. The ten unclear tricks and ten agreements are on a page with two names each, without saying who wrote which. Its key is sealed: `key_which3.json` `162020d4427e2d406fccb4473a946c9cf798f546344147fc31383e2da3f3cb10`. **Prediction:** the author keeps their own name on 8 of the 10 and calls one the same trick or not visible.
+
+## Second row (2026-12-29)
+
+Answers `which3_2026-12-29.jsonl` `9032780dad4915dafafacc6709f347853f8ec15eb7c5dec84d3dddab9dd01949`. The author kept their own name on all 20 clips, the ten unclear ones included (predicted 8 of 10). With the raiz shuriken counted and the cast side not, the names stay at **16 of 28 (57%, 39 to 73; predicted 78%). Prediction missed.**
+
+What the 12 errors are:
+
+- Seven are about what the hands do: three casts from a support, two pimps, one touch of the hand that the author does not count, one cast from a hang.
+- Four are about the number or the kind of twist.
+- One flip is hidden behind a block, so the video cannot settle it.
+
+On the 13 runs before, contact was already the first cause with four of 12.
