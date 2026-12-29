@@ -215,3 +215,4 @@ Pages are under `docs/science-superpowers/` unless the path starts with `docs/`,
 
 Parkour Theory, for the catalogue, the clips, the Construct scenes and their source videos.
 | 12-29 | Does the body alarm work on phone recordings once it follows the athlete? | No. Names right on 7 of 12 flips without an alarm and 6 of 11 with one (p = 1.0). It rings on 11 of 23 flips. It rang on all four wrong counts, but six of the ten wrong names were about hands or feet, which a count cannot see. | Report as a limit in the paper; do not use the alarm on phone recordings |
+| 12-29 | Does a glossary of all 207 French rows, with corrected notes, improve the names? (65 known tricks, one reader per arm) | 46 of 64 against 41 with the old notes, six gains to one loss, p = 0.125: not significant. Both below the prediction (51 and 47). | Use it on the next blind French runs, which alone can show a gain |
