@@ -34,3 +34,4 @@ So a difference comes from the notes and the glossary together, or from chance b
 - Old: `GUIDE.md` `2adddf576de93c8d5bca599259f544c7cda2e31de49629753733041cdcd8cc24`, `WORDS.md` `43fc592fead79575d17272eb7296c98fcc3438ed9da8e03e8a86ad733f2de583`, `CHECKS.md` `ccb5588e9d67a666662cf93b40320c84dda51d64573737560668fed8bfbf73e3`
 - `read_h.js` `660e9358ebe6551fc9052dd30a4f715b24418bb5db763bce38f87d9de582d893`
 - `score_h.py` `c6fc2dd710eceefa151fccffc1ad15f63496780bb2bdaf4168be10af37ae40a4`
+- French readings of both arms, sealed on 29 December before the marks of the author were opened: `reads_h_raw.json` `7de27fec462e4cadf9424e861216fd2c82e9f48de310a44a3bd1177fc8f0260f`
