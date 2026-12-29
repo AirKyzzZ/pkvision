@@ -1,0 +1,342 @@
+{
+ "f01": {
+  "flip": 2.0,
+  "twist": 1.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    2,
+    2,
+    2
+   ],
+   "twist": [
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "f02": {
+  "flip": 2.0,
+  "twist": 0.0,
+  "direction": "forward",
+  "votes": {
+   "flip": [
+    2,
+    2,
+    2
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "f03": {
+  "flip": 1.0,
+  "twist": 2.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    2,
+    2,
+    2
+   ]
+  }
+ },
+ "f04": {
+  "flip": 2.0,
+  "twist": 0.5,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    2,
+    2,
+    2
+   ],
+   "twist": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "f05": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "forward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "f06": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "f07": {
+  "flip": 2.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    2,
+    2,
+    2
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "f08": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "f09": {
+  "flip": 1.0,
+  "twist": 3.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    3,
+    3,
+    3
+   ]
+  }
+ },
+ "f10": {
+  "flip": 1.0,
+  "twist": 2.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    2,
+    2,
+    2
+   ]
+  }
+ },
+ "f11": {
+  "flip": 1.0,
+  "twist": 0.5,
+  "direction": "forward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "f12": {
+  "flip": 1.0,
+  "twist": 2.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    2,
+    2,
+    2
+   ]
+  }
+ },
+ "f13": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "f14": {
+  "flip": 1.0,
+  "twist": 0.5,
+  "direction": "forward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "f15": {
+  "flip": 1.0,
+  "twist": 0.5,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "f16": {
+  "flip": 1.0,
+  "twist": 1.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "f17": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0,
+    1,
+    0
+   ]
+  }
+ },
+ "f18": {
+  "flip": 1.0,
+  "twist": 0.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "f19": {
+  "flip": 1.0,
+  "twist": 1.0,
+  "direction": "backward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    2,
+    1,
+    1
+   ]
+  }
+ },
+ "f20": {
+  "flip": 1.0,
+  "twist": 0.5,
+  "direction": "forward",
+  "votes": {
+   "flip": [
+    1,
+    1,
+    1
+   ],
+   "twist": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ }
+}

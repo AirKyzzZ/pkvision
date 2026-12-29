@@ -1,0 +1,399 @@
+{
+ "id": "ffgym_2027",
+ "name": "FFGym, filières Fédérale et Performance, 2026-2027",
+ "source": ["Règlement technique Parkour 2026-2027, FFGym, pages 21 to 26", "Grille de difficulté Parkour 2027, FFGym"],
+ "time": {
+  "min_s": 20,
+  "max_s": 45,
+  "short_penalty": 2,
+  "late_start": {
+   "after_s": 30,
+   "penalty": 2
+  },
+  "no_start_after_s": 120,
+  "execution_after_max": false
+ },
+ "difficulty": {
+  "count": 5,
+  "max_per_category": null,
+  "combo": "one_trick_or_split",
+  "repeat": "never",
+  "voided_by": [],
+  "voided_above_safety": 5
+ },
+ "composition": {
+  "max_each": 3,
+  "step": 0.5,
+  "criteria": {
+   "movement": "Difficulté des déplacements",
+   "connections": "Variété des connexions",
+   "diversity": "Diversité des réalisations"
+  }
+ },
+ "execution": {
+  "safety": 30,
+  "flow": 10,
+  "landing_quality": {
+   "step": 0.5,
+   "poor": [0, 0.5],
+   "medium": [1, 1.5],
+   "good": [2, 2.5]
+  },
+  "flow_quality": {
+   "step": 0.5,
+   "poor": [0, 0.5],
+   "medium": [1, 1.5],
+   "good": [2, 2.5]
+  }
+ },
+ "events": {
+  "imbalance": {
+   "box": "safety",
+   "rule": "Déséquilibre",
+   "cost": [0.1, 0.3, 0.5, 1]
+  },
+  "slip": {
+   "box": "safety",
+   "rule": "Glissade",
+   "cost": [0.1, 0.3]
+  },
+  "unsafe_landing": {
+   "box": "safety",
+   "rule": "Réception non sécurisée",
+   "cost": [1, 3]
+  },
+  "late_anticipation": {
+   "box": "safety",
+   "rule": "Manque d'anticipation de la réception",
+   "cost": [0.1, 0.3]
+  },
+  "hands_down": {
+   "box": "safety",
+   "rule": "Déséquilibre",
+   "cost": [0.1, 0.3, 0.5],
+   "reading": "no line of its own; a trained judge took 0.1 to 0.5 for hands that save a landing, nothing for hands the athlete chose"
+  },
+  "one_knee": {
+   "box": "safety",
+   "rule": "Heurter le sol ou un obstacle",
+   "cost": [1]
+  },
+  "both_knees": {
+   "box": "safety",
+   "rule": "Chute après un appui visible des pieds",
+   "cost": [3],
+   "reading": "no line of its own; read as a fall after the feet"
+  },
+  "fall_seated": {
+   "box": "safety",
+   "rule": "Chute après un appui visible des pieds",
+   "cost": [3]
+  },
+  "fall_lying": {
+   "box": "safety",
+   "rule": "Chute lourde après réception sur les pieds",
+   "cost": [5]
+  },
+  "no_feet_first": {
+   "box": "safety",
+   "rule": "Réception sans appui visible des pieds en premier",
+   "cost": [30]
+  },
+  "near_obstacle": {
+   "box": "safety",
+   "rule": "Réception proche d'un module",
+   "cost": [0.1, 0.3]
+  },
+  "stumble": {
+   "box": "safety",
+   "rule": "Trébucher",
+   "cost": [0.1, 0.3]
+  },
+  "hit_obstacle": {
+   "box": "safety",
+   "rule": "Heurter le sol ou un obstacle",
+   "cost": [1]
+  },
+  "low_amplitude": {
+   "box": "safety",
+   "rule": "Manque d'amplitude",
+   "cost": [0.1, 0.3]
+  },
+  "air_control": {
+   "box": "safety",
+   "rule": "Manque de contrôle en l'air",
+   "cost": [0.5]
+  },
+  "head_touch": {
+   "box": "safety",
+   "rule": "Toucher la tête sur un obstacle",
+   "cost": [1]
+  },
+  "head_hit": {
+   "box": "safety",
+   "rule": "Heurter la tête sur un obstacle",
+   "cost": [5]
+  },
+  "stutter_step": {
+   "box": "flow",
+   "rule": "Piétinement ou rebond",
+   "cost": [0.1, 0.3]
+  },
+  "hesitation": {
+   "box": "flow",
+   "rule": "Hésitations",
+   "cost": [0.1, 0.3, 0.5]
+  },
+  "direction_change": {
+   "box": "flow",
+   "rule": "Changement de direction",
+   "cost": [0.1, 0.3, 0.5]
+  },
+  "back_or_side_step": {
+   "box": "flow",
+   "rule": "Pas en arrière ou sur le côté",
+   "cost": [0.1, 0.3]
+  },
+  "extra_swing": {
+   "box": "flow",
+   "rule": "Balancé intermédiaire",
+   "cost": [0.5]
+  },
+  "slowdown": {
+   "box": "flow",
+   "rule": "Ralentissement du déplacement",
+   "cost": [0.1, 0.3, 0.5]
+  },
+  "long_run_up": {
+   "box": "flow",
+   "rule": "Course de plus de 5 pas",
+   "cost": [0.5]
+  },
+  "stop": {
+   "box": "flow",
+   "rule": "Arrêt",
+   "per_second": 1
+  }
+ },
+ "levels": {
+  "federal_12_14": {
+   "max_value": 3.7
+  },
+  "federal_15_plus": {
+   "max_value": 6.1
+  },
+  "performance": {
+   "max_value": 7.9,
+   "not_allowed": ["Swing double gainer"]
+  }
+ },
+ "tricks": [
+  {"name": "Course", "value": 0.0},
+  {"name": "Stride", "value": 0.2},
+  {"name": "Drop", "value": 0.2},
+  {"name": "Plyo", "value": 0.4},
+  {"name": "Safety vault", "value": 0.5},
+  {"name": "Saut de précision", "value": 0.5},
+  {"name": "Tic tac", "value": 0.6},
+  {"name": "Roll", "value": 1.0},
+  {"name": "Gate vault", "value": 1.0},
+  {"name": "Speed vault", "value": 1.0},
+  {"name": "Splat", "value": 1.0},
+  {"name": "Laché", "value": 1.1},
+  {"name": "Turn vault", "value": 1.2},
+  {"name": "Lazy vault", "value": 1.2, "aliases": [ "Lazy" ]},
+  {"name": "Coffee grinder", "value": 1.2},
+  {"name": "Cat leap", "value": 1.2, "aliases": [ "Saut de bras" ]},
+  {"name": "Cartwheel", "value": 1.3, "aliases": [ "Roue" ], "direction": "side"},
+  {"name": "Underbar", "value": 1.3},
+  {"name": "Rail flare", "value": 1.6},
+  {"name": "Swing 180", "value": 1.6},
+  {"name": "Macaco", "value": 1.7, "direction": "backward"},
+  {"name": "Reverse vault", "value": 1.8},
+  {"name": "Safety spin", "value": 1.8},
+  {"name": "Kong vault", "value": 2.0, "aliases": [ "Saut de chat" ]},
+  {"name": "Dash vault", "value": 2.0, "aliases": [ "Chat inversé" ]},
+  {"name": "Kash vault", "value": 2.0},
+  {"name": "Palm spin", "value": 2.0},
+  {"name": "Front handspring", "value": 2.1, "aliases": [ "Saut de main" ], "direction": "forward"},
+  {"name": "360 speed step", "value": 2.1},
+  {"name": "Dive kong", "value": 2.1},
+  {"name": "Pistol spin", "value": 2.1},
+  {"name": "Reverse spin", "value": 2.2},
+  {"name": "Climb up", "value": 2.2, "aliases": [ "Planche" ]},
+  {"name": "Wall spin", "value": 2.2},
+  {"name": "Wall climb up", "value": 2.3, "aliases": [ "Passe muraille" ]},
+  {"name": "Frisbee", "value": 2.4, "direction": "side"},
+  {"name": "Butterfly", "value": 2.4, "aliases": [ "Papillon" ], "direction": "side"},
+  {"name": "Double chat", "value": 2.4},
+  {"name": "Dyno", "value": 2.4},
+  {"name": "360 precision", "value": 2.5},
+  {"name": "Donut boy", "value": 2.5, "direction": "side"},
+  {"name": "Back handspring", "value": 2.6, "aliases": [ "Flip arrière" ], "direction": "backward"},
+  {"name": "Coin drop", "value": 2.7},
+  {"name": "Wall flip", "value": 2.7, "direction": "backward"},
+  {"name": "Cheat gainer", "value": 2.8, "direction": "backward", "aliases": [ "Nike cheat gainer" ]},
+  {"name": "Reverse wall spin", "value": 2.8},
+  {"name": "Aerial", "value": 2.9, "direction": "side"},
+  {"name": "Back flip", "value": 3.0, "aliases": [ "Back" ], "direction": "backward"},
+  {"name": "Front flip", "value": 3.0, "aliases": [ "Front" ], "direction": "forward"},
+  {"name": "Webster", "value": 3.0, "direction": "forward"},
+  {"name": "Side flip", "value": 3.0, "aliases": [ "Side", "Costal" ], "direction": "side"},
+  {"name": "Swing gainer", "value": 3.1, "aliases": [ "Echap", "Flyaway" ], "direction": "backward"},
+  {"name": "Caster gainer", "value": 3.2, "direction": "backward"},
+  {"name": "Angel drop", "value": 3.3, "direction": "backward"},
+  {"name": "B-twist", "value": 3.4, "direction": "side"},
+  {"name": "A-twist", "value": 3.4, "direction": "forward"},
+  {"name": "Kong front", "value": 3.4, "direction": "forward"},
+  {"name": "Tunnel side flip", "value": 3.4, "direction": "side"},
+  {"name": "Front 180", "value": 3.5, "aliases": [ "Barani" ], "direction": "forward"},
+  {"name": "Palm side", "value": 3.5, "direction": "side"},
+  {"name": "Pimp flip", "value": 3.5, "direction": "backward"},
+  {"name": "Palm flip", "value": 3.5, "direction": "backward"},
+  {"name": "Gainer", "value": 3.6, "direction": "backward"},
+  {"name": "Arabian", "value": 3.6, "direction": "forward"},
+  {"name": "Running gainer", "value": 3.6, "direction": "backward"},
+  {"name": "Swing front flip", "value": 3.6, "direction": "forward"},
+  {"name": "Raiz", "value": 3.7, "aliases": [ "Touchdown raiz" ], "direction": "backward"},
+  {"name": "Gaet pimp backflip", "value": 3.7, "aliases": [ "Secret move" ], "direction": "backward"},
+  {"name": "O'clock", "value": 3.7},
+  {"name": "Cork", "value": 3.8, "direction": "backward"},
+  {"name": "Full", "value": 3.9, "aliases": [ "Vrille arrière", "Back full" ], "direction": "backward"},
+  {"name": "Wall inward side", "value": 4.0, "direction": "side"},
+  {"name": "Wall cork", "value": 4.0, "direction": "backward"},
+  {"name": "Wrap full", "value": 4.1, "direction": "backward"},
+  {"name": "Swing inward side", "value": 4.1, "direction": "side"},
+  {"name": "Wall inward front", "value": 4.1, "direction": "forward"},
+  {"name": "Wall full", "value": 4.1, "direction": "backward"},
+  {"name": "Front 360", "value": 4.2, "direction": "forward"},
+  {"name": "Swing gainer 360", "value": 4.2, "aliases": [ "Echap full", "Swing gainer full", "Flyaway 360", "Flyaway full" ], "direction": "backward"},
+  {"name": "B-Twist TD", "value": 4.3, "aliases": [ "A-twist TD" ]},
+  {"name": "Cartwheel helicoptero (flat)", "value": 4.4, "aliases": [ "Cartwheel helicoptero" ]},
+  {"name": "Cast nineteen (cast 360)", "value": 4.4, "aliases": [ "Cast nineteen", "Cast 360" ]},
+  {"name": "Wall punch frontflip", "value": 4.4, "direction": "forward"},
+  {"name": "Sitting gumbi", "value": 4.5, "aliases": [ "Maujan move" ]},
+  {"name": "Reverse Wallspin twist", "value": 4.5},
+  {"name": "One step palm flip", "value": 4.5, "direction": "backward"},
+  {"name": "Baby giant", "value": 4.6},
+  {"name": "Shrimp", "value": 4.6, "aliases": [ "Skin the cat" ]},
+  {"name": "Dark arabian", "value": 4.7, "direction": "backward"},
+  {"name": "Half-unhalf", "value": 4.7, "direction": "backward"},
+  {"name": "Raiden", "value": 4.7, "direction": "forward"},
+  {"name": "Loser side flip", "value": 4.8, "direction": "side"},
+  {"name": "Trap door", "value": 4.8, "direction": "backward"},
+  {"name": "Loser front flip", "value": 4.9, "direction": "forward"},
+  {"name": "Hang cast backflip", "value": 4.9, "direction": "backward"},
+  {"name": "Swing frontflip 180", "value": 4.9, "direction": "forward"},
+  {"name": "Swing cast backflip", "value": 4.9, "direction": "backward"},
+  {"name": "Castaway backflip", "value": 5.0, "direction": "backward"},
+  {"name": "360 Dive kong", "value": 5.0},
+  {"name": "Cork Shuriken", "value": 5.0, "aliases": [ "cork illusion" ], "direction": "backward"},
+  {"name": "Reverse Raiz", "value": 5.0},
+  {"name": "Kroc", "value": 5.1, "direction": "backward"},
+  {"name": "Side full", "value": 5.1, "direction": "side"},
+  {"name": "Cork rodeo", "value": 5.1},
+  {"name": "360 back handspring", "value": 5.2, "direction": "backward"},
+  {"name": "Giant", "value": 5.2},
+  {"name": "MiniDraco (Ryu)", "value": 5.2, "aliases": [ "MiniDraco", "Ryu" ]},
+  {"name": "Kroc TD (regrab)", "value": 5.3, "aliases": [ "Kroc TD", "Kroc touchdown", "Kroc regrab" ], "direction": "backward"},
+  {"name": "Vortex front", "value": 5.3, "direction": "forward"},
+  {"name": "Wall A-twist", "value": 5.3, "direction": "forward"},
+  {"name": "Palm walk", "value": 5.3},
+  {"name": "A-540", "value": 5.4, "aliases": [ "Double A-twist" ], "direction": "forward"},
+  {"name": "Gainer 360", "value": 5.5, "direction": "backward"},
+  {"name": "Wall hang gainer", "value": 5.7, "direction": "backward"},
+  {"name": "B-twist SC", "value": 5.7, "aliases": [ "A-twist shurikencutter", "B-twist shurikencutter" ]},
+  {"name": "Wall gainer", "value": 5.8, "direction": "backward"},
+  {"name": "Flyaway side regrab", "value": 6.0, "aliases": [ "Echap quart regrab" ], "direction": "side"},
+  {"name": "Worm cast", "value": 6.0, "direction": "backward"},
+  {"name": "Raiz full", "value": 6.0},
+  {"name": "Loser front 180", "value": 6.2, "direction": "forward"},
+  {"name": "540 gyro", "value": 6.2},
+  {"name": "Double cork", "value": 6.3, "direction": "backward"},
+  {"name": "J-step helicoptero", "value": 6.3},
+  {"name": "Swing counter sideflip", "value": 6.4, "aliases": [ "Laché side" ], "direction": "side"},
+  {"name": "Backflip 720", "value": 6.5, "aliases": [ "Double full" ], "direction": "backward"},
+  {"name": "A-720", "value": 6.5, "direction": "forward"},
+  {"name": "Cast side", "value": 6.5, "direction": "side"},
+  {"name": "Snapu Swipe", "value": 6.5},
+  {"name": "Gaet pimp full", "value": 6.6, "aliases": [ "Secret full" ], "direction": "side"},
+  {"name": "Wall gainer 360", "value": 6.6, "direction": "backward"},
+  {"name": "Front flip 720", "value": 6.7, "direction": "forward"},
+  {"name": "Flyaway regrab", "value": 6.8, "aliases": [ "Echap regrab" ], "direction": "backward"},
+  {"name": "Wall double cork", "value": 6.8, "direction": "backward"},
+  {"name": "B-720", "value": 6.9, "aliases": [ "Double B-twist" ], "direction": "side"},
+  {"name": "Swing Counter Frontflip", "value": 6.9, "aliases": [ "Laché front" ], "direction": "forward"},
+  {"name": "Cast away front flip", "value": 6.9, "direction": "forward"},
+  {"name": "Swing gainer 720", "value": 6.9, "direction": "backward"},
+  {"name": "Wrap 720", "value": 7.0, "direction": "backward"},
+  {"name": "Lazy cast side flip", "value": 7.0, "direction": "side"},
+  {"name": "Sideflip 720", "value": 7.0, "direction": "side"},
+  {"name": "Cork zero", "value": 7.1},
+  {"name": "540 vortex", "value": 7.1, "aliases": [ "Filipino" ]},
+  {"name": "Full D-leg twist", "value": 7.1, "direction": "backward"},
+  {"name": "Wall double full", "value": 7.1, "direction": "backward"},
+  {"name": "Kong gainer", "value": 7.2, "direction": "backward"},
+  {"name": "Cork shuriken cutter", "value": 7.2, "direction": "backward"},
+  {"name": "Dark arabian gainer", "value": 7.3, "direction": "forward"},
+  {"name": "Swing double gainer", "value": 7.3, "aliases": [ "Echap double" ], "direction": "backward"},
+  {"name": "Kip inward side", "value": 7.4, "direction": "backward"},
+  {"name": "Gargoyle gainer", "value": 7.4, "direction": "backward"},
+  {"name": "A-900", "value": 7.4, "aliases": [ "Triple A-twist" ], "direction": "forward"},
+  {"name": "Kip Dark Arabian", "value": 7.4},
+  {"name": "Snapu", "value": 7.5, "direction": "backward"},
+  {"name": "Swing front flip regrab", "value": 7.5, "aliases": [ "Jaeger" ], "direction": "forward"},
+  {"name": "Palm flip 360", "value": 7.6, "aliases": [ "Palm full" ], "direction": "backward"},
+  {"name": "Double kroc", "value": 7.7, "direction": "backward"},
+  {"name": "Gainer 720", "value": 7.9, "direction": "backward"},
+  {"name": "Double side flip", "value": 8.0, "direction": "side"},
+  {"name": "Cast Dark Arabian", "value": 8.0},
+  {"name": "Roll bomb front", "value": 8.1, "direction": "forward"},
+  {"name": "Macaco-in", "value": 8.1, "direction": "backward"},
+  {"name": "Roll bomb side", "value": 8.1, "direction": "side"},
+  {"name": "Flyaway 360 regrab", "value": 8.2, "aliases": [ "Echap full regrab" ], "direction": "backward"},
+  {"name": "Sitting dash gainer", "value": 8.3, "direction": "backward"},
+  {"name": "Frog gainer", "value": 8.3, "direction": "backward"},
+  {"name": "Swing castaway full", "value": 8.4, "direction": "backward"},
+  {"name": "Tsukahara", "value": 8.5, "direction": "backward"},
+  {"name": "Double backflip", "value": 8.6, "direction": "backward"},
+  {"name": "Cartahara", "value": 8.7, "direction": "side"},
+  {"name": "Hang castaway 360", "value": 8.7, "aliases": [ "Hang cast full" ], "direction": "backward"},
+  {"name": "Caster double gainer (double Lune)", "value": 8.8, "aliases": [ "Caster double gainer", "Double Lune" ], "direction": "backward"},
+  {"name": "Wall gainer 360 (mur vertical)", "value": 8.8, "direction": "backward"},
+  {"name": "Double frisbee", "value": 8.9, "direction": "side"},
+  {"name": "Wall A-twist 540", "value": 9.0, "aliases": [ "Wall dub A-twist" ], "direction": "forward"},
+  {"name": "Double pistol frisbee", "value": 9.2, "direction": "side"},
+  {"name": "Swing counter frontflip 360", "value": 9.5, "aliases": [ "Laché front full" ], "direction": "forward"},
+  {"name": "Backflip 1080", "value": 9.7, "aliases": [ "Triple full" ], "direction": "backward"},
+  {"name": "Cast gainer", "value": 9.7, "direction": "backward"},
+  {"name": "Wall gainer 720 (mur incliné)", "value": 9.8, "aliases": [ "Wall gainer 720" ], "direction": "backward"},
+  {"name": "Triple cork", "value": 9.9, "direction": "backward"},
+  {"name": "Draco (Jbpk)", "value": 9.9, "aliases": [ "Draco", "Jbpk" ]},
+  {"name": "Swing double gainer 360", "value": 10.1, "aliases": [ "Echap full-in" ], "direction": "backward"},
+  {"name": "Tsukahara 360", "value": 10.2, "aliases": [ "Kasamatsu" ], "direction": "backward"},
+  {"name": "A-twist in back out", "value": 10.2, "direction": "backward"},
+  {"name": "360 Dive kong gainer", "value": 10.3, "aliases": [ "Vortex dive KG" ], "direction": "backward"},
+  {"name": "Tak 1080", "value": 10.4},
+  {"name": "Double front flip", "value": 10.4, "aliases": [ "Double webster" ], "direction": "forward"},
+  {"name": "Gaet pimp double backflip", "value": 10.4, "aliases": [ "Secret double" ], "direction": "backward"},
+  {"name": "Unwind", "value": 10.5, "aliases": [ "Backflip full-unfull" ], "direction": "backward"},
+  {"name": "Swing gainer trap door", "value": 10.6, "direction": "backward"},
+  {"name": "720 snapu", "value": 10.7, "direction": "side"},
+  {"name": "Double backflip 360", "value": 10.8, "aliases": [ "Full-in" ], "direction": "backward"},
+  {"name": "Swing gainer 1080", "value": 10.9, "aliases": [ "Echap triple full" ], "direction": "backward"},
+  {"name": "Dub 10", "value": 11.0, "direction": "backward"},
+  {"name": "Cork-in back-out", "value": 11.1, "direction": "backward"},
+  {"name": "Kroc 1080", "value": 11.2, "aliases": [ "Triple Kroc" ], "direction": "backward"},
+  {"name": "Swing castaway back regrab", "value": 11.4, "direction": "backward"},
+  {"name": "Swing gainer 360-in trapdoor", "value": 12.6, "direction": "backward"},
+  {"name": "Two step wall double backflip", "value": 12.7, "direction": "backward"},
+  {"name": "Swing double gainer 720", "value": 12.9, "aliases": [ "Echap full-full" ], "direction": "backward"},
+  {"name": "Inward tsukahara", "value": 13.1, "direction": "backward"},
+  {"name": "One step wall double backflip", "value": 13.2, "direction": "backward"},
+  {"name": "Double palm flip", "value": 13.4, "direction": "backward"},
+  {"name": "Swing castaway double backflip", "value": 13.6, "direction": "backward"},
+  {"name": "Backflip 1440", "value": 14.3, "aliases": [ "Quad full" ], "direction": "backward"},
+  {"name": "Swing triple gainer", "value": 14.4, "direction": "backward"},
+  {"name": "Swing miller", "value": 14.9, "direction": "backward"}
+ ]
+}

@@ -1,0 +1,46 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[pagenumbers]{template/cvpr}
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta, positioning, shapes.geometric, fit, backgrounds, calc, decorations.pathreplacing}
+
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[pagebackref,breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+
+\def\paperID{pkvision-2027-supplement}
+\def\confName{arXiv preprint}
+\def\confYear{2027}
+
+\title{PKVision: Reading Parkour from Body Motion and Vision-Language Models\\[4pt]\large Supplement: the full record}
+
+\author{Maxime Mansiet\\
+Independent Researcher, Bordeaux, France
+}
+
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theequation}{S\arabic{equation}}
+
+\begin{document}
+\maketitle
+
+\input{sections/S_record}
+
+{
+    \small
+    \bibliographystyle{template/ieeenat_fullname}
+    \bibliography{references}
+}
+
+\end{document}

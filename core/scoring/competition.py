@@ -35,6 +35,7 @@ class ScoredTrick3D:
     end_s: float
     penalties: list[str] = field(default_factory=list)
     adjusted_d_score: float = 0.0
+    failed: bool = False
 
 
 @dataclass
@@ -72,6 +73,7 @@ class CompetitionScorer:
                 - trick_name, trick_id, d_score, confidence
                 - flip_count, twist_count, direction, body_shape, axis, entry
                 - start_s, end_s
+                - failed (optional): a -4.00 or -6.00 safety deduction, the trick does not count
 
         Returns:
             CompetitionResult with top 3 tricks and final D-score.
@@ -105,10 +107,11 @@ class CompetitionScorer:
                 end_s=t.get("end_s", 0),
                 penalties=penalties,
                 adjusted_d_score=round(adjusted, 1),
+                failed=t.get("failed", False),
             ))
 
-        # Filter by confidence
-        confident = [t for t in all_tricks if t.confidence >= self.min_confidence]
+        # Drop unsure and failed tricks
+        confident = [t for t in all_tricks if t.confidence >= self.min_confidence and not t.failed]
 
         # Apply repeat rule: keep first occurrence only (FIG rule: repeated tricks
         # are not counted even if they differ in form/entry/exit)

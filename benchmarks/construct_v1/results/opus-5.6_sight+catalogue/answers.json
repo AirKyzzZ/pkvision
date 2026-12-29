@@ -1,0 +1,884 @@
+{
+ "c01": {
+  "parts": [
+   "run-up to a waist-high wall, one hand then the other placed on top",
+   "no flip",
+   "one 360 degree turn of the body over the wall, turning backwards",
+   "off the far side, feet first"
+  ],
+  "name": "Reverse Vault",
+  "alternates": [
+   "One-Hand Reverse",
+   "Rolling Reverse Vault"
+  ],
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "decided_by": "both hands are on the same wall together in frames 12 to 17 while the chest, then the back, faces the camera; the landing itself is out of frame",
+  "confidence": "high"
+ },
+ "c02": {
+  "parts": [
+   "run onto a low block, one-foot take-off, one step on the parallel wall with the outside foot",
+   "no flip",
+   "one full turn",
+   "precision on the edge of a second block, both feet, held"
+  ],
+  "name": "One-Step 360 Horizontal Wall Run Precision",
+  "alternates": [
+   "360 Precision",
+   "One-Step 360 Horizontal Wall Run"
+  ],
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "decided_by": "the outside foot reaches the wall around frames 17 to 23 while the body turns toward it, and the flight is long for a plain jump; the landing is held on an edge",
+  "confidence": "medium"
+ },
+ "c03": {
+  "parts": [
+   "giant swing down from handstand on a bar, two hands, released on the forward swing",
+   "two back flips, tucked",
+   "none",
+   "hang on the next bar, two hands"
+  ],
+  "name": "Double Flyaway Catch",
+  "alternates": [
+   "Double Flyaway",
+   "Flyaway Catch"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "inverted at frame 57, upright tuck at 65, inverted again at 71 to 73, then both hands take a second bar at 79 to 81 and he swings on it",
+  "confidence": "high"
+ },
+ "c04": {
+  "parts": [
+   "standing on a ledge, two-foot jump, both hands push down on the top corner of a chest-high block",
+   "two back flips, the first opened, the second tucked",
+   "one twist, in the first flip",
+   "lower trampoline, feet"
+  ],
+  "name": "Gaet Pimp Full-In Back-Out",
+  "alternates": [
+   "Double Gaet Pimp",
+   "Gaet Pimp Layout-In Back-Out"
+  ],
+  "flip": 2,
+  "twist": 1,
+  "direction": "backward",
+  "decided_by": "between frames 28 and 35 the body opens and shows its back, then its chest, before he is upright facing the camera at 42; the second rotation, 42 to 54, is a plain tuck",
+  "confidence": "medium"
+ },
+ "c05": {
+  "parts": [
+   "comes off a first obstacle, turns a full circle over steps on the ground, one-foot take-off",
+   "no flip",
+   "about one turn before the leap, on the ground",
+   "hands on top of a second wall, feet drawn up to its face"
+  ],
+  "name": "Cat Leap",
+  "alternates": [
+   "Reverse Cat",
+   "360 Cat Leap"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "the leap ends with the arms reaching the wall top and the feet coming to its face; the turn seems to be done on the ground and not in the jump; the frames start during the first obstacle and stop before the hang is settled",
+  "confidence": "low"
+ },
+ "c06": {
+  "parts": [
+   "standing at a wall, both hands on top, hips laid on the edge and legs cast up behind",
+   "one back flip, tucked, travelling away from the wall",
+   "no twist",
+   "lower ground, feet"
+  ],
+  "name": "Castaway Back",
+  "alternates": [
+   "Pop Castaway Back",
+   "Dive Castaway Back"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the hips rest on the wall in frames 18 to 25 before the push, which rules out the pop version; one tucked backward rotation only",
+  "confidence": "high"
+ },
+ "c07": {
+  "parts": [
+   "high wall, both hands on top on either side of the body, knees tucked through between the arms",
+   "one backward flip travelling forward, tucked",
+   "no twist",
+   "lower ground, feet"
+  ],
+  "name": "Kong Gainer",
+  "alternates": [
+   "Monkey Gainer",
+   "Slant Kong Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "two hands on the wall with the legs coming through, then one backward flip away from the wall; the approach is hidden behind the wall, so a run (Kong) and a standing start (Monkey) cannot be split and the simpler entry is kept",
+  "confidence": "medium"
+ },
+ "c08": {
+  "parts": [
+   "end of a low wall, two feet, standing jump forward",
+   "none",
+   "none",
+   "both feet held on the edge of another wall"
+  ],
+  "name": "Precision",
+  "alternates": [
+   "Hurdle Precision",
+   "180 Precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "a two-foot jump from standing with no turn, landing held on both feet on a wall edge",
+  "confidence": "high"
+ },
+ "c09": {
+  "parts": [
+   "standing on top of a ledge, two-foot jump",
+   "three back flips, tucked",
+   "no twist",
+   "sand below, feet"
+  ],
+  "name": "Triple Back Flip",
+  "alternates": [
+   "Double Back Flip",
+   "Back-In Stall-Out"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the head points down three separate times, in frames 76, 88 and 99, with the body upright in 82 and 94",
+  "confidence": "high"
+ },
+ "c10": {
+  "parts": [
+   "run-up, two-foot punch off the top of a low barrier, no hands",
+   "three side flips, tucked, head going toward the direction of travel",
+   "no twist, the back faces the camera at every upright point",
+   "lower sand, feet"
+  ],
+  "name": "Triple Side Flip",
+  "alternates": [
+   "Double Side Flip",
+   "Triple Back Flip"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "side",
+  "decided_by": "inverted at frames 36, 47 and 59 and upright at 42, 53 and 65, so three rotations; the back stays to the camera, so the axis is sideways",
+  "confidence": "high"
+ },
+ "c11": {
+  "parts": [
+   "high bar, swing down from above the bar, released on the forward swing",
+   "two backward flips tucked, both feet on a wall, then a third backward flip",
+   "no twist",
+   "mat in a foam pit, feet then hands"
+  ],
+  "name": "Double Flyaway-In Trapdoor-Out",
+  "alternates": [
+   "Triple Flyaway",
+   "Flyaway-In Stall-Mid Back-Out"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the feet reach the wall on the left in frames 87 to 89 with the body upright after two flips, and the travel then reverses away from that wall during the third flip",
+  "confidence": "high"
+ },
+ "c12": {
+  "parts": [
+   "flat floor, standing, two feet",
+   "two back flips, tucked",
+   "none",
+   "ground, two feet, about the same place"
+  ],
+  "name": "Double Back Flip",
+  "alternates": [
+   "Double Gainer",
+   "Double Pistol Back"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "inverted at frames 122 and 133 with an upright tuck at 126; feet take off and land at about the same distance from the back wall, so no forward travel",
+  "confidence": "high"
+ },
+ "c13": {
+  "parts": [
+   "run-up into the inside of a vertical wooden loop, steps up the side and across the top",
+   "one full backward rotation with the feet stepping on the loop",
+   "no twist",
+   "steps down the opposite side and runs out"
+  ],
+  "name": "Three-Step Ceiling Wall Flip Two-Step Walkdown",
+  "alternates": [
+   "Three-Step Ceiling Wall Flip",
+   "Two-Step Ceiling Wall Flip"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the feet keep stepping on the far side of the loop after the top, which the entries without a walkdown do not have; an alias of the entry is a vertical loop run",
+  "confidence": "high"
+ },
+ "c14": {
+  "parts": [
+   "running jump onto a wall face, several steps along the same wall with alternating feet",
+   "no flip",
+   "no twist",
+   "ground, one foot in stride"
+  ],
+  "name": "Horizontal Wall Run",
+  "alternates": [
+   "Tic Tac",
+   "Tic Tac Precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "the feet change on the wall more than once in frames 11 to 25, where a tic tac has a single step",
+  "confidence": "high"
+ },
+ "c15": {
+  "parts": [
+   "standing on top of a wall, step back onto one foot, the other leg swinging up",
+   "two back flips, the first open, the second tucked",
+   "one twist, in the first flip",
+   "sand below, feet"
+  ],
+  "name": "Corkscrew-In Back-Out",
+  "alternates": [
+   "Back Full-In Back-Out",
+   "Gainer Full-In Back-Out"
+  ],
+  "flip": 2,
+  "twist": 1,
+  "direction": "backward",
+  "decided_by": "one foot leaves the wall first and swings in frames 40 to 44, a one-leg take-off rather than a two-foot jump; the twist is finished before the second tuck in frame 62",
+  "confidence": "medium"
+ },
+ "c16": {
+  "parts": [
+   "one tall pad, two-hand push on top after a short run, legs passing over",
+   "three backward flips travelling forward, tucked",
+   "no twist",
+   "soft mat below, feet then hands"
+  ],
+  "name": "Kong Double Gainer",
+  "alternates": [
+   "Triple Kong Gainer",
+   "Slant Kong Double Gainer"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "one obstacle and one hand push, then several gainer rotations; the body is upright again near frames 50, 62 and 71, so three flips are counted, but no entry for a single kong into three gainers was found; Triple Kong Gainer requires three hand pushes on three walls, which are not there",
+  "confidence": "low"
+ },
+ "c17": {
+  "parts": [
+   "three parallel low walls, left hand on each, no foot on the first wall, a foot step on the third and apparently on the second",
+   "none",
+   "none",
+   "ground, feet, then hands down"
+  ],
+  "name": "Speed Double Safety",
+  "alternates": [
+   "Triple Safety Vault",
+   "Double Speed"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "on the first wall both legs pass to the side with only the left hand down; on the third the right foot is clearly on the wall beside the hand. On the second wall the foot is hidden under the body, only the bent knee and the other leg kicking through are seen",
+  "confidence": "medium"
+ },
+ "c18": {
+  "parts": [
+   "waist-high block, hands placed on top from a run",
+   "no flip",
+   "no twist",
+   "ground, feet, walking on"
+  ],
+  "name": "Split Vault",
+  "alternates": [
+   "Split Vault Precision",
+   "Monkey Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "one leg passes through in front while the other stays behind in a front split over the block; a single obstacle and a normal landing on the ground, not a precision",
+  "confidence": "high"
+ },
+ "c19": {
+  "parts": [
+   "edge of a raised slab, turning step from a low position, one-leg take-off leaning back with the chest open",
+   "one off-axis flip, legs sweeping over split one after the other, barely inverted",
+   "one more full twist after the legs pass over",
+   "grass below, feet, low"
+  ],
+  "name": "Raiz Twist Dismount",
+  "alternates": [
+   "Corkscrew",
+   "Double Raiz Twist Dismount"
+  ],
+  "flip": 1,
+  "twist": 1,
+  "direction": "side",
+  "decided_by": "he has turned past the travel direction at take-off and leans back into it with the legs sweeping over from behind, which is a raiz and not a gainer kick; then back, front and back again are seen once before landing",
+  "confidence": "medium"
+ },
+ "c20": {
+  "parts": [
+   "top of a low wall, two feet, standing jump forward",
+   "one tucked back flip travelling forward",
+   "none",
+   "sand, feet, facing the travel direction"
+  ],
+  "name": "Gainer",
+  "alternates": [
+   "Gainer Full-Down",
+   "Russian Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "two-foot jump travelling forward with a back tuck; the arms spread while opening but the chest never turns a full twist; the arm swing is an ordinary one",
+  "confidence": "medium"
+ },
+ "c21": {
+  "parts": [
+   "high bar, swing down from above the bar, released on the forward swing",
+   "three backward flips, tucked",
+   "no twist seen",
+   "sand, feet"
+  ],
+  "name": "Triple Flyaway",
+  "alternates": [
+   "Double Flyaway",
+   "Flyaway Full-In Double Back-Out"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the athlete is out of the picture from about frame 34 to 53; the rotation speed before and after that gap fits three flips better than two or four; a twist inside the gap cannot be excluded",
+  "confidence": "medium"
+ },
+ "c22": {
+  "parts": [
+   "wall, one step with the first foot and the near hand, half turn to face away, second step with the other foot and the other hand on the wall",
+   "one tucked back flip travelling forward",
+   "none during the flip (half turn between the two wall steps)",
+   "ground, feet, facing the travel direction"
+  ],
+  "name": "EW Gainer",
+  "alternates": [
+   "Two-Step Wall Gainer",
+   "Wall Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "after the first wall step the chest turns away from the wall and the other leg steps on the wall to set the gainer; Wall Gainer has only one step",
+  "confidence": "high"
+ },
+ "c23": {
+  "parts": [
+   "high bar, two hands, backward swing released at the back of the swing with the body rising above the bar",
+   "one tucked back flip travelling away from the bar",
+   "no twist",
+   "soft mat, feet, facing the bar"
+  ],
+  "name": "Swing Castaway Back",
+  "alternates": [
+   "Swing Castaway Stall Back",
+   "Swing Castaway Pike"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "release from the backward swing and one back rotation with bent knees; no clear pause in the tuck that would make it a stall",
+  "confidence": "high"
+ },
+ "c24": {
+  "parts": [
+   "angled approach to a low wall, both hands on top, both legs swung together past one side, last push from one hand",
+   "one tucked back flip travelling along the wall",
+   "no full twist",
+   "grass on the other side, feet"
+  ],
+  "name": "Side Vault Pimp",
+  "alternates": [
+   "Slant Kong Gainer",
+   "Speed Pimp"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the legs go past the side together while one hand stays on the wall for the final push, and the back tuck runs parallel to the wall; there is no kong dive with high hips, but the slanted kong remains close",
+  "confidence": "medium"
+ },
+ "c25": {
+  "parts": [
+   "top of a raised metal box, torso dips and swings through, one-leg take-off leaning back with the chest open, no hand contact",
+   "one off-axis rotation with the body close to flat",
+   "one full twist after the open-chest take-off",
+   "grass below, feet"
+  ],
+  "name": "Raiz Twist Dismount",
+  "alternates": [
+   "Butterfly Twist",
+   "Double Raiz Twist Dismount"
+  ],
+  "flip": 1,
+  "twist": 1,
+  "direction": "backward",
+  "decided_by": "the chest is up right after take-off, turns down, up again, and faces down at landing: the raiz half plus one full; a butterfly twist would leave the ground chest down",
+  "confidence": "medium"
+ },
+ "c26": {
+  "parts": [
+   "run-up to a wall, left hand on top, right foot set on top of the wall",
+   "no flip",
+   "no twist",
+   "ground on the lower side, left foot first"
+  ],
+  "name": "Safety Vault",
+  "alternates": [
+   "Speed Vault",
+   "Side Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "the right foot stays at the same spot on the wall top beside the hand for several frames while the left leg passes through; a speed vault would not touch with the foot",
+  "confidence": "high"
+ },
+ "c27": {
+  "parts": [
+   "high bar, full extended swings around the bar with both hands",
+   "no somersault; the hands let go above the bar and the body floats over it, stretched",
+   "no twist",
+   "same bar regrabbed, swinging on into the next circle"
+  ],
+  "name": "Giant",
+  "alternates": [
+   "Giant Release Half Twist Handstand Catch",
+   "360 Regrab"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "extended circles around the bar before and after; there is a clear release and regrab around frames 66 to 108, but the belly faces the same way as in the ordinary circles, so no half twist, and the catch is near horizontal, not in handstand; no entry for an untwisted giant release was found",
+  "confidence": "low"
+ },
+ "c28": {
+  "parts": [
+   "flat grass, from standing, both hands placed down",
+   "no somersault, a roll on the ground",
+   "none",
+   "one foot, then up to a run"
+  ],
+  "name": "Shoulder Roll",
+  "alternates": [
+   "Forward Roll",
+   "Dive Roll"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "the body goes from one shoulder across the back to the hip with one leg folded under; feet leave the ground only after the hands are down, so no dive",
+  "confidence": "high"
+ },
+ "c29": {
+  "parts": [
+   "standing with the back to the drop, two feet, off a ledge",
+   "two back flips, the first laid out, the second tucked",
+   "twist in both flips: about two in the first and one in the second",
+   "lower sand, feet then hands"
+  ],
+  "name": "Back Full-In Full-Out",
+  "alternates": [
+   "Back Double Full-In Back-Out",
+   "Back One-And-A-Half-In Half-Out"
+  ],
+  "flip": 2,
+  "twist": 3,
+  "direction": "backward",
+  "decided_by": "the second flip clearly carries a full twist (chest at frame 27, back at 31, chest up again at 33), which rules out Back-Out. The first seems to carry two (back at 10, chest at 14, back at 18), but the catalogue has no Double Full-In Full-Out, so this is the closest entry",
+  "confidence": "medium"
+ },
+ "c30": {
+  "parts": [
+   "run-up, one-foot take-off, hands planted on a vaulting table, both legs swung past one side of it",
+   "one tucked flip turning backward against the travel, off axis",
+   "no clear twist",
+   "foam pit"
+  ],
+  "name": "Slant Kong Gainer",
+  "alternates": [
+   "Speed Pimp",
+   "Kong Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the legs pass on one side and not between the arms, and the tuck then turns against the travel; whether the second hand really pushes is hard to see, which is what separates it from the one-hand vault version",
+  "confidence": "medium"
+ },
+ "c31": {
+  "parts": [
+   "run-up, left foot on the floor mat and right foot against the wall at the same time, two-arm swing, no hands on the wall",
+   "one off-axis backward rotation, opened with one leg bent while inverted, in slow motion",
+   "no net twist, the body turns toward the camera while inverted and back again",
+   "mat, feet, moving away from the wall"
+  ],
+  "name": "Wall Cork Zero",
+  "alternates": [
+   "Wall Gainer",
+   "EW Stall Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the step on the floor with the other foot off the wall is the Wall Corkscrew set, the chest is flat to the ceiling early in flight, and the quarter turn seen while inverted is undone before landing; Wall Gainer needs a 180 turn on a wall step, which is not seen. The slow motion makes a stalled gainer hard to rule out",
+  "confidence": "low"
+ },
+ "c32": {
+  "parts": [
+   "run and dive onto a long stack, both hands push at the near end, then both hands push again at the far end",
+   "none",
+   "none",
+   "both feet on top of a narrow wall"
+  ],
+  "name": "Double Kong Precision",
+  "alternates": [
+   "Double Kong",
+   "Kong Precision"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "the hands leave the obstacle and push a second time before the legs pass through, and the landing is held on the wall top",
+  "confidence": "high"
+ },
+ "c33": {
+  "parts": [
+   "run, one-foot take-off facing a wall, legs go over first, both hands push on the wall behind the hips",
+   "none",
+   "none",
+   "ground, feet"
+  ],
+  "name": "Dash Vault",
+  "alternates": [
+   "Thief Vault",
+   "Lazy Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "straight approach, both feet extended forward over the wall and both hands planted together behind; Thief and Lazy plant one hand first",
+  "confidence": "high"
+ },
+ "c34": {
+  "parts": [
+   "high bar, giant swing released on the forward swing",
+   "three back flips, tucked",
+   "no twist",
+   "sand, feet"
+  ],
+  "name": "Triple Flyaway",
+  "alternates": [
+   "Double Flyaway",
+   "Quadruple Flyaway"
+  ],
+  "flip": 3,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the head points down three times after the release, in frames 28, 45 and 57; the swing itself is mostly out of frame",
+  "confidence": "high"
+ },
+ "c35": {
+  "parts": [
+   "sitting on a ledge, both hands beside the hips, slides off and swings one leg up",
+   "one back flip travelling forward",
+   "one twist",
+   "mat below, feet then hands"
+  ],
+  "name": "Sitting Gainer Full",
+  "alternates": [
+   "Sitting Gainer",
+   "Sitting Caster Gainer Full"
+  ],
+  "flip": 1,
+  "twist": 1,
+  "direction": "backward",
+  "decided_by": "the chest shows at take-off, the back in frames 47 to 51, then the chest again while head-down in frames 54 to 58, so the flip carries a full twist",
+  "confidence": "high"
+ },
+ "c36": {
+  "parts": [
+   "standing at a rail, both hands on the top bar",
+   "no flip",
+   "no twist",
+   "lower ground, two feet"
+  ],
+  "name": "Monkey Vault",
+  "alternates": [
+   "Kong Vault",
+   "Dash Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "both knees pass between the arms with both hands on the rail; no run or dive is shown before the hands are placed",
+  "confidence": "high"
+ },
+ "c37": {
+  "parts": [
+   "run-up, one step of the left foot on the face of a stone wall",
+   "no flip",
+   "no twist",
+   "top of another wall, right foot then left foot"
+  ],
+  "name": "Tic Tac",
+  "alternates": [
+   "Tic Tac Precision",
+   "Crane Step"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "one step off the wall; the feet land one after the other on a wide wall top and settle, not together on a precise spot, so the simpler entry is kept",
+  "confidence": "medium"
+ },
+ "c38": {
+  "parts": [
+   "inclined pad used as a wall, one step on it with the swing leg while the other foot is still on the floor",
+   "one and a half flips, the last half a forward dive",
+   "one and a half twists during the first rotation",
+   "hands, then a roll on the floor"
+  ],
+  "name": "Wall Corkscrew Arabian 1 1/3 Dive Roll",
+  "alternates": [
+   "Wall Arabian One And A Half Dive Roll",
+   "Wall Flip 540 Dive Roll"
+  ],
+  "flip": 1.5,
+  "twist": 1.5,
+  "direction": "backward",
+  "decided_by": "the belly faces up in frame 33, down in frame 38, and the body is upright facing away from the wall in frame 41, which is a full twist more than a Wall Arabian; upright once in the air before diving to the hands",
+  "confidence": "medium"
+ },
+ "c39": {
+  "parts": [
+   "run and turning tucked jump over a padded block, then dropping off its far side facing out, both heels kick the face of the wall",
+   "one tucked back flip travelling forward",
+   "none during the flip (about a full turn in the jump before it)",
+   "mat, feet, then a roll"
+  ],
+  "name": "Glitch Gainer",
+  "alternates": [
+   "Glitch Inward Side",
+   "Kong Glitch Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the feet hit the far face of the wall while he faces away from it and the flip starts from there; the back faces the camera after the inversion, so it is a gainer and not a side flip; no hands on the block as a Kong would need",
+  "confidence": "medium"
+ },
+ "c40": {
+  "parts": [
+   "long swing on a high bar, two hands, released on the forward swing",
+   "four back flips, tucked",
+   "none",
+   "foam pit, slightly short of the fourth rotation"
+  ],
+  "name": "Quadruple Flyaway",
+  "alternates": [
+   "Triple Flyaway",
+   "Double Flyaway"
+  ],
+  "flip": 4,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "inverted at frames 34, 47, 58 and 68 and upright at 41, 52 and 63: a fourth rotation is under way when he reaches the foam",
+  "confidence": "high"
+ },
+ "c41": {
+  "parts": [
+   "short run-up to a low wall, one hand placed on top, the other arm in the air",
+   "no flip",
+   "one 360 degree turn of the body over the wall, turning backwards",
+   "one foot, the other leg swinging through, then running out"
+  ],
+  "name": "One-Hand Reverse",
+  "alternates": [
+   "One-Hand Reverse Front Kick",
+   "Reverse Vault"
+  ],
+  "flip": 0,
+  "twist": 1,
+  "direction": "none",
+  "decided_by": "only one hand touches the wall; one leg is high and straight in frames 49 to 55, but it looks like the trailing leg of the vault, and the frames do not prove a deliberate kick",
+  "confidence": "medium"
+ },
+ "c42": {
+  "parts": [
+   "vertical wall, one step on it with one foot after a short run",
+   "one backward flip toward the wall, tucked",
+   "half a turn on leaving the wall, before the flip",
+   "ground, feet, facing away from the wall"
+  ],
+  "name": "Wall Gainer",
+  "alternates": [
+   "Wall Gainer One-Hand Down Monkey",
+   "Wall Gainer X-Out"
+  ],
+  "flip": 1,
+  "twist": 0.5,
+  "direction": "backward",
+  "decided_by": "one step, half turn, then a backward flip toward the wall; a hand comes close to the wall in frames 16 to 18 but no push is visible and it has moved away before the body is inverted",
+  "confidence": "medium"
+ },
+ "c43": {
+  "parts": [
+   "run into a two-foot jump, both hands push on the top edge of a head-high box",
+   "two tucked back flips",
+   "none",
+   "ground, feet, in front of the box"
+  ],
+  "name": "Double Palm Flip",
+  "alternates": [
+   "Palm Flip",
+   "Castaway Double Back"
+  ],
+  "flip": 2,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the body goes upside down twice; two-foot jump with both hands pushing off the obstacle and no cast with the hips on it; lands on the side it came from",
+  "confidence": "high"
+ },
+ "c44": {
+  "parts": [
+   "run-up, one-foot take-off, both hands on top of a railing wall, both legs tucked between the arms",
+   "no flip",
+   "no twist",
+   "grass below, both feet, then a roll"
+  ],
+  "name": "Kong Vault",
+  "alternates": [
+   "Dive Kong",
+   "Monkey Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "running approach, so not the standing version; the body is not fully extended in a long dive before the hands; the roll comes only after the feet have landed",
+  "confidence": "high"
+ },
+ "c45": {
+  "parts": [
+   "high bar, giant swing down and forward, released on the way up",
+   "one back tuck travelling back over the bar",
+   "no twist",
+   "same bar caught again with both hands"
+  ],
+  "name": "Kovac",
+  "alternates": [
+   "Kovac Half",
+   "Overbar Double Flyaway"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the body passes over the bar tucked and both hands regrab the same bar in frame 50; the back faces the camera both before the release and after the catch, so no half twist",
+  "confidence": "high"
+ },
+ "c46": {
+  "parts": [
+   "run, one-foot take-off, one hand on top of a block",
+   "none",
+   "none",
+   "ground, one foot, running out"
+  ],
+  "name": "Speed Vault",
+  "alternates": [
+   "Safety Vault",
+   "One-Hand Kong"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "one hand only, the outside leg is raised to the side while the inside leg passes over the block; no foot steps on the block as a Safety Vault requires",
+  "confidence": "high"
+ },
+ "c47": {
+  "parts": [
+   "wall with rail approached at an angle, the hand nearest the wall placed first, outside leg swung over first",
+   "no flip",
+   "no twist",
+   "ground, one foot then the other"
+  ],
+  "name": "Thief Vault",
+  "alternates": [
+   "Lazy Vault",
+   "Dash Vault"
+  ],
+  "flip": 0,
+  "twist": 0,
+  "direction": "none",
+  "decided_by": "in frame 7 the swinging foot passes in front of the standing leg on the camera side, so the leg far from the wall leads (Thief) and not the near one (Lazy); dark trousers make this hard to see",
+  "confidence": "medium"
+ },
+ "c48": {
+  "parts": [
+   "approach and two-foot jump, both hands on top of a wall, knees pass between the arms",
+   "one tucked back flip travelling forward over the wall",
+   "none",
+   "both feet on a rail"
+  ],
+  "name": "Kong Gainer Precision",
+  "alternates": [
+   "Kong Gainer",
+   "Cast Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the hands reach the wall from a jump, not from a support with a cast, and both feet land and hold on the rail before the step off",
+  "confidence": "high"
+ },
+ "c49": {
+  "parts": [
+   "run-up, one foot steps on the wall, the body turns to face away, the other foot pushes off the wall",
+   "one back flip, tucked, travelling away from the wall",
+   "none after the turn on the wall",
+   "ground, two feet"
+  ],
+  "name": "EW Gainer",
+  "alternates": [
+   "Wall Gainer",
+   "Two-Step Wall Gainer"
+  ],
+  "flip": 1,
+  "twist": 0,
+  "direction": "backward",
+  "decided_by": "the chest is square to the camera with the back to the wall while the stepping foot slides off, and the second leg, bent behind, straightens last to set the flip; its contact with the wall is partly hidden, which is what separates this from Wall Gainer",
+  "confidence": "medium"
+ }
+}

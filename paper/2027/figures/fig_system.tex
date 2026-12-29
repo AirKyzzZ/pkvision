@@ -1,0 +1,80 @@
+\begin{figure*}[t]
+\centering
+\definecolor{pkpic}{HTML}{044B67}
+\definecolor{pkbod}{HTML}{FF4A1C}
+\definecolor{pkgry}{HTML}{8A8A8A}
+\definecolor{pkink}{HTML}{222222}
+\begin{tikzpicture}[
+  x=1cm, y=1cm, text=pkink, font=\fontsize{7.5}{8.8}\selectfont,
+  pic/.style={inner sep=0pt, outer sep=0pt, line width=0.6pt},
+  model/.style={draw=pkpic, fill=pkpic!12, line width=0.7pt, rounded corners=3.5pt, align=center, inner sep=2pt, minimum height=1.05cm},
+  card/.style={draw=pkink!65, fill=white, line width=0.7pt, align=center, inner sep=3pt},
+  lab/.style={anchor=north west, align=left, inner sep=0pt, font=\scriptsize},
+  num/.style={circle, fill=#1, text=white, font=\scriptsize\bfseries, inner sep=0pt, minimum size=0.34cm},
+  title/.style={font=\footnotesize\bfseries, anchor=north west, inner sep=0pt},
+  flow/.style={-{Stealth[length=4.2pt]}, draw=pkink, line width=0.75pt}]
+
+\fill[pkpic!6, rounded corners=3pt] (0,3.66) rectangle (13.05,6.55);
+\fill[pkbod!7, rounded corners=3pt] (0,0) rectangle (13.05,3.50);
+\node[title, text=pkpic] at (0.15,6.42) {Pictures: find and name the tricks};
+\node[title, text=pkbod!85!black] at (0.15,3.37) {Body: count the turns again};
+
+\foreach \k in {1,...,6}{
+  \pgfmathsetmacro{\px}{0.62+0.80*(\k-1)}
+  \node[pic, draw=white] (p\k) at (\px,5.42) {\includegraphics[width=0.76cm]{figures/fig_teaser_cork\k.jpg}};
+  \node[anchor=north west, inner sep=1pt, fill=white, font=\tiny] at (p\k.north west) {\k};}
+\node[lab] at (0.53,4.62) {Numbered pictures of the whole run,\\then of each moment that moves fast};
+\node[num=pkpic] at (0.29,4.53) {1};
+
+\node[model, minimum width=2.45cm] (readers) at (6.80,5.42) {Two or three readers,\\each alone; a settling\\reader if they differ};
+\node[lab] at (5.78,4.62) {They get the judge's words and\\the table rows, not the points};
+\node[num=pkpic] at (5.54,4.53) {2};
+
+\node[card, anchor=center, align=left, draw=pkpic] (list) at (10.98,5.42) {%
+  \begin{tabular}{@{}r@{\hskip 5pt}l@{\hskip 5pt}l@{}}
+  11.7\,s & A-twist & 1 flip, half\\
+  \textbf{15.4\,s} & \textbf{cork} & \textbf{1 flip, 1 twist}\\
+  17.6\,s & handspring & 1 flip, none
+  \end{tabular}};
+\node[lab] at (9.62,4.62) {List of the run: time,\\name, flips, twists};
+\node[num=pkpic] at (9.38,4.53) {3};
+
+\node[pic] (pts) at (1.24,1.98) {\includegraphics[width=1.95cm]{figures/fig_system_points.jpg}};
+\node[lab] at (0.53,0.84) {Follow the athlete,\\crop each frame};
+\node[num=pkbod] at (0.29,0.75) {4};
+\node[pic] (msh) at (4.10,1.98) {\includegraphics[width=1.95cm]{figures/fig_system_mesh.jpg}};
+\node[lab] at (3.36,0.84) {3D body, frame by\\frame (SAM 3D Body)};
+\node[num=pkbod] at (3.12,0.75) {5};
+\begin{scope}[shift={(5.95,1.98)}]
+  \fill[white, rounded corners=2pt] (-0.25,-0.98) rectangle (4.55,0.98);
+  \draw[pkbod!50, line width=0.5pt, rounded corners=2pt] (-0.25,-0.98) rectangle (4.55,0.98);
+  \node[pic] at (0.36,0) {\includegraphics[height=1.50cm]{figures/fig_system_pose456.png}};
+  \node[pic] at (1.24,0) {\includegraphics[height=1.60cm]{figures/fig_system_pose462.png}};
+  \node[pic] at (2.08,0.05) {\includegraphics[width=0.88cm]{figures/fig_system_pose465.png}};
+  \node[pic] at (3.06,0.05) {\includegraphics[width=0.88cm]{figures/fig_system_pose468.png}};
+  \node[pic] at (3.98,0) {\includegraphics[height=0.95cm]{figures/fig_system_pose471.png}};
+\end{scope}
+\coordinate (motw) at (5.70,1.98); \coordinate (mote) at (10.50,1.98);
+\node[lab] at (6.10,0.84) {The turn of the body\\from take-off to landing};
+\node[num=pkbod] at (5.86,0.75) {6};
+\node[card, draw=pkbod, line width=1.1pt, minimum width=1.6cm, minimum height=1.0cm] (count) at (11.98,1.98) {\textbf{Flips,}\\\textbf{twists}};
+\node[lab] at (11.18,0.84) {Fixed geometry,\\no training};
+
+\node[card, line width=1.1pt, minimum width=3.4cm, minimum height=1.0cm, draw=pkink, fill=pkink, text=white] (same) at (15.62,3.61) {\textbf{Same flips and twists?}};
+\node[num=pkink] at (13.92,4.11) {7};
+\node[card, minimum width=3.4cm, minimum height=1.25cm] (yes) at (15.62,5.60) {\textbf{Yes: keep the name}\\right on 89 of 99 flips};
+\node[card, minimum width=3.4cm, minimum height=1.25cm, draw=pkbod, line width=1.1pt] (no) at (15.62,1.62) {\textbf{No: a judge looks first}\\right on 34 of 49 flips};
+
+\draw[flow] (p6.east) -- (readers);
+\draw[flow] (readers) -- (list);
+\draw[flow] (pts) -- (msh);
+\draw[flow] (msh) -- (motw);
+\draw[flow] (mote) -- (count);
+\draw[flow] (list.east) -- (13.42,5.42) |- ([yshift=0.18cm]same.west);
+\draw[flow] (count.east) -- (13.42,1.98) |- ([yshift=-0.18cm]same.west);
+\draw[flow] (same.north) -- (yes.south);
+\draw[flow] (same.south) -- (no.north);
+\end{tikzpicture}
+\caption{\textbf{Two routes from one video, joined by an alarm.} The pictures are those of the cork of \cref{fig:teaser}. Blue: readers, agents running Claude Opus~5.6, look only at numbered pictures and never see the body. Orange: for each flip of the list, a body model made by others gives a 3D body in each frame, and fixed geometry counts flips and twists; it gets no name. The numbers on the right are those of 25 new runs (\cref{tab:alarm}). The rule tables give starting points after this step, and the judge decides. Not drawn, on single clips only: the naming chain with a catalogue (\cref{sec:results}) and the tests that give the body to a reader; most of these use an older body model, NLF.}
+\label{fig:system}
+\end{figure*}

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="PkVision" width="500">
+  <img src="assets/readme-banner.png" alt="PKVision, teaching machines to read parkour" width="900">
 </p>
 
 <p align="center">
@@ -15,6 +15,12 @@
 </p>
 
 > **Where the project stands, December 2026.** PkVision is now research on an AI judge driven by a frontier model: Claude reads the video, small tools measure flips and twists, the FIG table scores. Most of what this README describes below (the GVHMR 3D pipeline, zero-shot matching) is the earlier approach and does not run as written. Current state and results: [`NEXT_SESSION_PROMPT.md`](NEXT_SESSION_PROMPT.md) and [`docs/science-superpowers/`](docs/science-superpowers/). Earlier training code: [`legacy/`](legacy/README.md).
+
+<p align="center">
+  <img src="assets/how-it-reads-a-trick.jpg" alt="Five steps on one cork: video, find the athlete, rebuild the body in 3D, count the flips and twists, name the trick" width="900">
+</p>
+
+<p align="center"><em>One trick, step by step. The name comes from a language model that looks at the pictures only. The 3D body (<a href="https://github.com/facebookresearch/sam-3d-body">SAM 3D Body</a>) counts the turns and flags the names that a judge should check first.</em></p>
 
 ---
 
