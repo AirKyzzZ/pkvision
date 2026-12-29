@@ -31,3 +31,12 @@ The alarms are computed next, with the frozen scripts of the last batch, and sea
 **Alarms sealed (20:16), before the page is given.** `alarm_d.json`: `53f3657321488c492d552286d1b61dcd63a2099a93da5eaac130a10e3f2a813d`.
 
 **These alarms are not usable, seen before the author marked.** They ring on 18 of 27 flips, against 14 of 66 in the last batch. We looked at the crops of twelve tricks: in at least four, the step that finds the athlete follows a spectator, and in others a fast camera move leaves the athlete outside the crop. The names are not affected, since the readers never use the body. The sealed file stays as the planned result. We will repair the tracking without opening the author's answers, and seal the new alarms before reading them.
+
+## Repaired tracking (2026-12-29, before the author's names are read)
+
+The author has marked all five runs. Their file is saved and only the number of tricks per run was looked at. The new tracker follows whoever moves against the background once the camera motion is taken out. Checked by eye on the crops: it follows the athlete in 26 of 29 tricks. In three (`p007`, `p009`, `p012`) it still follows spectators, and these three are left out of the repaired alarm, whatever the names say. The rule of the alarm is unchanged. This is a second alarm, next to the planned one, and not a confirmation. SHA-256:
+
+- `track.py`: `6ea3163d8e4b857bce9406810cfabe63fcdc56e771caaf1f75dc34e055f172aa`
+- `tracks_d.json`: `237191de62c180657b28e2de6d6bb3cff07369f3d5fe612a3e727b113c472a55`
+- `alarm_d2.py`: `3e6fbaf96f741127218e09ecc1f28e9c323326a3e4e81f256ec322a9832e681b`
+- `judge10_2026-12-29.jsonl`: `988b15f99f50e4bc935eb7fd5aa6183efa2e3407c258d21e6ae8dfab75db00af`
