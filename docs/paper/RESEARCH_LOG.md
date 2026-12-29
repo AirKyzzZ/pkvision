@@ -214,3 +214,4 @@ Pages are under `docs/science-superpowers/` unless the path starts with `docs/`,
 ## Credit
 
 Parkour Theory, for the catalogue, the clips, the Construct scenes and their source videos.
+| 12-29 | Does the body alarm work on phone recordings once it follows the athlete? | No. Names right on 7 of 12 flips without an alarm and 6 of 11 with one (p = 1.0). It rings on 11 of 23 flips. It rang on all four wrong counts, but six of the ten wrong names were about hands or feet, which a count cannot see. | Report as a limit in the paper; do not use the alarm on phone recordings |

@@ -8,12 +8,12 @@
 \section{The work since March}
 \label{sec:history}
 
-The work started on 22 March 2026. In March a network learned 23 trick names from 89 clips, but was scored on clips of its own training (invalid). A 3D body with a count by geometry followed, on five example clips only. In April the best of three vision-language models named 1 clip of 5. In May perfect cues, flips, twists and direction, gave the name of 73\% of 67 tricks, under the bar of 80\%. Small networks that read such cues from a skeleton stayed at a macro-F1 of about 0.39. In November a 2D counter failed on parkour (3 of 12 twists) and on 200 dives (24\% of somersaults, constant 51\%); its successor reached 87.5\% on fresh dives in December. The readers, the 3D body, the whole runs and the alarm are all from December. The supplement lists the 50 or so routes that we could trace (Sec.~S1), all models, the instructions to the readers, every reading of the naming test and the two rule sets.
+The work started on 22 March 2026. In March a network learned 23 trick names from 89 clips, but was scored on clips of its own training (invalid). A 3D body with a count by geometry followed, on five example clips only. In April the best of three vision-language models named 1 clip of 5. In May perfect cues, flips, twists and direction, gave the name of 73\% of 67 tricks, under the bar of 80\%. Small networks that read such cues from a skeleton stayed at a macro-F1 of about 0.39. In November a 2D counter failed on parkour (3 of 12 twists) and on 200 dives (24\% of somersaults, constant 51\%); its successor reached 87.5\% on fresh dives in December. The readers, the 3D body, the whole runs and the alarm are all from December. The supplement lists the 50 or so routes that we could trace (Sec.~S1).
 
 \section{Models}
 \label{app:models}
 
-\Cref{tab:models} gives the models behind the main results. Earlier trials used YOLO11n-pose, YOLO26n-pose, ST-GCN, GVHMR~\cite{shen2024gvhmr}, VideoMAE, CLIP, MotionBERT, RTMPose-x, and versions of Claude, Gemini and Qwen (supplement, Sec.~S2). We trained only small networks on skeletons, and none of them is in the system of today.
+\Cref{tab:models} gives the models behind the main results. Earlier trials used other pose models, GVHMR~\cite{shen2024gvhmr}, and versions of Claude, Gemini and Qwen (supplement, Sec.~S2). We trained only small networks on skeletons, and none of them is in the system of today.
 
 \begin{table}[t]
 \centering
@@ -37,20 +37,20 @@ HRNet-w32, diver weights~\cite{okamoto2024nsaqa} & NS-AQA authors; non-commercia
 \section{Details of the counters}
 \label{app:counter}
 
-\textbf{From video to joints.} The path of the athlete prefers short jumps, places near the picture centre, tall boxes, and boxes that still move once the camera motion is removed. The crop is 1.6 times the person's size, resized to 384 pixels, with an assumed field of view of 25 degrees. The choice among the four image rotations is in the supplement (Sec.~S3). The path is averaged over three frames.
+\textbf{From video to joints.} The path of the athlete prefers short jumps, places near the picture centre, tall boxes, and boxes that still move once the camera motion is removed. The crop is 1.6 times the person's size, resized to 384 pixels, with an assumed field of view of 25 degrees. The choice among the four image rotations is in the supplement (Sec.~S3).
 
 \textbf{The counter.} It uses six joints: pelvis, neck, shoulders and hips. Frames where an angle is badly defined are bridged by a straight line. When $F$ is under 0.4, the side axis is carried along the path of $\ell$ without turning about it, and $T$ is what remains. On whole clips, the twist is measured between 5\% and 95\% of the flip, with 0.1 seconds added on each side. Between marks, 0.04 seconds are added on each side.
 
 \textbf{Rounding.} The planned rule is the nearest half turn. The rule for whole flips gives 0 when $F < 0.4$ and otherwise the nearest whole number to $F + 0.15$. It was chosen after the counts of the reference bodies were known, so results that use it are exploratory.
 
-\textbf{The corrected counter.} The axis $h$ uses ten joints with shares of body mass set by us. Close to a tilt of 90 degrees only the sum or the difference of flip and twist is defined, and the counter splits them by a convention. On 30 reference scenes it has 23 right, against 22 for the first counter (development), which is not evidence of a better counter. The supplement gives the shares and the equations (Sec.~S3).
+\textbf{The corrected counter.} The axis $h$ uses ten joints with shares of body mass set by us (Sec.~S3). Close to a tilt of 90 degrees only the sum or the difference of flip and twist is defined, and the counter splits them by a convention. On 30 reference scenes it has 23 right, against 22 for the first counter (development).
 
 \textbf{The synthetic flights.} Each is a body of 18 points with a face, moved by rule, without conserved angular momentum. A flight with a twist is tilted by 8 to 20 degrees. A facing fault is half a turn about the long axis (Sec.~S3).
 
 \section{The same-clip test}
 \label{app:testA}
 
-\textbf{Order of events.} All steps are from 23 December 2026. \Cref{sec:protocol} gives the order; the test was opened once (steps in Sec.~S4).
+\textbf{Order of events.} \Cref{sec:protocol} gives it; the test was opened once, on 23 December 2026 (Sec.~S4).
 
 \textbf{Truth.} Three agents read the catalogue text of each clip, each alone, without a picture. A clip was kept when all three gave the same counts and at least two found the text clear.
 

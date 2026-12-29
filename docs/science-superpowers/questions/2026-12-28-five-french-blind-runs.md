@@ -70,3 +70,16 @@ What the 12 errors are:
 - One flip is hidden behind a block, so the video cannot settle it.
 
 On the 13 runs before, contact was already the first cause with four of 12.
+
+**Repaired alarms computed (29 December).** 29 of 29 bodies, `alarm_d2.json`: `0b90d4bb23ec8119a5ac6b62fd819f96e83e0181eb2037200d2977a3788c24ca`, noted before it is compared with the names.
+
+## Third row (2026-12-29): the repaired alarm
+
+Without `p007`, `p009` and `p012`, as declared. 23 flips.
+
+- Planned rule: names right on 7 of 12 without an alarm (58%, 32 to 81) and on 7 of 11 with one (64%, 35 to 85), p = 1.0.
+- With the names corrected after the double check: 7 of 12 and 6 of 11 (55%, 28 to 79), p = 1.0.
+
+**The alarm does not separate right from wrong names on these phone recordings.** It rings on 11 of 23 flips, against 14 of 66 on the Worlds runs. Following the right person was not enough.
+
+Seen afterwards, so not a test: four of the ten wrong names in these 23 flips also have a wrong count, and the alarm rings on all four. In the other six the count was right and the error was about the hands or the feet; it rings on one. The alarm compares counts, so it cannot see that second kind, and it also rings on six of the thirteen right names.

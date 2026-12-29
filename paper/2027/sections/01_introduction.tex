@@ -22,13 +22,13 @@ A parkour trick can be described before it is named. Count how often the body tu
 
 \textbf{The work since March 2026.} We first trained networks to name tricks, then to give the counts. The first score was invalid, and later networks stayed below a fixed answer. An early 2D counter failed on parkour; its successor worked on dives, where official counts exist. In December we tested 3D bodies and numbered pictures apart, then together. \Cref{sec:history} gives the main steps.
 
-\textbf{What we find.} In whole runs marked by a judge who had not seen its list, the reader has every flip, counts flips and twists right on 92\% of them, and gives the judge's name to 74\%. What it misses is spins, vaults and floor moves, and what it gets wrong is mostly the direction or the entry, not the count (\cref{sec:results-runs}). For the body, between the same marks, the geometry gets both counts right on 25 of 35 bodies from 3D scenes and on 22 bodies rebuilt from video (exploratory). On fresh video it is not shown to beat a fixed answer on twists; pictures alone do. But where the body contradicts the reader, the name is wrong about three times as often (\cref{sec:results-alarm}). We contribute:
+\textbf{What we find.} In whole runs marked by a judge who had not seen its list, the reader has all flips but one, counts flips and twists right on 92\% of them, and gives the judge's name to 74\%. What it misses is spins, vaults and floor moves, and what it gets wrong is mostly the direction or the entry, not the count (\cref{sec:results-runs}). For the body, between the same marks, the geometry gets both counts right on 25 of 35 bodies from 3D scenes and on 22 bodies rebuilt from video (exploratory). On fresh video it is not shown to beat a fixed answer on twists; pictures alone do. But where the body contradicts the reader, the name is wrong about three times as often (\cref{sec:results-alarm}). We contribute:
 \begin{itemize}
 \setlength{\itemsep}{0pt}
 \item a reader that finds, counts and names the tricks of clips and whole runs from pictures only, without training, tested against a judge who marked first (\cref{sec:vlm,sec:results-runs,fig:recognition});
 \item a variant of rule-based counting for tilted tricks, checked trick by trick, with one known fault and a partial correction (\cref{sec:body,fig:rotation});
 \item a study of the faults that break the count, in simulation and on video (\cref{fig:faults});
 \item a test of body, pictures and both on the same clips, with a control (fixed in advance, \cref{fig:pillars});
-\item an alarm: a body rebuilt without any trick label tells which names to check, confirmed on 25 new runs (fixed in advance, \cref{tab:alarm});
+\item an alarm: a body rebuilt without any trick label tells which names to check, confirmed on 25 new runs of World Championships (fixed in advance, \cref{tab:alarm}), but not on phone recordings;
 \item a record of the work from 22 March to 28 December 2026, with the dropped routes and failed tests that we traced (\cref{sec:history,app:failed}).
 \end{itemize}
